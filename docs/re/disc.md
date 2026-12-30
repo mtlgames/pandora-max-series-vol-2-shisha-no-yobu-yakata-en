@@ -13,7 +13,7 @@ All addresses are for `SLPS-02551` Rev 1 (`rom.sha1`).
   - `PANDORA.STR`: 189 frames (224×192), Pandora Box logo (English only).
   - `ZMV00.STR`..`ZMV06.STR`, `ZMV08.STR`..`ZMV11.STR` (11 files, no `ZMV07`): 320×240, 85–633 frames each, main-story horror FMVs (music/SFX only, no burnt-in Japanese text; verified by sampling + `ocr_jp.py`).
   - `DKG.STR` (89.9 MB, 3656 frames, 320×240) and `RISUTORA.STR` (33.7 MB, 2887 frames, 320×240): Omake promo trailers with burnt-in Japanese captions.
-  - `RBDEMO0.STR` (1.3 MB, 373 audio sectors, 0 video sectors): audio-only XA stream for the *Rubbish Blazing* trailer (`RYOKOKU.DAT`).
+  - `RBDEMO0.STR` (1.3 MB, 373 audio sectors, 0 video sectors): audio-only XA stream for the *Rubbish Blazon* trailer (`RYOKOKU.DAT`).
 
 ## `.GRP` archive format (**verified** via disassembly of loader `0x80019FD4` and parsing all 19 archives)
 Used by all 12 `*.GRP` files **and** all 7 archive `*.BIN` files (`DCHD.BIN`, `DCHO.BIN`, `DCHT.BIN`, `DIKE.BIN`, `DKGD.BIN`, `KINGM.BIN`, `LONE.BIN`).
@@ -58,7 +58,7 @@ All 7 non-padding `.BIN` archives are active parts of *Shisha no Yobu Yakata* (`
 | `SYSG.GRP` | 3 | `WARNING.TIM` (missing-image fallback), `RSHIKAKU.ANI`, `TIRATIRA.TIM` |
 | `SIGRAPH.GRP` | 433 | Main-game backgrounds/portraits/effects/trailer captions (413 `.DIV` incl. 45 MDEC, 17 `.ANI`, 3 `.TIM`) |
 | `TGRAPH.GRP` | 484 | *Gochachiru* bonus scenario graphics (228 `.DIV`, 256 `.ANI`) |
-| `RUGRAPHY.GRP` | 153 | *Rubbish Blazing* trailer graphics (132 `.DIV`, 6 `.ANI`, 15 `.TIM`) |
+| `RUGRAPHY.GRP` | 153 | *Rubbish Blazon* trailer graphics (132 `.DIV`, 6 `.ANI`, 15 `.TIM`) |
 | `DCHT.BIN` | 4 | Title screen (`TITLESET.SFS`, BGM/SFX) |
 | `DCHD.BIN` | 7 | Opening demo (`OPTIM.FUS`, `OP06.TIM`, `OP17.TIM`, `N002.TIM`, BGM/SFX) |
 | `DCHO.BIN` | 46 | Omake & Options menus (`AP*.TIM`, `APSERIES.FUS`, `INFOICON.SFS`, `YOKOKUP.FUS`, `QDAT.DAT`, `ADAT.DAT`, font copies) |

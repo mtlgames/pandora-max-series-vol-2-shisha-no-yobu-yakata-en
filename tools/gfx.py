@@ -658,13 +658,22 @@ def disc_pictures():
 
 
 def survey_rows():
-    """{row: (archives, members)} of docs/re/graphics.md. `A.TIM`..`C.TIM` is every member from A to C in name order."""
+    """{row: (archives, [(member, "..", pictures)])} of docs/re/graphics.md. `A.TIM`..`C.TIM` is every member from A to C
+    in name order; `A.FUS` [00, 07..17] is only those pictures of it (of every member, after a range), else pictures is None."""
     out = {}
     for line in (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8").splitlines():
         if cells := re.match(r"\| (G\d\d) \|([^|]*)\|([^|]*)\|", line):
-            names = re.findall(r"`([^`]+)`(\.\.)?", re.sub(r"\([^)]*\)", "", cells[3]))
+            names = []
+            for name, dots, some in re.findall(r"`([^`]+)`(\.\.)?(?: \[([^]]*)\])?", re.sub(r"\([^)]*\)", "", cells[3])):
+                ends = [[int(n) for n in part.split("..")] for part in some.split(",")] if some else []
+                names.append((name, dots, {n for e in ends for n in range(e[0], e[-1] + 1)} or None))
             out[cells[1]] = re.findall(r"`([^`]+)`", cells[2]), names
     return out
+
+
+def movie_rows():
+    """The .STR names in the survey rows of docs/re/graphics.md."""
+    return {name for _, names in survey_rows().values() for name, _, _ in names if name.endswith(".STR")}
 
 
 def coverage():
@@ -683,25 +692,24 @@ def coverage():
             bad.append(f"{uid}: in survey.json and in clean.json {sorted(hits)}")
     bad += [f"clean.json: {p} matches nothing" for p, _ in clean if p not in used]
     bad += [f"{uid}: in survey.json, not on the disc" for uid in sorted(listed - set(disc_has))]
-    in_doc = set()
+    in_doc, pictures = set(), {uid for group in survey for uid in listing(group)}
     for row, (archives, names) in survey_rows().items():
         here = [uid for uid in disc_has if uid.split("/")[0] in archives]
-        found, start = set(), None
-        for name, dots in names:
-            if name.endswith(".STR"):
+        start = None
+        for name, dots, some in names:
+            if name.endswith(".STR"):  # tools/movies.py checks these
                 continue
-            if start:
-                span = {u for u in here if start <= u.split("/")[1] <= name and len(u.split("/")[1]) == len(name)
-                        and u[-4:] == name[-4:]}
-                found, start = found | span, None
+            if dots:
+                start = name
                 continue
-            hit = {u for u in here if u.split("/")[1] == name}
-            if not hit:
-                bad.append(f"graphics.md {row}: {name} is not in {archives}")
-            found |= hit
-            start = name if dots else None
-        bad += [f"graphics.md {row}: {uid} is not in survey.json" for uid in sorted(found - listed)]
-        in_doc |= found
+            first, start = start or name, None
+            hit = {u for u in here if first <= u.split("/")[1] <= name and len(u.split("/")[1]) == len(name)
+                   and u[-4:] == name[-4:]}
+            if not {first, name} <= {u.split("/")[1] for u in hit}:
+                bad.append(f"graphics.md {row}: {first}..{name} is not in {archives}")
+            wanted = {f"{u}#{n}" for u in hit for n in some} if some else {p.uid for u in hit for p in load(u)}
+            bad += [f"graphics.md {row}: {uid} is not in survey.json" for uid in sorted(wanted - pictures)]
+            in_doc |= hit
     bad += [f"{uid}: in survey.json, in no row of graphics.md" for uid in sorted(listed - in_doc)]
     print(f"{len(disc_has)} members with pictures on the disc: {len(listed)} surveyed, {len(disc_has) - len(listed)} clean")
     return bad

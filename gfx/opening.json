@@ -30,7 +30,9 @@
     "DCHD.BIN/OPTIM.FUS#14": {"jp": "どうしたんだ、可奈？…こんなお家は嫌いかい？", "ops": [
       {"clear": [0, 0, 144, 24]},
       {"box": [0, 0, 144, 24], "text": "What's wrong, Kana?\n...Don't you like this house?", "size": 11, "spacing": -1}]},
-    "DCHD.BIN/OPTIM.FUS#15": {"jp": "…………。", "keep": "only dots, no Japanese words"},
+    "DCHD.BIN/OPTIM.FUS#15": {"jp": "…………。", "ops": [
+      {"clear": [0, 0, 56, 16]},
+      {"box": [0, 0, 56, 16], "text": "..."}]},
     "DCHD.BIN/OPTIM.FUS#16": {"jp": "その住人らしき老人に促されるまま、館に立ち入った彼らが見たものは…", "ops": [
       {"clear": [0, 0, 272, 32]},
       {"box": [0, 0, 272, 16], "text": "Urged in by an old man who seems to live there,", "valign": "t"},

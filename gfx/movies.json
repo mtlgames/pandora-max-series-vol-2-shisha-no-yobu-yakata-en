@@ -1,5 +1,10 @@
 {
  "defaults": {"font": "LiberationSerif-Bold.ttf", "max": 22, "fill": [240, 240, 236]},
+ "clean": {
+  "PANDORA.STR": "English logo only", "RBDEMO0.STR": "sound only, no video",
+  "ZMV00.STR": "story footage, no text", "ZMV01.STR": "story footage, no text", "ZMV02.STR": "story footage, no text", "ZMV03.STR": "story footage, no text",
+  "ZMV04.STR": "story footage, no text", "ZMV05.STR": "story footage, no text", "ZMV06.STR": "story footage, no text", "ZMV08.STR": "story footage, no text",
+  "ZMV09.STR": "story footage, no text", "ZMV10.STR": "story footage, no text", "ZMV11.STR": "story footage, no text"},
  "movies": {
   "DKG.STR": {"frames": 3656, "rows": [
    {"frames": [0, 10], "clean": "fade-in, no text yet"},
@@ -98,9 +103,61 @@
     {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
     {"box": [16, 155, 288, 72], "text": "Daiku: \"Me...? I can talk to dragons?\nNo, that can't be... Ha ha ha,\nyou're joking, right?\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
    {"frames": [2902, 2935], "clean": "window closing, art, black"},
-   {"frames": [2936, 2996], "jp": "夢を抱いた少年たちが、未来を変えていく。（戦闘画面：ダイク、チコ、パット、ボーボ）", "like": "DKGD.BIN/S108.TIM#0", "ops": [
+   {"frames": [2936, 2974], "jp": "夢を抱いた少年たちが、未来を変えていく。", "like": "DKGD.BIN/S108.TIM#0", "ops": [
     {"clear": [0, 204, 320, 36], "with": [0, 0, 0]},
     {"box": [6, 208, 308, 28], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]}]},
+   {"frames": [2975, 2976], "jp": "夢を抱いた少年たちが、未来を変えていく。／ダイク、チコ、パット、ボーボ", "new": "S108's caption above the battle panel, and the party names (glossary.md) as bright as the panel is here", "ops": [
+    {"clear": [0, 149, 320, 24], "with": [0, 0, 0]},
+    {"box": [6, 150, 308, 22], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]},
+    {"clear": [15, 183, 45, 14], "with": [16, 16, 13]}, {"box": [16, 183, 44, 14], "text": "Daiku", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [34, 34, 34]},
+    {"clear": [167, 183, 45, 14], "with": [16, 16, 13]}, {"box": [168, 183, 44, 14], "text": "Chico", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [34, 34, 34]},
+    {"clear": [15, 205, 45, 14], "with": [16, 16, 13]}, {"box": [16, 205, 44, 14], "text": "Pat", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [34, 34, 34]},
+    {"clear": [167, 205, 48, 14], "with": [16, 16, 13]}, {"box": [168, 205, 47, 14], "text": "Bobo", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [34, 34, 34]}]},
+   {"frames": [2977, 2978], "jp": "夢を抱いた少年たちが、未来を変えていく。／ダイク、チコ、パット、ボーボ", "new": "as 2975", "ops": [
+    {"clear": [0, 149, 320, 24], "with": [0, 0, 0]},
+    {"box": [6, 150, 308, 22], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]},
+    {"clear": [15, 183, 45, 14], "with": [16, 14, 11]}, {"box": [16, 183, 44, 14], "text": "Daiku", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [87, 87, 87]},
+    {"clear": [167, 183, 45, 14], "with": [16, 14, 11]}, {"box": [168, 183, 44, 14], "text": "Chico", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [87, 87, 87]},
+    {"clear": [15, 205, 45, 14], "with": [19, 16, 12]}, {"box": [16, 205, 44, 14], "text": "Pat", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [87, 87, 87]},
+    {"clear": [167, 205, 48, 14], "with": [19, 16, 12]}, {"box": [168, 205, 47, 14], "text": "Bobo", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [87, 87, 87]}]},
+   {"frames": [2979, 2980], "jp": "夢を抱いた少年たちが、未来を変えていく。／ダイク、チコ、パット、ボーボ", "new": "as 2975", "ops": [
+    {"clear": [0, 149, 320, 24], "with": [0, 0, 0]},
+    {"box": [6, 150, 308, 22], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]},
+    {"clear": [15, 183, 45, 14], "with": [22, 17, 10]}, {"box": [16, 183, 44, 14], "text": "Daiku", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [145, 145, 145]},
+    {"clear": [167, 183, 45, 14], "with": [22, 17, 10]}, {"box": [168, 183, 44, 14], "text": "Chico", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [145, 145, 145]},
+    {"clear": [15, 205, 45, 14], "with": [24, 19, 11]}, {"box": [16, 205, 44, 14], "text": "Pat", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [145, 145, 145]},
+    {"clear": [167, 205, 48, 14], "with": [24, 19, 11]}, {"box": [168, 205, 47, 14], "text": "Bobo", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [145, 145, 145]}]},
+   {"frames": [2981, 2984], "jp": "夢を抱いた少年たちが、未来を変えていく。／ダイク、チコ、パット、ボーボ", "new": "as 2975", "ops": [
+    {"clear": [0, 149, 320, 24], "with": [0, 0, 0]},
+    {"box": [6, 150, 308, 22], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]},
+    {"clear": [15, 183, 45, 14], "with": [25, 18, 10]}, {"box": [16, 183, 44, 14], "text": "Daiku", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [200, 200, 200]},
+    {"clear": [167, 183, 45, 14], "with": [25, 18, 10]}, {"box": [168, 183, 44, 14], "text": "Chico", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [200, 200, 200]},
+    {"clear": [15, 205, 45, 14], "with": [29, 21, 12]}, {"box": [16, 205, 44, 14], "text": "Pat", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [200, 200, 200]},
+    {"clear": [167, 205, 48, 14], "with": [29, 21, 12]}, {"box": [168, 205, 47, 14], "text": "Bobo", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [200, 200, 200]}]},
+   {"frames": [2985, 2987], "jp": "夢を抱いた少年たちが、未来を変えていく。／ダイク、チコ、パット、ボーボ", "new": "as 2975", "ops": [
+    {"clear": [0, 149, 320, 24], "with": [0, 0, 0]},
+    {"box": [6, 150, 308, 22], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]},
+    {"clear": [15, 183, 45, 14], "with": [22, 18, 10]}, {"box": [16, 183, 44, 14], "text": "Daiku", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [153, 153, 153]},
+    {"clear": [167, 183, 45, 14], "with": [22, 18, 10]}, {"box": [168, 183, 44, 14], "text": "Chico", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [153, 153, 153]},
+    {"clear": [15, 205, 45, 14], "with": [24, 20, 11]}, {"box": [16, 205, 44, 14], "text": "Pat", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [153, 153, 153]},
+    {"clear": [167, 205, 48, 14], "with": [24, 20, 11]}, {"box": [168, 205, 47, 14], "text": "Bobo", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [153, 153, 153]}]},
+   {"frames": [2988, 2990], "jp": "夢を抱いた少年たちが、未来を変えていく。／ダイク、チコ、パット、ボーボ", "new": "as 2975", "ops": [
+    {"clear": [0, 149, 320, 24], "with": [0, 0, 0]},
+    {"box": [6, 150, 308, 22], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]},
+    {"clear": [15, 183, 45, 14], "with": [18, 15, 11]}, {"box": [16, 183, 44, 14], "text": "Daiku", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [98, 98, 98]},
+    {"clear": [167, 183, 45, 14], "with": [18, 15, 11]}, {"box": [168, 183, 44, 14], "text": "Chico", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [98, 98, 98]},
+    {"clear": [15, 205, 45, 14], "with": [19, 16, 12]}, {"box": [16, 205, 44, 14], "text": "Pat", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [98, 98, 98]},
+    {"clear": [167, 205, 48, 14], "with": [19, 16, 12]}, {"box": [168, 205, 47, 14], "text": "Bobo", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [98, 98, 98]}]},
+   {"frames": [2991, 2993], "jp": "夢を抱いた少年たちが、未来を変えていく。／ダイク、チコ、パット、ボーボ", "new": "as 2975", "ops": [
+    {"clear": [0, 149, 320, 24], "with": [0, 0, 0]},
+    {"box": [6, 150, 308, 22], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]},
+    {"clear": [15, 183, 45, 14], "with": [15, 15, 13]}, {"box": [16, 183, 44, 14], "text": "Daiku", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [42, 42, 42]},
+    {"clear": [167, 183, 45, 14], "with": [15, 15, 13]}, {"box": [168, 183, 44, 14], "text": "Chico", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [42, 42, 42]},
+    {"clear": [15, 205, 45, 14], "with": [15, 15, 12]}, {"box": [16, 205, 44, 14], "text": "Pat", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [42, 42, 42]},
+    {"clear": [167, 205, 48, 14], "with": [15, 15, 12]}, {"box": [168, 205, 47, 14], "text": "Bobo", "size": 13, "font": "LiberationSans-Bold.ttf", "align": "l", "fill": [42, 42, 42]}]},
+   {"frames": [2994, 2996], "jp": "夢を抱いた少年たちが、未来を変えていく。", "like": "DKGD.BIN/S108.TIM#0", "ops": [
+    {"clear": [0, 149, 320, 24], "with": [0, 0, 0]},
+    {"box": [6, 150, 308, 22], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]}]},
    {"frames": [2997, 3008], "clean": "art, no text"},
    {"frames": [3009, 3076], "jp": "そしてドラゴンナイツ誕生の秘密を知ったとき", "like": "DKGD.BIN/S108.TIM#0", "ops": [
     {"clear": [0, 200, 320, 40], "with": [0, 0, 0]},

@@ -20,7 +20,7 @@ centre it, use the full width. `OP17.TIM#0` is the same as `OPTIM.FUS#17` (`like
 - `#12` 192x24 見間違いなんかじゃないわっ!!確かに人の姿が…見えたんですっ!! **I wasn't seeing things!! / I know I saw... someone there!!**
 - `#13` 216x32 一行は、『迷いの森』の中で、一軒の館を発見する。 **In the "Forest of the Lost," / the party finds a lone mansion.** (the name red)
 - `#14` 144x24 どうしたんだ、可奈？…こんなお家は嫌いかい？ **What's wrong, Kana? / ...Don't you like this house?**
-- `#15` 56x16 …………。 kept as drawn (only dots)
+- `#15` 56x16 …………。 **...**
 - `#16` 272x32 その住人らしき老人に促されるまま、館に立ち入った彼らが見たものは… **Urged in by an old man who seems to live there, / they step inside, and what they see is...** ("see" red, as 見た)
 - `#17` 128x16 どうぞ、ごゆっくり… **Please, make yourselves at home...** (narrow font)
 

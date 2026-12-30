@@ -5,7 +5,8 @@
 
 The movies stay as they are on the disc (re-encoding them would put 124 MB of the game's own footage in the patch):
 the build draws each overlay on top of the decoded frames. gfx/movies.json: {"defaults": {STYLE}, "movies": {NAME:
-{"frames": count, "rows": [ROW ..]}}}. Rows follow each other without a gap. A ROW is {"frames": [first, last],
+{"frames": count, "rows": [ROW ..]}}, "clean": {NAME: why the movie needs no captions}}. Frames count from 0; the video
+sector headers count from 1 (header n = frame n - 1). Rows follow each other without a gap. A ROW is {"frames": [first, last],
 "clean": why no caption is needed} or {"frames": .., "jp": text, "like": ID or [ID ..], "ops": [{OP} ..]}: STYLE and OP
 as in tools/gfx.py, on an empty 320x240 screen. "like" names the picture (ARCHIVE/MEMBER#N) or script line whose
 reviewed English the caption repeats; without it the row says in "new" why its wording is its own.
@@ -81,6 +82,10 @@ def frames_on_disc(name):
 
 def problems():
     doc, bad = load(), []
+    have, disc_has = set(doc["movies"]), {p.name for p in gfx.TREE.glob("*.STR")}
+    bad += [f"{name}: in only one of movies.json and the survey rows of graphics.md" for name in sorted(have ^ gfx.movie_rows())]
+    bad += [f"{name}: movies.json must list each movie on the disc once, under movies or clean"
+            for name in sorted(disc_has ^ have ^ set(doc["clean"]))]
     for name, movie in doc["movies"].items():
         if (count := frames_on_disc(name)) != movie["frames"]:
             bad.append(f"{name}: {movie['frames']} frames in movies.json, {count} on the disc")
