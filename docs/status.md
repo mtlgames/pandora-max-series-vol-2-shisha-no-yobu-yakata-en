@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool (not started; Phase 1 recon complete). Last build: unpatched, byte-identical to the original (2026-12-31).
+- **Phase:** 3. Identity build (not started; Phase 2 debug tool complete). Last build: unpatched, byte-identical to the original (2026-12-31).
 - **Done:**
   - **Phase 0:** Tools fetched, hooks wired, `build.py` + `check.py` + identity test, doctor passes, `emu.py --selfcheck` passes, owner's standing answers in `docs/decisions.md`.
   - **Phase 1 (Research and recon):** Complete and documented in `docs/re/` (`disc.md`, `compression.md`, `text.md`, `scripts.md`, `graphics.md`). Verified:
@@ -11,8 +11,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Single shared VWF text engine (`0x800164AC`, 37 self-framing control codes at `0x80015ECC`, no `Krom2RawAdd` anywhere). Native proportional widths in all 19 font `.BIN` copies across 7 archives (row-major 2bpp bitstream, 15 px height).
     - All 157 `SYSD.GRP/*.DAT` scripts follow a clean 3-section layout (bytecode + string pool + 32-byte label table) with `03 <u32>` offsets; control-code arguments can contain `0x00` (e.g. `02 0e 00`, `02 1b 00`).
     - Full graphics-text survey (`G01`..`G23` in `docs/re/graphics.md`) covering title, opening (`DCHD.BIN/OPTIM.FUS` — confirmed TIMs, not FMV), day cards, ending card, options, Omake, minigames, *Gochachiru*, and trailers; main-story `ZMV00..11.STR` have no text.
-- **Next:** Phase 2 — build the debug tool (`tools/debug/scenes.tsv` + Lua warp script + string viewer) using `SYSD.GRP/DBGMENU.DAT` / `MAIN.DAT` label jump (`0x031A`) / VM state (`*(u32*)0x8007598C`) to reach every scene, ending, minigame, and Omake screen from a cold boot via `scene_states.py regen`.
-- **Phase 3** is as good as done: `tests/test_identity.py` passes. Set its check and flip it when its turn comes.
+  - **Phase 2 (Debug tool):** Complete and verified (`54/54 ok`, 0 misses, 0 `SAME PICTURE`):
+    - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: 51 cold-boot warps covering title, opening, options, name entry, Data Convert, load/save/in-game save, `DBGMENU.DAT`, Omake hub + Info + Fan Corners + Q&A entry + Sound Test + Completion Rate + Minigame Select + Trailer Select, all 5 minigames, Day 1/2/3 cards + all main story chapters/routes, Gaiden 1/2, *Gochachiru*, *Hyakumonogatari* menu + story 1, Good/Bad endings, `完` end card, credits roll (`ROLLFONT.BIN`), and all scripted trailers; opt-in `FAST=1` and `GOD=1`.
+    - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_save_editor.py`: mapped the full `PandoraBox950Sys` / `YKT0` variable schema (`0x8006059C`, 1,223 B buffer) + PS1 MC directory XOR; built game-written base (`work/saves/base.mcd`) and edited chapter/unlock saves (`day1_full.mcd`, `day2_unlocks.mcd`), all 3 proven to cold-boot load into gameplay (`--sav-flag 0x80075970=00`).
+    - `tools/debug/msgview.lua`: cold-boot string viewer hooking VM opcode `12 0B` (`0x8002A6C4`/`0x8002A760`/`0x8002A7B0`), supporting both `OFFSETS={...}` and arbitrary `STRINGS_TSV='...'`, logging `TEXT <id>` and shooting every page inside the real dialogue box.
+- **Next:** Phase 3 — Identity build (`tests/test_identity.py` already exists and passes; set its `check` in `docs/status.json`, verify clean exit 0, and flip it), then Phase 4 (Extract).
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; `--selfcheck` proves pad input only).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. When convenient, open `tools/pcsx/pcsx-redux.exe` and check it takes keyboard input.

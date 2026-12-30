@@ -1,0 +1,69 @@
+# Scene list for scene_states.py regen (Pandora Max Series Vol. 2: Shisha no Yobu Yakata, SLPS-02551 Rev 1)
+# Format: scene<TAB>addr=val[<TAB>frames]
+# Flags:
+#   0x801CD8E0 = loaded overlay ID (05=ADVMAIN, 08=NAME, 09=SNDTEST, 0A=DCHT_0, 0B=YCRD, 0C=LONE_0, 0D=KNGM_0, 0E=DCHD_0, 0F=DCHO_0, 10=DKGD_0)
+#   0x800758B0 = master mode (0=ADV, 2=NAME, 4=TRAILERS, 5=TITLE/OMAKE/OPT, 6..10=MINIGAMES)
+#   0x80075894 = current SYSD.GRP script index in FILELIST.TXT
+
+# Title, Opening, Menus, System
+title	0x801CD8E0=0A	1900
+opening	0x801CD8E0=0E	1500
+options	0x801CD8E0=0F	1300
+name_entry	0x801CD8E0=08	1300
+data_convert	0x80075894=02	1200
+load_menu	0x80075894=00	1300
+save_menu	0x80075894=31	1300
+dbg_menu	0x80075894=30	1300
+
+# Omake Hub & Submenus
+omake	0x801CD8E0=0F	1300
+omake_info	0x801CD8E0=0F	1300
+omake_info_corners	0x801CD8E0=0F	1500
+omake_info_qa	0x801CD8E0=0F	1600
+sound_test	0x801CD8E0=09	1300
+completion	0x801CD8E0=0F	1300
+minigame_menu	0x801CD8E0=0F	1300
+trailer_menu	0x800758B0=04	1300
+
+# All 5 Minigames
+mg_concentration	0x801CD8E0=0B	1400
+mg_lastone	0x801CD8E0=0C	1400
+mg_15puzzle	0x800758B0=08	1400
+mg_kingsmarriage	0x800758B0=09	1400
+mg_lastone_dkg	0x800758B0=0A	1400
+
+# Main Story Chapters & In-Game Menu
+prologue	0x80075894=02	1400
+ingame_save	0x80075894=02	1600
+day1_card	0x80075894=03	1190
+ch1_station	0x80075894=03	1750
+ch1_mansion	0x80075894=04	1400
+ch1_explore	0x80075894=05	1400
+ch1_dinner	0x80075894=06	1400
+ch1_night	0x80075894=07	1400
+day2_card	0x80075894=08	1190
+ch2_start	0x80075894=08	1750
+ch2_search	0x80075894=0A	1400
+day3_card	0x80075894=0D	1190
+ch3_start	0x80075894=0D	1750
+ch3_climax	0x80075894=11	1400
+ch4_ending_a	0x80075894=12	1400
+ch4_ending_b	0x80075894=16	1400
+ch4_ending_c	0x80075894=1B	1400
+
+# Bonus Scenarios & Hyakumonogatari
+gaiden1	0x80075894=1D	1400
+gaiden2	0x80075894=1C	1400
+gochachiru	0x80075894=9A	1650
+hyakumonogatari	0x80075894=32	1400
+hyaku_story1	0x80075894=33	1400
+
+# Endings, The End Card, Credits, Trailers
+ending_good	0x80075894=31	1400
+ending_bad	0x80075894=31	1750
+ending_kann	0x80075894=31	1050
+credits	0x80075894=31	1500
+trailer_shisha	0x80075894=97	1800
+trailer_rubbish	0x80075894=99	1850
+trailer_catch	0x801CD8E0=10	1400
+trailer_yami	0x801CD8E0=10	2100
