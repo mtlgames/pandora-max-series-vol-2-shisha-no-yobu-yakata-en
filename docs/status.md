@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build (not started; Phase 2 debug tool complete). Last build: unpatched, byte-identical to the original (2026-12-31).
+- **Phase:** 4. Extract (not started). Last build on 2026-12-31 at 02:15 AEDT was unpatched and byte-identical to the original.
 - **Done:**
   - **Phase 0:** Tools fetched, hooks wired, `build.py` + `check.py` + identity test, doctor passes, `emu.py --selfcheck` passes, owner's standing answers in `docs/decisions.md`.
   - **Phase 1 (Research and recon):** Complete and documented in `docs/re/` (`disc.md`, `compression.md`, `text.md`, `scripts.md`, `graphics.md`). Verified:
@@ -15,7 +15,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: 51 cold-boot warps covering title, opening, options, name entry, Data Convert, load/save/in-game save, `DBGMENU.DAT`, Omake hub + Info + Fan Corners + Q&A entry + Sound Test + Completion Rate + Minigame Select + Trailer Select, all 5 minigames, Day 1/2/3 cards + all main story chapters/routes, Gaiden 1/2, *Gochachiru*, *Hyakumonogatari* menu + story 1, Good/Bad endings, `完` end card, credits roll (`ROLLFONT.BIN`), and all scripted trailers; opt-in `FAST=1` and `GOD=1`.
     - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_save_editor.py`: mapped the full `PandoraBox950Sys` / `YKT0` variable schema (`0x8006059C`, 1,223 B buffer) + PS1 MC directory XOR; built game-written base (`work/saves/base.mcd`) and edited chapter/unlock saves (`day1_full.mcd`, `day2_unlocks.mcd`), all 3 proven to cold-boot load into gameplay (`--sav-flag 0x80075970=00`).
     - `tools/debug/msgview.lua`: cold-boot string viewer hooking VM opcode `12 0B` (`0x8002A6C4`/`0x8002A760`/`0x8002A7B0`), supporting both `OFFSETS={...}` and arbitrary `STRINGS_TSV='...'`, logging `TEXT <id>` and shooting every page inside the real dialogue box.
-- **Next:** Phase 3 — Identity build (`tests/test_identity.py` already exists and passes; set its `check` in `docs/status.json`, verify clean exit 0, and flip it), then Phase 4 (Extract).
+  - **Phase 3 (Identity build)** passed. `python -X utf8 tests/test_identity.py -v` verifies the BIN and CUE against `rom.sha1`, extracts into a fresh temporary directory, repacks and compares all 358,463,616 BIN bytes. The normal build matched SHA-1 `ffda78325fbda31857804212095c07020174719a`. Both test modules and the 2,600-frame cold-boot smoke test passed.
+- **Next:** Extract text from the original disc. Use `docs/re/text.md` and `docs/re/scripts.md` to test byte-exact string roundtrips and full coverage of text ranges, including executable and overlay strings.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; `--selfcheck` proves pad input only).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. When convenient, open `tools/pcsx/pcsx-redux.exe` and check it takes keyboard input.

@@ -32,12 +32,12 @@ def run(*cmd):
         sys.exit(f"{Path(cmd[0]).name} failed ({r.returncode}):\n{(r.stdout + r.stderr)[-2000:]}")
 
 
-def unpack():
+def unpack(tree=TREE, layout=LAYOUT):
     """Pristine disc tree. layout.xml is written last, so its presence means the unpack finished."""
-    if not (ROOT / LAYOUT).exists():
-        (ROOT / "work/disc").mkdir(parents=True, exist_ok=True)
+    if not (ROOT / layout).exists():
+        (ROOT / layout).parent.mkdir(parents=True, exist_ok=True)
         # relative -x: dumpsxiso writes the path into layout.xml as given
-        run(tool("dumpsxiso"), "-x", TREE, "-s", LAYOUT, CUE)
+        run(tool("dumpsxiso"), "-x", tree, "-s", layout, CUE)
 
 
 def pack(layout, out):
