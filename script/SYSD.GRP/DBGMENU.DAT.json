@@ -12,8 +12,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}実験",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}Experiments",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "choice",
    "max": null,
    "jp": "序章",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "choice",
    "max": null,
    "jp": "１章",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "choice",
    "max": null,
    "jp": "２章",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "choice",
    "max": null,
    "jp": "３章",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 3",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "choice",
    "max": null,
    "jp": "その他",
-   "en": "",
-   "status": "todo",
+   "en": "Other",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "choice",
    "max": null,
    "jp": "演出",
-   "en": "",
-   "status": "todo",
+   "en": "Effects",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "choice",
    "max": null,
    "jp": "フラグ{keep:02}チェック",
-   "en": "",
-   "status": "todo",
+   "en": "Flag check",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "choice",
    "max": null,
    "jp": "親密度",
-   "en": "",
-   "status": "todo",
+   "en": "Affinity",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "choice",
    "max": null,
    "jp": "デ{keep:01}バッグ情報",
-   "en": "",
-   "status": "todo",
+   "en": "Debug info",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "choice",
    "max": null,
    "jp": "最初から",
-   "en": "",
-   "status": "todo",
+   "en": "From the start",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "choice",
    "max": null,
    "jp": "公園の{keep:01}ベンチ",
-   "en": "",
-   "status": "todo",
+   "en": "Park bench",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "choice",
    "max": null,
    "jp": "駅前から",
-   "en": "",
-   "status": "todo",
+   "en": "From the station plaza",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "choice",
    "max": null,
    "jp": "１章最初",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 1 start",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "choice",
    "max": null,
    "jp": "森の出口",
-   "en": "",
-   "status": "todo",
+   "en": "Forest exit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "choice",
    "max": null,
    "jp": "館の入口",
-   "en": "",
-   "status": "todo",
+   "en": "Mansion entrance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "choice",
    "max": null,
    "jp": "次",
-   "en": "",
-   "status": "todo",
+   "en": "Next",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,8 +282,8 @@
    "box": "choice",
    "max": null,
    "jp": "死体",
-   "en": "",
-   "status": "todo",
+   "en": "Corpse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "box": "choice",
    "max": null,
    "jp": "みどり",
-   "en": "",
-   "status": "todo",
+   "en": "Midori",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,8 +312,8 @@
    "box": "choice",
    "max": null,
    "jp": "フ{keep:01}ラッ{keep:01}シュ{keep:01}バック",
-   "en": "",
-   "status": "todo",
+   "en": "Flashback",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "choice",
    "max": null,
    "jp": "攻撃だす",
-   "en": "",
-   "status": "todo",
+   "en": "Launch attack",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,8 +342,8 @@
    "box": "choice",
    "max": null,
    "jp": "血しぶき",
-   "en": "",
-   "status": "todo",
+   "en": "Blood spray",
+   "status": "done",
    "notes": ""
   },
   {
@@ -357,8 +357,8 @@
    "box": "choice",
    "max": null,
    "jp": "波動ドア",
-   "en": "",
-   "status": "todo",
+   "en": "Rippling door",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,8 +372,8 @@
    "box": "choice",
    "max": null,
    "jp": "花びら",
-   "en": "",
-   "status": "todo",
+   "en": "Petals",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "choice",
    "max": null,
    "jp": "もどる",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,8 +402,8 @@
    "box": "choice",
    "max": null,
    "jp": "根",
-   "en": "",
-   "status": "todo",
+   "en": "Roots",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "choice",
    "max": null,
    "jp": "ゆらめき",
-   "en": "",
-   "status": "todo",
+   "en": "Flicker",
+   "status": "done",
    "notes": ""
   },
   {
@@ -432,8 +432,8 @@
    "box": "choice",
    "max": null,
    "jp": "断末魔",
-   "en": "",
-   "status": "todo",
+   "en": "Death throes",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "box": "choice",
    "max": null,
    "jp": "ミイラ",
-   "en": "",
-   "status": "todo",
+   "en": "Mummy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "box": "choice",
    "max": null,
    "jp": "首を絞める",
-   "en": "",
-   "status": "todo",
+   "en": "Strangling",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,8 +477,8 @@
    "box": "choice",
    "max": null,
    "jp": "森の出口",
-   "en": "",
-   "status": "todo",
+   "en": "Forest exit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "choice",
    "max": null,
    "jp": "傷",
-   "en": "",
-   "status": "todo",
+   "en": "Wound",
+   "status": "done",
    "notes": ""
   },
   {
@@ -507,8 +507,8 @@
    "box": "choice",
    "max": null,
    "jp": "矢",
-   "en": "",
-   "status": "todo",
+   "en": "Arrow",
+   "status": "done",
    "notes": ""
   },
   {
@@ -522,8 +522,8 @@
    "box": "choice",
    "max": null,
    "jp": "もどる",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -537,8 +537,8 @@
    "box": "choice",
    "max": null,
    "jp": "２章最初",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 2 start",
+   "status": "done",
    "notes": ""
   },
   {
@@ -552,8 +552,8 @@
    "box": "choice",
    "max": null,
    "jp": "森の入口",
-   "en": "",
-   "status": "todo",
+   "en": "Forest entrance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -567,8 +567,8 @@
    "box": "choice",
    "max": null,
    "jp": "３章最初",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 3 start",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,8 +582,8 @@
    "box": "choice",
    "max": null,
    "jp": "花びら",
-   "en": "",
-   "status": "todo",
+   "en": "Petals",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,8 +597,8 @@
    "box": "choice",
    "max": null,
    "jp": "花びら２",
-   "en": "",
-   "status": "todo",
+   "en": "Petals 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,8 +612,8 @@
    "box": "choice",
    "max": null,
    "jp": "血しぶきＡ",
-   "en": "",
-   "status": "todo",
+   "en": "Blood spray A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "box": "choice",
    "max": null,
    "jp": "血しぶきＢ",
-   "en": "",
-   "status": "todo",
+   "en": "Blood spray B",
+   "status": "done",
    "notes": ""
   },
   {
@@ -642,8 +642,8 @@
    "box": "choice",
    "max": null,
    "jp": "血しぶき２",
-   "en": "",
-   "status": "todo",
+   "en": "Blood spray 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "box": "choice",
    "max": null,
    "jp": "血で拭く",
-   "en": "",
-   "status": "todo",
+   "en": "Wipe with blood",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "box": "choice",
    "max": null,
    "jp": "血で拭く２",
-   "en": "",
-   "status": "todo",
+   "en": "Wipe with blood 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,8 +687,8 @@
    "box": "choice",
    "max": null,
    "jp": "デ{keep:01}バッグ",
-   "en": "",
-   "status": "todo",
+   "en": "Debug",
+   "status": "done",
    "notes": ""
   },
   {
@@ -702,8 +702,8 @@
    "box": "choice",
    "max": null,
    "jp": "フラグをたてる",
-   "en": "",
-   "status": "todo",
+   "en": "Set flags",
+   "status": "done",
    "notes": ""
   },
   {
@@ -717,8 +717,8 @@
    "box": "choice",
    "max": null,
    "jp": "フラグをおろす",
-   "en": "",
-   "status": "todo",
+   "en": "Clear flags",
+   "status": "done",
    "notes": ""
   },
   {
@@ -732,8 +732,8 @@
    "box": "choice",
    "max": null,
    "jp": "周回プラス",
-   "en": "",
-   "status": "todo",
+   "en": "Add a playthrough",
+   "status": "done",
    "notes": ""
   },
   {
@@ -747,8 +747,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -762,8 +762,8 @@
    "box": "choice",
    "max": null,
    "jp": "アイテム",
-   "en": "",
-   "status": "todo",
+   "en": "Items",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "choice",
    "max": null,
    "jp": "１章",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "box": "choice",
    "max": null,
    "jp": "２章",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,8 +807,8 @@
    "box": "choice",
    "max": null,
    "jp": "３章",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 3",
+   "status": "done",
    "notes": ""
   },
   {
@@ -822,8 +822,8 @@
    "box": "choice",
    "max": null,
    "jp": "２週目",
-   "en": "",
-   "status": "todo",
+   "en": "Second playthrough",
+   "status": "done",
    "notes": ""
   },
   {
@@ -837,8 +837,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -852,8 +852,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}ライ{keep:01}ター入手",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}Get lighter",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}マッチ入手",
-   "en": "",
-   "status": "todo",
+   "en": "Get matches",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "box": "choice",
    "max": null,
    "jp": "お酒入手",
-   "en": "",
-   "status": "todo",
+   "en": "Get liquor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -897,8 +897,8 @@
    "box": "choice",
    "max": null,
    "jp": "アル{keep:01}コール入手",
-   "en": "",
-   "status": "todo",
+   "en": "Get rubbing alcohol",
+   "status": "done",
    "notes": ""
   },
   {
@@ -912,8 +912,8 @@
    "box": "choice",
    "max": null,
    "jp": "斧入手",
-   "en": "",
-   "status": "todo",
+   "en": "Get axe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -927,8 +927,8 @@
    "box": "choice",
    "max": null,
    "jp": "人形入手",
-   "en": "",
-   "status": "todo",
+   "en": "Get doll",
+   "status": "done",
    "notes": ""
   },
   {
@@ -942,8 +942,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ハンカチ入手",
-   "en": "",
-   "status": "todo",
+   "en": "Get handkerchief",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "box": "choice",
    "max": null,
    "jp": "小さな鍵入手",
-   "en": "",
-   "status": "todo",
+   "en": "Get small key",
+   "status": "done",
    "notes": ""
   },
   {
@@ -972,8 +972,8 @@
    "box": "choice",
    "max": null,
    "jp": "クルミ",
-   "en": "",
-   "status": "todo",
+   "en": "Walnut",
+   "status": "done",
    "notes": ""
   },
   {
@@ -987,8 +987,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1002,8 +1002,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}０００７",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}0007",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1017,8 +1017,8 @@
    "box": "choice",
    "max": null,
    "jp": "０００８",
-   "en": "",
-   "status": "todo",
+   "en": "0008",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1032,8 +1032,8 @@
    "box": "choice",
    "max": null,
    "jp": "１００３Ｃ",
-   "en": "",
-   "status": "todo",
+   "en": "1003C",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1047,8 +1047,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１４Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "1014A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１５Ｃ",
-   "en": "",
-   "status": "todo",
+   "en": "1015C",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,8 +1077,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１５Ｆ",
-   "en": "",
-   "status": "todo",
+   "en": "1015F",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１５",
-   "en": "",
-   "status": "todo",
+   "en": "1015",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1107,8 +1107,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１８",
-   "en": "",
-   "status": "todo",
+   "en": "1018",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１３ＣＡＡ",
-   "en": "",
-   "status": "todo",
+   "en": "1013CAA",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1137,8 +1137,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1152,8 +1152,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}２００４ＡＢ",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}2004AB",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1167,8 +1167,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＣ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AC",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＢ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AB",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1197,8 +1197,8 @@
    "box": "choice",
    "max": null,
    "jp": "１００４ＡＥＢ",
-   "en": "",
-   "status": "todo",
+   "en": "1004AEB",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,8 +1212,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＧ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AG",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1227,8 +1227,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＪ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AJ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1242,8 +1242,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＪＡ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AJA",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1257,8 +1257,8 @@
    "box": "choice",
    "max": null,
    "jp": "次",
-   "en": "",
-   "status": "todo",
+   "en": "Next",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,8 +1272,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}８００２",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}8002",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０２１Ｃ",
-   "en": "",
-   "status": "todo",
+   "en": "2021C",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０１０",
-   "en": "",
-   "status": "todo",
+   "en": "2010",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1317,8 +1317,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０２６",
-   "en": "",
-   "status": "todo",
+   "en": "2026",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1332,8 +1332,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０２４",
-   "en": "",
-   "status": "todo",
+   "en": "2024",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０１０Ｄ",
-   "en": "",
-   "status": "todo",
+   "en": "2010D",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1362,8 +1362,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０１８Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "2018A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1377,8 +1377,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０１５Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "2015A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1392,8 +1392,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1407,8 +1407,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}３０５０Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}3050A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1422,8 +1422,8 @@
    "box": "choice",
    "max": null,
    "jp": "７００３",
-   "en": "",
-   "status": "todo",
+   "en": "7003",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1437,8 +1437,8 @@
    "box": "choice",
    "max": null,
    "jp": "７００４",
-   "en": "",
-   "status": "todo",
+   "en": "7004",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "box": "choice",
    "max": null,
    "jp": "７００５Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "7005A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,8 +1467,8 @@
    "box": "choice",
    "max": null,
    "jp": "７００６",
-   "en": "",
-   "status": "todo",
+   "en": "7006",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1482,8 +1482,8 @@
    "box": "choice",
    "max": null,
    "jp": "３０３８Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "3038A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1497,8 +1497,8 @@
    "box": "choice",
    "max": null,
    "jp": "３０３６",
-   "en": "",
-   "status": "todo",
+   "en": "3036",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1512,8 +1512,8 @@
    "box": "choice",
    "max": null,
    "jp": "３０７７ＡＡ",
-   "en": "",
-   "status": "todo",
+   "en": "3077AA",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1527,8 +1527,8 @@
    "box": "choice",
    "max": null,
    "jp": "３０４２Ｂ",
-   "en": "",
-   "status": "todo",
+   "en": "3042B",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1542,8 +1542,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1557,8 +1557,8 @@
    "box": "choice",
    "max": null,
    "jp": "アイテム",
-   "en": "",
-   "status": "todo",
+   "en": "Items",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1572,8 +1572,8 @@
    "box": "choice",
    "max": null,
    "jp": "１章",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1587,8 +1587,8 @@
    "box": "choice",
    "max": null,
    "jp": "２章",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1602,8 +1602,8 @@
    "box": "choice",
    "max": null,
    "jp": "３章",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 3",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "box": "choice",
    "max": null,
    "jp": "２週目",
-   "en": "",
-   "status": "todo",
+   "en": "Second playthrough",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,8 +1632,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,8 +1647,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}ライ{keep:01}ター",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}Lighter",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,8 +1662,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}マッチ",
-   "en": "",
-   "status": "todo",
+   "en": "Matches",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1677,8 +1677,8 @@
    "box": "choice",
    "max": null,
    "jp": "お酒",
-   "en": "",
-   "status": "todo",
+   "en": "Liquor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1692,8 +1692,8 @@
    "box": "choice",
    "max": null,
    "jp": "アル{keep:01}コール",
-   "en": "",
-   "status": "todo",
+   "en": "Rubbing Alcohol",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1707,8 +1707,8 @@
    "box": "choice",
    "max": null,
    "jp": "斧",
-   "en": "",
-   "status": "todo",
+   "en": "Axe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1722,8 +1722,8 @@
    "box": "choice",
    "max": null,
    "jp": "人形",
-   "en": "",
-   "status": "todo",
+   "en": "Doll",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1737,8 +1737,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ハンカチ",
-   "en": "",
-   "status": "todo",
+   "en": "Handkerchief",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1752,8 +1752,8 @@
    "box": "choice",
    "max": null,
    "jp": "小さな鍵",
-   "en": "",
-   "status": "todo",
+   "en": "Small Key",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1767,8 +1767,8 @@
    "box": "choice",
    "max": null,
    "jp": "クルミ",
-   "en": "",
-   "status": "todo",
+   "en": "Walnut",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1782,8 +1782,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1797,8 +1797,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}０００７",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}0007",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1812,8 +1812,8 @@
    "box": "choice",
    "max": null,
    "jp": "０００８",
-   "en": "",
-   "status": "todo",
+   "en": "0008",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1827,8 +1827,8 @@
    "box": "choice",
    "max": null,
    "jp": "１００３Ｃ",
-   "en": "",
-   "status": "todo",
+   "en": "1003C",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1842,8 +1842,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１４Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "1014A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,8 +1857,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１５Ｃ",
-   "en": "",
-   "status": "todo",
+   "en": "1015C",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1872,8 +1872,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１５Ｆ",
-   "en": "",
-   "status": "todo",
+   "en": "1015F",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1887,8 +1887,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１５",
-   "en": "",
-   "status": "todo",
+   "en": "1015",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1902,8 +1902,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１８",
-   "en": "",
-   "status": "todo",
+   "en": "1018",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1917,8 +1917,8 @@
    "box": "choice",
    "max": null,
    "jp": "１０１３ＣＡＡ",
-   "en": "",
-   "status": "todo",
+   "en": "1013CAA",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1932,8 +1932,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1947,8 +1947,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}２００４ＡＢ",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}2004AB",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1962,8 +1962,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＣ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AC",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1977,8 +1977,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＢ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AB",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1992,8 +1992,8 @@
    "box": "choice",
    "max": null,
    "jp": "１００４ＡＥＢ",
-   "en": "",
-   "status": "todo",
+   "en": "1004AEB",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2007,8 +2007,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＧ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AG",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2022,8 +2022,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＪ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AJ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2037,8 +2037,8 @@
    "box": "choice",
    "max": null,
    "jp": "２００４ＡＪＡ",
-   "en": "",
-   "status": "todo",
+   "en": "2004AJA",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2052,8 +2052,8 @@
    "box": "choice",
    "max": null,
    "jp": "次",
-   "en": "",
-   "status": "todo",
+   "en": "Next",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2067,8 +2067,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}８００２",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}8002",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2082,8 +2082,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０２１Ｃ",
-   "en": "",
-   "status": "todo",
+   "en": "2021C",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2097,8 +2097,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０１０",
-   "en": "",
-   "status": "todo",
+   "en": "2010",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2112,8 +2112,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０２６",
-   "en": "",
-   "status": "todo",
+   "en": "2026",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2127,8 +2127,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０２４",
-   "en": "",
-   "status": "todo",
+   "en": "2024",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2142,8 +2142,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０１０Ｄ",
-   "en": "",
-   "status": "todo",
+   "en": "2010D",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2157,8 +2157,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０１８Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "2018A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2172,8 +2172,8 @@
    "box": "choice",
    "max": null,
    "jp": "２０１５Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "2015A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2187,8 +2187,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2202,8 +2202,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}３０５０Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}3050A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2217,8 +2217,8 @@
    "box": "choice",
    "max": null,
    "jp": "７００３",
-   "en": "",
-   "status": "todo",
+   "en": "7003",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2232,8 +2232,8 @@
    "box": "choice",
    "max": null,
    "jp": "７００４",
-   "en": "",
-   "status": "todo",
+   "en": "7004",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2247,8 +2247,8 @@
    "box": "choice",
    "max": null,
    "jp": "７００５Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "7005A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2262,8 +2262,8 @@
    "box": "choice",
    "max": null,
    "jp": "７００６",
-   "en": "",
-   "status": "todo",
+   "en": "7006",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2277,8 +2277,8 @@
    "box": "choice",
    "max": null,
    "jp": "３０３８Ａ",
-   "en": "",
-   "status": "todo",
+   "en": "3038A",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2292,8 +2292,8 @@
    "box": "choice",
    "max": null,
    "jp": "３０３６",
-   "en": "",
-   "status": "todo",
+   "en": "3036",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2307,8 +2307,8 @@
    "box": "choice",
    "max": null,
    "jp": "３０７７ＡＡ",
-   "en": "",
-   "status": "todo",
+   "en": "3077AA",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2322,8 +2322,8 @@
    "box": "choice",
    "max": null,
    "jp": "３０４２Ｂ",
-   "en": "",
-   "status": "todo",
+   "en": "3042B",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2337,8 +2337,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2352,8 +2352,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "クリア回数　{number:22}{nl}ドラナイフラグ　{number:22}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Times cleared: {number:22}{nl}Dragon Knights flag: {number:22}{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2367,8 +2367,8 @@
    "box": "choice",
    "max": null,
    "jp": "親密度増やす",
-   "en": "",
-   "status": "todo",
+   "en": "Raise affinity",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2382,8 +2382,8 @@
    "box": "choice",
    "max": null,
    "jp": "親密度減らす",
-   "en": "",
-   "status": "todo",
+   "en": "Lower affinity",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2397,8 +2397,8 @@
    "box": "choice",
    "max": null,
    "jp": "リ{keep:01}セット",
-   "en": "",
-   "status": "todo",
+   "en": "Reset",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2412,8 +2412,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2427,8 +2427,8 @@
    "box": "choice",
    "max": null,
    "jp": "一条　省吾足す",
-   "en": "",
-   "status": "todo",
+   "en": "Raise Shogo Ichijo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,8 +2442,8 @@
    "box": "choice",
    "max": null,
    "jp": "植田　舞子足す",
-   "en": "",
-   "status": "todo",
+   "en": "Raise Maiko Ueda",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2457,8 +2457,8 @@
    "box": "choice",
    "max": null,
    "jp": "遠藤　直樹足す",
-   "en": "",
-   "status": "todo",
+   "en": "Raise Naoki Endo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2472,8 +2472,8 @@
    "box": "choice",
    "max": null,
    "jp": "神田　美沙足す",
-   "en": "",
-   "status": "todo",
+   "en": "Raise Misa Kanda",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2487,8 +2487,8 @@
    "box": "choice",
    "max": null,
    "jp": "緒方　浩二足す",
-   "en": "",
-   "status": "todo",
+   "en": "Raise Koji Ogata",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2502,8 +2502,8 @@
    "box": "choice",
    "max": null,
    "jp": "緒方　可奈足す",
-   "en": "",
-   "status": "todo",
+   "en": "Raise Kana Ogata",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2517,8 +2517,8 @@
    "box": "choice",
    "max": null,
    "jp": "佐倉　　葵足す",
-   "en": "",
-   "status": "todo",
+   "en": "Raise Aoi Sakura",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2532,8 +2532,8 @@
    "box": "choice",
    "max": null,
    "jp": "佐倉　　聡足す",
-   "en": "",
-   "status": "todo",
+   "en": "Raise Satoshi Sakura",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2547,8 +2547,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2562,8 +2562,8 @@
    "box": "choice",
    "max": null,
    "jp": "一条　省吾引く",
-   "en": "",
-   "status": "todo",
+   "en": "Lower Shogo Ichijo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2577,8 +2577,8 @@
    "box": "choice",
    "max": null,
    "jp": "植田　舞子引く",
-   "en": "",
-   "status": "todo",
+   "en": "Lower Maiko Ueda",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2592,8 +2592,8 @@
    "box": "choice",
    "max": null,
    "jp": "遠藤　直樹引く",
-   "en": "",
-   "status": "todo",
+   "en": "Lower Naoki Endo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2607,8 +2607,8 @@
    "box": "choice",
    "max": null,
    "jp": "神田　美沙引く",
-   "en": "",
-   "status": "todo",
+   "en": "Lower Misa Kanda",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2622,8 +2622,8 @@
    "box": "choice",
    "max": null,
    "jp": "緒方　浩二引く",
-   "en": "",
-   "status": "todo",
+   "en": "Lower Koji Ogata",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2637,8 +2637,8 @@
    "box": "choice",
    "max": null,
    "jp": "緒方　可奈引く",
-   "en": "",
-   "status": "todo",
+   "en": "Lower Kana Ogata",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2652,8 +2652,8 @@
    "box": "choice",
    "max": null,
    "jp": "佐倉　　葵引く",
-   "en": "",
-   "status": "todo",
+   "en": "Lower Aoi Sakura",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2667,8 +2667,8 @@
    "box": "choice",
    "max": null,
    "jp": "佐倉　　聡引く",
-   "en": "",
-   "status": "todo",
+   "en": "Lower Satoshi Sakura",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2682,8 +2682,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2697,8 +2697,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2712,8 +2712,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

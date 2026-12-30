@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "中学に{keep:01}入ったばかりの女の子が{nl}交通事故で亡くなりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}居眠り運転をしていた車にはねられて{nl}即死{keep:01}だったそうで{keep:01}す。{page}そして２年{keep:01}後、{speed:03}{delay}{speed:7F}その女の子の{nl}同期の子達は中学３{keep:01}年。{speed:05}{delay}{speed:7F}{nl}修学旅行に行きまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}確{keep:01}か、{speed:03}{delay}{speed:7F}３日めの事{keep:01}だったと思いま{keep:01}す。{page}見学が終わ{keep:01}り、{speed:03}{delay}{speed:7F}ホテルに{nl}向かおうとした時で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}アナ{keep:01}ウンスが流れまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}どうやら１人はぐれてし{keep:01}まったようで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}急いで先生が迎えに{keep:01}行ったのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}そこには案内の人しかいま{keep:01}せんでし{keep:01}た。{page}{pair}「{indent}あの{keep:01}う、{speed:03}{delay}{speed:7F}○○中学の者ですけれど{keep:01}も、{speed:03}{delay}{speed:7F}{nl}先ほどアナ{keep:01}ウンスが{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}は{keep:01}い、{speed:03}{delay}{speed:7F}○○中学の方です{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}こちらの…あ{keep:03}らっ？」{unindent}{speed:05}{delay}{speed:7F}{nl}その人が言うに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}さっきまで確かにここに居たそうで{keep:01}す。{page}{pair}「{indent}たしか××××という名前の子でした{keep:01}よ」{unindent}{speed:05}{delay}{speed:7F}{nl}それを聞いた先生は驚きまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}だってその子は２年前に{nl}亡く{keep:01}なっているのですか{keep:01}ら。{speed:05}{delay}{speed:7F}{nl}{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}もっと皆と一緒に{nl}いた{keep:01}かっ{keep:01}たんだろう{keep:01}ね。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A girl who had just started junior high school was killed in a traffic accident. She was hit by a car whose driver had fallen asleep at the wheel, and I'm told she died instantly.{page}Then, two years later, the kids who'd been in her grade were in their third year of junior high. They went on their school trip. I believe it was on the third day.{page}The sightseeing was over and they were about to head for the hotel when an announcement came over the loudspeaker. It seemed that one of the students had gotten separated from the group. One of the teachers hurried over to pick the student up, but there was no one there except the attendant.{page}\"Excuse me, I'm from XX Junior High. There was an announcement just now...\"{nl}\"Yes, XX Junior High, is it? Here's your... Oh?\"{nl}According to the attendant, the student had definitely been there until just a moment ago.{page}\"I'm sure the name she gave was XXXX.\"{nl}The teacher was shocked to hear it. After all, that girl had died two years before. I bet she just wanted to be with everyone a little longer.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

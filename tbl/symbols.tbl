@@ -1,0 +1,13 @@
+# Symbols the English fonts keep from the originals (every 0x81xx glyph stays, tools/latin.py): usable in English.
+# ＠ draws a heart. Real at-signs are ASCII @.
+8197=＠
+819B=○
+817E=×
+81A2=△
+81A0=□
+8199=☆
+819A=★
+81F4=♪
+819D=◎
+819C=●
+81A6=※

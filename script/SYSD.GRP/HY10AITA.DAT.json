@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "春になる{keep:01}と、{speed:03}{delay}{speed:7F}入{keep:01}学、{speed:03}{delay}{speed:7F}就職の時期です{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}就職活動を終えた後輩{keep:01}の、{speed:03}{delay}{speed:7F}{nl}ア{keep:01}パート選びに同伴したときのことで{keep:01}す。{page}待ち合わせ場所に来たと{keep:01}き、{speed:03}{delay}{speed:7F}{nl}彼は既{keep:01}に、{speed:03}{delay}{speed:7F}情報誌からめぼしい{nl}ア{keep:01}パートを見つけていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}業者の案内でそのア{keep:01}パートを{nl}下見させてもらいました{keep:01}が、{speed:03}{delay}{speed:7F}{nl}正直私はあまりいいア{keep:01}パートとは{nl}思いま{keep:01}せんでし{keep:01}た。{page}格安で駅に近{keep:01}く、{speed:03}{delay}{speed:7F}{nl}契約したら間を置かずに住め{keep:01}る、{speed:03}{delay}{speed:7F}{nl}と好条件なのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}前の借主が無茶な使い方をしたらし{keep:01}く、{speed:03}{delay}{speed:7F}{nl}リ{keep:02}フォームが不充分{keep:01}だったので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}敷金では足りな{keep:01}かったよう{keep:01}で、{speed:03}{delay}{speed:7F}{nl}あちこちに汚れやシミが目立ちま{keep:01}す。{page}とはい{keep:01}え、{speed:03}{delay}{speed:7F}後輩はすぐにでも{nl}働き始める予定{keep:01}だったの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}汚れより{keep:01}も、{speed:03}{delay}{speed:7F}とにかくすぐ住める場所を{nl}欲しがりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}即決で契約しまし{keep:01}た。{page}しか{keep:01}し。{speed:05}{delay}{speed:7F}{nl}数日後の日曜{keep:01}日、{speed:03}{delay}{speed:7F}{nl}彼は私の家を訪ねて言いまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あそこはだめで{keep:01}す、{speed:03}{delay}{speed:7F}とても{keep:01}じゃないです{keep:01}が」{unindent}{page}彼の仕事は夜勤なの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}家には昼間{keep:01}帰って眠りま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}そのころか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}なにかいやな感じがしていたそうです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}決定的に{keep:01}なったの{keep:01}が、{speed:03}{delay}{speed:7F}{nl}休日である土曜日のことで{keep:01}す。{page}夜中に家にいる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}部屋の隅で何人もの人間が{nl}うずく{keep:01}まって{keep:01}笑っていたそう{keep:01}で、{speed:03}{delay}{speed:7F}{nl}たまらなく{keep:01}なって私の家に{nl}転がり{keep:01}込んできたので{keep:01}す。{page}後で聞いた話です{keep:01}が、{speed:03}{delay}{speed:7F}{nl}情報誌に{keep:01}載っている物件{keep:01}は、{speed:03}{delay}{speed:7F}{nl}実は{keep:01}そんなに良いものではないそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}あれはあくまで客引き{keep:01}で、{speed:03}{delay}{speed:7F}{nl}実際の住み心地よ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}書類上で目立つ情報を優先させ{keep:01}る、{speed:03}{delay}{speed:7F}{nl}ということでし{keep:01}た。{page}{pair}「{indent}広いけど機械室の脇だと{keep:01}か、{speed:03}{delay}{speed:7F}{nl}南向きでも隣が高層ビルだと{keep:01}か。{speed:05}{delay}{speed:7F}{nl}ひどいのになる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}一家心中跡{keep:01}なんてのもある{keep:01}よ」{unindent}{nl}知り合いの不動産業者{keep:01}は、{speed:03}{delay}{speed:7F}{nl}そう教えてくれまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}あの汚れの正体{keep:01}は、{speed:03}{delay}{speed:7F}{nl}今では知る由もありま{keep:02}せん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Spring is the season for starting school and starting work, isn't it? This happened when I went apartment hunting with a younger friend from my old school who had just finished his job search.{page}By the time he came to our meeting place, he had already picked out a promising apartment from a listings magazine. An agent showed us around the place, but to be honest, I didn't think it was a very good apartment.{page}The terms were good: it was dirt cheap, it was close to the station, and he could move in as soon as he signed. But the previous tenant had apparently treated the place terribly, and it hadn't been properly renovated. The security deposit must not have covered it, because there were noticeable stains and grime all over.{page}That said, my friend was due to start work right away, so he was less worried about the dirt than about having somewhere he could live immediately. He signed the contract on the spot.{page}However... A few days later, on a Sunday, he came to my house and said,{nl}\"That place is no good. I just can't take it.\"{page}He worked the night shift, so he came home and slept during the day. He'd had a sort of unpleasant feeling from the start, but what settled it was that Saturday, his day off.{page}He was at home in the middle of the night, and in the corner of the room, a number of people were crouching and laughing. He couldn't bear it, and he came running to my house for shelter.{page}I heard this later, but it seems the properties in listings magazines aren't actually all that good. They're only there to draw customers in, so they give priority to details that stand out on paper over what the place is really like to live in.{page}\"It's spacious, but it's right beside the machine room. Or it faces south, but there's a high-rise next door. The really bad ones, you even get places where a whole family committed suicide together.\"{nl}That's what a real-estate agent I know told me. What those stains really were, there's no way of knowing now.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

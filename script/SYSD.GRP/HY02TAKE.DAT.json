@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "夜の九時{keep:01}頃、{speed:03}{delay}{speed:7F}一人の女の子が{nl}同級生の子たち{keep:01}に、{speed:03}{delay}{speed:7F}学校のトイレに{nl}閉じ込められ{keep:02}ちゃっ{keep:01}たん{keep:01}だっ{keep:01}て。{speed:06}{delay}{speed:7F}{nl}そのま{keep:01}ま、{speed:03}{delay}{speed:7F}トイレから出してもらえ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}放置されたその日の夜{keep:01}中、{speed:03}{delay}{speed:7F}{nl}学校が原因不明の火事に{keep:01}なって{nl}全焼してし{keep:01}まっ{keep:01}たん{keep:01}だ。{page}で{keep:01}も、{speed:03}{delay}{speed:7F}その女の子の死体は{nl}見つからな{keep:01}かった…{keep:01}…。{page}しばらくし{keep:01}て、{speed:03}{delay}{speed:7F}焼跡に新しい校舎が{nl}{keep:01}建っ{keep:01}たんだけ{keep:01}ど、{speed:03}{delay}{speed:7F}それ以{keep:01}来、{speed:03}{delay}{speed:7F}{nl}学校のトイレから人のすすり泣く声が{nl}聞こえてきた{keep:01}り、{speed:03}{delay}{speed:7F}{nl}夜一人でトイレに入るとそのまま{nl}出られなく{keep:01}なったりするらしい{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "So around nine o'clock one night, this girl got locked in a school bathroom by some kids in her class. They never let her out, they just left her there, and in the middle of that same night, the school caught fire. Nobody knows how it started, but it burned to the ground.{page}But they never found the girl's body...{page}After a while they put up a new school building where the old one had burned down. But ever since then, they say you can hear somebody sobbing in the school bathroom, or if you go in there alone at night, you can't get out again.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

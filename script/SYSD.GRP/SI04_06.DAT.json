@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}だめで{keep:01}す、{speed:03}{delay}{speed:7F}葵{keep:01}さん…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}俺と一緒に逃げま{keep:01}しょ{keep:02}う！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"You can't, Aoi-san...! Come away with me!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}もう……いいのです………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}約束が…守れましたから…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"It is... all right now... For the promise... has been kept...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}あ{keep:01}あ、{speed:03}{delay}{speed:7F}君は約束どお{keep:01}り、{speed:03}{delay}{speed:7F}{nl}ここで{keep:01}待っていてくれ{keep:01}た」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Yes. You waited for me here, just as you promised.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……雅経{keep:01}様？{speed:05}{delay}{speed:7F}{nl}私のこと思い出しまして…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...Masatsune-sama? Have you remembered me...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}ああ…{keep:02}ちゃんと覚えている{nl}…葵{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Yes... I remember you well... Aoi...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……うれし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:02}ちゃんと約束を守ることができ{keep:01}て。{waitline}そのためだけ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}生き長らえてきたのですも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}人々よ{keep:01}り、{speed:03}{delay}{speed:7F}はるかに長い時を…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...I am so happy. Happy that I was able to keep my promise.{waitline}It was for that alone that I have lived on, after all. For a time far, far longer than other people...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "choice",
    "max": null,
    "jp": "待たせてすまな{keep:01}かった",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry I kept you waiting",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "choice",
    "max": null,
    "jp": "今度{keep:01}は、俺が待つ番だ",
-   "en": "",
-   "status": "todo",
+   "en": "Now it's my turn to wait",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}またせてすまな{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}今度{keep:01}は、{speed:03}{delay}{speed:7F}俺が待つ番{keep:01}だ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"I'm sorry I kept you waiting. Now it's my turn to wait.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}なりませぬ…{keep:01}…！{waitline}そのような約束{keep:01}を、{speed:03}{delay}{speed:7F}{nl}交わしてし{keep:01}まって{keep:01}は、{speed:03}{delay}{speed:7F}{nl}雅経様ま{keep:01}で、{speed:03}{delay}{speed:7F}私のように……{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"You must not...!{waitline}If you were to make such a promise, then even you, Masatsune-sama, would become as I am...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…早く生まれ変{keep:01}わっておい{keep:01}で。{speed:05}{delay}{speed:7F}{nl}{keep:01}待っているから…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Hurry and be reborn. I'll be waiting for you...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}もう…お別れですが………{keep:01}…、{speed:03}{delay}{speed:7F}{nl}私は………幸せで…す……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}それ{keep:01}に、{speed:03}{delay}{speed:7F}{keep:01}いっぱい生きまし{keep:01}た。{waitline}{keep:02}ちゃんと…約束を…………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"It is time... to say goodbye... but I... am... happy... And I have lived such a very long life.{waitline}I truly... kept... my promise...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…{color:04}うつせみの　命かけてと　契りしも{nl}散り逝く花の　姿哀し{keep:01}き{color:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...{color:04}Though on this fleeting life{nl}we swore our vow, how sorrowful{nl}the blossoms as they fall.{color:7F}\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}長い長い時でした{keep:01}が、{speed:03}{delay}{speed:7F}{nl}聡{keep:01}さん{keep:01}や、{speed:03}{delay}{speed:7F}{given:00}{keep:01}さん{keep:01}に、{speed:03}{delay}{speed:7F}{nl}大事にされて………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"It was a long, long time, but Satoshi-san, and you, {given:00}-san, were so good to me...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}{color:04}……去りしとも{nl}哀しむなかれ　我が君よ{nl}この身朽ちても　心消えま{keep:01}じ{color:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"{color:04}...Though I be gone, my lord,{nl}grieve not: this flesh may wither,{nl}but my heart shall never fade.{color:7F}\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}{keep:01}私、{speed:03}{delay}{speed:7F}もう行か……な…{keep:01}きゃ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"I... have to... go... now...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そうつぶやい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんは床の上{keep:01}に、{speed:03}{delay}{speed:7F}崩れ落ち{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そして……{wait}その身体を炎が包{keep:01}む。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that murmur, Aoi-san crumpled to the floor. And then... {wait}the flames wrapped around her body.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "choice",
    "max": null,
    "jp": "葵のそばに残る",
-   "en": "",
-   "status": "todo",
+   "en": "Stay at Aoi's side",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,8 +282,8 @@
    "box": "choice",
    "max": null,
    "jp": "自分ひとりで逃げる",
-   "en": "",
-   "status": "todo",
+   "en": "Flee by myself",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}待たせてすまな{keep:01}かった{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"I'm sorry I kept you waiting...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,8 +312,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}あなたのためならば…{nl}辛くはありま{keep:02}せん。{waitline}また生まれ変{keep:01}わった{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}必ずあなたをお待ちして{nl}おります{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"If it is for you... it is no hardship.{waitline}When I am born again, I shall surely be waiting for you...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}さんを包む炎に背を向ける{keep:01}と、{speed:03}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}一目散に駆け出し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I turned my back on the flames that wrapped around Aoi-san and ran as fast as I could.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,8 +342,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一刻も早{keep:01}く、{speed:03}{delay}{speed:7F}{nl}この館から脱出すること…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}今{keep:01}は、{speed:03}{delay}{speed:7F}それしかな{keep:01}い。{page}螺旋階段を上り切れ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}玄関は目の前{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}今なら…まだ間に合{keep:01}う！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I had to get out of this mansion as fast as I could...! Nothing else mattered now.{page}Once I reached the top of the spiral staircase, the front door would be right there. I could still... make it in time!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -357,8 +357,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "あと{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}ホールへ出れば…{keep:01}…！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Now I just had to get out to the hall...!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,8 +372,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:01}そんなこ{keep:01}と、{speed:03}{delay}{speed:7F}させないから{keep:02}ね！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Oh no, you don't! I won't let you!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ふいに耳元で女の声が{keep:01}し、{speed:03}{delay}{speed:7F}{nl}首筋{keep:01}に、{speed:03}{delay}{speed:7F}生暖かい吐息が吹きかか{keep:01}る。{waitline}…{keep:01}こ、{speed:03}{delay}{speed:7F}この{keep:01}声！{speed:05}{delay}{speed:7F}{nl}俺の背後に…{color:06}彼女{color:7F}がい{keep:01}る{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Suddenly there was a woman's voice at my ear, and warm breath blew across the back of my neck.{waitline}...Th-That voice! Behind me... it was {color:06}her{color:7F}!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,8 +402,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}は、{speed:03}{delay}{speed:7F}離{keep:01}せっ{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"L-Let go of me...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "背中に貼りついた{color:06}彼女{color:7F}から逃れよう{keep:01}と、{speed:03}{delay}{speed:7F}{nl}俺は必死に抵抗し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……………する{keep:01}と{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I struggled desperately to break free of {color:06}her{color:7F} as she clung to my back. ...And then!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -432,8 +432,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}う、{speed:03}{delay}{speed:7F}植田{keep:01}さん…なのか…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"U-Ueda-san... is that you...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "目の前に現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ゴツゴツした樹皮に覆わ{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}固く干乾びた身体の……少{keep:01}女。{waitline}植田{keep:01}さん{keep:01}の、{speed:03}{delay}{speed:7F}{nl}{keep:01}すっかり変わり果てた姿{keep:01}だっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "What appeared before my eyes was... a girl, her body hard and dried up, covered in rough, craggy bark.{waitline}It was Ueda-san, changed beyond all recognition.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}誰{keep:01}も、{speed:03}{delay}{speed:7F}ここから逃がさないわ{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}人間の生気さえあれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}あたしは長生きでき{keep:01}るんだか{keep:01}ら。{waitline}あたしのため{keep:01}に、{speed:03}{delay}{speed:7F}{nl}あなたの命を{keep:01}ちょうだ{keep:02}い！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Nobody's getting out of here! As long as I've got people's life force, I get to live a nice long time.{waitline}So give me your life! Do it for me!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,8 +477,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{speed:03}…俺は…{speed:7F}君と一緒にここに残{keep:01}る。{speed:05}{delay}{speed:7F}{nl}も{keep:01}う、{speed:03}{delay}{speed:7F}１人にはさせな{keep:01}い。{waitline}悲しい輪廻も…{nl}待つ苦しみも…{nl}も{keep:01}う、{speed:03}{delay}{speed:7F}繰り返させな{keep:02}い！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"{speed:03}...I'm...{speed:7F} staying here with you. I'll never leave you alone again.{waitline}This sad cycle of rebirth... the pain of waiting... I won't let it happen again!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}いけま{keep:01}せん{keep:01}…！{speed:05}{delay}{speed:7F}{nl}早く逃げてくださ{keep:03}い！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"You must not...! Please, run, quickly!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -507,8 +507,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…嫌{keep:01}だ！{speed:05}{delay}{speed:7F}{nl}ここで…君を置いて逃げた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}あの時{keep:01}と、{speed:03}{delay}{speed:7F}全然変{keep:01}わってな{keep:01}い！{waitline}…それ{keep:01}じゃ駄目{keep:01}なん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}１０００年前のあの日{keep:01}…、{speed:03}{delay}{speed:7F}{nl}君を{keep:01}失った時に{keep:01}誓っ{keep:01}たん{keep:01}だ。{waitline}もう２度と君を１人にしない…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}最後まで一緒にいよう…{keep:01}…っ{keep:01}て。{speed:05}{delay}{speed:7F}{nl}待たせてすまな{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}………葵……{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...No! If I left you here... and ran away, nothing would have changed since that day!{waitline}...I can't let that happen. On that day a thousand years ago... when I lost you, I swore an oath.{waitline}That I would never leave you alone again... That we would be together until the very end... I'm sorry I kept you waiting. ...Aoi...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -522,8 +522,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…雅経{keep:02}様！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...Masatsune-sama!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -537,8 +537,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺達の背後で柱が倒{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}天井が崩れ落ち{keep:01}た。{speed:05}{delay}{speed:7F}{nl}これでもう…逃げ道はな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Behind us a pillar toppled, and the ceiling came crashing down. Now... there was no way out.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -552,8 +552,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}もう離さないよ………{keep:01}葵！{speed:05}{delay}{speed:7F}{nl}これ{keep:01}で、{speed:03}{delay}{speed:7F}いつまでも一緒{keep:01}だ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"I'll never let you go again... Aoi! Now we'll be together forever.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -567,8 +567,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}雅経様…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"Masatsune-sama...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,8 +582,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "燃え落ちる館の中{keep:01}で、{speed:03}{delay}{speed:7F}{nl}俺達{keep:01}は、{speed:03}{delay}{speed:7F}固く抱きしめ{keep:01}合っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その身体を灼熱の炎が包み込{keep:01}む。{speed:05}{delay}{speed:7F}{nl}熱い…と感じたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}ほんの一瞬{keep:01}だっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Inside the burning, collapsing mansion, we held each other tight. The scorching flames closed around our bodies. I felt the heat... for only the briefest instant.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,8 +597,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{xy16:32005000}{spacing:04}{keep:02}さぁ、{speed:03}{delay}{speed:7F}参りま{keep:01}しょう…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{xy16:32005000}{spacing:04}Come, let us go...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,8 +612,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}だめだ…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}俺から逃げ出そう{keep:01}たっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}そうはいか{keep:01}ねぇ{keep:03}ぞ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Oh no, ya don't...! Ya think you can run out on me? Not a chance!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田{keep:01}さんの背後から現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}他の誰でもな{keep:01}い、{speed:03}{delay}{speed:7F}一条{keep:01}だっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The one who appeared behind Ueda-san was none other than Ichijo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -642,8 +642,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……探した{keep:01}ぜ、{speed:03}{delay}{speed:7F}マ{keep:01}イ。{speed:05}{delay}{speed:7F}{nl}地獄にお前の姿が{keep:02}ねぇんだ{keep:01}もん{keep:01}な。{waitline}お前だけ逃げる{keep:01}なんて許さ{keep:02}ねぇ！{speed:05}{delay}{speed:7F}{nl}お前のせい{keep:01}で、{speed:03}{delay}{speed:7F}{nl}俺は{keep:01}死ん{keep:01}だんだから{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}{keep:02}さぁ、{speed:03}{delay}{speed:7F}一緒に地獄へ{keep:03}…！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...I've been lookin' for ya, Mai. I get to hell, and you ain't even there.{waitline}No way I'm lettin' you get away on your own! It's your fault I'm dead! C'mon, you're comin' to hell with me...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "次の瞬{keep:01}間、{speed:03}{delay}{speed:7F}{nl}２人の姿は跡形もなく消えてい{keep:01}た。{waitline}{keep:01}死んだ一条{keep:01}が、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さんを道連れにしたの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}それが…愛{keep:01}だったの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}恨み{keep:01}だったのか{keep:01}は、{speed:03}{delay}{speed:7F}もうわからない{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The next moment, the two of them had vanished without a trace.{waitline}The dead Ichijo had taken Ueda-san with him. Whether that was... love, or whether it was hatred, there was no way of knowing anymore...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ホールに出る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこはもう火の海と化してい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}だが……玄関の扉まで{keep:01}は、{speed:03}{delay}{speed:7F}{nl}そう遠い距離{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}走り抜けれ{keep:01}ば、{speed:03}{delay}{speed:7F}助か{keep:01}る！{page}……そう{keep:01}思った瞬{keep:01}間！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "When I came out into the hall, it had already turned into a sea of fire. But... it wasn't that far to the front door. If I made a run for it, I'd be saved!{page}...And the instant I thought so!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,8 +687,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……俺の視界{keep:01}は、{speed:03}{delay}{speed:7F}{nl}崩れ落ちてきた天井{keep:01}に、{speed:03}{delay}{speed:7F}{nl}遮られてし{keep:01}まっ{keep:01}た。{waitline}…………{keep:02}グッ！{speed:05}{delay}{speed:7F}{nl}{speed:03}埃と煙で{speed:7F}目が見えない…{keep:02}…！！{nl}{speed:03}ここまで……な…のか…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...The ceiling came crashing down and blocked everything from my sight.{waitline}...Ngh! {speed:03}With all the dust and smoke,{speed:7F} I couldn't see...!! {speed:03}Was this... the end... for me...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -702,8 +702,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:01}しっかり…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Hold on...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -717,8 +717,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "誰だ…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}誰か{keep:01}が、{speed:03}{delay}{speed:7F}俺の手を{keep:01}引っ{keep:01}張ってい{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Who was it...? Someone was pulling me by the hand.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -732,8 +732,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}だめだ…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}お前は俺と一緒に行{keep:01}くん{keep:01}だ。{waitline}{given:00}を巻き添えに{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}{nl}させないぜ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Oh no, ya don't...! You're comin' with me.{waitline}I ain't lettin' ya drag {given:00} down with you...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -747,8 +747,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田{keep:01}さんの背後から現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}他の誰でもな{keep:01}い、{speed:03}{delay}{speed:7F}一条{keep:01}だっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The one who appeared behind Ueda-san was none other than Ichijo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -762,8 +762,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……探した{keep:01}ぜ、{speed:03}{delay}{speed:7F}マ{keep:01}イ。{speed:05}{delay}{speed:7F}{nl}地獄にお前の姿が{keep:02}ねぇんだ{keep:01}もん{keep:01}な。{waitline}お前のことだか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{given:00}と葵{keep:01}さん{keep:01}を、{speed:03}{delay}{speed:7F}{nl}道連れにするつもりだと{keep:01}思った{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}…{keep:01}そんなこと{keep:01}は、{speed:03}{delay}{speed:7F}させ{keep:02}ねぇ。{waitline}２人には…{nl}うまく{keep:01}いってもらわな{keep:02}きゃ、{speed:03}{delay}{speed:7F}{nl}俺の立{keep:01}場って{keep:01}もんが{keep:02}ねぇんだ{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}{keep:02}さぁ、{speed:03}{delay}{speed:7F}一緒に地獄へ{keep:03}…！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...I've been lookin' for ya, Mai. I get to hell, and you ain't even there.{waitline}Knowin' you, I figured you were gonna take {given:00} and Aoi-san down with ya. ...Well, I ain't lettin' ya.{waitline}Those two... they gotta make it work, or how am I supposed to look!? C'mon, you're comin' to hell with me...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "次の瞬{keep:01}間、{speed:03}{delay}{speed:7F}{nl}２人の姿は跡形もなく消えてい{keep:01}た。{waitline}{keep:01}死んだ一条{keep:01}が、{speed:03}{delay}{speed:7F}{nl}俺達を助けてくれたの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}一条{keep:01}は、{speed:03}{delay}{speed:7F}そこまで{nl}葵{keep:01}さんのことを{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The next moment, the two of them had vanished without a trace.{waitline}The dead Ichijo had saved us. So Ichijo had cared for Aoi-san that much...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ホールに出る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこはもう火の海と化してい{keep:01}た。{waitline}だが……玄関の扉まで{keep:01}は、{speed:03}{delay}{speed:7F}{nl}そう遠い距離{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}走り抜けれ{keep:01}ば、{speed:03}{delay}{speed:7F}助か{keep:01}る！{page}……そう{keep:01}思った瞬{keep:01}間！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "When I came out into the hall, it had already become a sea of fire.{waitline}But... it wasn't all that far to the front door. If I ran straight through, I'd be safe!{page}......And in the instant I thought so!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,8 +807,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……俺の視界{keep:01}は、{speed:03}{delay}{speed:7F}{nl}崩れ落ちてきた天井{keep:01}に、{speed:03}{delay}{speed:7F}{nl}遮られてし{keep:01}まっ{keep:01}た。{waitline}…………{keep:02}グッ！{speed:05}{delay}{speed:7F}{nl}{speed:03}埃と煙で{speed:7F}目が見えない…{keep:02}…！！{nl}{speed:03}ここまで……な…のか…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...The ceiling came crashing down and blocked everything from my sight.{waitline}...Ngh! {speed:03}With all the dust and smoke,{speed:7F} I couldn't see...!! {speed:03}Was this... the end... for me...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -822,8 +822,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:01}しっかり…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Hold on...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -837,8 +837,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "誰だ…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}誰か{keep:01}が、{speed:03}{delay}{speed:7F}俺の手を{keep:01}引っ{keep:01}張ってい{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Who was it...? Someone was pulling me by the hand.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -852,8 +852,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……{keep:01}こっちで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{keep:01}こっちへ来て………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...This way. Come this way...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……この声{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}葵？{speed:05}{delay}{speed:7F}{nl}君なのか………{keep:01}…？{speed:05}{delay}{speed:7F}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...That voice. Aoi? Is that you...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……そ{keep:01}う、{speed:03}{delay}{speed:7F}私で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{keep:02}さぁ、{speed:03}{delay}{speed:7F}私についてきて…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...Yes, it is I. Come, follow me...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -897,8 +897,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "何か{keep:01}が、{speed:03}{delay}{speed:7F}俺の手を{keep:01}握ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Something was holding my hand.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -912,8 +912,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "この小さい手の感触{keep:01}は、{speed:03}{delay}{speed:7F}{nl}……葵なの{keep:01}か？{page}{speed:03}……そう{keep:01}か、{speed:03}{delay}{speed:7F}{speed:7F}{nl}俺を迎えに来{keep:01}たんだね…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}ひとりで逝くのは寂しいから…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The touch of this small hand... Was it Aoi...?{page}{speed:03}...I see.{speed:7F} You've come to take me with you... Because it's lonely, going alone...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -927,8 +927,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…………わ{keep:01}かった{keep:01}よ、{speed:03}{delay}{speed:7F}{keep:01}葵。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}も、{speed:03}{delay}{speed:7F}君と一緒に行こ{keep:01}う」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...All right, Aoi. I'll go with you, too.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -942,8 +942,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}一緒に……来てくださる{keep:02}の？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"You will... come with me?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…………あ{keep:01}あ。{speed:05}{delay}{speed:7F}{nl}君の好きな所{keep:01}へ、{speed:03}{delay}{speed:7F}{nl}俺を連れて{keep:01}行ってく{keep:01}れ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Yes. Take me wherever you'd like to go.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -972,8 +972,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "どうせ……この炎の中{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}もう長くはな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}だった{keep:01}ら、{speed:03}{delay}{speed:7F}最後くらいは………………{nl}……………愛する人と一緒に{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "In these flames... I didn't have long left anyway. In that case, at least at the end... I wanted to be with the one I loved...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -987,8 +987,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}一緒に……いた{keep:01}い。{speed:05}{delay}{speed:7F}{nl}愛しているから………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"I want... to be with you. Because I love you...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1002,8 +1002,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Aoi...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1017,8 +1017,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……で{keep:01}も、{speed:03}{delay}{speed:7F}愛しているか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...But because I love you,{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1032,8 +1032,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一緒に行けない…………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I cannot go with you...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1047,8 +1047,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}もうろうとする意識の{keep:01}中、{speed:03}{delay}{speed:7F}{nl}握られた手の平を通じて伝{keep:01}わってくる{nl}葵の感触だけを頼り{keep:01}に、{speed:03}{delay}{speed:7F}{nl}炎の中を{keep:01}進んで{keep:01}行った………{keep:01}…。{waitline}それが……現実なの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}生死の狭間で揺らぐ意識{keep:01}が、{speed:03}{delay}{speed:7F}{nl}見せる夢なの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}判断できないままに………{keep:01}…。{page}……どのくら{keep:01}い、{speed:03}{delay}{speed:7F}{nl}そうしていただろうか………{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "My mind was growing hazy. With nothing to rely on but the touch of Aoi's hand in mine, I made my way on through the flames...{waitline}And I couldn't tell... whether it was real, or a dream shown to me by a mind wavering between life and death...{page}...How long did I go on like that...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}私が一緒にいられるの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここまで………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}あと{keep:01}は、{speed:03}{delay}{speed:7F}あなたひとりで行く{keep:01}の」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"This is as far... as I can be with you... From here, you must go on alone.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,8 +1077,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Aoi...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……さような{keep:01}ら。{waitline}はるか時の彼方{keep:01}で、{speed:03}{delay}{speed:7F}{nl}私を愛{keep:01}し、{speed:03}{delay}{speed:7F}私が愛し{keep:01}た、{speed:03}{delay}{speed:7F}{nl}{keep:01}たったひとりの人………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...Farewell.{waitline}Far beyond the reaches of time, the one and only person who loved me, and whom I loved...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1107,8 +1107,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Aoi...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……{keep:01}待っていて{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}あなたに会いに来る{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}今度は私が………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...Wait for me. I will surely come to see you. This time, it is I who will...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1137,8 +1137,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "気がついた{keep:01}時、{speed:03}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}館の外にい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "When I came to, I was outside the mansion.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1152,8 +1152,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "腕に{keep:01}しっかり{keep:01}と、{speed:03}{delay}{speed:7F}{nl}みどりを抱いて…{keep:01}…。{page}……俺{keep:01}を、{speed:03}{delay}{speed:7F}{nl}ここまで連れてきてくれたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}みどり…{keep:01}…？{waitline}そうか…みどり{keep:01}は、{speed:03}{delay}{speed:7F}この森の子ど{keep:01}も。{speed:05}{delay}{speed:7F}{nl}葵と同じ………{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "And held tight in my arms... was Midori.{page}...Was it Midori... who had brought me all this way...?{waitline}I see... Midori was a child of this forest. Just like Aoi...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1167,8 +1167,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{family:00}{keep:01}さん…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"{family:00}-san...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "汗だくになりなが{keep:01}ら、{speed:03}{delay}{speed:7F}駆け{keep:01}寄ってきたのは緒方{keep:01}さん{keep:01}だ。{waitline}森にい{keep:01}て、{speed:03}{delay}{speed:7F}難を免れたのだろ{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The one running toward me, drenched in sweat, was Ogata-san.{waitline}He must have been in the forest and escaped the worst of it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1197,8 +1197,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}娘が{keep:01}…！{speed:05}{delay}{speed:7F}{nl}娘{keep:01}が、{speed:03}{delay}{speed:7F}まだ見つからな{keep:01}いんで{keep:02}す！！{nl}どこかで見かけま{keep:01}せんでした{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"My daughter...! I still can't find my daughter!! Y-You haven't seen her anywhere, have you!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,8 +1212,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…いい{keep:01}え。{speed:05}{delay}{speed:7F}{nl}可奈{keep:02}ちゃんは見ていま{keep:02}せん。{waitline}みどりな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}私が{keep:01}持っていますが……{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...No. I haven't seen Kana-chan.{waitline}I do have Midori here with me, though...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1227,8 +1227,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}……みど{keep:01}り？{speed:05}{delay}{speed:7F}{nl}それ{keep:01}は、{speed:03}{delay}{speed:7F}私が可奈に与えた……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}みど{keep:01}り、{speed:03}{delay}{speed:7F}みどり…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...Midori? But that's what I gave to Kana... Midori, Midori...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1242,8 +1242,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "みどり{nl}{pair}「{indent}い{keep:02}やぁ、{speed:03}{delay}{speed:7F}みどりも行{keep:02}くぅ！{speed:05}{delay}{speed:7F}{nl}お姉{keep:02}ちゃんと一緒がいい{keep:02}の！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori{nl}\"Nooo, Midori's going toooo! I wanna be with my big sister!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1257,8 +1257,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…だめ{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}お前{keep:01}は、{speed:03}{delay}{speed:7F}家にいなさ{keep:02}い！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...No. You stay at home!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,8 +1272,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "みどり{nl}{pair}「{indent}ヤダ{keep:01}…！{speed:05}{delay}{speed:7F}　みどりも行く{keep:04}のぉ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori{nl}\"No...! Midori's going, tooooo!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　可奈{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Kana Ogata{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}来{keep:01}ちゃだ{keep:08}めぇーーーっ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Stay awaaaaay!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1317,8 +1317,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "みどり{nl}{pair}「{indent}{speed:03}お姉{keep:02}ちゃん{speed:7F}…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori{nl}\"{speed:03}Big sister{speed:7F}...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1332,8 +1332,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}……可{keep:01}奈！{speed:05}{delay}{speed:7F}{nl}可{keep:0A}奈ァァァァァァッ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...Kana! Kanaaaaaaa!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…………可{keep:01}奈？{speed:05}{delay}{speed:7F}{nl}……い{keep:01}や、{speed:03}{delay}{speed:7F}私の娘は………{keep:01}…。{waitline}可奈{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}炎』{unindent}のせいで{keep:01}死んでし{keep:01}まっ{keep:01}た。{waitline}で{keep:01}は、{speed:03}{delay}{speed:7F}今…私が探しているのは……{nl}…………………………………………{waitline}…………………………………………{waitline}………………………………{wait}みど{keep:02}り！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...Kana? ...No, my daughter is...{waitline}Kana died, because of the 'flames'.{waitline}Then, the one... I'm looking for now is...{nl}...{waitline}...{waitline}...{wait}Midori!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1362,8 +1362,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}緒方{keep:03}さん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ogata-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1377,8 +1377,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一声{keep:01}叫んだかと思う{keep:01}と、{speed:03}{delay}{speed:7F}{nl}緒方{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}燃え落ちる館の中へ{nl}飛び{keep:01}込んで{keep:01}行っ{keep:01}た。{page}……そし{keep:01}て、{speed:03}{delay}{speed:7F}次の瞬{keep:01}間！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that one cry, Ogata-san plunged into the burning, collapsing mansion.{page}...And then, the next moment!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1392,8 +1392,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "館は叫び声のような大音響を発{keep:01}し、{speed:03}{delay}{speed:7F}{nl}{keep:01}いっきに崩れ落ち{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The mansion let out a thunderous roar, like a scream, and came crashing down all at once.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1407,8 +1407,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}………………起き{keep:01}て」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...Wake up.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1422,8 +1422,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}……………………………………………{page}………………………………………{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...{page}...{page}...{page}...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1437,8 +1437,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:02}ねぇ、{speed:03}{delay}{speed:7F}起きて…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Hey, wake up...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}………………{speed:03}俺を…呼ぶ……声…{keep:01}…？{waitline}…………………………ど…こだ…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}…………ここは……どこだ………{keep:01}…？{speed:05}{delay}{speed:7F}{nl}……そう{keep:01}か、{speed:03}{delay}{speed:7F}俺は助{keep:01}かっ{keep:01}たん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...{page}...{page}...{page}...{page}...{speed:03}A voice... calling... me...?{waitline}...Where... is it...?{nl}...Where... am I...?{nl}...Oh, I see. I made it out alive.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,8 +1467,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:02}ねぇ、{speed:03}{delay}{speed:7F}起き{keep:01}てって{keep:02}ば！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Hey, I said wake up!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1482,8 +1482,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……よ{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}もう起きないのかと{keep:01}思っ{keep:02}ちゃっ{keep:01}た」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...Phew. I thought you were never gonna wake up.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1497,8 +1497,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……あ{keep:01}れ？{speed:05}{delay}{speed:7F}{nl}可奈{keep:02}ちゃん…{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh? Kana-chan...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1512,8 +1512,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}ほら…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}{keep:02}ちゃんと{keep:01}立って…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Come on...! Stand up straight...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1527,8 +1527,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………そう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}聞き覚えのある声………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}やっぱ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}夢の中で俺を{keep:01}呼んでいたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}可奈{keep:02}ちゃん{keep:01}だっ{keep:01}たんだ{keep:01}ね。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...That's right. I knew that voice... So it really was you, Kana-chan, calling to me in my dream.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1542,8 +1542,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……で{keep:01}も、{speed:03}{delay}{speed:7F}{nl}お兄{keep:02}ちゃんて運がい{keep:01}いんだ{keep:01}ね。{waitline}あの火事の中か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}脱出でき{keep:01}たんだ{keep:02}もん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...You're really lucky, though, mister.{waitline}You got out of that fire and everything.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1557,8 +1557,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……可奈{keep:02}ちゃんこ{keep:01}そ、{speed:03}{delay}{speed:7F}{nl}{keep:01}ずっ{keep:01}と、{speed:03}{delay}{speed:7F}どこへ{keep:01}行って{keep:01}たんだ{keep:01}い？{speed:05}{delay}{speed:7F}{nl}あちこち探し{keep:01}たんだ{keep:01}ぞ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...What about you, Kana-chan? Where have you been all this time? I looked all over for you, you know.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1572,8 +1572,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}お兄{keep:02}ちゃん間違えて{keep:01}る。{speed:05}{delay}{speed:7F}{nl}あた{keep:01}し、{speed:03}{delay}{speed:7F}お姉{keep:02}ちゃん{keep:01}じゃない{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"You've got it wrong, mister. I'm not my big sister.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1587,8 +1587,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}お姉{keep:02}ちゃん{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Your big sister...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1602,8 +1602,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}そうだ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{color:06}おがたか{keep:01}な{color:7F}っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}お姉{keep:02}ちゃんの名前だ{keep:01}よ。{waitline}あたしは{keep:01}ねぇ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Uh-huh. {color:06}Kana Ogata{color:7F} is my big sister's name.{waitline}And I'm...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…そう{keep:01}か、{speed:03}{delay}{speed:7F}君はみどり{keep:02}ちゃん{keep:01}だ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...I see. You're Midori-chan.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,8 +1632,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　みどり{nl}{pair}「{indent}そう…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}す{keep:01}ごー{keep:01}い、{speed:03}{delay}{speed:7F}よくわ{keep:01}かった{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori Ogata{nl}\"That's right...! Wooow, how'd you guess?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,8 +1647,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}君{keep:01}は、{speed:03}{delay}{speed:7F}可奈{keep:02}ちゃんと{keep:01}違っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}お{keep:01}しゃべり{keep:01}さん…{keep:01}なんだよ{keep:02}ね？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"You're a little chatterbox... unlike Kana-chan. Aren't you?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,8 +1662,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　みどり{nl}{pair}「{indent}えへへへへへ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori Ogata{nl}\"Eheheheheh...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1677,8 +1677,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…結{keep:01}局、{speed:03}{delay}{speed:7F}{nl}あの炎の中から無事に脱出できたのは{nl}俺とみどり{keep:02}ちゃんだけ{keep:01}だった…{keep:01}…。{waitline}緒方{keep:01}さんは…{keep:01}戻ってこな{keep:01}かったの{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...In the end, the only ones who made it out of that fire alive were Midori-chan and me...{waitline}Ogata-san... never came back.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1692,8 +1692,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…だ{keep:01}が、{speed:03}{delay}{speed:7F}焼け跡に彼の遺体は{nl}残されていな{keep:01}かっ{keep:01}た。{waitline}火の勢いが強すぎ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}骨も残らな{keep:01}かった……という話だ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}どこまで本当かはわからな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...But his body wasn't found in the ruins.{waitline}They say the fire burned so fiercely that not even bones were left... but I don't know how much of that is true.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1707,8 +1707,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:03}もしかする{keep:01}と、{delay}{keep:01}みんな{keep:01}は、{delay}{nl}まだ森の中にいるのかもしれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:03}Maybe everyone is still somewhere in the forest.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1722,8 +1722,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:03}ここ{keep:01}は、{delay}{color:04}迷いの森{color:7F}だから…{keep:01}…。{speed:05}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:03}Because this is the {color:04}Forest of the Lost{color:7F}...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1737,8 +1737,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "館{keep:01}は、{speed:03}{delay}{speed:7F}焼け落ちてし{keep:01}まった…{keep:01}…。{waitline}あの桜の古木に捕らわれてい{keep:01}た、{speed:03}{delay}{speed:7F}{nl}霊達{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}みんな解放され{keep:01}たん{keep:01}だ。{page}……これでい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}これで葵の魂{keep:01}も、{speed:03}{delay}{speed:7F}{nl}自由に{keep:01}なったはずなのだから…{keep:01}…。{page}あの時……葵は確かに{keep:01}言っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}今度は私が生まれ変わる番だか{keep:01}ら」{unindent}{nl}…………{keep:01}と。{speed:05}{delay}{speed:7F}{nl}だか{keep:01}ら、{speed:03}{delay}{speed:7F}俺は待ち続け{keep:01}る。{waitline}今度は俺が待ち続ける番だから…{keep:01}…。{page}この場所{keep:01}で、{speed:03}{delay}{speed:7F}この姿で…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}君を{keep:01}待っている{keep:01}よ。{waitline}……だか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}早く生まれ変{keep:01}わっておいで…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}はるか時の彼方{keep:01}で、{speed:03}{delay}{speed:7F}{nl}俺を愛{keep:01}し、{speed:03}{delay}{speed:7F}俺が愛し{keep:01}た、{speed:03}{delay}{speed:7F}{nl}{keep:01}たったひとりの人……葵…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The mansion had burned to the ground...{waitline}The spirits held captive by that old cherry tree had all been set free.{page}...This was how it should be. Because now Aoi's soul, too, must be free...{page}Back then... Aoi had said it clearly. \"Because this time, it is my turn to be reborn\"... And so I'll go on waiting.{waitline}Because now it's my turn to keep waiting...{page}In this place, in this form... I'm waiting for you.{waitline}...So hurry and be reborn... Far beyond the reaches of time, the one and only person who loved me, and whom I loved... Aoi...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1752,8 +1752,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{xy16:32005000}{spacing:04}{font:01}……おいで………{keep:01}…。{page}{spacing:01}ここへ……おいで………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……君{keep:01}を、{speed:03}{delay}{speed:7F}{keep:01}ずっと{keep:01}待ってい{keep:01}るん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}だから……早{keep:01}く、{speed:03}{delay}{speed:7F}ここへ来て…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……俺{keep:01}の、{speed:03}{delay}{speed:7F}そばへ………{keep:01}…。{page}{font:00}",
-   "en": "",
-   "status": "todo",
+   "en": "{xy16:32005000}{spacing:04}{font:01}...Come...{page}{spacing:01}Come here... to me...{nl}...I've been waiting for you, all this time.{nl}So... hurry, come here...{nl}...To my side...{page}{font:00}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1767,8 +1767,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……可奈……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}可奈…………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...Kana... Kana...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1782,8 +1782,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…森の中か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}ふらふらと現れたの{keep:01}は、{speed:03}{delay}{speed:7F}緒方{keep:01}さん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}腕{keep:01}に、{speed:03}{delay}{speed:7F}可奈{keep:02}ちゃんの人形を抱い{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:01}赤ん坊をあやすようにしなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}こっちへ歩いてく{keep:01}る。{waitline}森にい{keep:01}て、{speed:03}{delay}{speed:7F}難を免れ{keep:01}たんだ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}……運の強い人{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...The one who came staggering out of the forest was Ogata-san. He was holding Kana-chan's doll in his arms, rocking it like a baby as he walked toward me.{waitline}So he'd been in the forest and escaped the worst of it. ...What a lucky man.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1797,8 +1797,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…可奈…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}どこにい{keep:01}るん{keep:01}だ、{speed:03}{delay}{speed:7F}可奈…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}可奈{keep:01}…、{speed:03}{delay}{speed:7F}可奈…{keep:01}…。{waitline}どこへ{keep:01}行ってし{keep:01}まっ{keep:01}たん{keep:01}だ、{speed:03}{delay}{speed:7F}{nl}可奈……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}お父{keep:01}さんを{keep:01}…、{speed:03}{delay}{speed:7F}{nl}お父{keep:01}さんを置い{keep:01}て、{speed:03}{delay}{speed:7F}どこへ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...Kana... Where are you, Kana...? Kana... Kana...{waitline}Where did you go, Kana...? Where did you go... and leave your daddy... leave your daddy behind...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1812,8 +1812,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方{keep:01}さんの顔{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}すっかり憔悴し{keep:01}きってい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}目だけがギラギラと輝いてい{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ogata-san's face was utterly haggard. Only his eyes gleamed, with a feverish light.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1827,8 +1827,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}{family:00}{keep:01}さん{keep:01}…、{speed:03}{delay}{speed:7F}{nl}……子ども{keep:01}…。{speed:05}{delay}{speed:7F}{nl}子どもの声が聞こえま{keep:01}せんか{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"{family:00}-san... ...a child... C-Can't you hear a child's voice...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1842,8 +1842,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}子どもの…声です{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"A child's... voice?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,8 +1857,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…そうで{keep:01}す、{speed:03}{delay}{speed:7F}子どもで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}子どもが…泣いてい{keep:01}るんです{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}声が…聞こえるで{keep:01}しょう{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...Yes, a child. There's a child... crying. You can... hear the voice, can't you...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1872,8 +1872,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…い{keep:01}え、{speed:03}{delay}{speed:7F}私には…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...No, I don't...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1887,8 +1887,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}嘘を言わないでくださ{keep:01}い！{speed:05}{delay}{speed:7F}{nl}あなたにも聞こえるはずで{keep:02}す！！{waitline}{keep:01}こんなに激しく{nl}泣いている{keep:01}じゃないです{keep:02}か！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"Please, don't lie to me! You must hear it, too!!{waitline}The child is crying so hard!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1902,8 +1902,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……{keep:02}えっ{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}何か……{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh!? Just now, was that...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1917,8 +1917,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "間違いない…子どもの声{keep:01}だ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There was no mistake... It was a child's voice!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1932,8 +1932,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…………{keep:03}…！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1947,8 +1947,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "みどり{nl}{pair}「{indent}い{keep:02}やぁ、{speed:03}{delay}{speed:7F}みどりも行{keep:02}くぅ！{speed:05}{delay}{speed:7F}{nl}お姉{keep:02}ちゃんと一緒がいい{keep:02}の！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori{nl}\"Nooo, Midori's going toooo! I wanna be with my big sister!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1962,8 +1962,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…だめ{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}お前{keep:01}は、{speed:03}{delay}{speed:7F}家にいなさ{keep:02}い！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...No. You stay at home!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1977,8 +1977,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "みどり{nl}{pair}「{indent}ヤダ{keep:01}…！{speed:05}{delay}{speed:7F}　みどりも行く{keep:04}のぉ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori{nl}\"No...! Midori's going, tooooo!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1992,8 +1992,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　可奈{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Kana Ogata{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2007,8 +2007,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}来{keep:01}ちゃだ{keep:08}めぇーーーっ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Stay awaaaaay!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2022,8 +2022,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "みどり{nl}{pair}「{indent}{speed:03}お姉{keep:02}ちゃん{speed:7F}…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori{nl}\"{speed:03}Big sister{speed:7F}...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2037,8 +2037,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}……可{keep:01}奈！{speed:05}{delay}{speed:7F}{nl}可{keep:0A}奈ァァァァァァッ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...Kana! Kanaaaaaaa!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2052,8 +2052,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…………可{keep:01}奈？{speed:05}{delay}{speed:7F}{nl}……い{keep:01}や、{speed:03}{delay}{speed:7F}私の娘は………{keep:01}…。{waitline}可奈{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}炎』{unindent}のせいで{keep:01}死んでし{keep:01}まっ{keep:01}た。{waitline}で{keep:01}は、{speed:03}{delay}{speed:7F}今…私を{keep:01}呼んでいるのは……{nl}…あの…炎の中に……………………{nl}………{keep:01}待っ…て……いるの…は……{nl}………………………………{wait}みど{keep:02}り！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...Kana? ...No, my daughter is...{waitline}Kana died, because of the 'flames'.{waitline}Then, the one... calling me now is...{nl}...in those... in those flames...{nl}...the one... wait...ing... for me... is...{nl}...{wait}Midori!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2067,8 +2067,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}緒方{keep:03}さん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ogata-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2082,8 +2082,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一声{keep:01}叫んだかと思う{keep:01}と、{speed:03}{delay}{speed:7F}{nl}緒方{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}燃え落ちる館の中へ{nl}飛び{keep:01}込んで{keep:01}行っ{keep:01}た。{page}……そし{keep:01}て、{speed:03}{delay}{speed:7F}次の瞬{keep:01}間！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that one cry, Ogata-san plunged into the burning, collapsing mansion.{page}...And then, the next moment!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2097,8 +2097,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "館は叫び声のような大音響を発{keep:01}し、{speed:03}{delay}{speed:7F}{nl}{keep:01}いっきに崩れ落ち{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The mansion let out a thunderous roar, like a scream, and came crashing down all at once.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2112,8 +2112,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "強烈な爆風{keep:01}が、{speed:03}{delay}{speed:7F}吹き荒れ{keep:01}る。{waitline}…………{keep:02}グッ！{speed:05}{delay}{speed:7F}{nl}{speed:03}埃と煙で{speed:7F}目が見えない…{keep:02}…！！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A violent blast of wind raged around me.{waitline}...Ngh! {speed:03}With all the dust and smoke,{speed:7F} I couldn't see...!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2127,8 +2127,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…ここは……{keep:01}…？{speed:05}{delay}{speed:7F}{nl}………どこ{keep:01}なん{keep:01}だ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...What was... this place...? ...Where was I?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2142,8 +2142,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:01}こっ{keep:01}ち、{speed:03}{delay}{speed:7F}{keep:01}こっちよ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"This way, over here...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2157,8 +2157,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:01}待っ{keep:01}て、{speed:03}{delay}{speed:7F}お姉{keep:02}ちゃん…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Wait for me, big sister...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2172,8 +2172,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "子どもの…声…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}……姉と…妹…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Children's... voices...? ...A big sister... and a little sister...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2187,8 +2187,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "あれは…緒方{keep:01}さん…{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Was that... Ogata-san...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2202,8 +2202,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…可奈……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}その声{keep:01}は、{speed:03}{delay}{speed:7F}可奈だろ{keep:01}う？{speed:05}{delay}{speed:7F}{nl}どこにい{keep:01}るんだ{keep:01}い、{speed:03}{delay}{speed:7F}可奈{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...Kana... That voice, it's you, isn't it, Kana? Where are you, Kana...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2217,8 +2217,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:01}こっ{keep:01}ち、{speed:03}{delay}{speed:7F}{keep:01}こっちよ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"This way, over here...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2232,8 +2232,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…あたしも行く{keep:01}の。{speed:05}{delay}{speed:7F}{nl}お姉{keep:02}ちゃんと一緒がいいの…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...I'm going, too. I wanna be with my big sister...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2247,8 +2247,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}{keep:01}だ、{speed:03}{delay}{speed:7F}駄目だ{keep:01}…！{speed:05}{delay}{speed:7F}{nl}{keep:01}そっちに{keep:01}行ってはいけない{keep:03}…！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"N-No...! You mustn't go that way...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2262,8 +2262,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}連れ{keep:01}てって{keep:01}…！{speed:05}{delay}{speed:7F}{nl}あたしも…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}あたしも…行くの…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Take me with you...! Me, too...! I'm... going, too...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2277,8 +2277,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}{keep:01}行っては駄目だ…みど{keep:02}り！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"You mustn't go... Midori!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2292,8 +2292,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "みどり…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}みど{keep:01}りって……{keep:01}…！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori...? Did he say Midori...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2307,8 +2307,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　可奈{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Kana Ogata{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2322,8 +2322,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}来{keep:01}ちゃだ{keep:08}めぇーーーっ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Stay awaaaaay!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2337,8 +2337,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}みどり{keep:01}…！{nl}みど{keep:0A}りィィィィィィィッ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"Midori...! Midoriiiiiiii!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2352,8 +2352,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "みどり{nl}{pair}「{indent}…おとう{keep:01}さん…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Midori{nl}\"...Daddy...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2367,8 +2367,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}……………………………………………{page}………………………………………{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...{page}...{page}...{page}...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2382,8 +2382,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}お前まで…{keep:01}…った{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}……たし{keep:01}は、{speed:03}{delay}{speed:7F}もう………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...ank goodness. If I had... you, too, then I... would have...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2397,8 +2397,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………人の声が…聞こ…える………{nl}……………………こ……の…声は……{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...I could... hear... someone's voice... ...That... voice... was...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2412,8 +2412,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…ゆ……てく{keep:01}れ。{speed:05}{delay}{speed:7F}{nl}今まで……{keep:01}に、{speed:03}{delay}{speed:7F}すま……{keep:01}…っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……たし{keep:01}は、{speed:03}{delay}{speed:7F}父親……失格だ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...give me. For everything... until now, I'm... so... ...'m a failure... as a father...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2427,8 +2427,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……そう{keep:01}だ、{speed:03}{delay}{speed:7F}これは緒方{keep:01}さんの声{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}よ{keep:01}かった…無事{keep:01}だっ{keep:01}たん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...That's right, it was Ogata-san's voice. Thank goodness... He was safe.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,8 +2442,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…あ{keep:01}あ、{speed:03}{delay}{speed:7F}やはり無事{keep:01}だっ{keep:01}たん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}よ{keep:01}かった…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Ah, so he was safe after all. Thank goodness...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2457,8 +2457,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}{keep:02}あっ、{speed:03}{delay}{speed:7F}{family:00}{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}気がつかれましたか……よ{keep:01}かっ{keep:01}た。{waitline}…館が崩れ落ちた時{keep:01}の、{speed:03}{delay}{speed:7F}{nl}爆風に巻き込まれたので{keep:01}しょう{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}ずっと目を覚まさないの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}心配しましたよ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"Ah, {family:00}-san, you're awake... Thank goodness.{waitline}...You must have been caught in the blast when the mansion collapsed. You were unconscious for so long, I was worried...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2472,8 +2472,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}ご心配おかけし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}申し訳ありま{keep:01}せん{keep:01}…。{speed:05}{delay}{speed:7F}{nl}…緒方{keep:01}さんも無事で何よりで{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"I'm terribly sorry for worrying you... I'm just glad you're safe, too, Ogata-san.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2487,8 +2487,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}私ですか…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}私は……娘に助けられまし{keep:01}た」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"Me...? I was... saved by my daughter.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2502,8 +2502,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}娘{keep:01}…？{speed:05}{delay}{speed:7F}{nl}可奈{keep:02}ちゃんにですか{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Your daughter...? You mean Kana-chan...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2517,8 +2517,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}……そうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}私が助{keep:01}かったの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}可奈と……{wait}ここにい{keep:01}る、{speed:03}{delay}{speed:7F}{nl}みどりのおかげ{keep:01}なんで{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...Yes. The ones I have to thank for my life are Kana, and... {wait}Midori here.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2532,8 +2532,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}みどり…{keep:04}ちゃん？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Midori...chan?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2547,8 +2547,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…この子は……可奈…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...But this is... Kana...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2562,8 +2562,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}可奈の妹の{color:06}みどり{color:7F}で{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"This is Kana's little sister, {color:06}Midori{color:7F}.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2577,8 +2577,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…君{keep:01}が、{speed:03}{delay}{speed:7F}みどり{keep:03}ちゃん？{speed:05}{delay}{speed:7F}{nl}緒方{keep:02}さん、{speed:03}{delay}{speed:7F}これはどういう…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...You're Midori-chan? Ogata-san, what is this all...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2592,8 +2592,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}お恥ずかしい話{keep:01}なんです{keep:01}が、{waitline}私{keep:01}は、{speed:03}{delay}{speed:7F}上の娘を可愛がりすぎ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}この子を{keep:01}ほったらかし{keep:01}に、{speed:03}{delay}{speed:7F}{nl}してしまいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}可奈が…この子の姉{keep:01}が、{waitline}事故で{keep:01}死んだ{keep:01}時、{speed:03}{delay}{speed:7F}{nl}その死を認めたくないばかり{keep:01}に、{speed:03}{delay}{speed:7F}{nl}みどり{keep:01}を、{speed:03}{delay}{speed:7F}可奈だ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}信じ{keep:01}込んでし{keep:01}まったようで{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"I'm ashamed to say it, but...{waitline}I doted on my elder daughter so much that I neglected this child. When Kana... when her older sister{waitline}died in the accident, I didn't want to accept her death, and so... it seems I convinced myself that Midori was Kana.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2607,8 +2607,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}それで…可奈{keep:02}ちゃんに{keep:01}なっ{keep:01}た、{speed:03}{delay}{speed:7F}{nl}みどり{keep:02}ちゃん{keep:01}は、{speed:03}{delay}{speed:7F}人形{keep:01}を、{speed:03}{delay}{speed:7F}{nl}自分の代役にしてい{keep:01}たんです{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"And so Midori-chan... who had become Kana-chan, used the doll to stand in for herself.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2622,8 +2622,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}……おそら{keep:01}く。{speed:05}{delay}{speed:7F}{nl}この子に{keep:01}は、{speed:03}{delay}{speed:7F}本当に……{nl}つらい思いをさせてしまいまし{keep:01}た」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Koji Ogata{nl}\"...I suppose so. I've put this child... through so much pain.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2637,8 +2637,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…結{keep:01}局、{speed:03}{delay}{speed:7F}{nl}あの炎の中から無事に脱出できたのは{nl}俺と緒方{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}みどり{keep:02}ちゃん…{keep:01}の、{speed:03}{delay}{speed:7F}{nl}３人だけ{keep:01}だっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...In the end, the only ones who made it out of that fire alive were Ogata-san, me, and... Midori-chan. Just the three of us.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2652,8 +2652,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "焼け跡から遺体を発見すること{keep:01}は、{speed:03}{delay}{speed:7F}{nl}できな{keep:01}かった{keep:01}…。{waitline}火の勢いが強すぎ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}骨も残らな{keep:01}かった……という話だ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}どこまで本当かはわからな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "No bodies were ever found... in the ruins.{waitline}They say the fire burned so fiercely that not even bones were left... but I don't know how much of that is true.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2667,8 +2667,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:03}もしかする{keep:01}と、{delay}{keep:01}みんな{keep:01}は、{delay}{nl}まだ森の中にいるのかもしれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:03}Maybe everyone is still somewhere in the forest.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2682,8 +2682,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:03}ここ{keep:01}は、{delay}{color:04}迷いの森{color:7F}だから…{keep:01}…。{speed:05}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:03}Because this is the {color:04}Forest of the Lost{color:7F}...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2697,8 +2697,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "館{keep:01}は、{speed:03}{delay}{speed:7F}焼け落ちてし{keep:01}まった…{keep:01}…。{waitline}あの桜の古木に捕らわれてい{keep:01}た、{speed:03}{delay}{speed:7F}{nl}霊達{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}みんな解放され{keep:01}たん{keep:01}だ。{page}……これでい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}これで葵の魂{keep:01}も、{speed:03}{delay}{speed:7F}{nl}自由に{keep:01}なったはずなのだから…{keep:01}…。{page}あの時……葵は確かに{keep:01}言っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}今度は私が生まれ変わる番だか{keep:01}ら」{unindent}{nl}…………{keep:01}と。{speed:05}{delay}{speed:7F}{nl}だか{keep:01}ら、{speed:03}{delay}{speed:7F}俺は待ち続け{keep:01}る。{waitline}今度は俺が待ち続ける番だから…{keep:01}…。{page}この場所{keep:01}で、{speed:03}{delay}{speed:7F}この姿で…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}君を{keep:01}待っている{keep:01}よ。{waitline}……だか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}早く生まれ変{keep:01}わっておいで…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}はるか時の彼方{keep:01}で、{speed:03}{delay}{speed:7F}{nl}俺を愛{keep:01}し、{speed:03}{delay}{speed:7F}俺が愛し{keep:01}た、{speed:03}{delay}{speed:7F}{nl}{keep:01}たったひとりの人……葵…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The mansion had burned to the ground...{waitline}The spirits held captive by that old cherry tree had all been set free.{page}...This was how it should be. Because now Aoi's soul, too, must be free...{page}Back then... Aoi had said it clearly. \"Because this time, it is my turn to be reborn\"... And so I'll go on waiting.{waitline}Because now it's my turn to keep waiting...{page}In this place, in this form... I'm waiting for you.{waitline}...So hurry and be reborn... Far beyond the reaches of time, the one and only person who loved me, and whom I loved... Aoi...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2712,8 +2712,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{xy16:32005000}{spacing:04}{font:01}……おいで………{keep:01}…。{page}{spacing:01}ここへ……おいで………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……君{keep:01}を、{speed:03}{delay}{speed:7F}{keep:01}ずっと{keep:01}待ってい{keep:01}るん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}だから……早{keep:01}く、{speed:03}{delay}{speed:7F}ここへ来て…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……俺{keep:01}の、{speed:03}{delay}{speed:7F}そばへ………{keep:01}…。{page}{font:00}",
-   "en": "",
-   "status": "todo",
+   "en": "{xy16:32005000}{spacing:04}{font:01}...Come...{page}{spacing:01}Come here... to me...{nl}...I've been waiting for you, all this time.{nl}So... hurry, come here...{nl}...To my side...{page}{font:00}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2727,8 +2727,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2742,8 +2742,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

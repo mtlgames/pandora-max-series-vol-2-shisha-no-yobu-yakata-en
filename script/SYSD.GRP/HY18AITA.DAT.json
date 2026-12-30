@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ある路線{pair}（あえて名は伏せ{keep:01}る）{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ほぼ全ての区間が地下か{nl}立体交差なのだ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}なぜかありもしない{nl}踏み切りの音が聞こえる場所が{nl}一箇所あるとい{keep:01}う。{page}それ{keep:01}は、{speed:03}{delay}{speed:7F}その路線ではじめての{nl}死亡事故が起{keep:01}こったあたり{keep:01}で、{speed:03}{delay}{speed:7F}{nl}直線なのにもかかわら{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}列車は徐行するらし{keep:01}い。{page}最{keep:01}近、{speed:03}{delay}{speed:7F}その列車のドアに指を挟ま{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}切断した人がいるそう{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "On a certain train line (I'll refrain from naming it), nearly every section runs either underground or on grade-separated tracks. And yet they say there is one spot where, for some reason, you can hear the sound of a railroad crossing that doesn't exist.{page}It's around the place where the line's first fatal accident happened, and even though the track there is straight, the trains apparently slow down.{page}Recently, it seems, someone got their fingers caught in the door of one of those trains and had them severed.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "これ{keep:01}は、{speed:03}{delay}{speed:7F}私が中学生の時の話で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}当{keep:01}時、{speed:03}{delay}{speed:7F}私は{keep:01}マン{keep:02}ションに{keep:01}住んでいまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}その{keep:01}マン{keep:02}ションの廊下は{keep:01}コンク{keep:01}リートで{nl}よく靴の音が響くの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}前から気には{keep:01}なっていまし{keep:01}た。{page}私は眠りが深{keep:01}く、{speed:03}{delay}{speed:7F}朝まで目を覚ますことは{nl}ほ{keep:01}とんどないのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}その夜だけはなぜ{keep:01}か、{speed:03}{delay}{speed:7F}夜中に目が覚めまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}時計を見る{keep:01}と、{speed:03}{delay}{speed:7F}深夜二{keep:01}時。{speed:06}{delay}{speed:7F}{nl}嫌な予感がした私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}自分の部屋の電気をつ{keep:01}け、{speed:03}{delay}{speed:7F}{nl}トイレに行くために部屋のドアを開けまし{keep:01}た。{page}私の家は玄関のとなりに{nl}トイレがあるのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}トイレの前まで来たとき初め{keep:01}て、{speed:03}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "This happened when I was in junior high school. At the time, I was living in an apartment building. The hallways there were concrete, and footsteps really echoed in them, so I'd always been a little conscious of the sound.{page}I'm a heavy sleeper and I hardly ever wake up before morning, but for some reason, on that one night, I woke up in the middle of the night. I looked at the clock, and it was two a.m. I had a bad feeling, so I turned on the light in my room and opened the door to go to the bathroom.{page}In our home, the bathroom was next to the front door. It was only when I got as far as the bathroom that{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "コ{keep:01}ツ、{speed:03}{delay}{speed:7F}コ{keep:01}ツ、{speed:03}{delay}{speed:7F}コツという音に気づきまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}それ{keep:01}は、{speed:03}{delay}{speed:7F}女性のハイ{keep:01}ヒールの音でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "I noticed a sound. Click, click, click. It was the sound of a woman's high heels.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}誰か{keep:01}帰ってきたのか{keep:02}な？」{unindent}と思いながら{keep:01}も、{speed:03}{delay}{speed:7F}{nl}私はトイレに入りまし{keep:01}た。{page}用を足し{keep:01}て、{speed:03}{delay}{speed:7F}部屋に戻ろうと{nl}トイレから出てきた私の耳{keep:01}に、{speed:03}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "\"I wonder if someone's come home,\" I thought, but I went into the bathroom anyway.{page}When I'd finished and come out of the bathroom to go back to my room,{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "あのハイ{keep:01}ヒールの音が飛び{keep:01}込んできまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "the sound of those high heels leapt into my ears.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}マン{keep:02}ションの廊下は５０{keep:01}メートルもありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}どうし{keep:02}て？」{unindent}私の中にわいた疑問{keep:01}は、{speed:03}{delay}{speed:7F}{nl}瞬く間に恐怖に変わりまし{keep:01}た。{page}私は慌てて部屋に戻{keep:01}り、{speed:03}{delay}{speed:7F}{nl}布団を頭からかぶりまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}それでも聞こえて来{keep:01}る、{speed:03}{delay}{speed:7F}規則的{keep:01}な、{speed:03}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "The hallway of the building wasn't even fifty meters long. \"Why?\" The question that welled up in me turned to terror in the blink of an eye.{page}I rushed back to my room and pulled the covers over my head. And still I could hear it, steady and regular,{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "コ{keep:01}ツ、{speed:03}{delay}{speed:7F}コ{keep:01}ツ、{speed:03}{delay}{speed:7F}というハイ{keep:01}ヒールの{keep:01}音。{speed:06}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "click, click, the sound of high heels.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それは立ち止まること{keep:01}も、{speed:03}{delay}{speed:7F}{nl}部屋に入ることもな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}ただ廊下{keep:01}を、{speed:03}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "They never stopped, and they never went into any of the apartments. They just went on down the hallway,{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "コ{keep:01}ツ、{speed:03}{delay}{speed:7F}コ{keep:01}ツ、{speed:03}{delay}{speed:7F}と歩いているので{keep:01}す。{speed:06}{delay}{speed:7F}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "click, click, walking and walking.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "私{keep:01}は、{speed:03}{delay}{speed:7F}その音に脅えながらその夜をすご{keep:01}し、{speed:03}{delay}{speed:7F}{nl}いつのまにか寝てしまいまし{keep:01}た。",
-   "en": "",
-   "status": "todo",
+   "en": "I spent that night in fear of the sound, and before I knew it, I'd fallen asleep.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{page}翌{keep:01}朝、{speed:03}{delay}{speed:7F}私は母の悲鳴で目を覚ましまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}母{keep:01}は、{speed:03}{delay}{speed:7F}玄関の前で立ち尽くしていまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}私が恐る恐{keep:01}る、{speed:03}{delay}{speed:7F}母が見つめる{nl}ドアの表面を見ると{keep:01}…。{speed:06}{delay}{speed:7F}{nl}廊下側のドアに{keep:01}は、{speed:03}{delay}{speed:7F}土で汚れた手の跡が{nl}無数に付いていたので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}ハイ{keep:01}ヒールの靴の音とこの手の跡は一{keep:01}体、{speed:03}{delay}{speed:7F}{nl}誰の物{keep:01}で、{speed:03}{delay}{speed:7F}何のために{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{page}The next morning, I woke to the sound of my mother screaming. She was standing frozen at the front door. Timidly, I looked at the surface of the door she was staring at...{nl}On the hallway side of the door were countless handprints, smeared in dirt. The sound of high heels and those handprints... Whose were they, and what were they for...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

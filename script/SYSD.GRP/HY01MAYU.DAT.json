@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "掃除が苦手な私{keep:01}は、{speed:03}{delay}{speed:7F}よく物を無くしてしま{keep:01}い、{speed:03}{delay}{speed:7F}結{keep:01}局、{speed:03}{delay}{speed:7F}{keep:01}持っているはずなのに同じ物を{nl}買うはめになることがしばしばあ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}一人暮らしを始め{keep:01}て、{speed:03}{delay}{speed:7F}{nl}それがさらにひどく{keep:01}なっ{keep:01}た。{page}ある{keep:01}日、{speed:03}{delay}{speed:7F}会社で使用する{nl}大事な書類を無くしてし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}大変{keep:01}だ！{speed:04}{delay}{speed:7F}{nl}明日までに見つけないと会社の{nl}信用はがた落ち{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}社長にも{keep:01}なんて言われるか分からな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}それどころか首すら危ないかもしれな{keep:01}い{bang}{page}昨{keep:01}夜、{speed:03}{delay}{speed:7F}{nl}家に{keep:01}持って{keep:01}帰ってきたのは間違いな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}私は散ら{keep:01}かった部屋{keep:01}を、{speed:03}{delay}{speed:7F}{nl}一晩中くまなく探し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……{keep:01}が、{speed:04}{delay}{speed:7F}{nl}書類の{keep:01}ショの字すら見つからな{keep:01}い。{page}冷や汗を{keep:01}びっ{keep:01}しょりかきながら何度も何度も{nl}部屋中{keep:01}ひっくり返して探した{keep:01}が、{speed:03}{delay}{speed:7F}{nl}やはり見つからな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}なぜないの{keep:03}だ！！！{page}疲れ果てた私はいつのまにか{nl}{keep:01}眠ってし{keep:01}まった………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}気づくともう出勤時間五分{keep:01}前。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:01}はぁ…{keep:01}…」{unindent}{keep:01}と、{speed:03}{delay}{speed:7F}一つため息を吐い{keep:01}て、{speed:03}{delay}{speed:7F}{nl}顔を洗{keep:01}い、{speed:03}{delay}{speed:7F}ぼさぼさの頭のまま{nl}玄関へ向かう{keep:01}と、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}…………………………………{nl}{keep:01}なん{keep:01}と、{speed:03}{delay}{speed:7F}靴箱の上に書類{keep:03}が！！！{page}そして一緒に一枚のメモがあ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}メモに{keep:01}は、{speed:03}{delay}{speed:7F}{speed:04}{pair}「{indent}{font:01}探し物{keep:01}は、これです{keep:01}か？{font:00}」{unindent}{speed:05}{delay}{speed:7F}{keep:01}と。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm terrible at cleaning, so I'm always losing things, and I often end up having to buy something I know I already own. It only got worse once I started living on my own.{page}One day, I lost some important documents I needed for work. This was a disaster! If I didn't find them by tomorrow, the company's reputation would be in ruins. Who knew what the president would say to me? Never mind that, I could even lose my job!!{page}I knew for certain that I'd brought them home the night before. I searched every corner of my messy room, all night long.{nl}...But I found neither hide nor hair of those documents.{page}Drenched in a cold sweat, I turned the whole room upside down again and again, but I still couldn't find them. Why weren't they there!?!{page}Exhausted, I fell asleep before I knew it... When I woke up, I had five minutes until I had to leave for work. I let out a sigh, washed my face, and headed for the front door with my hair still a mess, when{speed:03}...{nl}... ... ...{nl}There they were! The documents, on top of the shoe cabinet!!!{page}And with them was a note. The note said, {speed:04}\"{font:01}Is this what you were looking for?{font:00}\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "郊外に位置する深い山間{keep:01}に、{speed:03}{delay}{speed:7F}{nl}古びた神社があ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}この周辺の森林は自殺者が大変多{keep:01}く、{speed:03}{delay}{speed:7F}{nl}その浮かばれない霊が{nl}この神社に集うのだと言われてい{keep:01}る。{page}特{keep:01}に、{speed:03}{delay}{speed:7F}足を踏み入れた人の多くが{nl}何らかの形で目撃している…{nl}という噂が流れて以{keep:01}来、{speed:03}{delay}{speed:7F}{nl}神社はミステ{keep:01}リース{keep:01}ポットとして{nl}有名な場所とな{keep:01}り、{speed:03}{delay}{speed:7F}怖いもの見たさに{nl}遠路から来る者も多く{keep:01}なっ{keep:01}た。{page}今夜もこの神社{keep:01}に、{speed:03}{delay}{speed:7F}{nl}５人の若い男達の姿が{keep:01}あっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}多分に漏れ{keep:01}ず、{speed:03}{delay}{speed:7F}有名なミステ{keep:01}リース{keep:01}ポットの{nl}噂を聞き付け{keep:01}て、{speed:03}{delay}{speed:7F}{nl}はるばる車で{keep:01}やってきたの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}あまりの暗さと静寂さに戸惑いながら{keep:01}も、{speed:03}{delay}{speed:7F}{nl}彼らは鳥居をくぐり敷地へと{keep:01}入って{keep:01}いっ{keep:01}た。{page}神社と{keep:01}いっても普通想像されるようなものと{nl}くらべると非常に小さ{keep:01}く、{speed:03}{delay}{speed:7F}{nl}黒{keep:01}ずんだ石畳の奥{keep:01}に、{speed:03}{delay}{speed:7F}人１人{keep:01}やっと入れる{nl}ぐらいの境内がある程度のものであ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}それでも場所がら不気味さが{nl}充分伝わるの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}奇妙な期待感をもちながら{nl}見渡す５人{keep:01}だったが{keep:01}…。{page}結{keep:01}局、{speed:03}{delay}{speed:7F}１時間歩き{keep:01}回っても幽霊どころか{nl}怪奇現象の類すらな{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}噂では殆どの者が見たと言われている{keep:01}が、{speed:03}{delay}{speed:7F}{nl}所詮は誰かが流したデマ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}自分達に霊感がないかのどちらかだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}５人は入り口に止めてある車まで戻{keep:01}り、{speed:03}{delay}{speed:7F}{nl}神社をあとにし{keep:01}た。{page}５人は一息つこうと山間から離れた所にある{nl}２４時間営業の{keep:01}ファミ{keep:01}リーレスト{keep:01}ランで{nl}{keep:01}コー{keep:01}ヒーを飲む事にし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}椅子に腰を下ろ{keep:01}し、{speed:03}{delay}{speed:7F}{nl}先程の神社の話題で盛りあ{keep:01}がっている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}店員が水とおしぼりを{keep:01}テーブルに置い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}１人{keep:01}が、{speed:03}{delay}{speed:7F}ふと気付いて声を掛け{keep:01}た。{page}{pair}「{indent}すいま{keep:02}せん、{speed:03}{delay}{speed:7F}{nl}水とおしぼりが１つ多{keep:01}いんですけど{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}する{keep:01}と、{speed:03}{delay}{speed:7F}店員は首を傾げながら{nl}空いている席を指してこう{keep:01}言っ{keep:01}た。{page}{pair}「{indent}そこの女性の方{keep:01}は、{speed:03}{delay}{speed:7F}{nl}お連れの方ですよね{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Deep in the mountains outside the city, there is an old shrine. The woods around it see a great many suicides, and it is said that their restless spirits gather at this shrine.{page}Ever since a rumor went around that most of the people who set foot there see something, in one form or another... the shrine has been famous as a haunted spot, and more and more people come from far away in search of a scare.{page}Tonight, too, five young men had come to the shrine. They were no exception. They had heard the rumors about the famous haunted spot and driven a long way to get there. The sheer darkness and silence gave them pause, but they passed under the torii gate and went into the grounds.{page}It was called a shrine, but it was tiny compared with what most people would imagine. At the end of a blackened stone path there was a space barely big enough for one person to enter, and that was about all. Even so, given where they were, it was more than eerie enough, and the five looked around with a strange sense of anticipation...{page}In the end, they walked around for an hour without encountering any kind of strange phenomenon, let alone a ghost. According to the rumors, nearly everyone saw something, but either somebody had simply made it all up, or none of them had a sixth sense. The five went back to the car they'd left at the entrance and drove away from the shrine.{page}To take a break, the five decided to have some coffee at a 24-hour family restaurant some way out of the mountains. They sat down, and they were having a lively talk about the shrine when the waiter set water and hot towels on the table. One of them happened to notice something and spoke up.{page}\"Excuse me, there's one too many waters and towels here...\"{nl}The waiter tilted his head, pointed to the empty seat, and said this.{page}\"The lady sitting there is with you, isn't she...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

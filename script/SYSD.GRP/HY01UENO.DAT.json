@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "私が今の{keep:01}マン{keep:02}ションに住み始めてから{nl}２０年近くにな{keep:01}るんです{keep:01}が、{speed:03}{delay}{speed:7F}引越した当時は{nl}周囲に高い建物が珍し{keep:01}かったせい{keep:01}か、{speed:03}{delay}{speed:7F}{nl}飛び降り自殺をする人が{nl}後を絶たな{keep:01}かっ{keep:01}たんです{keep:01}よ。{page}うちの部屋は１４階の一番突き当たり{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}マン{keep:02}ションの廊下に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}そのころ{keep:01}ちょうど私の勉強部屋が{nl}面していまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}ということ{keep:01}で、{speed:03}{delay}{speed:7F}勉強部屋の窓からは{nl}廊下を歩く人の姿が見えるはず{nl}{keep:01}なんですけ{keep:01}ど、{speed:03}{delay}{speed:7F}時{keep:01}々、{speed:03}{delay}{speed:7F}足音は聞こえるのに{nl}人影が見えない事があ{keep:01}るんですよ{keep:01}ね。{page}それが見間違いだとして{keep:01}も、{speed:03}{delay}{speed:7F}{nl}そもそもうちが廊下の一番端なのだか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}うちに用事がない人が窓の外を通る{nl}こと{keep:01}なんてあるはずな{keep:01}いんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}…{keep:01}ちょうど１４階の廊下の突き当たりから{nl}飛び降りた人がたく{keep:01}さんいたか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}今思え{keep:01}ば、{speed:03}{delay}{speed:7F}そのせいなのかもしれま{keep:02}せん。{page}今でも家に帰る時{keep:01}は、{speed:03}{delay}{speed:7F}後ろから足音がして{keep:01}も、{speed:03}{delay}{speed:7F}絶対に振り向かないようにして{nl}家のドアを閉めることにしていま{keep:01}す。{speed:06}{delay}{speed:7F}{nl}覗き窓から廊下を見ても人影はないけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}時々背中に手の感触もあるか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}気を付けないと{nl}いつか突き落とされるかも{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I've been living in my current apartment building for close to twenty years now. When we first moved in, there was no end to the people who jumped to their deaths from it, maybe because tall buildings were still rare in the neighborhood.{page}Our place is at the very end of the fourteenth floor, and back then my study happened to face the hallway. So from the study window, I should've been able to see anyone walking down the hallway. But sometimes, you know, I'd hear footsteps, and there'd be nobody there.{page}Even if I'd just missed seeing them, our place is at the very end of the hallway to begin with, so nobody should ever pass by that window unless they have business with us.{nl}...A lot of people jumped from right there, at the end of the fourteenth-floor hallway. Thinking about it now, maybe that was why.{page}Even now, whenever I come home, if I hear footsteps behind me, I make sure never to turn around, and I shut the door behind me. When I look out at the hallway through the peephole, there's nobody there. But sometimes I feel the touch of hands on my back, too, so if I'm not careful, one of these days I might get pushed off...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "まだうちの会社{keep:01}が、{speed:03}{delay}{speed:7F}{nl}新宿に{keep:01}引っ越してくる前の前の{keep:01}話。{speed:05}{delay}{speed:7F}{nl}その頃の社屋{keep:01}は、{speed:03}{delay}{speed:7F}テ{keep:01}ナントビルの二階と{nl}五階がわが社のフロア{keep:01}で、{speed:03}{delay}{speed:7F}{nl}それ以外の階にはそれぞれ別の企業が{nl}{keep:01}入っていまし{keep:01}た。{page}これはＯ{keep:01}さんから聞いた話で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}徹夜で仕事をした時の{keep:01}事。{speed:06}{delay}{speed:7F}{nl}仮眠を取ろうと二階の開発フロアを出{keep:01}て、{speed:03}{delay}{speed:7F}{nl}廊下を{keep:01}挟んで向かいにあるエレ{keep:01}ベー{keep:01}ターに{nl}一人で乗りまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}仮眠室は五階にありま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}深夜ですか{keep:01}ら、{speed:03}{delay}{speed:7F}他の階にある一般の企業は{nl}終業してい{keep:01}て、{speed:03}{delay}{speed:7F}誰もいま{keep:02}せん。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}五階のボ{keep:01}タンを押せ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}直通で五階に着く筈のそのエレ{keep:01}ベー{keep:01}ター{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{color:04}途中の階で止ま{keep:01}り、{speed:03}{delay}{speed:7F}ドアが開いた{color:07}そうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しかもそれは一度や二度ではないの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}深夜のエレ{keep:01}ベー{keep:01}ターに一人で乗ることは{nl}極力避けたと言いま{keep:01}す。{page}この話は{keep:01}引っ越した後{nl}教えても{keep:01}らったのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}当時を振り{keep:01}返っ{keep:01}て、{speed:03}{delay}{speed:7F}少なくとも{nl}私より霊感の強そうなＯ{keep:01}さんに{nl}{pair}《{keep:01}シャレに{keep:01}なんないくらいヤバい場{keep:01}所》と{nl}言わせしめたビルでし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "This was two offices ago, before our company moved to Shinjuku. At the time, we were in a building with several tenants. We had the second and fifth floors, and other companies occupied the rest.{page}I heard this story from O-san. It was a night when he was working straight through until morning. He left the development department on the second floor to go take a nap, and got into the elevator across the hallway by himself. The nap room was on the fifth floor. It was the middle of the night, so the ordinary companies on the other floors were closed, and there was no one there.{page}But that elevator, which should have gone straight to the fifth floor when he pressed the button for five, {color:04}stopped at a floor along the way, and the doors opened{color:07}. What's more, it wasn't just once or twice, so he says he avoided riding the elevator alone late at night as much as he possibly could.{page}I was only told this story after we'd moved, but looking back on those days, O-san, who seems to have a stronger sixth sense than I do, at least, went so far as to call that building 'a place so bad it's no joke.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

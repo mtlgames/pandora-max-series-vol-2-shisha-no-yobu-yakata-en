@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『よし、俺の勝ちやさかいに{nl}ダイクと出かけさしてもらうわ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Awright, I win, so I'm taking Daiku out!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "ビリー：『よう、楽しそうじゃねぇか！{page}カードゲームで盛り上がれるなんて{nl}いかにも貧乏人だな』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Billy: 'Yo, looks like you're having fun!{page}Getting all worked up over a card game. How very like you paupers.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『なんやねん、くされボンボン。{nl}お前には関係あらへんやろ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Whaddaya want, ya rotten rich brat? This has got nothing to do with you!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "マイケル：『それは違うぞ、一般庶民。{page}俺達はその少年を豪華なランチへ{nl}招待してやろうと思ったから、{page}こうして来てやったんだぞ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Michael: 'You are mistaken, commoner.{page}We thought we would treat that boy to a sumptuous lunch,{page}and so we were gracious enough to come here.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "グーリコ：『おおおおお、{nl}おい赤毛毛毛毛毛毛毛毛毛の毛の毛！{page}ダダダダダイクと会うためにせっかく{nl}こうしてボーヘイムからやっとこ{page}やっとこ飛び出しまして{nl}やってきましたというので、{page}今日のダイクは俺様ちゃんのものなんだな。{page}おおおおお、おま、おま、お前を{nl}ラストワンで{page}負かして拝んでみちゃうかもしれないから{nl}よろしく頼みますだぞ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Guriko: 'Ooooooh, h-hey, you red hair hair hair hair hair hair hair hair hair of a hair!{page}T-T-T-T-To see Daiku, I went to all the trouble of finally,{page}finally flying out of Boheim and coming here, or so they say, and therefore{page}today's Daiku belongs to Mighty Me-chan.{page}I-I-I-I just might take y-you, y-you, you on at Last One{page}and beat you and worship you, so kindly be nice to me, you hear!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『誰やお前！{page}…こうなったら、{nl}まとめてかかって来んかい！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Who the heck are you?!{page}...Fine, then. Come at me, the whole lot of ya!'{page}",
+   "status": "done",
    "notes": ""
   }
  ]

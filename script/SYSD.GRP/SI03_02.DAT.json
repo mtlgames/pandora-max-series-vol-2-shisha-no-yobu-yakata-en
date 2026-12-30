@@ -13,8 +13,8 @@
    "max": null,
    "jp": "３日目・「殺すわよ」",
    "dup": "SLPS_025_0040C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: \"I'll Kill You\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -29,8 +29,8 @@
    "max": null,
    "jp": "３日目・「殺すわよ」",
    "dup": "SLPS_025_0040C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: \"I'll Kill You\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -45,8 +45,8 @@
    "max": null,
    "jp": "３日目・襲撃",
    "dup": "SLPS_025_003FC",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: The Attack",
+   "status": "done",
    "notes": ""
   },
   {
@@ -60,8 +60,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "まさ{keep:01}か、{wait}佐倉老人が生きていた…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}……{keep:01}そんなバカ{keep:01}な！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Could it be... {wait}that Old Man Sakura had been alive...? ...No, that was ridiculous!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人は息をしていな{keep:01}かった{keep:01}し、{speed:03}{delay}{speed:7F}{nl}心臓{keep:01}だって止{keep:01}まってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}念のために脈拍{keep:01}だって調べ{keep:01}たん{keep:01}だ。{waitline}……断言でき{keep:01}る。{speed:05}{delay}{speed:7F}{nl}あの{keep:01}時、{speed:03}{delay}{speed:7F}佐倉老人は確かに{keep:01}死んでい{keep:01}た。{page}それ{keep:01}じゃあ…遺体は何故消え{keep:01}たん{keep:01}だ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura hadn't been breathing, and his heart had stopped. I'd even checked his pulse, just to be sure.{waitline}...I could say it for certain. Old Man Sakura had definitely been dead.{page}Then... why had his body disappeared?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -90,8 +90,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}佐倉のおじい{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}{keep:01}きっと…食べられ{keep:02}ちゃったの{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Old Mr. Sakura... I bet he got eaten.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -105,8 +105,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう言いながら現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The one who appeared with those words was Ueda-san.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -120,8 +120,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "まさ{keep:01}か、{wait}遺体が勝手に歩いた{keep:01}…？{waitline}強い未練を抱いたまま{keep:01}死んだ者{keep:01}は、{speed:03}{delay}{speed:7F}{nl}生ける屍と{keep:01}なっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}この世をさまよい歩くという{keep:01}…。{waitline}突{keep:01}然、{speed:03}{delay}{speed:7F}死の瞬間を迎えることに{keep:01}なった{nl}佐倉老人{keep:01}は、{speed:03}{delay}{speed:7F}生ける屍となり館の中を{nl}さまよい歩く{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Could it be... {wait}that the body had walked off on its own...?{waitline}They say that those who die with powerful regrets become living corpses and wander this world...{waitline}Old Man Sakura, whose moment of death had come without warning, was now a living corpse, wandering the mansion...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -135,8 +135,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}廊下の方から…何か聞こえる…{keep:01}…。{page}俺は息を潜{keep:01}め、{speed:03}{delay}{speed:7F}耳を澄まし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...!? I could hear something... out in the hallway...{page}I held my breath and listened closely.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "間違いない{keep:02}…！！{nl}何者か{keep:01}が、{speed:03}{delay}{speed:7F}この部屋に近づいて来{keep:01}る！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There was no mistake...!! Someone was coming toward this room!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "足音が…止{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}この扉の向こう側{keep:01}に、{speed:03}{delay}{speed:7F}誰かが…い{keep:01}る。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}息を潜めて扉を見つめ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…もしかし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}扉の向こうに{keep:01}立っているのは…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The footsteps... stopped. On the other side of this door, someone... was there.{waitline}I held my breath and stared at the door. ...Could it be that the one standing behind it was...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -180,8 +180,8 @@
    "box": "choice",
    "max": null,
    "jp": "思い{keep:01}きって扉を開ける",
-   "en": "",
-   "status": "todo",
+   "en": "Take a chance and open it",
+   "status": "done",
    "notes": ""
   },
   {
@@ -195,8 +195,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ベッドの下に隠れる",
-   "en": "",
-   "status": "todo",
+   "en": "Hide under the bed",
+   "status": "done",
    "notes": ""
   },
   {
@@ -210,8 +210,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:03}きゃっ！{speed:05}{delay}{speed:7F}　急に扉を開けないで{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}{keep:01}びっくりする{keep:01}じゃない{keep:03}…！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Eek! Don't just open the door like that! You scared me...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -225,8 +225,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…{keep:02}えっ{interrobang}{speed:05}{delay}{speed:7F}　その声は…{keep:01}…！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh!? That voice...!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -240,8 +240,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}植田…{keep:03}さん？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ueda...-san?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{pair}『{indent}植田…{keep:03}さん？』{unindent}{speed:05}{delay}{speed:7F}{keep:01}じゃないわ{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}もう{keep:02}ちょっとで顔をぶつけるところ{nl}{keep:01}だっ{keep:01}たんだから{keep:03}ね！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Don't you 'Ueda... san?' me! You almost hit me right in the face, you know!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -270,8 +270,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…{keep:01}も、{speed:03}{delay}{speed:7F}申し訳ありま{keep:02}せん！{speed:05}{delay}{speed:7F}{nl}佐倉{keep:01}さんの遺体が消えてし{keep:01}まって…{nl}もしかし{keep:01}て、{speed:03}{delay}{speed:7F}そのう…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...I-I'm terribly sorry! Sakura-san's body has disappeared... and I thought that perhaps, um...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -285,8 +285,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}何{keep:01}よ？{speed:05}{delay}{speed:7F}　{keep:01}はっきり言いなさい{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"What? Come on, spit it out.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -300,8 +300,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}遺体が起きあ{keep:01}がっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}勝手に歩き{keep:01}回っているのではないか{nl}と考えていたので…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"I was thinking that perhaps the body had gotten up and was walking around on its own...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -315,8 +315,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…残念だけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}佐倉のおじい{keep:01}さんの遺体{keep:01}は、{speed:03}{delay}{speed:7F}{nl}歩き{keep:01}回ったりできない{keep:01}わ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...Sorry to disappoint you, but old Mr. Sakura's body can't go walking around.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}植田{keep:01}さん{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ueda-san...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -345,8 +345,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{keep:01}だって…あの遺体{keep:01}は、{speed:03}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"I mean... that body...{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "食べられてし{keep:01}まっ{keep:01}たんだも{keep:01}の」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "It got eaten.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -375,8 +375,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}急いで{keep:01}ベッドの下に身を潜め{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}そのまま全神経を集中させ{nl}物音をたてないよう気を配る……{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I hurriedly hid myself under the bed. Then I stayed there, every nerve on edge, taking care not to make a sound...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -390,8 +390,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……扉が開{keep:01}き、{speed:03}{delay}{speed:7F}{nl}足音の主が部屋に{keep:01}入ってき{keep:01}た。{waitline}どうやら１人のよう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺の位置から{keep:01}は、{speed:03}{delay}{speed:7F}{nl}残念ながら靴しか見えな{keep:01}い。{page}………………女性の足だ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}あの{keep:01}サンダルには見覚えがあ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}確か…植田{keep:01}さんが履いていたもの{keep:01}だ。{waitline}……彼女{keep:01}だったの{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...The door opened, and the owner of the footsteps came into the room.{waitline}Whoever it was seemed to be alone. From where I lay, unfortunately, all I could see were shoes.{page}...Those were a woman's feet. And I recognized the sandals. If I remembered right... they were the ones Ueda-san had been wearing.{waitline}...So it was her.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -405,8 +405,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…間もな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さんは部屋を出て{keep:01}行っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼女{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}いったい何をするために{nl}この部屋へ来たのだろう{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Before long, Ueda-san left the room. What on earth had she come here to do...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -420,8 +420,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "まさ{keep:01}か、{wait}誰かが持ち{keep:01}去った{keep:01}…？{speed:05}{delay}{speed:7F}{nl}だが…そうとしか考えられな{keep:01}い。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Could it be... {wait}that somebody had taken it...? But... that was the only explanation I could think of.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人は息をしていな{keep:01}かった{keep:01}し、{speed:03}{delay}{speed:7F}{nl}心臓{keep:01}だって止{keep:01}まってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}念のために脈拍{keep:01}だって調べ{keep:01}たん{keep:01}だ。{waitline}……断言でき{keep:01}る。{speed:05}{delay}{speed:7F}{nl}あの{keep:01}時、{speed:03}{delay}{speed:7F}佐倉老人は確かに{keep:01}死んでい{keep:01}た。{page}つま{keep:01}り、{speed:03}{delay}{speed:7F}誰かが持ち{keep:01}去った以{keep:01}外、{speed:03}{delay}{speed:7F}{nl}遺体が消える{keep:01}なんてことはありえな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}…だ{keep:01}が、{speed:03}{delay}{speed:7F}誰が{keep:01}…？{speed:05}{delay}{speed:7F}　何のために{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura hadn't been breathing, and his heart had stopped. I'd even checked his pulse, just to be sure.{waitline}...I could say it for certain. Old Man Sakura had definitely been dead.{page}In other words, the body couldn't have disappeared unless somebody had taken it. ...But who...? And what for...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -450,8 +450,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}佐倉のおじい{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}{keep:01}きっと…食べられ{keep:02}ちゃったの{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Old Mr. Sakura... I bet he got eaten.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -465,8 +465,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう言いながら現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The one who appeared with those words was Ueda-san.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -480,8 +480,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "何{keep:01}故、{speed:03}{delay}{speed:7F}佐倉老人の遺体が消えたのか…{nl}………………わからな{keep:01}い。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Why had Old Man Sakura's body disappeared? ...I had no idea.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "在るべきはずの{pair}『{indent}{keep:01}物』{unindent}が消{keep:01}え、{speed:03}{delay}{speed:7F}{nl}存在していたはずの{pair}『{indent}{keep:01}人』{unindent}が消える{keep:01}…。{waitline}この館{keep:01}は、{speed:03}{delay}{speed:7F}何か…俺の想像もつかない{nl}ような謎めいた力に支配されてい{keep:01}る。{waitline}…{keep:01}そんな気がしてならな{keep:01}い。{page}しかし…佐倉老人の遺体{keep:01}は、{speed:03}{delay}{speed:7F}{nl}どこに消えてし{keep:01}まったのだろ{keep:01}う？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A \"thing\" that should have been there was gone, and a \"person\" who had been there was gone, too...{waitline}This mansion was ruled by some... mysterious power beyond anything I could imagine.{waitline}...I couldn't shake that feeling.{page}But... where could Old Man Sakura's body have gone?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -510,8 +510,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}佐倉のおじい{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}{keep:01}きっと…食べられ{keep:02}ちゃったの{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Old Mr. Sakura... I bet he got eaten.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -525,8 +525,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう言いながら現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The one who appeared with those words was Ueda-san.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -540,8 +540,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}えっ…{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}食べられた』{keep:01}{unindent}っ{keep:01}て、{speed:03}{delay}{speed:7F}どういうこと{keep:01}だ？{waitline}佐倉老人が{keep:01}死んだの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}不運な事故{keep:01}じゃないのか{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "What...!? What did she mean, \"eaten\"?{waitline}Wasn't Old Man Sakura's death just an unfortunate accident...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -555,8 +555,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}それは…どういう意味で{keep:01}しょう{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"What... do you mean by that?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -570,8 +570,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…あたし{keep:01}ね、{speed:03}{delay}{speed:7F}わ{keep:01}かった{keep:01}の。{speed:05}{delay}{speed:7F}{nl}佐倉のおじい{keep:01}さん{keep:01}を、{speed:03}{delay}{speed:7F}{nl}殺した奴の正体が……{keep:01}…！{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...See, I figured it out. I know who really killed old Mr. Sakura...!{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -585,8 +585,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…間違いない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}佐倉のおじい{keep:01}さんを殺したの{keep:01}は、{speed:03}{delay}{speed:7F}{waitline}{color:06}あの女{color:7F}よ…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...There's no doubt about it. The one who killed old Mr. Sakura was...{waitline}{color:06}that woman{color:7F}...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -600,8 +600,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……あの{keep:01}女？{speed:05}{delay}{speed:7F}{nl}あの{keep:01}女っ{keep:01}て、{speed:03}{delay}{speed:7F}{keep:01}いったい…{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...That woman? Who on earth did she mean by \"that woman\"...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -615,8 +615,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の脳裏に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}何故か葵{keep:01}さんの面影が浮{keep:01}かんでい{keep:01}た。{waitline}佐倉老人を殺したのは…{wait}葵{keep:02}さん？{speed:05}{delay}{speed:7F}{nl}違う…{keep:01}そんなはずはな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}何てことを考えてい{keep:01}るん{keep:01}だ{interrobang}{waitline}あの葵{keep:01}さん{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}そんなことを……する{nl}はずがな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "For some reason, Aoi-san's face had risen in my mind.{waitline}The one who killed Old Man Sakura was... {wait}Aoi-san? No... It couldn't be. What on earth was I thinking!?{waitline}Aoi-san would never... do a thing like that.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -630,8 +630,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "だいたい…佐倉老人が{keep:01}死んだ{keep:01}時、{speed:03}{delay}{speed:7F}{nl}現場には誰もいな{keep:01}かっ{keep:01}た。{waitline}やは{keep:01}り、{speed:03}{delay}{speed:7F}あれは事故{keep:01}なん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}佐倉老人は不運な事故で{keep:01}死んだの{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Besides... when Old Man Sakura died, there was nobody else at the scene.{waitline}It had to have been an accident. Old Man Sakura had died in an unfortunate accident.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -645,8 +645,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{keep:01}{indent}{given:00}っ{keep:01}て、{speed:03}{delay}{speed:7F}あたしの言うこ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}ちっとも信じてないの{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}でも………{wait}{keep:02}まぁ、{speed:03}{delay}{speed:7F}いい{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"You don't believe a single word I say, do you, {given:00}? But... {wait}well, fine.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "今に{keep:01}きっと思い知る時が来{keep:01}るんだか{keep:02}ら！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "You'll find out soon enough!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -675,8 +675,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}待ってくださ{keep:01}い、{speed:03}{delay}{speed:7F}植田{keep:03}さん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Please wait, Ueda-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -690,8 +690,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}ついて来ないで{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}……あた{keep:01}し、{speed:03}{delay}{speed:7F}{nl}これから大事な用があ{keep:01}るんだか{keep:01}ら。{waitline}いいわ{keep:01}ね？{speed:05}{delay}{speed:7F}{nl}も{keep:01}し、{speed:03}{delay}{speed:7F}ついてきたりしたら…………{nl}………………………{wait}殺すわ{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Don't follow me! ...I've got something important to take care of now.{waitline}Got it? If you do come after me...{nl}... {wait}I'll kill you.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -705,8 +705,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}きっぱりと言い放つ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}部屋を飛び出して{keep:01}行っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that flat declaration, Ueda-san rushed out of the room.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "box": "choice",
    "max": null,
    "jp": "舞子を追いかける",
-   "en": "",
-   "status": "todo",
+   "en": "Go after Maiko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -735,8 +735,8 @@
    "box": "choice",
    "max": null,
    "jp": "部屋に残る",
-   "en": "",
-   "status": "todo",
+   "en": "Stay in the room",
+   "status": "done",
    "notes": ""
   },
   {
@@ -750,8 +750,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田{keep:01}さんの足音{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}どん{keep:01}どん遠ざ{keep:01}かっていく…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そして…{wait}聞こえなく{keep:01}なっ{keep:01}た。{page}…植田{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}{keep:01}いったいどうしたというのだろう{keep:01}…？{waitline}初めて{keep:01}会った時か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}我の強い人だとは{keep:01}思っていた{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}あんな…呪いのような言葉{keep:01}を、{speed:03}{delay}{speed:7F}{nl}考えなしに使う人ではな{keep:01}かっ{keep:01}た。{waitline}何か…様子がおかし{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ueda-san's footsteps grew more and more distant... And then... {wait}I couldn't hear them anymore.{page}...What on earth had come over Ueda-san...?{waitline}I'd thought she was headstrong from the moment I met her, but she wasn't the type to use words like that... words like a curse... without thinking.{waitline}Something... wasn't right with her.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -765,8 +765,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}そんな事を考えなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}部屋を出ようとし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}すると…………{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With those thoughts in my head, I started to leave the room. And then...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -780,8 +780,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………………お{keep:01}や？{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}何か{keep:01}蹴った{keep:01}ぞ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Hm? I'd just kicked something.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -795,8 +795,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "これ{keep:01}は、{speed:03}{delay}{speed:7F}ライ{keep:01}ター{keep:01}じゃない{keep:01}か。{speed:05}{delay}{speed:7F}{nl}佐倉老人の物だろうか{keep:01}…？{page}裏にイニ{keep:01}シャルが{keep:01}彫ってある{keep:01}な。{waitline}{pair}『{indent}Ｓ・{keep:01}Ｉ』{unindent}……ということ{keep:01}は、{waitline}……………………………………………{waitline}…………………………{wait}ＳＨＯＵＧ{keep:01}Ｏ！{speed:05}{delay}{speed:7F}{nl}ＳＨＯＵＧＯ　ＩＣＨＩＪＯ…{keep:01}…！{page}これは…佐倉老人が預{keep:01}かっていた{nl}一条{keep:01}さんのライ{keep:01}ター{keep:01}だ。{waitline}確{keep:01}か、{speed:03}{delay}{speed:7F}大事なライ{keep:01}ターだと{keep:01}言っていた{keep:01}な。{speed:05}{delay}{speed:7F}{nl}亡く{keep:01}なった佐倉老人に代{keep:01}わっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺から一条{keep:01}さんに返しておこ{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Why, it was a lighter. Did it belong to Old Man Sakura...?{page}There were initials engraved on the back.{waitline}\"S.I.\"... Which meant...{waitline}...{waitline}... {wait}SHOGO! SHOGO ICHIJO...!{page}This was... Ichijo-san's lighter, the one Old Man Sakura had been keeping for him.{waitline}I remembered him saying how important it was to him. Now that Old Man Sakura was dead, I'd return it to Ichijo-san in his place.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -810,8 +810,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田{keep:01}さんの足音{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}どん{keep:01}どん遠ざ{keep:01}かっていく…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そして…………{wait}消え{keep:01}た。{page}{pair}『{indent}殺すわ{keep:01}よ』{unindent}…そう{keep:01}言った時{keep:01}の、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さんの表情{keep:01}は、{speed:03}{delay}{speed:7F}まるで般若のように{nl}鬼気{keep:01}迫ってい{keep:01}た。{waitline}…今の彼女を{keep:01}放っておく{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}とんでもないことになるかもしれな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ueda-san's footsteps grew more and more distant... And then... {wait}they were gone.{page}\"I'll kill you\"... When she said that, the look on Ueda-san's face had been as ghastly as a Noh demon mask.{waitline}...If I left her alone now, something terrible might happen.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は静かに扉を開ける{keep:01}と、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さんの後を追いかけることにし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}足音は確か……{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I quietly opened the door and decided to go after Ueda-san. If I'd heard right, her footsteps...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -840,8 +840,8 @@
    "box": "choice",
    "max": null,
    "jp": "廊下を歩いて{keep:01}行った",
-   "en": "",
-   "status": "todo",
+   "en": "Went down the hallway",
+   "status": "done",
    "notes": ""
   },
   {
@@ -855,8 +855,8 @@
    "box": "choice",
    "max": null,
    "jp": "階段を上{keep:01}がって{keep:01}行った",
-   "en": "",
-   "status": "todo",
+   "en": "Went up the stairs",
+   "status": "done",
    "notes": ""
   },
   {
@@ -870,8 +870,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田{keep:01}さんの足音{keep:01}は、{speed:03}{delay}{speed:7F}{nl}廊下を歩いて{keep:01}いったように聞こえ{keep:01}た。{waitline}少なくとも…外に出た{keep:01}り、{speed:03}{delay}{speed:7F}{nl}２階に上{keep:01}がったり…ということ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}な{keep:01}かったはず{keep:01}だ。{page}…{keep:01}いったい彼女{keep:01}は、{speed:03}{delay}{speed:7F}{nl}どこへ向{keep:01}かったというのだろ{keep:01}う？{waitline}うかつに歩き{keep:01}回っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}彼女とはち合わせして{keep:01}は、{speed:03}{delay}{speed:7F}いけな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ここ{keep:01}は、{speed:03}{delay}{speed:7F}慎重に行動しなければ{keep:01}…。{page}………{keep:02}…ん？{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}{keep:01}ホールの方で動くものが見え{keep:01}た！{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さんかもしれない{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "It had sounded to me as if Ueda-san's footsteps went down the hallway.{waitline}At the very least... she hadn't gone outside, or up to the second floor.{page}...Where on earth was she headed?{waitline}It wouldn't do to wander around carelessly and run right into her. I had to be cautious here...{page}...Hm? I'd just seen something move over in the hall! It might be Ueda-san...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -885,8 +885,8 @@
    "box": "choice",
    "max": null,
    "jp": "耳を澄ます",
-   "en": "",
-   "status": "todo",
+   "en": "Listen closely",
+   "status": "done",
    "notes": ""
   },
   {
@@ -900,8 +900,8 @@
    "box": "choice",
    "max": null,
    "jp": "覗いてみる",
-   "en": "",
-   "status": "todo",
+   "en": "Take a peek",
+   "status": "done",
    "notes": ""
   },
   {
@@ -915,8 +915,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}息を殺して耳を澄まし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}玄関{keep:01}ホールの方から聞こえる音は…{nl}{speed:03}…………………{keep:01}…？{waitline}おや{keep:01}…？{speed:05}{delay}{speed:7F}　何も……聞こえな{keep:01}い？{waitline}…おかし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}さっき{keep:01}は、{speed:03}{delay}{speed:7F}誰か人の気配がしたように思え{keep:01}たんだけど…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I held my breath and listened closely. The sound coming from the entrance hall was...{nl}{speed:03}...?{waitline}Huh...? I couldn't... hear anything?{waitline}...That was strange. I could have sworn I'd sensed somebody there a moment ago...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -930,8 +930,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ホールへ行く",
-   "en": "",
-   "status": "todo",
+   "en": "Go to the hall",
+   "status": "done",
    "notes": ""
   },
   {
@@ -945,8 +945,8 @@
    "box": "choice",
    "max": null,
    "jp": "覗いてみる",
-   "en": "",
-   "status": "todo",
+   "en": "Take a peek",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,8 +960,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "思い{keep:01}きって俺{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}ホールまで移動し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ここ{keep:01}で、{speed:03}{delay}{speed:7F}植田{keep:01}さんに見つかる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}大変なことになるのだが…{keep:01}…。{waitline}…………よ{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}辺りに人影はな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I took a chance and moved out into the hall. If Ueda-san found me here, I'd be in serious trouble...{waitline}...Thank goodness. There was nobody around.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -975,8 +975,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "鈍く{keep:01}軋んだ音が{keep:01}ホールに響い{keep:01}た。{waitline}……見る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}玄関の扉が少しだけ開いてい{keep:01}る。{waitline}誰か{keep:01}が、{speed:03}{delay}{speed:7F}閉め忘れたようだ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}もしかして…植田{keep:01}さんが…{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A dull creak echoed through the hall.{waitline}...I looked and saw that the front door was open, just a little.{waitline}Somebody must have forgotten to close it... Could it have been... Ueda-san...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}壁にぴたりと背をつけなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}静かに…静かに…忍び{keep:01}寄っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そして身体が隠れるギリギリの位置{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}そっ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}ホールの方を覗いてみ{keep:01}る。{waitline}……………{keep:02}あっ！{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}視界の隅で何かが動い{keep:01}た{interrobang}{speed:05}{delay}{speed:7F}{nl}あれ{keep:01}は、{speed:03}{delay}{speed:7F}{color:04}開かずの間{color:7F}の方{keep:02}だ！！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With my back pressed flat against the wall, I crept closer... quietly... quietly... Then, from a spot where I was only just hidden, I peeked out into the hall.{waitline}...Ah! Something had just moved at the edge of my vision!? It was over by the {color:04}Sealed Room{color:7F}!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1005,8 +1005,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}とうとう我慢できずに{nl}{keep:01}ホールへ飛び出し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{color:04}開かずの間{color:7F}の前には……………{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "At last I couldn't stand it any longer, and I rushed out into the hall. In front of the {color:04}Sealed Room{color:7F} was...{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1020,8 +1020,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…誰もいな{keep:01}い{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}そんなバカ{keep:03}なっ！！{page}確か{keep:01}に、{speed:03}{delay}{speed:7F}この辺りで人影が動くのを{nl}見たのに{keep:01}…！{speed:05}{delay}{speed:7F}{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}どこへ{keep:01}行ってし{keep:01}まっ{keep:01}たん{keep:01}だ{interrobang}{waitline}それに…植田{keep:01}さんの姿どころ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}一条{keep:01}さんの姿もない{keep:01}…。{waitline}俺の目の前にあるのは{keep:01}…、{speed:03}{delay}{speed:7F}{nl}{color:04}開かずの間{color:7F}へ続く扉だけ{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Nobody!? That was ridiculous!!{page}I knew I'd seen a figure moving around here...! Where on earth had it gone!?{waitline}And... not only was there no sign of Ueda-san, there was no sign of Ichijo-san, either...{waitline}The only thing before my eyes... was the door that led to the {color:04}Sealed Room{color:7F}.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1035,8 +1035,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}『{indent}絶対に近づいてはいけな{keep:01}い』{unindent}{keep:01}と、{speed:03}{delay}{speed:7F}{nl}佐倉老人に約束させられた…この{keep:01}扉。{waitline}だが…その佐倉老人は亡くな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}ここにいるのは俺ひとり{keep:01}…。{waitline}この扉に近づくことを咎める者{keep:01}は、{speed:03}{delay}{speed:7F}{nl}誰も…いな{keep:01}い。{page}今なら…開けられるかもしれない{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そう{keep:01}思った瞬間{keep:01}…！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "This door... Old Man Sakura had made me promise \"never to go near it.\"{waitline}But... that same Old Man Sakura was dead, and right now I was here all alone...{waitline}There was nobody left... to scold me for going near this door.{page}Now... I might be able to open it... The instant that thought crossed my mind...!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1050,8 +1050,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "鈍く{keep:01}軋んだ音が{keep:01}ホールに響い{keep:01}た。{waitline}……見る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}玄関の扉が少しだけ開いてい{keep:01}る。{waitline}誰か{keep:01}が、{speed:03}{delay}{speed:7F}閉め忘れたようだ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}もしかすると…先程の人影はここから{nl}外へ出て{keep:01}行ったのかもしれない{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A dull creak echoed through the hall.{waitline}...I looked and saw that the front door was open, just a little.{waitline}Somebody must have forgotten to close it... Maybe the figure I'd seen a moment ago had gone outside through here...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1065,8 +1065,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "階段を上{keep:01}がって{keep:01}行ったような気がす{keep:01}る。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}音をたてないよう注意しなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}ゆっくりと階段を上{keep:01}がっ{keep:01}た。{page}…………{keep:02}…ん？{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}何か動くものが見えた{keep:01}…！{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さんかもしれな{keep:02}い！！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I had the feeling they'd gone up the stairs. Taking care not to make a sound, I slowly climbed to the second floor.{page}...Hm? I'd just seen something move...! It might be Ueda-san!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1080,8 +1080,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}息を殺して耳を澄まし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}物音は廊下の方から聞こえていたが{keep:01}…。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "I held my breath and listened closely. The sound had come from the hallway...{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1095,8 +1095,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…間違いな{keep:01}い、{speed:03}{delay}{speed:7F}誰かがい{keep:01}る！{speed:05}{delay}{speed:7F}{nl}どうやら足音の主{keep:01}は、{speed:03}{delay}{speed:7F}{nl}どこかの部屋へ{keep:01}入ったよう{keep:01}だ。{waitline}静かに出ていけ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}気づかれずに接近できそう{keep:01}だ。{page}俺{keep:01}は、{speed:03}{delay}{speed:7F}おそるおそる足を踏み出し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...There was no mistake, somebody was there! It seemed the owner of the footsteps had gone into one of the rooms.{waitline}If I moved quietly, I could probably get close without being noticed.{page}Nervously, I took a step forward.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1110,8 +1110,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺が廊下に差しか{keep:01}かった時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}もう…誰の姿も見えな{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}やはり足音の主{keep:01}は、{speed:03}{delay}{speed:7F}部屋に{keep:01}入ったの{keep:01}だ。{waitline}だが…どこの部屋{keep:01}に？{speed:05}{delay}{speed:7F}{nl}俺は辺りを見渡し{keep:01}た。{page}神田{keep:01}さんの部屋の扉が…開いてい{keep:01}る{interrobang}{speed:05}{delay}{speed:7F}{nl}人影{keep:01}は、{speed:03}{delay}{speed:7F}あの部屋に{keep:01}入ったのか{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "By the time I reached the hallway, there was already... nobody in sight. So the owner of the footsteps really had gone into a room.{waitline}But... which one? I looked around.{page}The door to Kanda-san's room... was open!? Was that where the figure had gone...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1125,8 +1125,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…失礼しま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Excuse me.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1140,8 +1140,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}小さく声をかけてか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんの部屋に{keep:01}入っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I called out softly, then went into Kanda-san's room.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,8 +1155,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}う{keep:01}わっ{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Whoa...!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1170,8 +1170,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺が部屋に入るな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんがカサを振り回して{nl}襲いか{keep:01}かってき{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The moment I stepped inside, Kanda-san came at me, swinging an umbrella.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1185,8 +1185,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}直樹{keep:02}さん{interrobang}{speed:05}{delay}{speed:7F}　今さら{keep:01}どんな顔で{nl}私に会いに来{keep:01}たっていうの{keep:02}よ！！{waitline}私を置いて先に{keep:01}死んでし{keep:01}まったくせ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}今さら私{keep:01}に、{speed:03}{delay}{speed:7F}何の用なの{keep:03}よ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"Naoki-san!? How dare you show your face to me now!!{waitline}You went and died first and left me behind! What could you possibly want with me now!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1200,8 +1200,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}神田{keep:02}さん、{speed:03}{delay}{speed:7F}私で{keep:01}す！{speed:05}{delay}{speed:7F}{nl}{family:00}で{keep:02}す！！{nl}やめてください…{keep:04}…！！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Kanda-san, it's me! It's {family:00}!! Please, stop this...!!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1215,8 +1215,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺はカサを避けなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}必死に神田{keep:01}さんに声をかけ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}だ{keep:01}が、{speed:03}{delay}{speed:7F}神田{keep:01}さんは{keep:01}いっこうに{nl}手を止めようとしな{keep:01}い。{page}まさか…神田{keep:01}さんの目に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}俺のことが{pair}『{indent}遠藤{keep:02}さん』{unindent}に見えている{nl}というのか{keep:01}…{interrobang}{waitline}{keep:01}死んだ遠藤{keep:01}さん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}生き{keep:01}返って会いに来たとでも{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Dodging the umbrella, I called out to her in desperation. But Kanda-san showed no sign of stopping.{page}Could it be... that in Kanda-san's eyes, I looked like \"Endo-san\"...!?{waitline}Did she think the dead Endo-san had come back to life to see her...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1230,8 +1230,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}神田{keep:01}さん{keep:01}…！{speed:05}{delay}{speed:7F}{nl}{keep:01}しっかりしてくださ{keep:01}い、{speed:03}{delay}{speed:7F}神田{keep:04}さん！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Kanda-san...! Please, get ahold of yourself, Kanda-san!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1245,8 +1245,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}………………そう…直樹{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}直樹{keep:01}さん…直樹{keep:01}さんなのね…{keep:01}…。{waitline}私のところ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}帰ってきてくれたの{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}ご{keep:01}めんなさ{keep:01}い、{speed:03}{delay}{speed:7F}取り乱したりして{keep:01}…。{waitline}{keep:01}帰ってきてくれる{keep:01}なんて…{nl}{keep:01}思って{keep:01}も、{speed:03}{delay}{speed:7F}みな{keep:01}かったから…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"...Yes... Naoki-san, Naoki-san... It's you, isn't it, Naoki-san...{waitline}You've come back to me. Forgive me for losing my composure like that...{waitline}I never... even dreamed... that you would come back to me...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1260,8 +1260,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "突{keep:01}然、{speed:03}{delay}{speed:7F}神田{keep:01}さんはカサを投げ捨{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺の胸にすがりついてき{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Suddenly, Kanda-san threw the umbrella aside and clung to my chest.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1275,8 +1275,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}見て…直樹{keep:02}さん。{speed:05}{delay}{speed:7F}{nl}あなたを{keep:01}想って{keep:01}作った傷が…{nl}{keep:01}こんなにたく{keep:02}さん。{waitline}私…不幸な運命に生まれてし{keep:01}まった{nl}可哀相な人間だから…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}直樹{keep:01}さんを愛すること{keep:01}も、{speed:03}{delay}{speed:7F}{nl}許されないから…{waitline}何{keep:01}度、{speed:03}{delay}{speed:7F}死のうと{keep:01}思ったことか{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"Look... Naoki-san. See how many... wounds I've made, thinking of you.{waitline}I'm... such a pitiful creature, born under an unhappy star... I'm not even allowed to love you, Naoki-san...{waitline}I can't tell you how many times I've thought of dying...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1290,8 +1290,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}言って神田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}左腕に巻いていた包帯を{nl}するすると解い{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that, Kanda-san slowly unwound the bandage wrapped around her left arm.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1305,8 +1305,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そこには…無数の切り傷跡{keep:01}が、{speed:03}{delay}{speed:7F}{nl}痛々しく{keep:01}残ってい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There... I saw the painful scars of countless cuts.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1320,8 +1320,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}……だからあなた{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}一緒に死のう』{keep:01}{unindent}って{keep:01}言ってくれた{keep:01}時、{speed:03}{delay}{speed:7F}{nl}本当に嬉し{keep:01}かった{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"...That's why, when you said to me, 'Let's die together,' I was truly happy...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1335,8 +1335,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "幸せそうな神田{keep:01}さんの{keep:01}顔。{speed:05}{delay}{speed:7F}{nl}彼女は死ぬこと{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなに幸せを見いだしていたの{keep:01}か？{waitline}…そう{keep:01}思った{keep:01}時、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんの様子が豹変し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Kanda-san looked so happy. Had she really found that much happiness in dying?{waitline}...Just as that thought crossed my mind, Kanda-san changed completely.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1350,8 +1350,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "鬼のような形相を浮か{keep:01}べ、{speed:03}{delay}{speed:7F}{nl}俺{keep:01}に、{speed:03}{delay}{speed:7F}つかみか{keep:01}かってく{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With a face like a demon's, she lunged and grabbed hold of me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1365,8 +1365,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}それなの{keep:01}に！{speed:05}{delay}{speed:7F}　信じてたの{keep:01}に！{speed:05}{delay}{speed:7F}{nl}私を置い{keep:01}て、{speed:03}{delay}{speed:7F}先に{keep:01}死んでしまう{keep:01}なん{keep:01}て！{speed:05}{delay}{speed:7F}{nl}嘘つき{keep:01}…！{speed:05}{delay}{speed:7F}　直樹{keep:01}さんの嘘つき{keep:03}…！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"And yet! I believed in you! How could you die first and leave me behind! Liar...! Naoki-san, you liar...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1380,8 +1380,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そし{keep:01}て、{speed:03}{delay}{speed:7F}金切り声を上げなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}細い指で俺の首を絞め上げ{keep:01}る。{waitline}…苦し{keep:01}い。{speed:05}{delay}{speed:7F}{nl}彼女の細い身体のどこ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}こんな力が…{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Then, shrieking, she wrapped her slender fingers around my neck and squeezed.{waitline}...I couldn't breathe. Where in that slender body did she get such strength...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1395,8 +1395,8 @@
    "box": "choice",
    "max": null,
    "jp": "突き飛ばす",
-   "en": "",
-   "status": "todo",
+   "en": "Shove her away",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1410,8 +1410,8 @@
    "box": "choice",
    "max": null,
    "jp": "抵抗しない",
-   "en": "",
-   "status": "todo",
+   "en": "Don't resist",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1425,8 +1425,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}やめ{keep:01}るんだ…神田{keep:03}さん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Stop it... Kanda-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1440,8 +1440,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}渾身の力を込め{keep:01}て、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんの身体を突き飛ばし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With every ounce of my strength, I shoved Kanda-san away.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1455,8 +1455,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田{keep:01}さんの身体{keep:01}が、{speed:03}{delay}{speed:7F}{nl}大きくよろめいて床へ崩れ落ち{keep:01}る。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}彼女はそのまま動かなく{keep:01}なっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kanda-san staggered hard and crumpled to the floor. Then she stopped moving.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1470,8 +1470,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}すみま{keep:02}せん、{speed:03}{delay}{speed:7F}神田{keep:02}さん！{speed:05}{delay}{speed:7F}{nl}大丈夫ですか{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"I'm sorry, Kanda-san! Are you all right...!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1485,8 +1485,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "慌てて彼女に駆け寄{keep:01}り、{speed:03}{delay}{speed:7F}呼びかけ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}………………{wait}息はあ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}どうやら気絶しているだけのよう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}…よ{keep:01}かっ{keep:01}た。{page}俺{keep:01}は、{speed:03}{delay}{speed:7F}神田{keep:01}さんを{keep:01}ベッドへ寝かせる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}静かに彼女の部屋を後にし{keep:01}た。{waitline}ひとま{keep:01}ず、{speed:03}{delay}{speed:7F}{keep:01}ホールへ戻ろ{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I rushed to her side in a panic and called to her. ... {wait}She was breathing. It seemed she had only fainted. ...Thank goodness.{page}I laid Kanda-san on the bed and quietly left her room.{waitline}For now, I'd go back to the hall.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1500,8 +1500,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "鈍く{keep:01}軋んだ音が{keep:01}ホールに響い{keep:01}た。{waitline}……見る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}玄関の扉が少しだけ開いてい{keep:01}る。{waitline}誰か{keep:01}が、{speed:03}{delay}{speed:7F}閉め忘れたようだ…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A dull creak echoed through the hall.{waitline}...I looked and saw that the front door was open, just a little.{waitline}Somebody must have forgotten to close it...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1515,8 +1515,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……神…田……さ…{keep:01}…ん……{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Kan... da... sa... n...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1530,8 +1530,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}そのまま抵抗せ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんに身を任せ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼女の好きなようにさせてやろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}そう…{keep:01}思ったから{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I didn't resist. I simply gave myself over to Kanda-san. I'd let her do as she pleased. That... was what I thought.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1545,8 +1545,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…直樹{keep:02}さん！{speed:05}{delay}{speed:7F}　直樹{keep:02}さん{interrobang}{speed:05}{delay}{speed:7F}{nl}私はま{keep:01}た、{speed:03}{delay}{speed:7F}直樹{keep:01}さんを…{nl}殺そうとしてし{keep:01}まっ{keep:01}たんだ{keep:01}わ！{waitline}……………{nl}そうよ…直樹{keep:01}さん{keep:01}なんか{nl}{keep:01}死んでしまえばいいの{keep:03}よ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"...Naoki-san! Naoki-san!? I've done it again, I've tried... to kill you, Naoki-san!{waitline}...{nl}That's right... You should just die, Naoki-san!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1560,8 +1560,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の首にまわされた神田{keep:01}さんの腕{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ぐぐ{keep:01}ぐっ…{keep:01}と、{speed:03}{delay}{speed:7F}力が込められ{keep:01}る。{waitline}…{keep:01}な、{speed:03}{delay}{speed:7F}これが…神田{keep:01}さんの……力…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}………嘘…だ…{keep:01}…。{waitline}神田{keep:01}さんはそのま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}ぐいぐいと俺の首を絞め上げ{keep:01}る。{waitline}…ダ……メ…だ……………………{nl}……意識が………遠…く………{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kanda-san's hands tightened around my neck, harder and harder.{waitline}...Wh-What... This was... Kanda-san's... strength...? ...It couldn't... be...{waitline}Kanda-san went on squeezing my neck, tighter and tighter.{waitline}...It's... no... use...{nl}...Everything's... fading... away...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1575,8 +1575,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1590,8 +1590,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}{speed:03}…な…お…き…さ{keep:01}…ん{keep:01}…{speed:7F}」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "\"{speed:03}...Na...o...ki...-san...{speed:7F}\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1605,8 +1605,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…………おかしい{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...That's strange.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1620,8 +1620,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺が{keep:01}ホールに{keep:01}戻った{keep:01}時、{speed:03}{delay}{speed:7F}{nl}そこ{keep:01}に、{speed:03}{delay}{speed:7F}一条{keep:01}さんの姿はな{keep:01}かっ{keep:01}た。{waitline}自分の部屋に{keep:01}戻ったのか…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}…………それとも…{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "When I got back to the hall, Ichijo-san wasn't there.{waitline}Had he gone back to his room...? ...Or else...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1635,8 +1635,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "鈍く{keep:01}軋んだ音が{keep:01}ホールに響い{keep:01}た。{waitline}……見る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}玄関の扉が少しだけ開いてい{keep:01}る。{waitline}誰か{keep:01}が、{speed:03}{delay}{speed:7F}閉め忘れたようだ…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A dull creak echoed through the hall.{waitline}...I looked and saw that the front door was open, just a little.{waitline}Somebody must have forgotten to close it...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1650,8 +1650,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}………仕方ないな{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Oh, well...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1665,8 +1665,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は扉を閉じよう{keep:01}と、{speed:03}{delay}{speed:7F}{nl}ノブに手を伸ばした…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}………その瞬{keep:01}間！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I reached for the doorknob to close the door... And in that instant...!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1680,8 +1680,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}な、{speed:03}{delay}{speed:7F}何の音だ…{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}……それ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}このかすかな風は…………{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What was that sound...!? ...And this faint breath of wind...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1695,8 +1695,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}こ、{speed:03}{delay}{speed:7F}これは……{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Th-This is...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1710,8 +1710,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "………矢{keep:01}だ！{speed:05}{delay}{speed:7F}{nl}矢が刺{keep:01}さってる…{keep:01}…！{waitline}俺の目の前５{keep:01}センチの所{keep:01}で、{speed:03}{delay}{speed:7F}{nl}黒い矢羽が揺れてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}……間違いな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}この矢{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}たった今射られたもの{keep:01}だ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...An arrow! There was an arrow stuck in the door...!{waitline}Five centimeters in front of my eyes, its black feathers were quivering. ...There was no mistake. This arrow had been shot just now!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1725,8 +1725,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…何{keep:01}か、{speed:03}{delay}{speed:7F}{keep:01}光っ{keep:01}た{interrobang}{speed:05}{delay}{speed:7F}{nl}ここにいたら危な{keep:03}いっ！！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Did something just flash!? It was dangerous to stay here!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1740,8 +1740,8 @@
    "box": "choice",
    "max": null,
    "jp": "右へよける",
-   "en": "",
-   "status": "todo",
+   "en": "Dodge to the right",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1755,8 +1755,8 @@
    "box": "choice",
    "max": null,
    "jp": "左へよける",
-   "en": "",
-   "status": "todo",
+   "en": "Dodge to the left",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1770,8 +1770,8 @@
    "box": "choice",
    "max": null,
    "jp": "その場に{keep:01}しゃがみ込む",
-   "en": "",
-   "status": "todo",
+   "en": "Crouch down on the spot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1785,8 +1785,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}右へ{keep:01}跳ん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I jumped to the right.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1800,8 +1800,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}やった…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}うまい具合{keep:01}に、{speed:03}{delay}{speed:7F}扉が盾に{keep:01}なった{keep:01}ぞ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes...! Luckily, the door had worked as a shield.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1815,8 +1815,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "し{keep:01}まっ{keep:01}た！{speed:05}{delay}{speed:7F}{nl}避けきれな{keep:01}かった……{keep:02}…！！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Damn! I couldn't dodge it...!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1830,8 +1830,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}左へ{keep:01}跳ん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I jumped to the left.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1845,8 +1845,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "矢{keep:01}は、{speed:03}{delay}{speed:7F}俺の脇をかすめて奥の柱{keep:01}に、{speed:03}{delay}{speed:7F}{nl}突き刺{keep:01}さった…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……危な{keep:01}かった{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The arrow grazed past my side and stuck in the pillar behind me... ...That was close...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1860,8 +1860,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "し{keep:01}まっ{keep:01}た！{speed:05}{delay}{speed:7F}{nl}避けきれな{keep:01}かった……{keep:02}…！！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Damn! I couldn't dodge it...!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1875,8 +1875,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}その場に{keep:01}しゃがみ{keep:01}込ん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I crouched down on the spot.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1890,8 +1890,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "矢{keep:01}は、{speed:03}{delay}{speed:7F}俺の頭上をかすめて奥の柱{keep:01}に、{speed:03}{delay}{speed:7F}{nl}突き刺{keep:01}さった…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……危な{keep:01}かった{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The arrow grazed past just over my head and stuck in the pillar behind me... ...That was close...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1905,8 +1905,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "し{keep:01}まっ{keep:01}た！{speed:05}{delay}{speed:7F}{nl}避けきれな{keep:01}かった……{keep:02}…！！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Damn! I couldn't dodge it...!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1920,8 +1920,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "まずい…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}逃げそこ{keep:01}なった{keep:01}かっ……{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no...! Was I too slow...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1935,8 +1935,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……と{keep:01}思った{keep:01}が、{speed:03}{delay}{speed:7F}{nl}矢{keep:01}は、{speed:03}{delay}{speed:7F}俺の所まで届かな{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}………助{keep:01}かっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Or so I thought, but the arrow fell short of me. ...I was saved.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1950,8 +1950,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……し{keep:01}まっ{keep:01}た！{speed:05}{delay}{speed:7F}{nl}{keep:01}やっぱり避けきれな{keep:01}かった……{keep:02}…！！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Damn! I couldn't dodge it after all...!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1965,8 +1965,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1980,8 +1980,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

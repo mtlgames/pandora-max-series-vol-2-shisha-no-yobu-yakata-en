@@ -10,8 +10,8 @@
    "box": "cards",
    "max": 60,
    "jp": "リタイアしますか？{xy:0010}△ボタン　リタイア{xy:0020}□ボタン　続ける",
-   "en": "",
-   "status": "todo",
+   "en": "Quit?{xy:0010}△: Quit{xy:0020}□: Go on",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "cards",
    "max": 6,
    "jp": "スコア",
-   "en": "",
-   "status": "todo",
+   "en": "Score",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "cards",
    "max": 28,
    "jp": "クリアタイム　　　分　　　秒",
-   "en": "",
-   "status": "todo",
+   "en": "Time  m s",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "cards",
    "max": 12,
    "jp": "ミス　　　回",
-   "en": "",
-   "status": "todo",
+   "en": "Misses",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "cards",
    "max": 22,
    "jp": "得点　　　　　ポイント",
-   "en": "",
-   "status": "todo",
+   "en": "Points",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "cards",
    "max": 2,
    "jp": "級",
-   "en": "",
-   "status": "todo",
+   "en": "k",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "cards",
    "max": 4,
    "jp": "初段",
-   "en": "",
-   "status": "todo",
+   "en": "1d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "cards",
    "max": 4,
    "jp": "２段",
-   "en": "",
-   "status": "todo",
+   "en": "2d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "cards",
    "max": 4,
    "jp": "３段",
-   "en": "",
-   "status": "todo",
+   "en": "3d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "cards",
    "max": 4,
    "jp": "４段",
-   "en": "",
-   "status": "todo",
+   "en": "4d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "box": "cards",
    "max": 4,
    "jp": "５段",
-   "en": "",
-   "status": "todo",
+   "en": "5d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "box": "rules",
    "max": 262,
    "jp": "裏向きにしてあるカードを２枚ずつめくり、{nl}最初に出た『数字』と次に出た『数字』を{nl}一致させましょう。{nl}５２枚全てのカードが一致すれば{nl}ゲームクリアです。{page}{color:04}操作方法{color:07}：{nl}方向キー…カーソルを上下左右に移動{nl}○ボタン…カードをめくる{nl}ＳＴＡＲＴボタン…リタイア{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Turn over the face-down cards two at a time, matching the 'number' of the first card with the 'number' of the next. Match all 52 cards to clear the game.{page}{color:04}Controls{color:07}:{nl}Directional buttons: move the cursor{nl}○: turn a card{nl}START: quit{page}",
+   "status": "done",
    "notes": ""
   }
  ]

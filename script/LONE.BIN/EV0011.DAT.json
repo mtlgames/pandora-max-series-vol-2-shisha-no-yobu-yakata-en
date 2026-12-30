@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『あれ、もとの場所に戻ってる…。』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'Huh, we're back where we were...'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『あれ？{nl}ホンマや…さっきのはなんやったんや』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Huh? You're right... What the heck was that just now?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "ボーボ：『おぉぉっ！{nl}２人とも無事だったか、うん！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Bobo: 'Ohhh! You're both safe, yes indeed!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "リリス：『突然消えちゃうんだもん、{nl}リリスちゃんすっごいビックリしちゃったぞ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Lilith: 'You just vanished all of a sudden! Lilith-chan was super surprised!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "パット：『お前達なんともないのか？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Pat: 'Are you two all right?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『おう！なんともあらへん。{nl}それよりダイク、とっとと行こか。』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Yep! We're just fine. Anyway, Daiku, let's hurry up and go.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『えっ…う、うん』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'Huh...? Y-Yeah.'{page}",
+   "status": "done",
    "notes": ""
   }
  ]

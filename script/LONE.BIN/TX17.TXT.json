@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "クリフ　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Cliff",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "ダイクもちゃんとした、お友達と付き合いなさい…　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku, you should pick proper friends...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "ダイク…つらくなったらいつでも帰って来ていいんだぞ　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku... if it gets too hard, come home anytime.",
+   "status": "done",
    "notes": ""
   }
  ]

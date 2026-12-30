@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "あるお屋敷{keep:01}に、{speed:03}{delay}{speed:7F}{nl}病気で寝たきりの女の子がい{keep:01}たん{keep:01}だ。{speed:06}{delay}{speed:7F}{nl}その子{keep:01}は、{speed:03}{delay}{speed:7F}１つの日本人形を{nl}いつも大事に{keep:01}持っていて{keep:01}ね。{speed:06}{delay}{speed:7F}{nl}それ{keep:01}で、{speed:03}{delay}{speed:7F}毎日{keep:01}ベッド{keep:01}で、{speed:03}{delay}{speed:7F}{nl}その人形にこう話しかけてい{keep:01}たん{keep:01}だ。{page}{pair}「{indent}全く身動きできない私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}人形のお前と同じね…{keep:01}…。{speed:04}{delay}{speed:7F}{nl}どうせな{keep:01}ら、{speed:03}{delay}{speed:7F}何も考えない人形で{nl}生まれた方が幸せ{keep:01}だった{keep:01}わ」{keep:01}{unindent}{speed:05}{delay}{speed:7F}って{keep:01}ね。{page}する{keep:01}と、{speed:03}{delay}{speed:7F}ある{keep:01}日、{speed:03}{delay}{speed:7F}{nl}その人形がいきなりこう喋り出し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}私……１度でいいから人間になりた{keep:01}い。{speed:05}{delay}{speed:7F}{nl}本当に人形になりたいのな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}たった１日だけでいいか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}お互いの体を交換しな{keep:02}い？」{unindent}{speed:05}{delay}{speed:7F}と{keep:01}ね。{page}その女の子は躊躇する事もな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}人形の話に応じ{keep:01}たん{keep:01}だ。{speed:06}{delay}{speed:7F}{nl}する{keep:01}と、{speed:03}{delay}{speed:7F}人形の魂が女の子の体に入{keep:01}り、{speed:03}{delay}{speed:7F}{nl}女の子の魂は人形の体に{keep:01}入っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……結{keep:01}果、{speed:03}{delay}{speed:7F}{keep:01}たった１日の約束{keep:01}だったの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}人形はそのまま人間の女の子として{nl}生き続{keep:01}け、{speed:03}{delay}{speed:7F}病気も回復して{nl}健康な体に{keep:01}なっ{keep:01}たん{keep:01}だっ{keep:01}て。{page}それに対し{keep:01}て、{speed:03}{delay}{speed:7F}人形に{keep:01}なった女の子{keep:01}は、{speed:03}{delay}{speed:7F}{nl}最初の望み通りの{nl}ただの人形に{keep:01}なってし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}後悔して{keep:01}も、{speed:03}{delay}{speed:7F}もう遅い…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}その人形に{keep:01}なった女の子は{nl}死ぬ事もできず{keep:01}に、{speed:03}{delay}{speed:7F}{nl}今もどこかの店屋に{nl}置かれているそうだ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "In a certain mansion, there was a girl who was sick and bedridden. She had a Japanese doll that she always kept with her and treasured. And every day, in her bed, she'd talk to that doll.{page}\"I can't move at all, so I'm just the same as you, a doll... If it had to be like this, I'd have been happier being born a doll that doesn't think about anything,\" she'd say.{page}Then one day, out of nowhere, the doll started to talk. \"I... want to be human, even if it's only once. If you really want to be a doll, then just for one day, won't you trade bodies with me?\"{page}The girl didn't hesitate. She took the doll up on it. So the doll's soul went into the girl's body, and the girl's soul went into the doll's. ...And even though they'd promised it would only be for one day, the doll just went on living as a human girl. She even got over the illness, and her body grew healthy.{page}As for the girl who became a doll, she got just what she'd wished for in the first place: she was nothing but a doll. It was too late for regrets... They say the girl who became a doll can't even die, and that she's still sitting in a shop somewhere to this day.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

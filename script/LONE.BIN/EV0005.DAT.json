@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『暁の三竜士に勝ってまうなんて、俺ってもしかして天才ちゃうかなぁ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'I went and beat the Three Dragon Knights of Dawn. Could I be some kinda genius?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "ティナ：『ちょっと、そこの下品な殿方。{nl}この私をお忘れではなくて？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Tina: 'You there, the vulgar gentleman. Have you not forgotten about me?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "マリアン：『あたしも、{nl}そのバトルに参加するよ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Marian: 'I'm joining this battle too!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『なんやねえちゃん、{nl}お前もダイクとデートしたいんかい』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'What's this, missy? You wanna go on a date with Daiku too?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "マリアン：『バ、バカ！　違うわよ…{nl}別に遊びたいから来ただけで、{page}ダイクとデートしたいわけじゃ…』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Marian: 'D-Dummy! No, I don't... I only came because I felt like playing,{page}it's not like I want a date with Daiku...'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "ポーチェ：『あの…ダイクさん。{page}その…ひどいです。{nl}親しい女性の方が、こんなにいたなんて…』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Poche: 'Um... Daiku-san.{page}That's... so mean. I had no idea you were close to this many women...'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『ポ、ポーチェ！？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'P-Poche?!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "event",
    "max": 511,
    "jp": "ポーチェ：『でも、いろんな人から好かれる{nl}ダイクさんの方が素敵です。{page}私、ラストワンに参加して、ダイクさんとデートします！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Poche: 'But I think it's even more wonderful that so many people like you, Daiku-san.{page}I'm going to join Last One and go on a date with you, Daiku-san!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『おっしゃぁ！{nl}女でも手は抜かへんでぇ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Awright! I don't go easy on anybody, not even girls!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "event",
    "max": 511,
    "jp": "…それにしてもダイク、モテるお前が{nl}うらやましいわ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...But man, Daiku, I'm jealous of how popular ya are.'{page}",
+   "status": "done",
    "notes": ""
   }
  ]

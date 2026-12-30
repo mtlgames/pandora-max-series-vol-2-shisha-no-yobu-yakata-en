@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "まだうちの会社{keep:01}が、{speed:03}{delay}{speed:7F}{nl}新宿に{keep:01}引っ越してくる前の{keep:01}話。{speed:05}{delay}{speed:7F}{nl}前の社屋は５階建てのビル{keep:01}で、{speed:03}{delay}{speed:7F}{nl}私の所属するデザ{keep:01}イン部は３{keep:01}階。{speed:06}{delay}{speed:7F}{nl}４階は会議室でし{keep:01}た。{page}ある夜たまたま一人で仕事をしていた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}４階からパタパタパタ…と{nl}フロアを横断するように走り抜ける{nl}足音が聞こえるので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}夜中の２～３時{keep:01}頃、{speed:03}{delay}{speed:7F}{nl}当然会議室など誰もいない{keep:01}筈。{speed:05}{delay}{speed:7F}{nl}しかもその音は子供の足音のように{nl}軽いので{keep:01}す。{page}４階は喫煙所でもあ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}他の部署の誰かがいたと{nl}考えられなくもないのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}大人が走る足音とは明らかに違いま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}この足音{keep:01}は、{speed:03}{delay}{speed:7F}{nl}当時のデザ{keep:01}イン部の数名が聞いていま{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "This was before our company moved to Shinjuku. Our old office was a five-story building. The design department, where I work, was on the third floor, and the fourth floor was conference rooms.{page}One night, I happened to be working alone when I heard footsteps from the fourth floor, pitter-patter, pitter-patter... running all the way across the floor. It was around two or three in the morning, so of course there shouldn't have been anyone in the conference rooms. What's more, the footsteps were light, like a child's.{page}The fourth floor was also the smoking area, so it's not impossible that someone from another department was up there. But they were clearly nothing like the footsteps of an adult running. Several people who were in the design department at the time have heard those footsteps.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

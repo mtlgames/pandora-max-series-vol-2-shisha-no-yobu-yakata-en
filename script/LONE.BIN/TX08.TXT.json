@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "タートス　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Tartos",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "お前という奴はこんな事ばかり熱心になりおって！　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "You only ever work hard at things like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "訓練でもそれくらいの実力を出さんかっ腰抜けが！　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Show that much skill in training, you coward!",
+   "status": "done",
    "notes": ""
   }
  ]

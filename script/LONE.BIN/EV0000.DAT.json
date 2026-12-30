@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "待ちに待った日曜日、{nl}研修生達にとって毎日の厳しい訓練から{nl}解放され、{nl}自分の時間が持てる唯一の日である。{nl}さわやかな朝日の中、{nl}宿舎を出るダイクもそんな平穏な１日を{nl}すごすはずだったのだが…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sunday had come at long last: the only day when the trainees were freed from their harsh daily training and had time to themselves. As he left the dormitory in the fresh morning sunlight, Daiku too was supposed to spend a peaceful day like that, but...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『おーっす、ダイク！{nl}１人で何処行くねん？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Howdy, Daiku! Where ya headed all by yourself?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『チコ…』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'Chico...'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『つれないなぁ、俺もさそってくれなぁ{nl}アカンて。ほな行こか』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Geez, that's cold. Ya gotta invite me too! C'mon, let's go.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "ボーボ：『ちょっと待ったぁ、チコ君！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Bobo: 'Hold it right there, Chico-kun!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『なんやねん、おっさん！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Whaddaya want, old man?!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "ボーボ：『抜けがけとは、ひどいじゃないか！{page}私もダイク君と一緒に出かけようと{nl}思ってたんだぞ、うん』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Bobo: 'Stealing a march on us is just cruel!{page}I was planning to go out with Daiku-kun too, yes indeed.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "event",
    "max": 511,
    "jp": "リリス：『ちょっと、ちょっと、ちょっとぉーーー、{nl}脇役の皆さんたち。{page}ダイクちゃんは、リリスちゃんと{nl}ラブラブデートするんだけど。{page}じゃ、そゆことで』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Lilith: 'Hey, hey, heeey, all you bit players!{page}Daiku-chan's going on a lovey-dovey date with Lilith-chan.{page}So, that's that. Bye!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "event",
    "max": 511,
    "jp": "パット：『お前達、自分勝手すぎやしないか？{page}ダイクの気持ちなんて{nl}考えてないじゃないか！{page}ダイクは俺と出かけたいんだ。{nl}そうだろ、ダイク？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Pat: 'Aren't you all being way too selfish?{page}You're not thinking about how Daiku feels at all!{page}Daiku wants to go out with me. Right, Daiku?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『自分勝手はどっちや！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Look who's talking, ya selfish jerk!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "box": "event",
    "max": 511,
    "jp": "ボーボ『むぅ、こうなったら{nl}《ラストワン》で決めようじゃないか！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Bobo: 'Hrmm. In that case, let's settle this with 'Last One'!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "box": "event",
    "max": 511,
    "jp": "『ラストワンッ？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "'Last One?!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "box": "event",
    "max": 511,
    "jp": "ボーボ：『この《ラストワン》に{nl}勝ち残った者に{page}《ダイク君との日曜日お出かけ権》が{nl}与えられる！{page}という事でいいね、みんな？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Bobo: 'The one who survives this 'Last One'{page}will be granted the 'Right to a Sunday Out with Daiku-kun'!{page}Is that all right with everyone?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -179,8 +179,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『なんかへんな展開に{nl}なってもうたけど、{page}おっしゃぁ！　やったろかいっ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'This is getting kinda weird, but...{page}Awright! Let's do this!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク『あのー、僕の意見は…』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'Um, don't I get a say in this...?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -205,8 +205,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ『お前はだまっとらんかいっ！{nl}よっしゃ、さっそく勝負じゃ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'You keep your trap shut! Awright, let's get this game going!'{page}",
+   "status": "done",
    "notes": ""
   }
  ]

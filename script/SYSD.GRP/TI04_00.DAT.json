@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{nl}ここ{keep:01}は、{speed:04}{delay}{speed:7F}世界のどこかにあ{keep:01}る、{speed:04}{delay}{speed:7F}{nl}地図にない場{keep:01}所、{speed:04}{delay}{speed:7F}ご{keep:01}ちゃ村で{keep:01}す。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}This is Gocha Village, a place somewhere in the world that isn't on any map.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{nl}ご{keep:01}ちゃ村{keep:01}は、{speed:04}{delay}{speed:7F}平和でのどかで{keep:01}す。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Gocha Village is peaceful and quiet.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{nl}チル{keep:02}ちゃん{keep:01}と、{speed:04}{delay}{speed:7F}仲良しのケ{keep:01}ロッパは{nl}今日も元気に{keep:01}遊んでいま{keep:01}す。{waitline}{keep:02}あっ、{speed:03}{delay}{speed:7F}うわさをすれ{keep:01}ば、{speed:04}{delay}{speed:7F}{keep:01}さっそく{nl}チル{keep:02}ちゃんとケ{keep:01}ロッパが{nl}{keep:01}やってきまし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Chiru-chan and her good friend Keroppa are out playing today, as lively as ever.{waitline}Oh, speak of the devil! Here come Chiru-chan and Keroppa now.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}私{keep:01}ね、{speed:04}{delay}{speed:7F}つくづく思う{keep:01}の。{speed:05}{delay}{speed:7F}{nl}日本そ{keep:01}ばってある{keep:01}じゃな{keep:01}い？{waitline}よくそばのことを二八そ{keep:01}ばって{nl}言うけれ{keep:01}ど、{speed:04}{delay}{speed:7F}あ{keep:01}れって不思議よ{keep:01}ね。{waitline}{keep:01}昔、{speed:03}{delay}{speed:7F}そばの値段は１６文{keep:01}だったか{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}２×８で１６{keep:01}文。{speed:05}{delay}{speed:7F}だから{nl}二八そばに{keep:01}なっ{keep:01}たって説があるの{keep:01}よ。{waitline}でも{keep:01}さ、{speed:03}{delay}{speed:7F}{keep:01}そんなことで{nl}わざわざ命名すると思{keep:01}う？{speed:05}{delay}{speed:7F}{nl}ね{keep:01}え、{speed:03}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ、{speed:04}{delay}{speed:7F}聞いて{keep:01}る？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}You know, there's something I keep thinking about. You know Japanese soba noodles, right?{waitline}People are always calling them \"two-eight soba,\" but isn't that weird?{waitline}One theory says that a bowl of soba used to cost 16 mon, and 2 x 8 makes 16. So that's how it became two-eight soba.{waitline}But come on, do you think anyone would bother naming it for a reason like that? Hey, Keroppa, are you listening?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomo{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}そう{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:01}そんなに昔から{nl}掛け算{keep:01}なんて{keep:01}あったのかしら{keep:01}ね。{waitline}かりに{keep:01}あったとして{keep:01}も、{speed:04}{delay}{speed:7F}{nl}{keep:01}そんなことで命名したものを{nl}庶民が認めると思{keep:01}う？{waitline}私は認めないわ{keep:01}よ。{waitline}だいたい２×{keep:01}８ってのが変{keep:01}よ。{waitline}それ{keep:01}だったら８＋８で八八そばと{keep:01}か、{speed:04}{delay}{speed:7F}{nl}６×３で六三そばでも{nl}いいわけ{keep:01}じゃな{keep:01}い。{waitline}だから{keep:01}ね、{speed:04}{delay}{speed:7F}{nl}私はこの説は間違いだと思う{keep:01}の。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Exactly. Did they even have multiplication that long ago?{waitline}And even if they did, do you think the common folk would accept a name that came from something like that?{waitline}Well, I don't accept it.{waitline}What's with 2 x 8, anyway?{waitline}If that's how it works, it could just as well be 8 + 8 and eight-eight soba, or 6 x 3 and six-three soba.{waitline}So that's why I think this theory is wrong.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももももも{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomomo{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}そうよ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}{keep:01}あんたもそう思うで{keep:02}しょ。{waitline}それで{keep:01}ね、{speed:03}{delay}{speed:7F}有力なの{keep:01}が、{speed:04}{delay}{speed:7F}{nl}そば粉８割でつなぎ２割が{nl}普通の日本そばの比率だか{keep:01}ら、{waitline}それで二八そ{keep:01}ばって呼ぶように{nl}{keep:01}なったという説{keep:01}よ。{waitline}これな{keep:01}ら、{speed:04}{delay}{speed:7F}私もわかる{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}作り方がそのまま語源に{keep:01}なって{nl}いるの{keep:01}は、{speed:04}{delay}{speed:7F}とても納得のいくこと{keep:01}よ。{waitline}でも{keep:01}ね、{speed:04}{delay}{speed:7F}ここから先が問題なの{keep:01}よ。{waitline}外一そ{keep:01}ばって何{keep:01}よ。{waitline}そば粉１０割につなぎ１割で{nl}あわせて１１割だか{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}外一そば{keep:01}だって言うの{keep:01}よ。{waitline}ふざ{keep:01}けん{keep:01}じゃないわ{keep:01}よ。{waitline}１１{keep:01}割ってな{keep:01}に？{speed:05}{delay}{speed:7F}{nl}１１{keep:01}割っていうの{keep:01}は。{waitline}野球を見てご{keep:01}らんなさい{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}どんな{keep:01}バッ{keep:01}ター{keep:01}だっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}１０割を超える奴はいないの{keep:01}よ。{waitline}全打席{keep:01}ヒットを{keep:01}打っ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}初めて１０割{keep:01}バッ{keep:01}ターなの{keep:01}よ。{waitline}他人の打席を{keep:01}ぶん{keep:01}どって{keep:01}打っても{nl}１１割にはならないのよ{keep:01}ね。{waitline}１０{keep:01}割っていうの{keep:01}は、{speed:04}{delay}{speed:7F}{nl}１００{keep:01}パー{keep:01}セントのことで{keep:01}しょう{keep:01}が。{waitline}それを超え{keep:01}るっていうのは{nl}どういうことなの{keep:01}よ。{waitline}そば粉を１０割{keep:01}使っていま{keep:01}すって{speed:04}{delay}{speed:7F}{nl}{keep:01}言ったほう{keep:01}が、{speed:03}{delay}{speed:7F}すごそうだか{keep:01}らっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}嘘ついて{keep:01}るん{keep:01}じゃないわ{keep:01}よ。{waitline}そば粉１０割につなぎ１割な{keep:01}ら、{waitline}本当{keep:01}は、{speed:04}{delay}{speed:7F}そば粉約{keep:01}９．１割と{nl}つなぎ約{keep:01}０．９{keep:01}割って言うのが{nl}正直で{keep:01}しょう{keep:01}が。{waitline}そこで私は考えまし{keep:01}た。{waitline}つなぎにそば粉を使うの{keep:01}よ。{waitline}ど{keep:01}う？{speed:04}{delay}{speed:7F}　これな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}どれだけつなぎを{keep:01}使っても{nl}完璧な１０割そば{keep:01}よ。{waitline}正真正{keep:01}銘、{speed:04}{delay}{speed:7F}そば粉だけのそば{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}売れると思わな{keep:01}い？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Right? You think so too, don't you?{waitline}Now, the leading theory is that normal Japanese soba is made of eight parts buckwheat flour to two parts binder,{waitline}and that's why they started calling it two-eight soba.{waitline}That one even I can understand. The recipe turned straight into the name, which makes perfect sense.{waitline}But here's where the trouble starts.{waitline}What the heck is \"one-extra soba\"?{waitline}They say it's ten parts buckwheat flour with one part binder on top, which adds up to eleven tenths, so it's one-extra soba.{waitline}Don't give me that!{waitline}Eleven tenths? What do you mean, eleven tenths?{waitline}Just take a look at baseball. There isn't a batter alive who hits better than ten tenths.{waitline}You have to get a hit every single time you're up before you're a ten-tenths batter.{waitline}Even if you stole other people's turns at bat and got hits, you still wouldn't make it to eleven tenths.{waitline}Ten tenths means 100 percent, okay?{waitline}So how are you supposed to go over that?{waitline}Don't go telling lies just because it sounds more impressive to say you use ten tenths buckwheat flour!{waitline}If it's ten parts buckwheat flour to one part binder,{waitline}then the honest thing to say is about 9.1 parts buckwheat flour and about 0.9 parts binder, isn't it?{waitline}So I had an idea.{waitline}You use buckwheat flour as the binder.{waitline}Well? That way, no matter how much binder you use, it's perfect ten-tenths soba.{waitline}The genuine article, soba made of nothing but buckwheat flour. Don't you think it'd sell?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももも{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomo{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}な{keep:01}に、",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}What,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:04}{delay}{speed:7F}すでにあ{keep:01}るっ{keep:01}て？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "you're saying they already have that?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも{keep:01}も、{speed:04}{delay}{speed:7F}{keep:01}もー{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomomo, moo-mo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}しか{keep:01}も、{speed:03}{delay}{speed:7F}それすら嘘をついてい{keep:01}て、{nl}少しはつなぎを{keep:01}使っているで{keep:01}すっ{keep:01}て？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}And even that's a lie, and they use a little bit of binder anyway?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んも{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmo{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…{keep:02}まー、{speed:04}{delay}{speed:7F}日本ていう国は{nl}なかなか商売上手{keep:01}じゃない{keep:01}の。{waitline}たかがそばごときで{nl}嘘をついてどう{keep:01}すんのかし{keep:01}ら。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...My, my, that country Japan sure knows how to do business.{waitline}What's the point of lying over something like soba, of all things?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}なに{keep:01}よ。{speed:05}{delay}{speed:7F}そばを{nl}馬鹿に{keep:01}すん{keep:01}なって{keep:01}言っ{keep:01}てん{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}What? You're telling me not to make fun of soba?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}どうして{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}たかがそば{keep:01}じゃないの{keep:01}さ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Why not? It's just soba.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,8 +312,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}されどそばで{keep:01}すっ{keep:01}て。{waitline}{keep:01}あん{keep:01}た、{speed:03}{delay}{speed:7F}ああ言えばこう言う奴{keep:01}ね。{speed:04}{delay}{speed:7F}{nl}いいわ{keep:01}よ、{speed:03}{delay}{speed:7F}これ以上話しても{nl}{keep:01}あんたと{keep:01}じゃ結論は導き出せない{keep:01}わ。{waitline}交渉決裂{keep:01}ね。{waitline}そばの話はやめま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}私たちは凧あげにき{keep:01}たんだか{keep:01}ら。{speed:05}{delay}{speed:7F}{nl}{keep:01}さっさとあげ{keep:01}ちゃいま{keep:02}しょ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}It's never \"just\" soba, you say?{waitline}You've got an answer for everything, don't you? Fine. No matter how much more we talk, I'll never reach a conclusion with you.{waitline}Negotiations have broken down.{waitline}Let's drop the soba. We came here to fly a kite, after all. Let's hurry up and get it in the air.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}さ。{speed:04}{delay}{speed:7F}{keep:01}で、{speed:03}{delay}{speed:7F}どう{keep:01}すん{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}There. So, what do we do now?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,8 +342,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -357,8 +357,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}なに{keep:01}よ、{speed:03}{delay}{speed:7F}{nl}{keep:01}あんたが{keep:01}知って{keep:01}るん{keep:01}じゃないわ{keep:01}け？{waitline}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}どう{keep:01}やって遊ぶの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}こうして凧を{keep:01}持っていても{nl}馬鹿みたい{keep:01}じゃな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}What? You mean you don't know?{waitline}Then how are we supposed to play with it? We look like idiots just standing here holding a kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,8 +372,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}何か試してみろで{keep:01}すっ{keep:01}て？{speed:05}{delay}{speed:7F}{nl}…仕方ないわ{keep:01}ね。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Just try something, you say? ...Oh, all right.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,8 +402,8 @@
    "box": "choice",
    "max": null,
    "jp": "凧を投げる",
-   "en": "",
-   "status": "todo",
+   "en": "Throw the kite",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "choice",
    "max": null,
    "jp": "凧と話す",
-   "en": "",
-   "status": "todo",
+   "en": "Talk to the kite",
+   "status": "done",
    "notes": ""
   },
   {
@@ -432,8 +432,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}走ってみる",
-   "en": "",
-   "status": "todo",
+   "en": "Try running",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}そういえ{keep:01}ば、{speed:05}{delay}{speed:7F}凧あ{keep:01}げっていうの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}凧を{keep:01}持って走{keep:01}るって話を{waitline}聞いたことがある{keep:01}わ。とにか{keep:01}く、{keep:01}走ってみま{keep:02}しょ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Now that I think of it, I've heard that you fly a kite by running{waitline}while you hold on to it. Anyway, let's try running.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…{keep:02}はぁ、{speed:04}{delay}{speed:7F}{keep:02}はぁ、{speed:04}{delay}{speed:7F}は{keep:01}あ。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...Haah, haah, haah.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,8 +477,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}た、{speed:03}{delay}{speed:7F}凧あ{keep:01}げっていうのは…{nl}{keep:01}ず、{speed:05}{delay}{speed:7F}ずい{keep:01}ぶんと疲れるもの{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}{keep:01}で、{speed:03}{delay}{speed:7F}ど{keep:01}う？{speed:05}{delay}{speed:7F}　凧は上{keep:01}がったかし{keep:01}ら？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "F-Flying a kite... s-sure wears you out, doesn't it? So, how's it look? Is the kite up?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -507,8 +507,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…そ{keep:01}う。{speed:05}{delay}{speed:7F}まだ走りたりな{keep:01}いって{nl}こと{keep:01}ね。{speed:05}{delay}{speed:7F}頑張りま{keep:02}しょ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...I see. So we still haven't run enough. Let's keep at it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -522,8 +522,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:06}はぁーーーっ、{speed:04}{delay}{speed:7F}{keep:07}はぁーーーーっ、{speed:04}{delay}{speed:7F}{keep:0A}はぁーーーーーーーっ、{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Haaah, haaaah, haaaaaaaah,{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -537,8 +537,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}も、{speed:03}{delay}{speed:7F}もうだめだ{keep:01}わ。{speed:05}{delay}{speed:7F}これ以上走る{keep:01}と、{speed:04}{delay}{speed:7F}{nl}{keep:01}死んでしまう{keep:01}わ。{waitline}{speed:05}{delay}{speed:7F}{keep:01}ど、{speed:04}{delay}{speed:7F}どうかし{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}ケ{keep:01}ロッ{keep:01}パ？　{speed:05}{delay}{speed:7F}私の凧は{nl}天高く舞いあ{keep:01}がっているかし{keep:01}ら？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I-I can't go on. If I run any more, I'll die.{waitline}W-Well, Keroppa? Is my kite soaring way up high in the heavens?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -552,8 +552,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももももも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -567,8 +567,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}……{keep:01}ゆ、{speed:03}{delay}{speed:7F}許せない{keep:01}わ。{waitline}凧あげが{keep:01}こんなに{keep:01}ハードな{nl}ス{keep:01}ポーツ{keep:01}だった{keep:01}なん{keep:01}て。{waitline}今すぐにでも{nl}オ{keep:01}リン{keep:01}ピック競技にするべきだわ{keep:01}よ。{waitline}…{keep:01}い、{speed:03}{delay}{speed:7F}行くわ{keep:01}よ、{speed:04}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...Th-This is unforgivable.{waitline}Who knew kite flying was such a hardcore sport?{waitline}They ought to make it an Olympic event right this minute.{waitline}...H-Here we go, Keroppa.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,8 +582,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}い{keep:02}たっ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Ouch!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,8 +597,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:03}きゃっ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Eek!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,8 +612,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}あ、{speed:05}{delay}{speed:7F}チル{keep:03}ちゃん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Oh, Chiru-chan.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}どこ見て歩い{keep:01}てんの{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}気をつけなさいよ{keep:01}ね！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Watch where you're going! Be more careful, will you!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -642,8 +642,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}ご{keep:01}めんなさ{keep:01}い、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Me sorry, Chiru-chan.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}まった{keep:01}く、{speed:04}{delay}{speed:7F}もう…",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Honestly, you're such a...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:02}あっ{bang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahh!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,8 +687,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}凧が壊れ{keep:02}ちゃった{keep:01}じゃない{keep:01}の！{waitline}これ{keep:01}じゃ凧あげができないわ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}どうしてく{keep:01}れんの{keep:01}よ、{speed:03}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}You broke my kite!{waitline}Now I can't fly it. What are you going to do about it, Butch?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -702,8 +702,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}…ご{keep:01}めん{keep:01}よ、{speed:04}{delay}{speed:7F}ご{keep:01}めん{keep:01}よ、{speed:04}{delay}{speed:7F}{nl}チル{keep:03}ちゃん。{speed:05}{delay}{speed:7F}僕が凧を{keep:01}買って来る{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}...Me sorry, me so sorry, Chiru-chan. Me go buy you a kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -717,8 +717,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}ダメ{keep:01}よ。{speed:05}{delay}{speed:7F}私は今すぐに{nl}凧あげをしたい{keep:01}の。{waitline}今するからこ{keep:01}そ、{speed:04}{delay}{speed:7F}{nl}凧あげの意味があるの{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}No way. I want to fly a kite right now.{waitline}Flying a kite only means something if I do it now.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -732,8 +732,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}…ボ{keep:01}キ、{speed:04}{delay}{speed:7F}どうすればいい{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}...What should me do?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -747,8 +747,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}そうねえ{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Let me see...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -762,8 +762,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ブッチを凧にする",
-   "en": "",
-   "status": "todo",
+   "en": "Turn Butch into a kite",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ブッチに凧を直してもらう",
-   "en": "",
-   "status": "todo",
+   "en": "Make Butch fix the kite",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "box": "choice",
    "max": null,
    "jp": "とりあえず噛み付き",
-   "en": "",
-   "status": "todo",
+   "en": "Just bite him for now",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,8 +807,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}きゃあ～～～～～～～{keep:01}～{bang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Eeeeeeeeeek!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -822,8 +822,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}きゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{keep:01}きゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}{keep:01}きゃあ～～～～～～～～{keep:01}～{bang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Eek, eek, eeeeeeeeeeek!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -837,8 +837,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}直して{keep:01}ちょうだい{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Fix it for me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -852,8 +852,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}え？　{speed:05}{delay}{speed:7F}ボ{keep:01}キ、{speed:04}{delay}{speed:7F}{nl}凧に{keep:01}なんて{keep:01}触ったことない{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Huh? But me never even touched a kite before.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}大丈夫{keep:01}よ。{speed:05}{delay}{speed:7F}直しなさい{keep:01}よ。{waitline}最初からやる気がない{keep:01}なんて{nl}人間失格{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:01}そんなことで{nl}２１世紀は生きていけないわ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}You'll be fine. Now fix it.{waitline}If you won't even try, you're a failure as a human being. You'll never survive the 21st century with that attitude.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}は{keep:01}い。{speed:05}{delay}{speed:7F}ボ{keep:01}キ、{speed:04}{delay}{speed:7F}{keep:01}やってみる{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Okay. Me give it a try.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -897,8 +897,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}そう{keep:01}ね、{speed:03}{delay}{speed:7F}偉い子{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}ブッチ{keep:01}は。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}That's right. What a good boy you are, Butch.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -912,8 +912,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}ど{keep:01}う？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Well?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -927,8 +927,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:02}うん。{speed:05}{delay}{speed:7F}いい感じだ{keep:01}よ。{waitline}もうすぐできそうだ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Yeah. It coming along nice.{waitline}Me almost done.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -942,8 +942,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}は{keep:01}い。{speed:05}{delay}{speed:7F}チル{keep:03}ちゃん、{speed:04}{delay}{speed:7F}完成しまし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Here, Chiru-chan. All finished.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…こ{keep:01}れ、{speed:04}{delay}{speed:7F}なにかし{keep:01}ら？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...What might this be?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -972,8 +972,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}えへへ{keep:01}…、{speed:04}{delay}{speed:7F}凧だ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Eheheh... It a kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -987,8 +987,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…{keep:01}なん{keep:01}か、{speed:04}{delay}{speed:7F}{nl}私の{keep:01}知っている凧と違う{keep:01}わ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...It's sort of different from the kites I know.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1002,8 +1002,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}そうか{keep:01}な。{speed:05}{delay}{speed:7F}ボ{keep:01}キ、{speed:04}{delay}{speed:7F}{keep:01}凧って{nl}{keep:01}どんなのだかわからないか{keep:01}ら。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Is it? Me don't really know what a kite looks like.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1017,8 +1017,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…{keep:01}さっきまで私が{keep:01}持っていた{nl}ものと{keep:01}は、明らかに違うもの{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...It's clearly not the same thing I was holding a minute ago.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1032,8 +1032,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}…ご{keep:01}めんなさ{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}...Me sorry.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1047,8 +1047,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:02}まー、{speed:04}{delay}{speed:7F}いい{keep:01}わ。{waitline}上がればい{keep:01}いんだか{keep:01}ら、{speed:04}{delay}{speed:7F}上がれ{keep:01}ば。{speed:05}{delay}{speed:7F}{nl}{keep:01}さ、{speed:03}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ、{speed:04}{delay}{speed:7F}あげて{keep:01}ちょうだ{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Oh well, never mind.{waitline}As long as it flies, that's all that matters. All right, Butch, get it up there.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}え？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Huh?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,8 +1077,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}あげるの{keep:01}よ、凧{keep:01}を？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}You're going to fly it. The kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}どう{keep:01}やってあげる{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}How do me fly it?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1107,8 +1107,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}知らないわ{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:01}凧っていうの{keep:01}は、{speed:04}{delay}{speed:7F}{nl}とにかく{keep:01}走ってあげるの{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}How should I know? You fly a kite by running, that's all there is to it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}走る{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Me run?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1137,8 +1137,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}そう{keep:01}よ。{speed:05}{delay}{speed:7F}走るの{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}That's right. You run.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1152,8 +1152,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}これを{keep:01}持っ{keep:01}て？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Holding this?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1167,8 +1167,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}そう{keep:01}ね。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Yep.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}走る{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Me run?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1197,8 +1197,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}え{keep:01}え。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Yes.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,8 +1212,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…早{keep:01}く、{speed:04}{delay}{speed:7F}走りなさい{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...Hurry up and run.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1227,8 +1227,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}走ってる{keep:01}よ、{speed:04}{delay}{speed:7F}ボ{keep:01}キ。{waitline}ものすごいス{keep:01}ピードで{nl}{keep:01}走ってい{keep:01}るんだ{keep:01}よ、{speed:04}{delay}{speed:7F}ボ{keep:01}キ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}M-Me IS running.{waitline}Me running at an incredible speed.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1242,8 +1242,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}ものすごいス{keep:01}ピー{keep:01}ドっていうの{keep:01}は、{speed:04}{delay}{speed:7F}{nl}ものすごい遅いス{keep:01}ピー{keep:01}ドってこと{keep:01}ね。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}By incredible speed, you mean incredibly slow speed, right?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1257,8 +1257,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:02}はぁ、{speed:04}{delay}{speed:7F}{keep:02}はぁ、{speed:04}{delay}{speed:7F}{keep:01}はぁ…{speed:04}{delay}{speed:7F}{nl}凧は上{keep:01}がったか{keep:01}な？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Haah, haah, haah... Is the kite up?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,8 +1272,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}上がるわけないで{keep:02}しょ、{speed:04}{delay}{speed:7F}{nl}{keep:01}そんなス{keep:01}ピードで歩いて{keep:01}たん{keep:02}じゃ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Of course it isn't, not when you're walking at that speed.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}も、{speed:03}{delay}{speed:7F}もうだめだ{keep:01}よ、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん。{waitline}これ以{keep:01}上、{speed:04}{delay}{speed:7F}{keep:01}走ったら{keep:01}死ん{keep:01}じゃう{keep:01}よ。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}M-Me can't go on, Chiru-chan.{waitline}If me run any more, me gonna die.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…あ{keep:02}うっ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Oww!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1317,8 +1317,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…壊れたわ{keep:01}よ、{speed:04}{delay}{speed:7F}{keep:01}凧。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...You broke it. The kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1332,8 +1332,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}ご{keep:01}めん{keep:01}よ、{speed:04}{delay}{speed:7F}ご{keep:01}めん{keep:01}よ、{speed:04}{delay}{speed:7F}{nl}すぐに直す{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Me sorry, me so sorry, me fix it right away.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…これも凧{keep:01}だって言う{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...And you're telling me this is a kite, too?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1362,8 +1362,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}…違うかし{keep:01}ら？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}...Isn't it?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1377,8 +1377,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:02}まー、{speed:04}{delay}{speed:7F}いい{keep:01}わ。{speed:05}{delay}{speed:7F}{keep:01}さっさとあげ{keep:01}て。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Oh well, never mind. Hurry up and fly it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1392,8 +1392,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}これをあげる{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Me gotta fly this?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1407,8 +1407,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}え{keep:01}え。{waitline}凧は上{keep:01}がって初めて凧なの{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Yes.{waitline}A kite's not a kite until it's up in the air.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1422,8 +1422,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}…重い{keep:01}よ、{speed:04}{delay}{speed:7F}重い{keep:01}よ、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん。{waitline}持ちあがらない{keep:01}よ、{speed:04}{delay}{speed:7F}こ{keep:01}れ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}...It heavy, it so heavy, Chiru-chan.{waitline}Me can't lift this thing.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1437,8 +1437,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}気合{keep:01}よ、{speed:04}{delay}{speed:7F}気合が足りないの{keep:01}よ！　{waitline}頑張りなさ{keep:01}い、{speed:04}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Guts! You haven't got enough guts!{waitline}Put your back into it, Butch!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}…{keep:01}う、{speed:04}{delay}{speed:7F}{keep:06}うーーーーん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}...H-Hnnnnnngh.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,8 +1467,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}……{keep:01}ブッ{keep:01}チ、{speed:04}{delay}{speed:7F}{nl}どこに{keep:01}行ったのかし{keep:01}ら。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...I wonder where Butch went.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1482,8 +1482,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1497,8 +1497,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}まったくひどい{keep:01}もん{keep:01}ね。{waitline}人の凧をメ{keep:01}チャク{keep:01}チャにしておいて{nl}逃げる{keep:01}なん{keep:01}て。{waitline}今度見つけた{keep:01}ら、{speed:04}{delay}{speed:7F}{keep:01}とっちめてやる{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}行きま{keep:02}しょ、{speed:04}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}How awful can you get?{waitline}Wrecking somebody's kite and then running away.{waitline}Next time I find him, he's going to get it. Let's go, Keroppa.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1512,8 +1512,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}ん{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1527,8 +1527,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}そうだ{keep:01}わ、{speed:04}{delay}{speed:7F}{nl}{keep:01}あんた凧になりなさい{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}I know! You can be the kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1542,8 +1542,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}え？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Huh?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1557,8 +1557,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}あんたが凧になる{keep:01}の。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}You're going to be a kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1572,8 +1572,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}ボキは{keep:01}ブッチだ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}But me Butch.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1587,8 +1587,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}そんなこと{keep:01}知っているわ{keep:01}よ。{waitline}さ{keep:01}あ、{speed:04}{delay}{speed:7F}{keep:01}さっさとこの糸を{nl}身体にまきつけて{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}I know that.{waitline}Come on, hurry up and wrap this string around yourself.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1602,8 +1602,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}…は{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}...Okay.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…{keep:01}なん{keep:01}か、{speed:04}{delay}{speed:7F}{nl}おいしそうに{keep:01}なったわ{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...You know, you've started to look kind of tasty, Butch.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,8 +1632,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}恐い{keep:01}よ、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん、{speed:04}{delay}{speed:7F}{nl}{keep:01}そんな目で見たらいやだ{keep:01}よ、{speed:04}{delay}{speed:7F}ボ{keep:01}キ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}You scaring me, Chiru-chan. Me don't like it when you look at me like that.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,8 +1647,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}大丈夫{keep:01}よ。{speed:05}{delay}{speed:7F}海のタコは食べて{keep:01}も、{speed:04}{delay}{speed:7F}{nl}空の凧は食べない{keep:01}わ。{waitline}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}あげるわ{keep:01}よ、{speed:04}{delay}{speed:7F}い{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Don't worry. I might eat a skate from the sea, but I'd never eat a kite from the sky.{waitline}All right, up you go. Ready?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,8 +1662,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}…は{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}...Okay.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1677,8 +1677,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:03}ぎゃっ！",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Gyah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1692,8 +1692,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "　{speed:05}{delay}{speed:7F}{keep:01}お、{speed:03}{delay}{speed:7F}重い{keep:01}わ、{speed:04}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ。{waitline}どい{keep:01}て、{speed:04}{delay}{speed:7F}早くどいて{keep:01}ちょうだい{keep:01}よ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": " Y-You're heavy, Butch.{waitline}Get off, get off me right now!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1707,8 +1707,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}そ、{speed:03}{delay}{speed:7F}{keep:01}そんなこと言われて{keep:01}も、{speed:04}{delay}{speed:7F}{nl}ボキ身動きできない{keep:01}よ。{waitline}ご{keep:01}めん{keep:01}よ、チル{keep:03}ちゃん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}B-But me can't move at all.{waitline}Me sorry, Chiru-chan.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1722,8 +1722,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:06}きゃーーーー！{speed:05}{delay}{speed:7F}{nl}重{keep:01}い、{speed:04}{delay}{speed:7F}重{keep:01}い、{speed:04}{delay}{speed:7F}重{keep:04}いーーー！{waitline}ケ{keep:01}ロッ{keep:01}パ、{speed:04}{delay}{speed:7F}{keep:01}なんとかしなさい{keep:01}よ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Eeeeeek! Heavy, heavy, heavyyyy!{waitline}Keroppa, do something!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1737,8 +1737,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:08}ぎゃーーーーーっ！{speed:05}{delay}{speed:7F}{nl}なにし{keep:01}てんの{keep:01}よ、{keep:01}あん{keep:01}た！{waitline}さらに{keep:01}乗っ{keep:01}かってどうするつもり{keep:01}よ。{waitline}{keep:01}死ん{keep:01}じゃう{keep:01}じゃない{keep:01}の！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Gyaaaaaah! What do you think you're doing!?{waitline}Why would you climb on top, too?{waitline}You're going to kill me!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1752,8 +1752,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "山猫先生：{nl}{keep:02}やっ！　{speed:05}{delay}{speed:7F}なにかと思えば{nl}チル君だ{keep:01}ね。{waitline}それ{keep:01}は、{speed:04}{delay}{speed:7F}{nl}{pair}『{indent}親亀の上に子亀が{keep:01}乗ってる{keep:01}よ』{unindent}{waitline}{keep:01}ごっこだ{keep:01}ね。{speed:05}{delay}{speed:7F}面白そうだ{keep:01}ね。{waitline}{speed:05}{delay}{speed:7F}いや{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}元気が{keep:01}あって{keep:01}とってもいい{keep:01}よ、{waitline}先生も仲間に入れて{nl}も{keep:01}らっ{keep:01}ちゃおうか{keep:01}な。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Professor Wildcat:{nl}Hey there! I was wondering what all this was, and it's you, Chiru-kun.{waitline}You must be playing{waitline}'Baby Turtle on Top of Papa Turtle'. That looks like fun.{waitline}My, my, it's wonderful to see you so full of energy.{waitline}Maybe I'll ask you to let your professor join in, too.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1767,8 +1767,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…先{keep:01}生、{speed:04}{delay}{speed:7F}{keep:01}し、{speed:03}{delay}{speed:7F}{keep:01}死んでしま{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...P-Professor, I'm going to die.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1782,8 +1782,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "山猫先生：{nl}{keep:01}はっ{keep:01}はっ{keep:01}は、{speed:04}{delay}{speed:7F}冗談だ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}それよ{keep:01}り、{speed:04}{delay}{speed:7F}チル{keep:01}君。{waitline}{keep:01}みんなで大判焼きを食べに行こ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}先生がお{keep:01}ごってあげるか{keep:01}ら。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Professor Wildcat:{nl}Ha ha ha, just kidding. More importantly, Chiru-kun,{waitline}let's all go and eat some obanyaki cakes. It'll be the professor's treat.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1797,8 +1797,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "山猫先生：{nl}や{keep:01}あ、{speed:04}{delay}{speed:7F}チル{keep:01}君。{waitline}{keep:01}すっかり{nl}{pair}『{indent}親亀の上に子亀が{keep:01}乗ってる{keep:01}よ』{unindent}{speed:05}{delay}{speed:7F}{nl}{keep:01}ごっこに夢中に{keep:01}なってい{keep:01}るんだ{keep:01}ね。{waitline}わ{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}それ{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}先生が{keep:01}買って来て上げるから{keep:01}ね。{waitline}ここで{keep:01}遊んでいなさ{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Professor Wildcat:{nl}Well, well, Chiru-kun.{waitline}You're completely wrapped up in your game of 'Baby Turtle on Top of Papa Turtle', aren't you?{waitline}I understand. In that case, your professor will go and buy some for you.{waitline}You just stay here and play.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1812,8 +1812,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…先生…助けて…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...Professor... help me...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1827,8 +1827,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}とりあえ{keep:01}ず、{speed:04}{delay}{speed:7F}{nl}凧と話してみようかし{keep:01}ら。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Maybe I'll start by talking to the kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1842,8 +1842,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,8 +1857,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}うるさいわ{keep:01}ね。{speed:05}{delay}{speed:7F}{keep:01}あんたの{nl}意見{keep:01}なん{keep:01}か、{speed:04}{delay}{speed:7F}今は聞いていないわ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Oh, shut up. Nobody's asking for your opinion right now.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1872,8 +1872,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1887,8 +1887,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…なに{keep:01}よ。{speed:05}{delay}{speed:7F}凧と話しても{nl}意味がな{keep:01}いって言う{keep:01}の？{waitline}いい{keep:01}じゃないの{keep:01}よ。{waitline}何事も行動を起こすのが大事{keep:01}よ。{waitline}この世に無駄な行動{keep:01}なんて{nl}な{keep:01}いんだか{keep:01}ら。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...What? You're saying there's no point in talking to a kite?{waitline}What's wrong with it?{waitline}In everything you do, the important thing is to take action.{waitline}There's no such thing as a wasted action in this world.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1902,8 +1902,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}ね{keep:01}え、{speed:04}{delay}{speed:7F}凧{keep:03}ちゃん。{waitline}{keep:01}あん{keep:01}た、{speed:04}{delay}{speed:7F}どう{keep:01}やって上がる{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Hey there, Kite-chan.{waitline}How do you get up in the air?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1917,8 +1917,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}私{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}あんたと仲良くなりたい{keep:01}の。{waitline}いい子{keep:01}ね。{speed:05}{delay}{speed:7F}お姉{keep:01}さん{keep:01}に、{speed:04}{delay}{speed:7F}{nl}{keep:02}ちょっとだけ教えてくれないかし{keep:01}ら。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}You know, I want to be friends with you.{waitline}There's a good kite. Won't you tell your big sister, just a teensy bit?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1932,8 +1932,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…恥ずかしがることないの{keep:01}よ。{waitline}{keep:02}ちょっ{keep:01}と、{speed:04}{delay}{speed:7F}上{keep:01}がってくれるだけで{nl}いい{keep:01}の、{speed:04}{delay}{speed:7F}{keep:01}あん{keep:01}た、{speed:03}{delay}{speed:7F}凧で{keep:02}しょ。{waitline}空に上{keep:01}がってほしいの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}え、{speed:03}{delay}{speed:7F}きい{keep:01}てん{keep:01}の、{speed:04}{delay}{speed:7F}{keep:01}あん{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...There's no need to be shy.{waitline}All you have to do is go up for me a little. You're a kite, aren't you?{waitline}I want you to go up in the sky. Hey, are you even listening to me?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1947,8 +1947,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}ね{keep:01}え、{speed:03}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ。{waitline}私{keep:01}だっ{keep:01}て、{speed:04}{delay}{speed:7F}馬鹿{keep:01}じゃないの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}普{keep:01}通、{speed:04}{delay}{speed:7F}凧と話す{keep:01}なんていう選択肢が{nl}考えられ{keep:01}る？{waitline}{keep:01}そんな{keep:01}もん作られた日{keep:01}にゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}私{keep:01}だって仕方なく凧と話を{nl}しなければならない{keep:01}じゃないの{keep:01}さ。{waitline}一{keep:01}体、{speed:04}{delay}{speed:7F}いつまで話しつづけさせる{nl}のかし{keep:01}ら。{speed:05}{delay}{speed:7F}馬鹿らし{keep:01}くっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}{keep:01}やって{keep:01}らんないわ{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}こんな{keep:01}の。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Listen, Keroppa.{waitline}I'm not stupid, you know. Who in their right mind would come up with a choice like \"Talk to the kite\"?{waitline}Once somebody goes and makes a thing like that, I'm stuck, and I have to talk to the kite, don't I?{waitline}Just how long do they plan to keep me talking? This is so stupid, I can't take any more of it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1962,8 +1962,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}も{keep:01}う、{speed:04}{delay}{speed:7F}{keep:01}帰って寝るわ{keep:01}よ、{speed:04}{delay}{speed:7F}{nl}ケ{keep:01}ロッ{keep:01}パ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}That's it. We're going home to bed, Keroppa.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1977,8 +1977,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}選択肢を作るほうも選ぶほうも{nl}少しは考えなさ{keep:01}いって{keep:01}の。{waitline}{keep:01}ちっと{keep:01}は、{speed:04}{delay}{speed:7F}動かされるほうの身にも{nl}{keep:01}なってほし{keep:01}いって{keep:01}もん{keep:01}よ。{speed:05}{delay}{speed:7F}そもそ{keep:01}も、{speed:04}{delay}{speed:7F}{nl}凧と{keep:01}なんか話しする馬鹿いないわ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}The people who make the choices and the people who pick them ought to use their heads a little.{waitline}I wish they'd put themselves in the shoes of the one who has to act it all out. I mean, nobody's stupid enough to talk to a kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1992,8 +1992,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}私も{keep:01}ね、{speed:04}{delay}{speed:7F}いろいろと悩みとか{nl}{keep:01}あんの{keep:01}よ。{speed:05}{delay}{speed:7F}そ{keep:01}りゃ{keep:01}あ、{speed:04}{delay}{speed:7F}年頃だし{keep:01}ね。{waitline}恋とかしたい{keep:01}し。{speed:05}{delay}{speed:7F}…それがど{keep:01}う？{speed:05}{delay}{speed:7F}{nl}恋を語るような人物がどこにいる{keep:01}の？{waitline}ふざけた連中{keep:01}ばっかり出てき{keep:01}て、{speed:04}{delay}{speed:7F}{nl}私は{keep:01}なんだか悲しく{keep:01}なっ{keep:01}ちゃうわ{keep:01}よ。{waitline}一生懸命仕事して{keep:01}りゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}{pair}『{indent}凧と話{keep:01}せ』{unindent}で{keep:01}すっ{keep:01}て？{speed:05}{delay}{speed:7F}つくづく{nl}馬鹿にされてるわよ{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}私っ{keep:01}て。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}You know, I've got all kinds of worries, too. I'm at that age, after all.{waitline}I want to fall in love and stuff. ...And what do I get? Where's the guy I'm supposed to talk about love with?{waitline}It's just one bunch of clowns after another. It's enough to make a girl sad.{waitline}Here I am, working as hard as I can, and they tell me to 'talk to the kite'? They really do take me for a fool.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2007,8 +2007,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…勝手におしまいにしないで{keep:01}よ。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...Don't you go ending this without asking me.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2022,8 +2022,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "この話の主役は私だ{keep:01}し、{speed:04}{delay}{speed:7F}{nl}私がし{keep:01}きっ{keep:01}てんだから{keep:01}ね。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm the star of this story, and I'm the one running the show.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2037,8 +2037,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…私は{keep:01}ね、{speed:04}{delay}{speed:7F}{nl}本当は{keep:01}とってもいい子なの{keep:01}よ、{waitline}見{keep:01}りゃあわかるで{keep:02}しょ、{speed:04}{delay}{speed:7F}見{keep:01}りゃ{keep:01}あ。{waitline}{keep:01}こんなにかわい{keep:01}いんだ{keep:02}もん。{waitline}根は素直でいい子なの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}で{keep:01}も、{speed:04}{delay}{speed:7F}役を演じる{keep:01}のって大変なの{keep:01}よ。{waitline}{keep:02}まー、{speed:04}{delay}{speed:7F}私くらいの大物になれば{nl}何でもこなせるけれ{keep:01}ど。{waitline}それこ{keep:01}そ、{speed:04}{delay}{speed:7F}{nl}恋愛ものから{keep:01}ハードボイル{keep:01}ド、{speed:04}{delay}{speed:7F}{nl}アク{keep:02}ションものも大丈{keep:01}夫。{waitline}ホ{keep:01}ラーはいや{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}安っぽいか{keep:01}ら。{waitline}{keep:02}まー、{speed:04}{delay}{speed:7F}な{keep:01}に。{speed:05}{delay}{speed:7F}{nl}とにかく私が言いたいのは{keep:01}ね、{waitline}２１世紀は間違いなく私の時{keep:01}代って{nl}こと{keep:01}よ。{waitline}これからしばらくの{keep:01}間、{speed:04}{delay}{speed:7F}{nl}ちまたではチル{keep:02}ちゃん旋風が{nl}吹き荒れるから{keep:01}ね。{waitline}今のうちに私のこ{keep:01}と、{speed:04}{delay}{speed:7F}{nl}先物買いしておくとお得{keep:01}よ。{waitline}い{keep:01}い？　{speed:05}{delay}{speed:7F}忘れない{keep:01}で。{waitline}{keep:01}シー・{keep:01}ユー・アゲ{keep:02}イン。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...You know, I'm actually a very good girl.{waitline}You can tell just by looking, can't you? Just by looking!{waitline}I mean, look how cute I am.{waitline}Deep down, I'm a sweet, honest girl. But playing a role is hard work.{waitline}Well, when you're as big a star as I am, you can handle anything.{waitline}I can do it all, from romance to hard-boiled to action.{waitline}Not horror, though. It's so cheap.{waitline}Well, anyway. What I'm trying to say is,{waitline}the 21st century is going to be my era, no doubt about it.{waitline}For a good while to come, Chiru-chan fever is going to sweep the streets.{waitline}So invest in me now, while you can still get in early. You won't regret it.{waitline}Got that? Don't forget.{waitline}See you again.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2052,8 +2052,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}さ、{speed:04}{delay}{speed:7F}いいわ{keep:01}よ。{speed:05}{delay}{speed:7F}出て{keep:01}らっ{keep:01}しゃ{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "All right, it's okay now. Come on out.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2067,8 +2067,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}いいこ{keep:01}と。{speed:05}{delay}{speed:7F}この世界は{nl}私がし{keep:01}きって{keep:01}るんだから{keep:01}ね。{waitline}勝手に出てき{keep:01}ちゃだめ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Now listen. I'm the one running the show in this world.{waitline}You can't just come out whenever you like.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2082,8 +2082,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}わかれ{keep:01}ば、{speed:04}{delay}{speed:7F}よろし{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}As long as you understand.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2097,8 +2097,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}とりあえ{keep:01}ず、{speed:04}{delay}{speed:7F}投げてみようかし{keep:01}ら。{waitline}そうすれ{keep:01}ば、{speed:04}{delay}{speed:7F}上がるか{keep:01}も。{speed:05}{delay}{speed:7F}{nl}{keep:01}ね、{speed:04}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Maybe I'll start by throwing it.{waitline}Then it might go up. Right, Keroppa?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2112,8 +2112,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももも{keep:01}も。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2127,8 +2127,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}さ{keep:01}て、{speed:04}{delay}{speed:7F}{keep:01}どっちに投げようかしら{keep:01}ね。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Now then, which way should I throw it?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2142,8 +2142,8 @@
    "box": "choice",
    "max": null,
    "jp": "右",
-   "en": "",
-   "status": "todo",
+   "en": "Right",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2157,8 +2157,8 @@
    "box": "choice",
    "max": null,
    "jp": "左",
-   "en": "",
-   "status": "todo",
+   "en": "Left",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2172,8 +2172,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}え{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Hyah.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2187,8 +2187,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}なにす{keep:01}るんだ{keep:02}よん！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}What're you doing, yo!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2202,8 +2202,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}あ{keep:01}ら、{speed:04}{delay}{speed:7F}ご{keep:01}めんなさ{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Oh, I'm sorry.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2217,8 +2217,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}{keep:01}なんの恨みが{keep:01}あっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}凧{keep:01}なんかを投げつけ{keep:01}るんだ{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}What've you got against me that you'd go and throw a kite at me, yo?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2232,8 +2232,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}投げ{keep:01}たん{keep:01}じゃない{keep:01}わ。{speed:05}{delay}{speed:7F}あげたの{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}I didn't throw it. I flew it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2247,8 +2247,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}…あげ{keep:01}るん{keep:01}だった{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}{keep:02}ちゃんと糸を{keep:01}持ってあげろ{keep:02}よん！{waitline}お前{keep:01}は、糸ごと投げつけた{keep:02}よん！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}...If you're gonna fly it, hold on to the string when you do, yo!{waitline}You threw it at me, string and all, yo!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2262,8 +2262,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}あ{keep:01}ら、{speed:04}{delay}{speed:7F}{keep:01}あん{keep:01}た、{speed:04}{delay}{speed:7F}{nl}凧のあげ方{keep:01}知ってる{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Oh, you know how to fly a kite?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2277,8 +2277,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}当たり前だ{keep:02}よん。{waitline}馬鹿にす{keep:01}るん{keep:01}じゃない{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}Of course I do, yo.{waitline}Don't make fun of me, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2292,8 +2292,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}は{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Okay, here.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2307,8 +2307,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}{keep:01}なんだ{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}What's this, yo?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2322,8 +2322,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}あげ{keep:01}て。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Fly it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2337,8 +2337,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}馬鹿も休み休み言えだ{keep:02}よん。{waitline}何{keep:01}で、{speed:04}{delay}{speed:7F}お前のために凧を{nl}あげなく{keep:01}ちゃならな{keep:01}いんだ{keep:02}よん！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}Quit talking nonsense, yo.{waitline}Why do I have to fly a kite for you, yo!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2352,8 +2352,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}いくらほし{keep:01}い？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}How much do you want?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2367,8 +2367,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}…それを早く言え{keep:02}よん。{speed:05}{delay}{speed:7F}{nl}やだ{keep:02}よん、チル{keep:02}ちゃんた{keep:01}ら。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}...You should've said so sooner, yo. Oh, Chiru-chan, you're too much, yo.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2382,8 +2382,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ま{keep:01}あ、{speed:04}{delay}{speed:7F}壊れた凧の直し代を含めて{nl}２０{keep:01}ゴール{keep:01}ドってとこだ{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, counting the cost of fixing your broken kite, let's call it 20 gold, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2397,8 +2397,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}いい{keep:01}わ。{speed:05}{delay}{speed:7F}{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}{keep:01}さっさと{keep:01}やって{keep:01}ちょうだ{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Fine. Then hurry up and do it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2412,8 +2412,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}う{keep:01}ひょ{keep:01}ひょ{keep:01}ひょ{keep:01}ひょ{keep:02}ひょ。{waitline}すぐにやる{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}Uhyohyohyohyohyo.{waitline}I'll get right on it, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2427,8 +2427,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}できた{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}All done, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,8 +2442,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}じゃ{keep:01}あ、早くあげて{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Then hurry up and fly it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2457,8 +2457,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}いい{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}Sure thing, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2472,8 +2472,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:05}きゃーーー、{speed:04}{delay}{speed:7F}すご{keep:01}い。{waitline}イタチ{keep:01}男、{speed:04}{delay}{speed:7F}見なおし{keep:02}ちっゃた{keep:01}わ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Eeeee, that's amazing!{waitline}Weasel Man, I had you all wrong.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2487,8 +2487,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}オイラはすご{keep:01}いんだ{keep:02}よん。{waitline}さ{keep:01}あ、{speed:04}{delay}{speed:7F}早く２０{keep:01}ゴールドおくれ{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}I'm an amazing guy, yo.{waitline}Now hurry up and hand over the 20 gold, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2502,8 +2502,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}もっと上にあげないとだめ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Not until you fly it higher.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2517,8 +2517,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}お安いご用だ{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}Easy as pie, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2532,8 +2532,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}すごい{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}{keep:01}あんなに{keep:01}ちっ{keep:01}ちゃく{keep:01}なっ{keep:02}ちゃっ{keep:01}た。{waitline}{keep:01}もっと{keep:01}よ、{speed:04}{delay}{speed:7F}{keep:01}もっとあげ{keep:01}て。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}That's amazing. Look how teeny it's gotten.{waitline}More, fly it even higher.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2547,8 +2547,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}…これ以上は糸がないから{nl}だめだ{keep:02}よん。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}...I'm out of string, so it won't go any higher, yo.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2562,8 +2562,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}さ、{speed:04}{delay}{speed:7F}２０{keep:01}ゴールドおくれ{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Now hand over the 20 gold, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2577,8 +2577,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}おサイフ{keep:01}は、{speed:04}{delay}{speed:7F}{nl}あの凧の中にし{keep:01}まっておいた{keep:01}の。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}I put my wallet away inside that kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2592,8 +2592,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}{keep:01}なん{keep:01}なんだ{keep:02}よん！{waitline}それ{keep:01}じゃあすぐに凧を下ろす{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}What the heck, yo!{waitline}Then I'll bring the kite down right now, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2607,8 +2607,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}だ{keep:01}め！　{speed:05}{delay}{speed:7F}凧を下ろした{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}お金あげないわ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}No! If you bring the kite down, I won't give you the money.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2622,8 +2622,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}…お{keep:01}前、{speed:04}{delay}{speed:7F}自分が何を{keep:01}言ってるか{nl}わ{keep:01}かってるのか{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}...Do you even know what you're saying, yo?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2637,8 +2637,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}え{keep:01}え。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Yes.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2652,8 +2652,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}どう{keep:01}やって{nl}２０{keep:01}ゴールドもらえばい{keep:01}いんだ{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}Then how am I supposed to get my 20 gold, yo?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2667,8 +2667,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}自分で考えなさい{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Figure it out yourself.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2682,8 +2682,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}・・考え{keep:01}たっ{keep:01}て、{speed:04}{delay}{speed:7F}わか{keep:01}らんものは{nl}わか{keep:01}らん{keep:02}よん！{waitline}どうにもな{keep:01}らん{keep:02}よん！{waitline}頭がグ{keep:01}チャグ{keep:01}チャに{nl}{keep:01}なってきた{keep:01}よん{keep:01}よん{keep:02}よん！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}...I can think all I want, but what I don't get, I don't get, yo!{waitline}There's nothing I can do, yo!{waitline}My brain's turning to mush, yo yo yo!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2697,8 +2697,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}いい案があ{keep:01}るんだけれど{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}I do have a good idea, but...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2712,8 +2712,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}{keep:01}なんだ{keep:02}よん！　{speed:05}{delay}{speed:7F}教えてくれ{keep:02}よん！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}What is it, yo! Tell me, yo!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2727,8 +2727,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}２０{keep:01}ゴールドくれれば{nl}教えてあげてもいい{keep:01}わ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}If you give me 20 gold, I might just tell you.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2742,8 +2742,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}いい{keep:02}よん。{speed:05}{delay}{speed:7F}２０{keep:01}ゴールドで頭が{nl}{keep:01}すっきりするな{keep:01}ら、{speed:04}{delay}{speed:7F}安い{keep:01}もんだ{keep:02}よん。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}Fine, yo. If 20 gold will clear my head, that's cheap, yo.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2757,8 +2757,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ほ{keep:01}い、{speed:04}{delay}{speed:7F}２０{keep:01}ゴールドだ{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Here, 20 gold, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2772,8 +2772,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}ありが{keep:01}と。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Thanks.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2787,8 +2787,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}早く教えてくれ{keep:02}よん！{waitline}楽になりたい{keep:02}よん！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}Hurry up and tell me, yo!{waitline}Put me out of my misery, yo!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2802,8 +2802,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}私の靴下の中に隠してある{nl}２０{keep:01}ゴールドを渡せばいいの{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}I just have to hand you the 20 gold I've got hidden in my sock.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2817,8 +2817,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}{keep:03}なーーん{keep:01}だ、{speed:04}{delay}{speed:7F}簡単{keep:01}だった{keep:02}よん。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}Ohhh, that was easy, yo.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2832,8 +2832,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それ{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}凧を渡す{keep:02}よん。{speed:05}{delay}{speed:7F}{nl}落とさないように{nl}気をつけ{keep:01}るんだ{keep:02}よん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Here's your kite, then, yo. Be careful not to drop it, yo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2847,8 +2847,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}は{keep:01}い、{speed:04}{delay}{speed:7F}ありが{keep:01}と。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Okay, thanks.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2862,8 +2862,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イタチ男：{nl}儲{keep:01}かった{keep:02}よん、{speed:04}{delay}{speed:7F}儲{keep:01}かった{keep:02}よん。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Weasel Man:{nl}I made a profit, yo, I made a profit, yo.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2877,8 +2877,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "２０{keep:01}ゴールド{nl}儲{keep:01}かっ{keep:02}ちゃった{keep:01}よん{keep:01}よんよ～{keep:02}～ん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I made a 20 gold profit, yo yo yooo~!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2892,8 +2892,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}世の{keep:01}中、賢く生きなく{keep:02}ちゃ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}You've got to be smart to get by in this world.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2907,8 +2907,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}え{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Hyah.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2922,8 +2922,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:02}まー、{speed:04}{delay}{speed:7F}{keep:01}チャマおば{keep:02}さん。{waitline}そ{keep:01}れ、{speed:04}{delay}{speed:7F}新しい{keep:02}ファッ{keep:02}ションかし{keep:01}ら？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Why, Auntie Chama!{waitline}Is that the latest fashion?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2937,8 +2937,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}こ{keep:01}りゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{keep:01}あんたが投げた凧が{nl}突き刺{keep:01}さったの{keep:01}さ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}This here's the kite you threw. It's stuck in me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2952,8 +2952,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:02}まー、{speed:04}{delay}{speed:7F}運がいいわ{keep:01}ね。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}My, what good luck.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2967,8 +2967,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}運が悪いの間違いだ{keep:01}ろ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}Bad luck, you mean.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2982,8 +2982,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}それ{keep:01}で、{speed:04}{delay}{speed:7F}{nl}凧を返しにきてくれたのかし{keep:01}ら？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}So, did you come to give me back my kite?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2997,8 +2997,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}その前{keep:01}に、{speed:04}{delay}{speed:7F}ご{keep:01}めんなさいだ{keep:01}ろ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}First you say \"I'm sorry,\" don't you, dearie?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3012,8 +3012,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}ご{keep:01}めんなさ{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}I'm sorry.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3027,8 +3027,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}はい{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}There you go.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3042,8 +3042,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}それよ{keep:01}り、{speed:04}{delay}{speed:7F}{keep:01}あんた{nl}{keep:01}こんなところで何し{keep:01}てんだ{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}Anyhow, what are you up to in a place like this?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3057,8 +3057,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}凧をあげている{keep:01}の。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}I'm flying a kite.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3072,8 +3072,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}{keep:01}あん{keep:01}た、{speed:04}{delay}{speed:7F}あ{keep:01}りゃあどう見{keep:01}たって{nl}あげ{keep:01}てん{keep:01}じゃなくて投げ{keep:01}てんだ{keep:01}ろ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}Dearie, any way you look at it, that's not flying it, that's throwing it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3087,8 +3087,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}だっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}あげ方がわかな{keep:01}いんだ{keep:02}もん。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}But I don't know how to fly it.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3102,8 +3102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さんは{keep:01}知っている{keep:01}の？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Do you know how, Auntie Chama?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3117,8 +3117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}あたし{keep:01}だって知らない{keep:01}よ。{waitline}で{keep:01}も、{speed:03}{delay}{speed:7F}あた{keep:02}しゃ、{speed:04}{delay}{speed:7F}空を飛べるから{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}いい{keep:01}よ、{speed:04}{delay}{speed:7F}そいつをくわえて{nl}空を{keep:01}飛んであげよう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}I haven't a clue, either.{waitline}But I can fly in the sky, you see. All right, shall I take that thing in my mouth and fly up with it for you?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3132,8 +3132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}ほん{keep:01}と{interrobang}　{speed:04}{delay}{speed:7F}おば{keep:02}さん、{speed:04}{delay}{speed:7F}大好き{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Really!? Auntie, I love you!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3147,8 +3147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}さ{keep:01}あ、{speed:04}{delay}{speed:7F}貸してご{keep:02}らん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}Come on, hand it here.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3162,8 +3162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}は{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Here.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3177,8 +3177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}どうだ{keep:01}い、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん。{waitline}{keep:01}こんな{keep:01}もんかね{keep:01}え。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}How's this, Chiru-chan?{waitline}Is this about right?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3192,8 +3192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}すご{keep:01}い、{speed:04}{delay}{speed:7F}すご{keep:01}い。{waitline}すごい{keep:01}わ、{speed:04}{delay}{speed:7F}おば{keep:02}さん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Amazing, amazing!{waitline}You're amazing, Auntie!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3207,8 +3207,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}{keep:01}もっと高く飛ぶか{keep:01}い？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}Shall I fly higher?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3222,8 +3222,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}え{keep:01}え。{speed:05}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3237,8 +3237,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "お願いする{keep:01}わ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Please do.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3252,8 +3252,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}そろそ{keep:01}ろ、{speed:04}{delay}{speed:7F}離そうかね{keep:01}え。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}I'd say it's about time to let go.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3267,8 +3267,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:04}はーーーー{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Okaaaay!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3282,8 +3282,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}チャマおば{keep:01}さん：{nl}チル{keep:03}ちゃん、{speed:04}{delay}{speed:7F}{nl}バ{keep:01}ランスよく操作す{keep:01}るんだ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Auntie Chama:{nl}Keep it nicely balanced as you steer, Chiru-chan.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3297,8 +3297,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}あ{keep:01}ら、{speed:03}{delay}{speed:7F}結構難しいわ{keep:01}ね、{speed:04}{delay}{speed:7F}{nl}凧あ{keep:01}げっていうの{keep:01}も。{waitline}あ{keep:01}ら、{speed:04}{delay}{speed:7F}{keep:02}よっ、{speed:03}{delay}{speed:7F}{keep:02}とっ、{speed:03}{delay}{speed:7F}{keep:02}はっ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Oh, this is pretty tricky, this kite-flying business.{waitline}Whoa, hup, whoops, hah.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3312,8 +3312,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}…こ{keep:01}れって仕返しかし{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}ね{keep:01}え、ケ{keep:01}ロッ{keep:01}パ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}...Do you think this is revenge, Keroppa?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3327,8 +3327,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3342,8 +3342,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

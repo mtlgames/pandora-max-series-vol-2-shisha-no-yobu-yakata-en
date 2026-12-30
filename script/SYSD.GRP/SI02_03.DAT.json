@@ -13,8 +13,8 @@
    "max": null,
    "jp": "２日目・神田さん失神",
    "dup": "SLPS_025_004E8",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Kanda-san Faints",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "悲鳴を上げると同時{keep:01}に、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんは失神してし{keep:01}まっ{keep:01}た。{page}俺と一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}意識を{keep:01}失った神田{keep:01}さんを連{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}途中で合流した植田{keep:01}さんと一緒に{nl}館へ{keep:01}戻っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The moment she screamed, Kanda-san fainted.{page}Ichijo-san and I carried the unconscious Kanda-san, and together with Ueda-san, who joined us along the way, we returned to the mansion.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -43,8 +43,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}え{keep:02}えっ{bang}　あたしがいない間{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなことが…{keep:02}…。」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Whaaat!! All that happened while I wasn't there...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -58,8 +58,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…{keep:01}とん{keep:01}だ、{speed:03}{delay}{speed:7F}ツ{keep:01}アーを{keep:01}組んでくれた{nl}{keep:01}もんだ{keep:01}な、{speed:03}{delay}{speed:7F}{family:00}{keep:01}さん{keep:02}よ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Hell of a tour you've put together for us, {family:00}-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -73,8 +73,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{speed:03}……{keep:01}…{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"{speed:03}...{speed:7F}\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}でも…神田{keep:02}さん、{speed:03}{delay}{speed:7F}自分が遠藤{keep:01}さんを{nl}殺したと思い込む{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}そうとう{keep:02}ショック{keep:01}だっ{keep:01}たんだ{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"But... for Kanda-san to convince herself she killed Endo-san... It must've been a huge shock, huh.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -103,8 +103,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…{speed:03}…ふ{keep:01}ふ、{speed:03}{delay}{speed:7F}わ{keep:01}かってる{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}いつ{keep:01}も、{speed:03}{delay}{speed:7F}{speed:03}こうなの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}私って{speed:03}運が悪いから{keep:01}…。{waitline}…わ{keep:01}かっていた{keep:01}の。{speed:05}{delay}{speed:7F}{nl}も{keep:01}う、{speed:03}{delay}{speed:7F}{speed:03}不幸には慣れてし{keep:01}まった{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}{keep:01}ほんの…{speed:03}少しの幸運さ{keep:01}え、{speed:03}{delay}{speed:7F}{nl}私の手からは…{speed:03}零れ落ちてしま{keep:01}う。{speed:7F}{waitline}この手で直樹{keep:01}さん…{speed:03}を殺し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}自分だけ…{speed:03}生き{keep:01}残ってしまう{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}誰かが私を…{speed:03}{keep:01}呪ってい{keep:01}るんだ{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}{speed:03}そうに決{keep:01}まってるの{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"...{speed:03}...Heh heh, I know. It's always {speed:03}like this. I've always been {speed:03}such an unlucky woman...{waitline}...I knew it would happen. By now, {speed:03}I'm quite used to misfortune. Even the...{speed:03} smallest scrap of good luck...{speed:03} slips right through my fingers.{speed:7F}{waitline}To think that with these hands I...{speed:03} killed Naoki-san, and that I alone...{speed:03} was left alive... Someone must have...{speed:03} put a curse on me. Yes, {speed:03}that has to be it...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -118,8 +118,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "やがて意識を取り戻した神田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}部屋から俺達を追い出す{keep:01}と、{speed:03}{delay}{speed:7F}{nl}内側から鍵をかけてし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}遠藤{keep:01}さんという唯一の支え{keep:01}を、{speed:03}{delay}{speed:7F}{nl}{keep:01}失ってし{keep:01}まった彼女の心{keep:01}は、{speed:03}{delay}{speed:7F}{nl}２度と元には戻らないのだろう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "When Kanda-san finally came to, she drove us out of her room and locked the door from the inside. Endo-san had been her only support, and she had lost him. Would her heart ever be whole again?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -133,8 +133,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…{keep:01}ま、{speed:03}{delay}{speed:7F}こう{keep:01}なってから{keep:02}じゃ、{speed:03}{delay}{speed:7F}{nl}俺達{keep:01}じゃ{keep:01}なんともできない{keep:01}ぜ。{speed:05}{delay}{speed:7F}{nl}{keep:01}放っとくしかない{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Well, once it's come to this, there ain't a thing we can do. Just gotta leave her be.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -148,8 +148,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…そうです{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...I suppose so.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -163,8 +163,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}で、{speed:03}{delay}{speed:7F}俺はもう{keep:01}こんなバケモノ{nl}屋敷に{keep:01}は、{speed:03}{delay}{speed:7F}いるつもりない{keep:01}ぜ！{speed:05}{delay}{speed:7F}{nl}命がいくつ{keep:01}あっても足りないし{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Anyway, I ain't stayin' in this house of monsters any longer! I'd need more lives than I've got.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}何{keep:01}言っ{keep:01}てん{keep:01}の！{speed:05}{delay}{speed:7F}{nl}神田{keep:01}さん{keep:01}や、{speed:03}{delay}{speed:7F}可奈{keep:02}ちゃん達{keep:01}を、{speed:03}{delay}{speed:7F}{nl}置いて行けるわけない{keep:01}じゃな{keep:01}い{bang}{waitline}こういう時は誰か男{keep:01}が、{speed:03}{delay}{speed:7F}{nl}助けを呼びに行く{keep:01}もんな{keep:01}の{bang}{nl}そうで{keep:02}しょ、{speed:03}{delay}{speed:7F}{given:00}？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"What are you talking about!? We can't just leave Kanda-san and Kana-chan and the others behind!!{waitline}At a time like this, it's a man's job to go get help!! Isn't that right, {given:00}?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,8 +193,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}えっ{keep:01}…？{speed:05}{delay}{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Huh...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -208,8 +208,8 @@
    "box": "choice",
    "max": null,
    "jp": "一条{keep:01}さんの意見に賛成する",
-   "en": "",
-   "status": "todo",
+   "en": "Agree with Ichijo-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "box": "choice",
    "max": null,
    "jp": "植田{keep:01}さんの意見に賛成する",
-   "en": "",
-   "status": "todo",
+   "en": "Agree with Ueda-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{family:00}　{given:00}{nl}{pair}「{indent}…私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さんの意見に賛成で{keep:01}す。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{given:00} {family:00}{nl}\"...I agree with Ueda-san.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "脱出するのな{keep:01}ら、{speed:03}{delay}{speed:7F}生存者が{nl}全員が{keep:01}揃ってからにすべきで{keep:01}しょう{keep:01}…。{waitline}それが不可能な以{keep:01}上、{speed:03}{delay}{speed:7F}{nl}外へ助けを呼びに行くの{keep:01}が、{speed:03}{delay}{speed:7F}{nl}最善策だと思いま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "If we're going to escape, it should be once all the survivors are together...{waitline}And since that isn't possible, I think our best course is to go outside and get help.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}そん{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}この中の誰か{keep:01}が、{speed:03}{delay}{speed:7F}あの森を抜け{keep:01}て、{speed:03}{delay}{speed:7F}{nl}助けを呼びに行{keep:01}くってことだ{keep:02}な？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"So you're sayin' one of us has gotta get through that forest and go call for help?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}は{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Yes?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -298,8 +298,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}それで{keep:01}…？{speed:05}{delay}{speed:7F}{nl}誰が行{keep:01}くん{keep:02}だ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"And...? Who's goin'?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -313,8 +313,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}それ{keep:01}は、{speed:03}{delay}{speed:7F}当然…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Well, naturally, that would be...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -328,8 +328,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{keep:02}ねぇ、{speed:03}{delay}{speed:7F}{given:00}？{speed:05}{delay}{speed:7F}{nl}救助隊を呼びに行く役{keep:01}は、{speed:03}{delay}{speed:7F}{nl}あなた{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}やってくれるわよ{keep:02}ね？」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Hey, {given:00}? You'll be the one who goes to get a rescue team, won't you?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -343,8 +343,8 @@
    "box": "choice",
    "max": null,
    "jp": "はい",
-   "en": "",
-   "status": "todo",
+   "en": "Yes",
+   "status": "done",
    "notes": ""
   },
   {
@@ -358,8 +358,8 @@
    "box": "choice",
    "max": null,
    "jp": "いいえ",
-   "en": "",
-   "status": "todo",
+   "en": "No",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{family:00}　{given:00}{nl}{pair}「{indent}…私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}一条{keep:01}さんの意見に賛成で{keep:01}す。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{given:00} {family:00}{nl}\"...I agree with Ichijo-san.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,8 +388,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ここには何だか得体の知れない物が{nl}いま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}一緒に逃げま{keep:01}しょ{keep:01}う、{speed:03}{delay}{speed:7F}一条{keep:03}さん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There's something in this place, and I have no idea what it is. Let's get out of here together, Ichijo-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -403,8 +403,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}よ{keep:01}し！{speed:05}{delay}{speed:7F}{nl}マ{keep:01}イ、{speed:03}{delay}{speed:7F}当然お前も来{keep:01}るんだ{keep:01}ろ？{speed:05}{delay}{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"All right! Mai, you're comin' too, ain't ya?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…仕方ないわ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}{keep:02}ショーゴが行{keep:01}くんな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}あたしも行くわ{keep:01}よ。{waitline}…で{keep:01}も、{speed:03}{delay}{speed:7F}後悔するわ{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...Guess I've got no choice. If you're going, Shogo, then I'm going too.{waitline}...But you're gonna regret it.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}後{keep:01}悔って…嫌なこというな{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}逃げ出しづらくなるだ{keep:02}ろ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Regret it...? Don't say creepy stuff like that. You're makin' it harder to run for it, y'know?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}そうなるように{nl}{keep:01}言って{keep:01}るんだも{keep:01}の」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"That's exactly why I'm saying it.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -463,8 +463,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:02}ちっ！{speed:05}{delay}{speed:7F}{nl}行く{keep:01}ぞ、{speed:03}{delay}{speed:7F}２人と{keep:02}も！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Tch! Let's go, you two!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -478,8 +478,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…こうして俺達{keep:01}は、{speed:03}{delay}{speed:7F}{nl}森を抜{keep:01}け、{speed:03}{delay}{speed:7F}館から{nl}逃げ出すことに{keep:01}なっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...And so we set out to escape from the mansion through the forest.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -493,8 +493,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "幸{keep:01}い、{speed:03}{delay}{speed:7F}俺は佐倉老人から{nl}森の抜け道を聞いておい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}本当は今{keep:01}日、{speed:03}{delay}{speed:7F}別荘へ向かうために{keep:01}と、{speed:03}{delay}{speed:7F}{nl}聞いておいたもの{keep:01}だ。{page}…佐倉老人が教えてくれた道{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すぐに見つ{keep:01}かっ{keep:01}た。{waitline}この調子な{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}楽に森を抜けられそう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}早く森の外へ出{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:01}さっさ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}こんなところ{nl}逃げ出そう{keep:01}…！{waitline}俺達{keep:01}は、{speed:03}{delay}{speed:7F}早足で森の中を{keep:01}進んで{keep:01}行っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Luckily, I'd asked Old Man Sakura about a path out of the forest. I'd really asked so that we could head for the villa today.{page}...We soon found the path Old Man Sakura had told me about.{waitline}At this rate, getting through the forest would be easy. I wanted to be out of these woods and away from this place as fast as possible...!{waitline}We hurried on through the forest.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -508,8 +508,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……どれくらい歩いただろう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...How long had we been walking?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -523,8 +523,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}やった{keep:01}ぜ！{speed:05}{delay}{speed:7F}　あれが出口{keep:01}だ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"We did it! That's gotta be the way out.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -538,8 +538,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}た{keep:01}ぶんそうです{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}私達助{keep:01}かっ{keep:01}たんです{keep:02}よ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Yes, I think it is. We're saved!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -553,8 +553,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{color:04}迷いの森{color:7F}{keep:01}なんて{keep:01}いって{keep:01}も、{speed:03}{delay}{speed:7F}{nl}結局は普通の森{keep:02}じゃん{keep:01}か。{speed:05}{delay}{speed:7F}{nl}{keep:01}ちょろ{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}ちょろ{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"They call it the {color:04}Forest of the Lost{color:7F}, but it's just a regular old forest after all. Piece of cake.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}すっかり気が楽に{keep:01}なった俺達{keep:01}は、{speed:03}{delay}{speed:7F}{nl}目の前に広がる日のあたる空間へ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}駆け出していた{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With a great weight off our minds, we broke into a run toward the sunlit clearing that opened up before us...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}………{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"......!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -598,8 +598,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そこに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}信じられない光景が広{keep:01}がってい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...There before us was an unbelievable sight.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -613,8 +613,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…{color:06}あの{color:7F}館…{nl}嘘だ{keep:01}ろ？{speed:05}{delay}{speed:7F}　お{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...{color:06}That{color:7F} mansion... Hey, you gotta be kiddin' me.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -628,8 +628,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}さっき出発した館{keep:01}が、{speed:03}{delay}{speed:7F}{nl}俺達の目の前にある{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}いったい…どういうこと{keep:01}なん{keep:01}だ{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The mansion we'd left just a while ago was right in front of us... What on earth... was going on!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…{keep:01}やっぱり{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}ムリ{keep:01}よ、{speed:03}{delay}{speed:7F}あきらめま{keep:02}しょ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...I knew it. It's impossible. Let's just give up.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -658,8 +658,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}なんだ{keep:01}よ、{speed:03}{delay}{speed:7F}マ{keep:01}イ。{speed:05}{delay}{speed:7F}{nl}あきらめる{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}お前らしく{keep:01}ねぇ{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"What's with you, Mai? Givin' up ain't like you.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -673,8 +673,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…ムリなものはムリな{keep:01}の」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...If it's impossible, it's impossible.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -688,8 +688,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}植田{keep:01}さん…そ{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}どういうことで{keep:02}す？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ueda-san... what do you mean by that?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -703,8 +703,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}この森で{keep:01}は、{speed:03}{delay}{speed:7F}いくら歩い{keep:01}たって{nl}外には出られない{keep:01}わ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"In this forest, you can walk and walk and you'll never get out.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -718,8 +718,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それだけ言うと植田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}さっさと館の中に{nl}{keep:01}入って{keep:01}いってし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…彼女の言い方が{keep:01}引っかか{keep:01}る。{speed:05}{delay}{speed:7F}{nl}どういうこと{keep:01}だ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With only that, Ueda-san walked straight off into the mansion. ...The way she'd said it bothered me. What did she mean?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -733,8 +733,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}どうす{keep:01}る？{speed:05}{delay}{speed:7F}{keep:02}　{given:00}？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"What do we do, {given:00}?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}とりあえず…館に戻りま{keep:01}しょ{keep:01}う」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"For now... let's go back to the mansion.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,8 +763,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…だ{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Yeah.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,8 +778,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田{keep:01}さんに少し遅れ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺と一条{keep:01}さんも館に{keep:01}戻っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A little behind Ueda-san, Ichijo-san and I went back into the mansion too.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -793,8 +793,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{keep:01}{indent}ん{keep:02}じゃ、{speed:03}{delay}{speed:7F}俺は{nl}マイを探してくる{keep:01}わ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Right, I'm gonna go look for Mai.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -808,8 +808,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…俺{keep:01}は、{speed:03}{delay}{speed:7F}どうしよ{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...And what was I going to do?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -823,8 +823,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}と、{speed:03}{delay}{speed:7F}そこへ佐倉老人が姿を現し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Just then, Old Man Sakura appeared.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -838,8 +838,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}{family:00}{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなところで{nl}いかがされました{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"{family:00}-san, whatever are you doing in a place like that?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}あ{bang}　…佐倉{keep:02}さん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ah!! ...Sakura-san.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -868,8 +868,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…本当は逃げ出そうとしていたけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなことは言えな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}それに…佐倉老人が{nl}教えてくれた道を{nl}{keep:01}通って{keep:01}いったはずなの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}また館に{keep:01}戻ってきてし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…佐倉老人{keep:01}は、{speed:03}{delay}{speed:7F}なぜ俺に嘘{keep:01}を？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...The truth was that we'd been trying to run away, but I couldn't tell him that. Besides... we were supposed to have taken the path Old Man Sakura told me about, and yet we'd ended up back at the mansion. ...Why had Old Man Sakura lied to me?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -883,8 +883,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}い、{speed:03}{delay}{speed:7F}いや…{keep:02}ちょっと{nl}外の空気を吸い{keep:01}に。{waitline}…そういえ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}佐倉{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}町に買い物とか{nl}行かれ{keep:01}るんですよ{keep:02}ね？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"N-No, I just... stepped out for some fresh air.{waitline}...By the way, Sakura-san, you do go into town for shopping and so on, don't you?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -898,8 +898,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}週に一度くらい{keep:01}は。{speed:05}{delay}{speed:7F}{nl}食料品などを{nl}買う必要がありますか{keep:01}ら」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"Yes, about once a week. One must buy food and the like, after all.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}どう{keep:01}やっ{keep:01}て、{speed:03}{delay}{speed:7F}行かれ{keep:01}るんです{keep:01}か？{speed:05}{delay}{speed:7F}{nl}まさか…歩きでです{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"How do you get there? Surely... not on foot?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -928,8 +928,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}そのまさかです{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}ここに{keep:01}は、{speed:03}{delay}{speed:7F}車もありま{keep:02}せん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"On foot indeed, I'm afraid. We haven't so much as a car here.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -943,8 +943,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…車もないの{keep:01}か。{speed:05}{delay}{speed:7F}{nl}で{keep:01}も、{speed:03}{delay}{speed:7F}佐倉老人{keep:01}に、{speed:03}{delay}{speed:7F}ついていけば{nl}町に出られ{keep:01}るん{keep:01}じゃない{keep:01}か{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Not even a car. But if we followed Old Man Sakura, couldn't we make it to town!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -958,8 +958,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…次の買い物はいつです{keep:01}か？{waitline}お１人では大変で{keep:01}しょうから{nl}お世話に{keep:01}なっているお礼{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ご一緒し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}お荷物お持ちします{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...When is your next shopping trip?{waitline}It must be hard work on your own. To thank you for all your hospitality, let me come along and carry your bags.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,8 +973,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}昨日の{keep:01}朝、{speed:03}{delay}{speed:7F}{keep:01}行ったところですから{nl}次は一週間後になります{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"I went only yesterday morning, so the next will be a week from now.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -988,8 +988,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一週{keep:01}間{interrobang}{speed:05}{delay}{speed:7F}　{keep:01}そんなに先{keep:01}か。{speed:05}{delay}{speed:7F}{nl}ク{keep:02}ソッ、{speed:03}{delay}{speed:7F}いい考えだと{keep:01}思ったの{keep:01}に。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A week!? That long? Damn it, and I'd thought it was such a good idea.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1003,8 +1003,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}とにか{keep:01}く、{speed:03}{delay}{speed:7F}{nl}どうぞ…{keep:01}ゆっくりお部屋{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}休んでくださ{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"In any case, please... do go and have a good rest in your room.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1018,8 +1018,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}言って佐倉老人は微{keep:01}笑ん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that, Old Man Sakura smiled.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1033,8 +1033,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}……思い起こせ{keep:01}ば、{waitline}私{keep:01}も、{speed:03}{delay}{speed:7F}あなた方と同じよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}森で{keep:01}迷っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}この館にたどり着い{keep:01}たんで{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"......Now that I think back,{waitline}I too lost my way in the forest and came upon this mansion, just as all of you did.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1048,8 +1048,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}え{keep:01}えっ{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}この館は…あなたのもので{keep:01}は、{speed:03}{delay}{speed:7F}{nl}な{keep:01}かっ{keep:01}たんですか{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"What...!? You mean this mansion... wasn't yours to begin with...!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1063,8 +1063,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}違います{keep:01}よ。{waitline}この館{keep:01}も、{speed:03}{delay}{speed:7F}調度品{keep:01}も、{speed:03}{delay}{speed:7F}{nl}ここにあるもの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すべて妻のもので{keep:01}す。{waitline}私個人の持ち物な{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}ほ{keep:01}とんどありま{keep:01}せん{keep:01}…。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"No, it was not.{waitline}The mansion, the furnishings, everything you see here belongs to my wife.{waitline}I have hardly a thing to call my own...{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…{keep:01}ちょう{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}今のあなた方と同じです{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Exactly like all of you now.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1093,8 +1093,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}えっ…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Huh...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1108,8 +1108,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}…{keep:01}おっ{keep:01}と。{speed:05}{delay}{speed:7F}{nl}いけな{keep:01}い、{speed:03}{delay}{speed:7F}{nl}そろそろ夕食の支度をしなくて{keep:01}は。{waitline}それで{keep:01}は、{speed:03}{delay}{speed:7F}{family:00}{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}また後で…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"...Oh, dear me. It is high time I started preparing dinner.{waitline}Well then, {family:00}-san, until later...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1123,8 +1123,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}はい…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ah, yes...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人は軽く会釈をする{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}キッ{keep:01}チンの方へと{keep:01}去って{keep:01}いっ{keep:01}た。{waitline}…俺{keep:01}も、自分の部屋に戻ろ{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura gave a slight bow and went off toward the kitchen.{waitline}...I decided to go back to my room too.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1153,8 +1153,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{family:00}　{given:00}{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}私はこれでも責任者で{keep:01}す。{waitline}それに私{keep:01}は、{speed:03}{delay}{speed:7F}佐倉{keep:01}さんか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}森の抜け道を教{keep:01}わっていますから{nl}大丈夫です{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{given:00} {family:00}{nl}\"Yes. I am the one in charge here, for what it's worth.{waitline}Besides, Sakura-san told me about a path out of the forest, so I'll be fine...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1168,8 +1168,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}アンタひとりで逃げ{keep:01}るん{keep:01}じゃ{keep:01}ねぇ{keep:02}ぞ{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Don't you go runnin' off on your own!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1183,8 +1183,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…大丈夫{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}…{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}大丈夫{keep:01}…。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...It'll be okay. ...I'm sure it'll be okay...{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1198,8 +1198,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……だか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}頑{keep:01}張って助けを{keep:01}呼んできて{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "......So do your best and bring back help, all right?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1213,8 +1213,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…必ず…{nl}必ず救助を連れて{keep:01}戻ってきま{keep:02}す！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...I promise... I promise I'll come back with a rescue team!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1228,8 +1228,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…わ{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}後のことは心配しなくていい{keep:01}ぞ。{speed:05}{delay}{speed:7F}{nl}俺がいるから{keep:02}な！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Got it. Don't worry about things back here. You got me, after all!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,8 +1243,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}あたしと{keep:02}ショーゴ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}みんなを守るわ{keep:01}…！{waitline}大丈{keep:01}夫！{speed:05}{delay}{speed:7F}　あたしの霊感{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここへ来てか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}グ{keep:01}～ンと強く{keep:01}なって{keep:01}るんだか{keep:02}ら{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Shogo and I will protect everybody...!{waitline}It'll be fine! My sixth sense has gotten waaay stronger since we came here!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1258,8 +1258,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…それで{keep:01}は、{speed:03}{delay}{speed:7F}{nl}皆{keep:01}さんのこ{keep:01}と、{speed:03}{delay}{speed:7F}お願いしま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Then please look after everyone for me.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1273,8 +1273,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{family:00}　{given:00}{nl}{pair}「{indent}私は{keep:02}ちょっと自信ないです{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{given:00} {family:00}{nl}\"I'm not very sure I can do it...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1288,8 +1288,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の行動が生存者全員の命を{nl}預かる{keep:01}なんて…重過ぎ{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The lives of all the survivors riding on what I did... It was too heavy a burden.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1303,8 +1303,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…わ{keep:01}かった{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}あたしが{keep:02}ショーゴと一緒に行{keep:01}く。{speed:05}{delay}{speed:7F}{nl}それでいいで{keep:03}しょ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...Okay, fine. I'll go with Shogo. That'll do, right?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1318,8 +1318,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:02}ちっ！{speed:05}{delay}{speed:7F}　腰抜け{keep:02}が！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Tch! Gutless coward!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1333,8 +1333,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "結{keep:01}局、{speed:03}{delay}{speed:7F}{nl}一条{keep:01}さんと植田{keep:01}さんの２人{keep:01}が、{speed:03}{delay}{speed:7F}{nl}森を抜けて外に助けを呼びに{nl}行くことに{keep:01}なっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺は…神田{keep:01}さんの様子を{nl}見に行くことにし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "In the end, it was decided that Ichijo-san and Ueda-san would go through the forest and get help from outside. As for me... I decided to go and check on Kanda-san.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1348,8 +1348,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…こうして俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}たったひとりで森を抜{keep:01}け、{speed:03}{delay}{speed:7F}{nl}助けを呼びに行くことに{keep:01}なっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...And so I set out through the forest, all alone, to get help.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,8 +1363,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人が教えてくれた道{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すぐに見つ{keep:01}かっ{keep:01}た。{waitline}この調子な{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}もうすぐ森を抜けられそう{keep:01}だ。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}早足で森の中を{keep:01}進んで{keep:01}行っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I soon found the path Old Man Sakura had told me about.{waitline}At this rate, I'd be through the forest before long.{waitline}I hurried on through the trees.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1378,8 +1378,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……どれくらい歩いただろう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...How long had we been walking?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1393,8 +1393,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}やっ{keep:01}た！{speed:05}{delay}{speed:7F}　出口だ{keep:01}…{bang}{nl}森の出口にたどり着い{keep:01}たん{keep:01}だ！{waitline}{keep:01}すっかり気が楽に{keep:01}なった俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}目の前に広がる日のあたる空間へ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}駆け出していた{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! The way out...!! I'd made it to the edge of the forest!{waitline}With a great weight off my mind, I broke into a run toward the sunlit clearing that opened up before me...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,8 +1408,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}………{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"......!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1423,8 +1423,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そこに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}信じられない光景が広{keep:01}がってい{keep:01}た。{waitline}{keep:01}さっき出発したはずのあの館{keep:01}が、{speed:03}{delay}{speed:7F}{nl}俺の目の前にある{keep:01}…。{speed:05}{delay}{speed:7F}{nl}これは一体…どういうこと{keep:01}なん{keep:01}だ{interrobang}{page}…ま{keep:01}た、{speed:03}{delay}{speed:7F}{nl}道に{keep:01}迷ってし{keep:01}まったの{keep:01}か？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...There before me was an unbelievable sight.{waitline}The mansion I was supposed to have left behind was right in front of me... What on earth... was going on!?{page}...Had I lost my way again?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1438,8 +1438,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…俺{keep:01}は、{speed:03}{delay}{speed:7F}慌てて道を引き返し{keep:01}た。{waitline}{keep:01}さっき{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}焦って歩いていたか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}どこか{keep:01}で、{speed:03}{delay}{speed:7F}道を{nl}間違えてし{keep:01}まったのかもしれな{keep:01}い。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}慎重に慎重{keep:01}に、{speed:03}{delay}{speed:7F}{nl}森の中を{keep:01}進んで{keep:01}行った…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...I hurriedly turned back the way I'd come.{waitline}I'd been walking in a rush before, so maybe I'd taken a wrong turn somewhere.{waitline}Carefully, ever so carefully, I made my way through the forest...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1453,8 +1453,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……どれくらい歩いただろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}そろそろ出口に着いてもいいはず{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...How long had I been walking? I should have been reaching the way out by now.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1468,8 +1468,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}やっ{keep:01}た！{speed:05}{delay}{speed:7F}　出口だ{keep:01}…{bang}{nl}今度こそ森の出口にたどり着い{keep:01}た！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! The way out...!! This time I'd really made it to the edge of the forest!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1483,8 +1483,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}………{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"......!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1498,8 +1498,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "またして{keep:01}も、{speed:03}{delay}{speed:7F}{nl}俺の目の前に現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{color:06}あの{color:7F}{keep:01}館。{speed:05}{delay}{speed:7F}{nl}…{keep:01}なん{keep:01}だ、{speed:03}{delay}{speed:7F}これ{keep:01}は{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}どういうこと{keep:01}なん{keep:01}だ{interrobang}{page}また{keep:01}戻って来てしまう{keep:01}なんて{keep:01}…、{speed:03}{delay}{speed:7F}{nl}これは{color:04}迷いの森{color:7F}の魔力なの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}どうしたらい{keep:01}いん{keep:01}だ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Once again, what appeared before my eyes was {color:06}that{color:7F} mansion. ...What was this!? What on earth was going on!?{page}To end up back here again... Was this the magic of the {color:04}Forest of the Lost{color:7F}? What on earth was I supposed to do?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1513,8 +1513,8 @@
    "box": "choice",
    "max": null,
    "jp": "森に{keep:01}入っ{keep:01}て、出口を探す",
-   "en": "",
-   "status": "todo",
+   "en": "Look for a way out",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1528,8 +1528,8 @@
    "box": "choice",
    "max": null,
    "jp": "館へ戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Return to the mansion",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1543,8 +1543,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "とにかく…もう一{keep:01}回、{speed:03}{delay}{speed:7F}{nl}森へ{keep:01}入って出口を探そ{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway... I'd go into the forest one more time and look for the way out.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1558,8 +1558,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{speed:03}………{speed:7F}また{keep:01}だ、{speed:03}{delay}{speed:7F}チク{keep:01}ショ{keep:02}ウ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"{speed:03}.........{speed:7F}Not again, damn it!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1573,8 +1573,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そう{keep:01}やっ{keep:01}て、{speed:03}{delay}{speed:7F}森と館の間{keep:01}を、{speed:03}{delay}{speed:7F}{nl}どれくらい往復しただろう…{keep:01}…。{speed:05}{delay}{speed:7F}{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "...How many times did I go back and forth like that between the forest and the mansion...?{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1588,8 +1588,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…何度{keep:01}やって{keep:01}も、{speed:03}{delay}{speed:7F}{nl}{keep:01}こんなふうに館の前{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}戻ってきてしまうのだ{keep:01}…。{waitline}{keep:01}やっぱり…この森に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}不思議な魔力があるのかもしれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{color:04}迷いの森{color:7F}の魔力が{keep:01}…。{page}もうすぐ日が{keep:01}沈んでしま{keep:01}う。{speed:05}{delay}{speed:7F}{nl}夜になる{keep:01}と、{speed:03}{delay}{speed:7F}森を抜けるの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ますます難しく{keep:01}なってしま{keep:01}う。{speed:05}{delay}{speed:7F}{nl}…ここ{keep:01}は、{speed:03}{delay}{speed:7F}あきらめて館に戻ろ{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...No matter how often I tried, I ended up back in front of the mansion, just like this...{waitline}Maybe there really was some strange magic in this forest. The magic of the {color:04}Forest of the Lost{color:7F}...{page}The sun would be down soon. Once night fell, getting through the forest would be harder than ever. ...I'd have to give up for now and go back to the mansion.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1603,8 +1603,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…結{keep:01}局、{speed:03}{delay}{speed:7F}俺は{nl}助けを呼びに行くのを断念{keep:01}し、{speed:03}{delay}{speed:7F}{nl}館へ{keep:01}戻った{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...In the end, I gave up on going for help and returned to the mansion...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1618,8 +1618,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{family:00}{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなところで{nl}いかがされました{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"{family:00}-san, whatever are you doing in a place like that?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1633,8 +1633,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}あ{bang}　…佐倉{keep:02}さん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ah!! ...Sakura-san.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1648,8 +1648,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "館の玄関に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}佐倉老人が{keep:01}立ってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…俺は佐倉老人が{nl}教えてくれた道を{nl}{keep:01}通って{keep:01}いったはずなの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}また館に{nl}{keep:01}戻ってきてし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…佐倉老人{keep:01}は、{speed:03}{delay}{speed:7F}なぜ俺に嘘{keep:01}を？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura was standing at the front door of the mansion. ...I was supposed to have taken the path Old Man Sakura told me about, and yet I'd ended up back at the mansion. ...Why had Old Man Sakura lied to me?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1663,8 +1663,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}い、{speed:03}{delay}{speed:7F}いや…{keep:02}ちょっと{nl}外の空気を吸い{keep:01}に。{waitline}…そういえ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}佐倉{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}町に買い物とか{nl}行かれ{keep:01}るんですよ{keep:02}ね？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"N-No, I just... stepped out for some fresh air.{waitline}...By the way, Sakura-san, you do go into town for shopping and so on, don't you?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1678,8 +1678,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}週に一度くらい{keep:01}は。{speed:05}{delay}{speed:7F}{nl}食料品などを{nl}買う必要がありますか{keep:01}ら」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"Yes, about once a week. One must buy food and the like, after all.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1693,8 +1693,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}どう{keep:01}やっ{keep:01}て、{speed:03}{delay}{speed:7F}行かれ{keep:01}るんです{keep:01}か？{speed:05}{delay}{speed:7F}{nl}まさか…歩きでです{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"How do you get there? Surely... not on foot?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1708,8 +1708,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}そのまさかです{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}ここに{keep:01}は、{speed:03}{delay}{speed:7F}車もありま{keep:02}せん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"On foot indeed, I'm afraid. We haven't so much as a car here.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1723,8 +1723,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…車もないの{keep:01}か。{speed:05}{delay}{speed:7F}{nl}…で{keep:01}も、{speed:03}{delay}{speed:7F}佐倉老人についていけば{nl}町に出られる{keep:01}じゃない{keep:01}か{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Not even a car. ...But if I followed Old Man Sakura, I could make it to town, couldn't I!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1738,8 +1738,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}次の買い物はいつです{keep:01}か？{waitline}お１人では大変で{keep:01}しょうから{nl}お世話に{keep:01}なっているお礼{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ご一緒し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}お荷物お持ちします{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"When is your next shopping trip?{waitline}It must be hard work on your own. To thank you for all your hospitality, let me come along and carry your bags.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1753,8 +1753,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}昨日の{keep:01}朝、{speed:03}{delay}{speed:7F}{keep:01}行ったところですから{nl}次は一週間後になります{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"I went only yesterday morning, so the next will be a week from now.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1768,8 +1768,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一週{keep:01}間{interrobang}{speed:05}{delay}{speed:7F}　{keep:01}そんなに先{keep:01}か。{speed:05}{delay}{speed:7F}{nl}いい考えだと{keep:01}思ったの{keep:01}に。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A week!? That long? And I'd thought it was such a good idea.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1783,8 +1783,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}とにか{keep:01}く、{speed:03}{delay}{speed:7F}{nl}どうぞ…{keep:01}ゆっくりお部屋{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}休んでくださ{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"In any case, please... do go and have a good rest in your room.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1798,8 +1798,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}言って佐倉老人は微{keep:01}笑ん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that, Old Man Sakura smiled.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1813,8 +1813,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}……思い起こせ{keep:01}ば、{waitline}私{keep:01}も、{speed:03}{delay}{speed:7F}あなた方と同じよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}森で{keep:01}迷っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}この館にたどり着い{keep:01}たんで{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"......Now that I think back,{waitline}I too lost my way in the forest and came upon this mansion, just as all of you did.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1828,8 +1828,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}え{keep:01}えっ{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}この館は…あなたのもので{keep:01}は、{speed:03}{delay}{speed:7F}{nl}な{keep:01}かっ{keep:01}たんですか{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"What...!? You mean this mansion... wasn't yours to begin with...!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1843,8 +1843,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}違います{keep:01}よ。{waitline}この館{keep:01}も、{speed:03}{delay}{speed:7F}調度品{keep:01}も、{speed:03}{delay}{speed:7F}{nl}ここにあるもの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すべて妻のもので{keep:01}す。{waitline}私個人の持ち物な{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}ほ{keep:01}とんどありま{keep:01}せん{keep:01}…。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"No, it was not.{waitline}The mansion, the furnishings, everything you see here belongs to my wife.{waitline}I have hardly a thing to call my own...{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1858,8 +1858,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…{keep:01}ちょう{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}今のあなた方と同じです{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Exactly like all of you now.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1873,8 +1873,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}えっ…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Huh...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1888,8 +1888,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}…{keep:01}おっ{keep:01}と。{speed:05}{delay}{speed:7F}{nl}いけな{keep:01}い、{speed:03}{delay}{speed:7F}{nl}そろそろ夕食の支度をしなくて{keep:01}は。{waitline}それで{keep:01}は、{speed:03}{delay}{speed:7F}{family:00}{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}また後で…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura{nl}\"...Oh, dear me. It is high time I started preparing dinner.{waitline}Well then, {family:00}-san, until later...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1903,8 +1903,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}はい…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ah, yes...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1918,8 +1918,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人は軽く会釈をする{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}キッ{keep:01}チンの方へと{keep:01}去って{keep:01}いっ{keep:01}た。{page}………一条{keep:01}さん達{keep:01}に、{speed:03}{delay}{speed:7F}{nl}計画が失敗したこと{keep:01}を、{speed:03}{delay}{speed:7F}{nl}話しておかないといけな{keep:01}い。{page}救助が来ないと{keep:01}知った{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}どんなに{keep:01}がっかりするだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}営業失格だ！』{keep:01}{unindent}っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}怒鳴られるかもしれないな{keep:01}…。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}そんなことを考えていると…{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura gave a slight bow and went off toward the kitchen.{page}......I had to tell Ichijo-san and the others that the plan had failed.{page}How disappointed would they be when they found out no rescue was coming? They might yell at me, 'You're a failure as a salesman!' ...I was just thinking that when...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1933,8 +1933,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{keep:02}{indent}{given:00}{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"{given:00}!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1948,8 +1948,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}一条{keep:03}さん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ah, Ichijo-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1963,8 +1963,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}ずい{keep:01}ぶん遅{keep:01}かった{keep:01}じゃ{keep:01}ねぇ{keep:01}か。{nl}もう{keep:01}帰って来{keep:01}ねぇのかと{keep:01}思ってた{keep:01}ぜ。{nl}…それ{keep:01}で？{waitline}救助隊{keep:01}は、いつ来{keep:01}るん{keep:02}だ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Took ya long enough. I was startin' to think you weren't comin' back. ...So?{waitline}When's the rescue team gettin' here?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1978,8 +1978,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}そ、{speed:03}{delay}{speed:7F}それが{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"W-Well, about that...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1993,8 +1993,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}何だ{keep:01}よ、{speed:03}{delay}{speed:7F}{keep:01}はっきり言え{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"What? Spit it out.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2008,8 +2008,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}救助隊は…来ま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}私は…森から出られな{keep:01}かっ{keep:01}たんで{keep:01}す。{waitline}{keep:01}進んで{keep:01}も、{speed:03}{delay}{speed:7F}{keep:01}進んで{keep:01}も、{nl}ここに{keep:01}戻って来てし{keep:01}まって…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"The rescue team... isn't coming. I... couldn't get out of the forest.{waitline}No matter how far I went, I just kept ending up back here...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2023,8 +2023,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……{keep:02}チッ！　使え{keep:01}ねぇ奴だ{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"......Tch! Useless.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2038,8 +2038,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "吐き捨てるようにそう言う{keep:01}と、{speed:03}{delay}{speed:7F}{nl}一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}くるりと背中を向け{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo-san spat out the words and turned his back on me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2053,8 +2053,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}あ{keep:01}の、{speed:03}{delay}{speed:7F}一条{keep:01}さん{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Um, Ichijo-san...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2068,8 +2068,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}部屋に戻{keep:01}るんだ{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}今夜{keep:01}も、{speed:03}{delay}{speed:7F}ここに泊まらせてもら{keep:01}うんだ{keep:01}ろ？{speed:05}{delay}{speed:7F}{nl}佐倉のジイ{keep:01}サンもそのつもりだろうし{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"I'm goin' back to my room! We're stayin' here again tonight, ain't we? I bet old Sakura's figurin' on it too.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2083,8 +2083,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}え、{speed:03}{delay}{speed:7F}ええ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Y-Yes, well...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2098,8 +2098,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…{keep:01}だった{keep:01}ら、{speed:03}{delay}{speed:7F}夕食まで{nl}どこで何してようと俺の勝手だ{keep:02}ろ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Then where I go and what I do till dinner's my own business, right?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2113,8 +2113,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}あま{keep:01}り、{speed:03}{delay}{speed:7F}危険なことは…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Please don't do anything too dangerous...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2128,8 +2128,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…心配{keep:01}すん{keep:01}な。{nl}おとなしく部屋にいるだけ{keep:01}だ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Quit worryin'. I'm just gonna sit in my room like a good boy.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2143,8 +2143,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}言っ{keep:01}て、{speed:03}{delay}{speed:7F}一条{keep:01}さんは階段を駆け上が{keep:01}り、{speed:03}{delay}{speed:7F}{nl}２階の自室の方へと姿を消し{keep:01}た。{waitline}…俺{keep:01}も、{speed:03}{delay}{speed:7F}自分の部屋に戻ろ{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that, Ichijo-san ran up the stairs and disappeared toward his room on the second floor.{waitline}...I decided to go back to my room too.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2158,8 +2158,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2173,8 +2173,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -10,8 +10,8 @@
    "box": "item",
    "max": 14,
    "jp": "省吾のライター",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo's Lighter",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "item",
    "max": 6,
    "jp": "マッチ",
-   "en": "",
-   "status": "todo",
+   "en": "Matches",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "item",
    "max": 8,
    "jp": "ウォッカ",
-   "en": "",
-   "status": "todo",
+   "en": "Vodka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "item",
    "max": 16,
    "jp": "消毒用アルコール",
-   "en": "",
-   "status": "todo",
+   "en": "Rubbing Alcohol",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "item",
    "max": 8,
    "jp": "白い封筒",
-   "en": "",
-   "status": "todo",
+   "en": "White Envelope",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "item",
    "max": 10,
    "jp": "みどり人形",
-   "en": "",
-   "status": "todo",
+   "en": "Midori Doll",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "item",
    "max": 8,
    "jp": "ハンカチ",
-   "en": "",
-   "status": "todo",
+   "en": "Handkerchief",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "item",
    "max": 8,
    "jp": "小さな鍵",
-   "en": "",
-   "status": "todo",
+   "en": "Tiny Key",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "item",
    "max": 6,
    "jp": "クルミ",
-   "en": "",
-   "status": "todo",
+   "en": "Walnut",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "item",
    "max": 14,
    "jp": "ドラナイ攻略本",
-   "en": "",
-   "status": "todo",
+   "en": "DKG Guidebook",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "box": "item",
    "max": 32,
    "jp": "バー・どん底スペシャルサービス券",
-   "en": "",
-   "status": "todo",
+   "en": "Bar Rock Bottom Coupon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "box": "inventory",
    "max": 14,
    "jp": "所持アイテム：",
-   "en": "",
-   "status": "todo",
+   "en": "Items Held:",
+   "status": "done",
    "notes": ""
   }
  ]

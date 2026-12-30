@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『口ほどにもないやん、{nl}ほな行こかダイク！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'All talk, the lot of ya! C'mon, Daiku, let's go!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "チャランポ：『今日は勇気を出して、{nl}ダイクちゃんを{page}デートに誘いに来たのなの～。{page}だから、連れてってほしくないのなの～！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Charampo: 'Today I got up my courage{page}and came to ask Daiku-chan on a date, you know~!{page}So I don't want you taking him away, you know~!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "ゴンザレス：『ダイクちゃーん、{page}君の為にセンチなポエムを{nl}作ってきたぜっベイベ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Gonzales: 'Daiku-chaaan!{page}I wrote a sentimental poem just for you, baby!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『うわぁ、なんやぁこいつら！？{nl}俺とは別世界の住人や！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Whoa, what's with these guys?! They live in a whole different world from me!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "クリフ：『ダイク、なんだこの連中は？{page}父さんはお前を{nl}そのような子に育てた覚えはないぞ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Cliff: 'Daiku, who are these people?{page}Your father doesn't remember raising you to be that kind of boy!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『と、父さんいつの間に！？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'D-Dad, when did you get here?!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『まいったなぁ、オヤジと変人が{nl}相手かいなぁ…』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Aw, geez. Now I gotta take on his old man and a bunch of weirdos...'{page}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics redraws (not started). Last build on 2026-12-31 at 02:58 AEDT is the phase 5 marker disc, SHA-1 `d27f58d574ec37cae21b042e1132aef927442553`. Plain build still produces the identity image.
+- **Phase:** 6. Translation and graphics redraws (all 7,503 entries in English, lint 0 problems; story review by chapter and graphics redraws in progress). Last build on 2026-12-31 at 02:58 AEDT is the phase 5 marker disc, SHA-1 `d27f58d574ec37cae21b042e1132aef927442553`. Plain build still produces the identity image.
 - **Done:**
   - **Phase 0:** Tools fetched, hooks wired, `build.py` + `check.py` + identity test, doctor passes, `emu.py --selfcheck` passes, owner's standing answers in `docs/decisions.md`.
   - **Phase 1 (Research and recon):** Complete and documented in `docs/re/` (`disc.md`, `compression.md`, `text.md`, `scripts.md`, `graphics.md`). Verified:

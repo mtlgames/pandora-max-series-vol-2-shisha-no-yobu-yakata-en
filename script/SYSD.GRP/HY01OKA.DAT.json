@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "　{nl}　{nl}　{nl}　　　これは私が小学生の時の{nl}　　夏休みに起{keep:01}こった出来事で{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": " {nl} {nl} {nl}   This is something that happened{nl}  during summer vacation, when I was{nl}  in elementary school.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "家族で{keep:02}キャンプに出かけた先の湖{keep:01}で、{speed:03}{delay}{speed:7F}{nl}私は父親にねだ{keep:01}り、{speed:03}{delay}{speed:7F}観光客向けの{nl}釣りの{keep:01}セットを{keep:01}買ってもらいまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}ただの棒のような釣り竿{keep:01}に、{speed:03}{delay}{speed:7F}{nl}釣り{keep:01}針、{speed:03}{delay}{speed:7F}そして生餌が{keep:01}セットに{keep:01}なった{nl}簡単なものでした{keep:01}が、{speed:03}{delay}{speed:7F}子供が遊ぶのには{nl}十分すぎるものでし{keep:01}た。{page}そして{keep:02}キャンプから帰宅{keep:01}後、{speed:03}{delay}{speed:7F}{nl}その釣り{keep:01}セットは玄関の傘立ての中に{nl}放置されたま{keep:01}ま、{speed:03}{delay}{speed:7F}私たち家族の記憶からは{nl}忘れ去られて{keep:01}いったので{keep:01}す。{page}それから何週間が{keep:01}経ったので{keep:01}しょう{keep:01}か。{speed:06}{delay}{speed:7F}{nl}ある{keep:01}日、{speed:03}{delay}{speed:7F}私はふと思い立{keep:01}ち、{speed:03}{delay}{speed:7F}{nl}傘立ての中の釣り{keep:01}セットを{nl}取り出してみまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そこで私が見たものは{keep:01}…。{page}{keep:02}チャック付きの透明なビ{keep:01}ニールの{nl}小袋の中{keep:01}で、{speed:03}{delay}{speed:7F}おがくずにまみれなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}ごそごそと蠢く黒光りする集{keep:01}団。{page}……蝿でし{keep:01}た。{page}そ{keep:01}う、{speed:03}{delay}{speed:7F}釣り{keep:01}セットに付いていた生餌{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ウジムシ{keep:01}だったので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}捨てられずに放置されていたそれ{keep:01}は、{speed:03}{delay}{speed:7F}小袋の中で死に絶えることな{keep:01}く、{speed:03}{delay}{speed:7F}蛹にな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}羽化していたので{keep:01}す。{page}あの時の恐怖{keep:01}を、{speed:03}{delay}{speed:7F}{nl}私は未だに忘れることができま{keep:02}せん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "My family had gone camping, and at the lake there I pestered my father into buying me a fishing set made for tourists. It was a simple thing, just a fishing rod that was little more than a stick, a hook, and some live bait, but it was more than enough for a child to play with.{page}After we came home from the camping trip, the fishing set was left sitting in the umbrella stand by the front door, and it faded from my family's memory.{page}How many weeks went by, I wonder? One day, on a sudden whim, I took the fishing set out of the umbrella stand. And what I saw there was...{page}Inside a small, clear plastic bag with a zipper, covered in sawdust, a gleaming black swarm, rustling and squirming.{page}...They were flies.{page}Yes, the live bait that came with the fishing set had been maggots. And left there without being thrown away, they hadn't died off in their little bag. They had turned into pupae, and then they had hatched.{page}To this day, I still can't forget the horror of that moment.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

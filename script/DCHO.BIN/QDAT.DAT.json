@@ -10,8 +10,8 @@
    "box": "question",
    "max": 49,
    "jp": "『詩人館』はゲームクリアに関係あるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Is the Poets' Hall required?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "question",
    "max": 49,
    "jp": "筆記試験で落とされてしまうのですが？",
-   "en": "",
-   "status": "todo",
+   "en": "I keep failing the written test!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "question",
    "max": 49,
    "jp": "『ごちゃちる』の続編は出るの？",
-   "en": "",
-   "status": "todo",
+   "en": "Will 'Gochachiru' continue?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "question",
    "max": 49,
    "jp": "第２章で宿屋に泊まれず話が進めません。",
-   "en": "",
-   "status": "todo",
+   "en": "Chapter 2's inns are all full!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "question",
    "max": 49,
    "jp": "敵にも得意な直接攻撃が存在するの？",
-   "en": "",
-   "status": "todo",
+   "en": "Do enemies have specialties?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "question",
    "max": 49,
    "jp": "３Ｄ迷路がなかなかクリアできません。",
-   "en": "",
-   "status": "todo",
+   "en": "I can't clear the 3D mazes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "question",
    "max": 49,
    "jp": "デートできる女の子は何人いるの？",
-   "en": "",
-   "status": "todo",
+   "en": "How many girls can you date?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "question",
    "max": 49,
    "jp": "キャラクターの相性度を見る事はできないの？",
-   "en": "",
-   "status": "todo",
+   "en": "Can I view character affinity?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "question",
    "max": 49,
    "jp": "エンディングはいくつあるの？",
-   "en": "",
-   "status": "todo",
+   "en": "How many endings are there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "question",
    "max": 49,
    "jp": "武器・防具屋のアルバイト攻略法は？",
-   "en": "",
-   "status": "todo",
+   "en": "Any tips for the armory job?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "box": "question",
    "max": 49,
    "jp": "宝箱のトラップはいろいろあるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Are there various chest traps?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "box": "question",
    "max": 49,
    "jp": "ポーカーで儲ける方法があれば教えて！",
-   "en": "",
-   "status": "todo",
+   "en": "How do I make money at poker?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "box": "question",
    "max": 49,
    "jp": "ブラックジャックで儲ける方法はあるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Can I make money at blackjack?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -179,8 +179,8 @@
    "box": "question",
    "max": 49,
    "jp": "スロットでガッポリ儲けるには？",
-   "en": "",
-   "status": "todo",
+   "en": "How do I win big at the slots?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "question",
    "max": 49,
    "jp": "ブルーグラスでアルバイトした方がいいの？",
-   "en": "",
-   "status": "todo",
+   "en": "Is the Bluegrass job worth it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -205,8 +205,8 @@
    "box": "question",
    "max": 49,
    "jp": "最初のプリルの質問にはどんな意味が？",
-   "en": "",
-   "status": "todo",
+   "en": "What are Prill's questions for?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -218,8 +218,8 @@
    "box": "question",
    "max": 49,
    "jp": "アルバイトで貰えるのはお金だけなの？",
-   "en": "",
-   "status": "todo",
+   "en": "Do jobs pay only in money?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "box": "question",
    "max": 49,
    "jp": "女の子とのデート発生条件を教えて！",
-   "en": "",
-   "status": "todo",
+   "en": "How do I get dates with girls?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -244,8 +244,8 @@
    "box": "question",
    "max": 49,
    "jp": "『暁の三竜士』とは闘えるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Can I fight the Knights of Dawn?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -257,8 +257,8 @@
    "box": "question",
    "max": 49,
    "jp": "お金・経験値を稼ぐ方法を教えて！",
-   "en": "",
-   "status": "todo",
+   "en": "How do I earn money and EXP?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -270,8 +270,8 @@
    "box": "question",
    "max": 49,
    "jp": "サハギンの洞窟の崖が登れません！",
-   "en": "",
-   "status": "todo",
+   "en": "Can't climb Sahuagin Cave cliff!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "question",
    "max": 49,
    "jp": "ミニゲームだけを楽しむには？",
-   "en": "",
-   "status": "todo",
+   "en": "How do I play just minigames?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -296,8 +296,8 @@
    "box": "question",
    "max": 49,
    "jp": "おすすめの武器があれば教えてください。",
-   "en": "",
-   "status": "todo",
+   "en": "Which weapons do you suggest?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -309,8 +309,8 @@
    "box": "question",
    "max": 49,
    "jp": "質問の選択肢で話が勝手に進んじゃった！",
-   "en": "",
-   "status": "todo",
+   "en": "The story skipped my choice!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "box": "question",
    "max": 49,
    "jp": "戦闘を短く、最小ダメージで終了するには？",
-   "en": "",
-   "status": "todo",
+   "en": "Quick wins with little damage?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "box": "question",
    "max": 49,
    "jp": "ティナをデートに誘っても失敗ばかりで…。",
-   "en": "",
-   "status": "todo",
+   "en": "Tina always turns me down...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -348,8 +348,8 @@
    "box": "question",
    "max": 49,
    "jp": "最終章のマイケル達に勝つ方法を教えて！",
-   "en": "",
-   "status": "todo",
+   "en": "How do I beat Michael's team?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -361,8 +361,8 @@
    "box": "question",
    "max": 49,
    "jp": "隠しパラメータはいくつあるの？",
-   "en": "",
-   "status": "todo",
+   "en": "How many hidden stats exist?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "box": "question",
    "max": 49,
    "jp": "武器・防具はお店以外でも手に入るの？",
-   "en": "",
-   "status": "todo",
+   "en": "Can I find gear outside shops?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "question",
    "max": 49,
    "jp": "ヴィゴの岩壁のアカルシアの宝石はどこ？",
-   "en": "",
-   "status": "todo",
+   "en": "Where is Vigo's Akarsia jewel?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -400,8 +400,8 @@
    "box": "question",
    "max": 49,
    "jp": "ランキングで１位になるといいことあるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Any perks for ranking No. 1?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -413,8 +413,8 @@
    "box": "question",
    "max": 49,
    "jp": "『百人抜き』の攻略法を教えて！",
-   "en": "",
-   "status": "todo",
+   "en": "Tips for '100-Man Gauntlet'?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -426,8 +426,8 @@
    "box": "question",
    "max": 49,
    "jp": "研修生ランキングで１位になりたい！",
-   "en": "",
-   "status": "todo",
+   "en": "I want to be the No. 1 trainee!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -439,8 +439,8 @@
    "box": "question",
    "max": 49,
    "jp": "雑貨屋等でのバイトのコツを教えて！",
-   "en": "",
-   "status": "todo",
+   "en": "Tips for general store jobs?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -452,8 +452,8 @@
    "box": "question",
    "max": 49,
    "jp": "第２章のマリアンにもう一度会いたい！",
-   "en": "",
-   "status": "todo",
+   "en": "Meet Chapter 2's Marian again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -465,8 +465,8 @@
    "box": "question",
    "max": 49,
    "jp": "クリアに必要なレベルはどれくらい？",
-   "en": "",
-   "status": "todo",
+   "en": "What level will I need to win?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -478,8 +478,8 @@
    "box": "question",
    "max": 49,
    "jp": "女の子とのデートで相性度を上げるには？",
-   "en": "",
-   "status": "todo",
+   "en": "How do dates raise affinity?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -491,8 +491,8 @@
    "box": "question",
    "max": 49,
    "jp": "デートイベントの終了法則は？",
-   "en": "",
-   "status": "todo",
+   "en": "What makes a date event end?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "box": "question",
    "max": 49,
    "jp": "重要アイテムを取り損ねた！",
-   "en": "",
-   "status": "todo",
+   "en": "I missed a key item!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "box": "question",
    "max": 49,
    "jp": "宝箱の罠を解除する技能ってあるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Can a skill disarm chest traps?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "question",
    "max": 49,
    "jp": "主人公を泳がせる方法はあるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Can I make the hero swim?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -543,8 +543,8 @@
    "box": "question",
    "max": 49,
    "jp": "勇者の杖など重要アイテムの使い道は？",
-   "en": "",
-   "status": "todo",
+   "en": "Uses for Hero's Staff and such?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -556,8 +556,8 @@
    "box": "question",
    "max": 49,
    "jp": "湖でパットにボートを漕がせるには？",
-   "en": "",
-   "status": "todo",
+   "en": "How do I make Pat row a boat?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -569,8 +569,8 @@
    "box": "question",
    "max": 49,
    "jp": "おまけで『外伝』があるって本当ですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Is there really a 'Side Story'?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,8 +582,8 @@
    "box": "question",
    "max": 49,
    "jp": "ラストボスは登場しないの？",
-   "en": "",
-   "status": "todo",
+   "en": "Does the last boss not appear?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -595,8 +595,8 @@
    "box": "question",
    "max": 49,
    "jp": "あのタートス教官と闘いたい！",
-   "en": "",
-   "status": "todo",
+   "en": "Let me fight Instructor Tartos!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -608,8 +608,8 @@
    "box": "question",
    "max": 49,
    "jp": "リリスを倒す事はできるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Can you beat Lilith?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -621,8 +621,8 @@
    "box": "question",
    "max": 49,
    "jp": "リリスの一番好きな食べ物って何ですか？",
-   "en": "",
-   "status": "todo",
+   "en": "What's Lilith's favorite food?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -634,8 +634,8 @@
    "box": "question",
    "max": 49,
    "jp": "クリア後のデータは全部引き継がれるの？",
-   "en": "",
-   "status": "todo",
+   "en": "Will all clear data carry over?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -647,8 +647,8 @@
    "box": "question",
    "max": 49,
    "jp": "最強の連携技を教えてください。",
-   "en": "",
-   "status": "todo",
+   "en": "What's the strongest combo?",
+   "status": "done",
    "notes": ""
   }
  ]

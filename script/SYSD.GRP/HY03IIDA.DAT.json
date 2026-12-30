@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "友達の彼氏が体験した話{keep:01}なんだけど{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}その{keep:01}人、{speed:03}{delay}{speed:7F}バイクが好き{keep:01}で、{speed:03}{delay}{speed:7F}{nl}夜中に一人でよく{keep:01}走って{keep:01}たん{keep:01}だっ{keep:01}て。{speed:05}{delay}{speed:7F}{nl}ある夜に{keep:01}ね、{speed:03}{delay}{speed:7F}暗い{keep:01}トンネルに{keep:01}入った{keep:01}時、{speed:03}{delay}{speed:7F}{nl}先の方に赤いス{keep:01}ポーツ{keep:01}カーが見え{keep:01}て、{speed:03}{delay}{speed:7F}{nl}どうやらア{keep:01}ベックが{keep:01}乗ってるらし{keep:01}かっ{keep:01}たん{keep:01}だ。{page}{keep:01}彼、{speed:03}{delay}{speed:7F}から{keep:01}かってやろうと{keep:01}思ったのか{keep:01}な、{speed:03}{delay}{speed:7F}{nl}そのス{keep:01}ポーツ{keep:01}カーをものすごい勢いで{nl}追いかけたらしいの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}そしたらス{keep:01}ポーツ{keep:01}カーの方も{nl}ス{keep:01}ピード上げて逃げ{keep:01}てっ{keep:02}ちゃっ{keep:01}て。{page}彼もさらにス{keep:01}ピード上げて{nl}追いかけようとし{keep:01}たんだけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}その日は白いＴ{keep:01}シャツ一枚{keep:01}だった{keep:01}し、{speed:03}{delay}{speed:7F}{nl}事{keep:01}故って大怪我したらまずい{keep:01}な、{speed:03}{delay}{speed:7F}と{keep:01}思っ{keep:01}て、{nl}{speed:03}{delay}{speed:7F}ア{keep:01}ベック追いかけるのやめ{keep:01}たん{keep:01}だっ{keep:01}て。{page}それから{keep:01}なんだよ{keep:02}ねー、{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あの{keep:01}トンネルにはア{keep:01}ベックの{keep:01}乗った車を{nl}猛ス{keep:01}ピードで追いかけてくる{nl}白い幽霊が出{keep:01}る」{keep:01}{unindent}{speed:05}{delay}{delay}{speed:7F}って噂が広{keep:01}まった{keep:01}の。{speed:06}{delay}{delay}{speed:7F}{nl}{keep:01}ホントだ{keep:01}よ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "So this is something that happened to my friend's boyfriend. He was into motorcycles, and he used to go riding by himself a lot in the middle of the night. Then one night, he rode into this dark tunnel and saw a red sports car up ahead, and it looked like there was a couple in it.{page}I guess he felt like messing with them, 'cause he went chasing after that sports car at some crazy speed. And then the sports car sped up too and tried to get away.{page}He was going to speed up even more and keep after them, but all he had on that day was a white T-shirt, and he figured it'd be bad if he crashed and got really hurt, so he quit chasing them.{page}And you know what? It was right after that. \"In that tunnel, there's a white ghost that comes chasing after cars with couples in them at incredible speed.\"{beat:052} That's the rumor that started going around.{beat:062}{nl}It's true, I swear.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

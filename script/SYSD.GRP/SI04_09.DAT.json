@@ -13,8 +13,8 @@
    "max": null,
    "jp": "序章・待ち合わせ場所",
    "dup": "SLPS_025_00664",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: Meeting Place",
+   "status": "done",
    "notes": ""
   },
   {
@@ -28,8 +28,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺達{keep:01}は、{speed:03}{delay}{speed:7F}森の中に足を踏み入れ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その途{keep:01}端、{speed:03}{delay}{speed:7F}激しい目眩と悪感が{nl}俺を{keep:01}襲っ{keep:01}た。{speed:05}{delay}{speed:7F}何{keep:01}なん{keep:01}だ、{speed:03}{delay}{speed:7F}この感覚{keep:01}は。{speed:05}{delay}{speed:7F}{nl}尋常{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}この森{keep:01}は、{speed:03}{delay}{speed:7F}何か違{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "We set foot in the forest. The moment we did, I was hit by violent dizziness and a chill. What was this feeling? It wasn't normal. Something about this forest was different.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -43,8 +43,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}お{keep:01}い、{speed:03}{delay}{speed:7F}どうし{keep:01}たんだ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}そんなとこでうずく{keep:01}まってねえ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}さっさと行こう{keep:01}ぜ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Hey, what's with you? Quit squattin' there and let's get goin'.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -58,8 +58,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}なん{keep:01}だ？{speed:05}{delay}{speed:7F}　彼は何ともないの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}この息苦し{keep:01}さ、{speed:03}{delay}{speed:7F}この悪{keep:01}寒、{speed:03}{delay}{speed:7F}{nl}感じているのは俺だけなの{keep:01}か？{waitline}ふと見る{keep:01}と、{speed:03}{delay}{speed:7F}一条{keep:01}さんの隣で{keep:01}は、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さんが{keep:01}きょ{keep:01}とんとしてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}どうや{keep:01}ら、{speed:03}{delay}{speed:7F}彼女も何ともないらし{keep:01}い。{waitline}ということ{keep:01}は、{speed:03}{delay}{speed:7F}俺の体調が{nl}悪いだけなの{keep:01}か？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "What? He was fine? This suffocating feeling, this chill... was I the only one who felt it?{waitline}I glanced over. Beside Ichijo-san, Ueda-san was looking at me blankly. Apparently there was nothing wrong with her, either.{waitline}So was I just feeling under the weather?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -73,8 +73,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}ね{keep:01}え、{speed:03}{delay}{speed:7F}どうし{keep:02}ちゃった{keep:01}の？{speed:05}{delay}{speed:7F}{nl}急がない{keep:01}と、{speed:03}{delay}{speed:7F}夜に{keep:01}なっ{keep:01}ちゃう{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}それと{keep:01}も、{speed:03}{delay}{speed:7F}気分悪い{keep:02}の？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Hey, what's the matter with you? If we don't hurry, it'll be night, y'know. Or are you feeling sick?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…い{keep:01}え、{speed:03}{delay}{speed:7F}大丈夫ですか{keep:01}ら」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...No, I'm all right.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -103,8 +103,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}何とか立ち上が{keep:01}り、{speed:03}{delay}{speed:7F}深く{nl}息を吐い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "I managed to get to my feet and let out a deep breath.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -118,8 +118,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "楽に{keep:01}なったというより{keep:01}は、{speed:03}{delay}{speed:7F}{nl}どうにか慣れてきたという感じ{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "It wasn't so much that I felt better as that I was somehow getting used to it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -133,8 +133,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "２人を先頭{keep:01}に、{speed:03}{delay}{speed:7F}俺達３人は森を奥へと{nl}{keep:01}進んで{keep:01}いっ{keep:01}た。{wait}本{keep:01}来、{speed:03}{delay}{speed:7F}俺が先頭を{nl}務めなければならないのだろう{keep:01}が、{speed:03}{delay}{speed:7F}{nl}彼らはおかまいなしに{keep:01}どん{keep:01}どん先へ{nl}{keep:01}行ってしま{keep:01}う。{wait}俺{keep:01}は、{speed:03}{delay}{speed:7F}何とか{nl}付いていくのが{keep:01}やっと{keep:01}だっ{keep:01}た。{page}それにして{keep:01}も、{speed:03}{delay}{speed:7F}道のない{keep:01}こんな森を{nl}まるで自分の庭のように２人は{nl}{keep:01}進んでい{keep:01}く。{waitline}まる{keep:01}で、{speed:03}{delay}{speed:7F}この森を熟知している{keep:01}か、{speed:03}{delay}{speed:7F}{nl}別荘の位置を{keep:01}知っているかのよう{keep:01}だ。{page}どれほどの時間が経過しただろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}太陽は沈み始{keep:01}め、{speed:03}{delay}{speed:7F}辺りは{keep:01}うっすらと{nl}暗く{keep:01}なってき{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With the two of them in the lead, we headed deeper into the forest.{wait} By rights I should have been the one leading the way, but they went charging on ahead without a care.{wait} It was all I could do to keep up.{page}Even so, there was no path in this forest, and the two of them were walking through it as if it were their own backyard.{waitline}It was almost as if they knew this forest inside out, or knew where the villa was.{page}How much time had gone by? The sun had begun to set, and it was slowly getting dim around us.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -148,8 +148,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は次第に不安に{keep:01}なってき{keep:01}た。{speed:05}{delay}{speed:7F}{nl}相変わら{keep:01}ず、{speed:03}{delay}{speed:7F}気分は優れな{keep:01}い。{waitline}これは本当{keep:01}に、{speed:03}{delay}{speed:7F}{nl}俺の体調のせいなのだろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}それ{keep:01}に、{speed:03}{delay}{speed:7F}この森は{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}{nl}いつまで続くのだろう{keep:01}か。{waitline}俺達{keep:01}は、{speed:03}{delay}{speed:7F}本当にこの森を{nl}抜けられるのだろう{keep:01}か？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Little by little, I was growing uneasy. I still didn't feel well.{waitline}Was that really just my own health? And how long did this forest go on, anyway?{waitline}Were we really going to make it out of here?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -163,8 +163,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}よ{keep:01}お、{speed:03}{delay}{speed:7F}本当にこの先{keep:01}に、{speed:03}{delay}{speed:7F}{nl}別荘が{keep:01}あんのか{keep:01}よ？{speed:05}{delay}{speed:7F}{nl}本当にこの方向でい{keep:01}いんだ{keep:02}な？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Hey, is there really a villa up ahead? You sure this is the right way?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "突然立ち止{keep:01}まった彼{keep:01}は、{speed:03}{delay}{speed:7F}俺を睨み付け{nl}吐き捨てるように{keep:01}言っ{keep:01}た。{waitline}俺に{keep:01}は、{speed:03}{delay}{speed:7F}彼の{keep:01}言っている意味が{nl}一瞬わからな{keep:01}かっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "He stopped all of a sudden, glared at me, and spat out the words.{waitline}For a moment I didn't understand what he meant.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,8 +193,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:02}は？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"What?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -208,8 +208,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}疲れもあ{keep:01}り、{speed:03}{delay}{speed:7F}間の抜けた声で{nl}答え{keep:01}た。{speed:05}{delay}{speed:7F}勝手に先を歩い{keep:01}て、{speed:03}{delay}{speed:7F}{nl}その言い草はない{keep:01}もん{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I was tired, too, and my answer came out sounding stupid. He was the one who'd gone marching on ahead. He had some nerve talking to me like that.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -223,8 +223,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}お{keep:01}い！{speed:05}{delay}{speed:7F}　{keep:01}あんたが{keep:01}こっちの{nl}方向{keep:01}だって{keep:01}いっ{keep:01}たんだろう{keep:01}が！{speed:05}{delay}{speed:7F}{nl}{keep:01}何、{speed:03}{delay}{speed:7F}ぼ{keep:01}けっとし{keep:01}てんだ{keep:02}よ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Hey! You're the one who said it was this way! What're ya spacin' out for!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -238,8 +238,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…確か{keep:01}に、{speed:03}{delay}{speed:7F}俺はこの森の先に別荘が{nl}あるようなことは{keep:01}言ったかもしれな{keep:01}い。{waitline}しか{keep:01}し、{speed:03}{delay}{speed:7F}{keep:01}コンパスもなく森に入{keep:01}り、{speed:03}{delay}{speed:7F}{nl}ただ闇雲に歩いておきなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}正しい方向もないものだろ{keep:01}う。{waitline}俺が何も答えずに{keep:01}黙っている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}彼はいらいらした様子で怒{keep:01}鳴っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...True, I may have said something to the effect that the villa was on the other side of this forest.{waitline}But we'd gone into the forest without a compass and just blundered along. There was no such thing as \"the right way.\"{waitline}When I kept quiet and gave no answer, he shouted at me in irritation.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}お{keep:01}い。{speed:05}{delay}{speed:7F}{keep:01}あんたが{keep:01}こっち{keep:01}だって{nl}いうから来{keep:01}たん{keep:01}じゃねえ{keep:01}か！{speed:05}{delay}{speed:7F}{nl}責任{keep:01}とってくれよ{keep:02}な！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Hey. We only came this way 'cause you said so! You better take responsibility for this!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…しか{keep:01}し、{speed:03}{delay}{speed:7F}そのようなことを{nl}{keep:01}おっ{keep:01}しゃられましても…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...But, sir, even if you put it that way...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "まさ{keep:01}に、{speed:03}{delay}{speed:7F}八つ当たり{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}{keep:01}そんなことを俺に{keep:01}突っかかられても{nl}どう責任を取れというの{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "He was just taking it out on me. He could pick a fight with me over it all he liked, but how was I supposed to take responsibility for that?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -298,8 +298,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{keep:01}{indent}ったく{keep:02}よぉ！{speed:05}{delay}{speed:7F}{nl}{keep:01}こっちにこ{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}こっちにこ{keep:01}いって{nl}言うから付いてきたら……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Damn it! You kept goin' 'Come this way, come this way,' so we followed ya, and now...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -313,8 +313,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:02}え？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": " Huh?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -328,8 +328,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼{keep:01}は、{speed:03}{delay}{speed:7F}言葉を止{keep:01}め、{speed:03}{delay}{speed:7F}目を丸くして{nl}俺を見{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "He broke off and stared at me, wide-eyed.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -343,8 +343,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…{keep:02}ちょっ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:02}ショー{keep:01}ゴ。{speed:05}{delay}{speed:7F}{nl}{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}変だ{keep:01}よ。{speed:05}{delay}{speed:7F}彼{keep:01}じゃない{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}あの声は彼{keep:01}じゃない{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...Hey, Shogo. Something's, like, weird. It's not him. That voice isn't his.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -358,8 +358,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田{keep:01}さん{keep:01}も、{speed:03}{delay}{speed:7F}真剣な顔をして{nl}声を震わせてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}{keep:01}声？{speed:05}{delay}{speed:7F}　{keep:01}声って何{keep:01}だ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ueda-san looked serious, too, and her voice was trembling. Voice? What voice?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}お、{speed:03}{delay}{speed:7F}お{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}アンタ{keep:01}じゃないのか{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}俺達を{keep:01}呼んだ{keep:01}声」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"H-Hey. That wasn't you? That voice callin' us?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -388,8 +388,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}声？{speed:05}{delay}{speed:7F}　私は別に何も{keep:01}しゃ{keep:01}べって{nl}いま{keep:01}せん{keep:01}が」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"A voice? I haven't said anything in particular.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -403,8 +403,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}そうだ{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:01}だっ{keep:01}て、{speed:03}{delay}{speed:7F}彼は私たちの{nl}後ろを歩いてい{keep:01}たんだ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}声は前から聞こえてきた{keep:02}もん。{waitline}どうし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}今まで気が付かな{keep:01}かっ{keep:01}たんだ{keep:02}ろ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"That's right. I mean, he was walking behind us, y'know? And the voice was coming from in front.{waitline}How come we didn't notice till now?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…彼らが何を{keep:01}言っているの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}俺には{keep:01}さっぱり{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}しか{keep:01}し、{speed:03}{delay}{speed:7F}{nl}明らかに様子は変{keep:01}だ。{waitline}彼らの表情は冗談を{keep:01}言っている{nl}ものではな{keep:01}い。{page}彼ら{keep:01}は、{speed:03}{delay}{speed:7F}誰かの声を聞いていたの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}その声に導かれて{nl}{keep:01}こんな森の奥まで{keep:01}やってきたと{nl}いうのだろう{keep:01}か。{waitline}まさ{keep:01}か、{speed:03}{delay}{speed:7F}{keep:01}そんな馬鹿な話が…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...I had no idea what they were talking about. But something was clearly wrong.{waitline}From the looks on their faces, they weren't joking.{page}Had they been hearing somebody's voice? And had that voice led them all the way into the depths of this forest?{waitline}No, that was ridiculous...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -433,8 +433,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……{keep:02}じゃ、{speed:03}{delay}{speed:7F}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}誰の声{keep:01}なん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}{keep:01}お、{speed:03}{delay}{speed:7F}お{keep:01}い、{speed:03}{delay}{speed:7F}俺達は何で{keep:01}こんなところに{nl}い{keep:01}るんだ{keep:01}よ。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Th-Then whose voice was it? H-Hey, what the hell are we doin' in a place like this?{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -448,8 +448,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}あんた{keep:01}だ！{speed:05}{delay}{speed:7F}{nl}{keep:01}あんたの責任だから{keep:01}な！{speed:05}{delay}{speed:7F}{nl}何か{keep:01}あった{keep:01}ら、{speed:03}{delay}{speed:7F}{keep:01}あんたを訴えてや{keep:02}る！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "It's you! This is your fault! Anything happens to us, I'm gonna sue ya!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -463,8 +463,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}俺を指差し声を震わせ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo-san pointed at me, his voice shaking.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -478,8 +478,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}怖い{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:02}ショー{keep:01}ゴ、{speed:03}{delay}{speed:7F}どうしよ{keep:02}う！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"I'm scared. Shogo, what are we gonna do!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -493,8 +493,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そし{keep:01}て、{speed:03}{delay}{speed:7F}植田{keep:01}さんが{keep:01}ぴったりと{nl}一条{keep:01}さんに寄り{keep:01}添っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そのとき{keep:01}だっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ueda-san pressed herself up against Ichijo-san. It was at that moment.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -508,8 +508,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}お…お{keep:01}い！{speed:05}{delay}{speed:7F}　{keep:01}あ、{speed:03}{delay}{speed:7F}{keep:01}あんたの後{keep:01}ろ。{speed:05}{delay}{speed:7F}{nl}…後{keep:02}ろ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"H... Hey! B-Behind you. ...Behind you!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -523,8 +523,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}大きく目を見開{keep:01}き、{speed:03}{delay}{speed:7F}{nl}{keep:01}いっそう声を震わせ{keep:01}た。{waitline}後{keep:01}ろ？{speed:05}{delay}{speed:7F}{nl}俺の後ろに何かいるというの{keep:01}か？{waitline}そう言え{keep:01}ば、{speed:03}{delay}{speed:7F}何か気配を感じ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}何{keep:01}だ？{speed:05}{delay}{speed:7F}　{keep:01}こんな森の奥深く{keep:01}で、{speed:03}{delay}{speed:7F}{nl}俺の後ろに何がいるというの{keep:01}だ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo-san's eyes opened wide, and his voice shook even harder.{waitline}Behind me? Was he saying there was something behind me?{waitline}Now that he mentioned it, I could feel some kind of presence. What was it? This deep in the forest, what could possibly be behind me?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -538,8 +538,8 @@
    "box": "choice",
    "max": null,
    "jp": "ふりかえる",
-   "en": "",
-   "status": "todo",
+   "en": "Turn around",
+   "status": "done",
    "notes": ""
   },
   {
@@ -553,8 +553,8 @@
    "box": "choice",
    "max": null,
    "jp": "一条{keep:01}さんと話す",
-   "en": "",
-   "status": "todo",
+   "en": "Talk to Ichijo-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:02}ちょ、{speed:03}{delay}{speed:7F}{keep:02}ちょっと{keep:01}待ってください{keep:01}よ、{speed:03}{delay}{speed:7F}{nl}一条{keep:02}さん。{speed:05}{delay}{speed:7F}{nl}おどか{keep:01}しっこはなしです{keep:01}よ。{waitline}私の後ろに{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}{nl}何もいるわけない{keep:01}じゃないです{keep:01}か」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"P-Please, wait a minute, Ichijo-san. No trying to scare me, now.{waitline}There couldn't possibly be anything behind me.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そういう俺の声{keep:01}も、{speed:03}{delay}{speed:7F}明らかに{nl}震えてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼が冗談を{keep:01}言っていないこと{keep:01}は、{speed:03}{delay}{speed:7F}{nl}その目を見れば明らか{keep:01}だ。{waitline}そし{keep:01}て、{speed:03}{delay}{speed:7F}俺も背中に異質な空気を{nl}背{keep:01}負っているのを感じてい{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "But my own voice was clearly shaking, too. One look at his eyes told me that he wasn't joking.{waitline}And I could feel it as well, something alien in the air, weighing on my back.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -598,8 +598,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}う{keep:07}わーーーーっ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Waaaaagh!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -613,8 +613,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}い{keep:08}やぁーーーーっ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Nooooooo!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -628,8 +628,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}あ…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ah...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -643,8 +643,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺が手を差し伸ばしたときに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}もう２人とも闇の中に{nl}逃げ{keep:01}去ってし{keep:01}まっ{keep:01}た。{waitline}…何{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}俺の後ろ{keep:01}に、{speed:03}{delay}{speed:7F}何がいるというの{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}俺の後ろに何かがい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}その気配が{keep:01}はっきりとわか{keep:01}る。{page}何者か{keep:01}が、{speed:03}{delay}{speed:7F}俺の後ろに{keep:01}立ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}俺を{keep:01}じっと見詰めてい{keep:01}る。{waitline}振り返るべき{keep:01}か？{speed:05}{delay}{speed:7F}　…しか{keep:01}し、{speed:03}{delay}{speed:7F}{nl}もし振り{keep:01}返って取り返しの{nl}つかないことに{keep:01}なってし{keep:01}まった{keep:01}ら。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "By the time I reached out my hand, they had both fled into the darkness.{waitline}...What was it? What was behind me? There was definitely something there. I could feel its presence clearly.{page}Someone, or something, was standing behind me. And staring straight at me.{waitline}Should I turn around? ...But what if I turned around, and there was no undoing it?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -658,8 +658,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そいつ{keep:01}は、{speed:03}{delay}{speed:7F}ぴたりと俺の{nl}後ろに{keep:01}立ったまま動かな{keep:01}い。{speed:05}{delay}{speed:7F}静寂の{keep:01}中、{speed:03}{delay}{speed:7F}{nl}俺の荒い息遣いだけが聞こえてい{keep:01}る。{waitline}一条{keep:01}さんたちの後を追おうにも俺の足は{nl}{keep:01}コンク{keep:01}リートで固められたかのよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ぴたりと動かなく{keep:01}なってい{keep:01}た。{page}震え{keep:01}て、{speed:03}{delay}{speed:7F}足が動かな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}根が生えてし{keep:01}まったよう{keep:01}だ。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}地面に凍り付いた足を{nl}何とかはが{keep:01}し、{speed:03}{delay}{speed:7F}{keep:01}ゆっくりと歩を進め{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…一{keep:01}歩、{speed:03}{delay}{speed:7F}…二{keep:01}歩。{page}俺の後ろにいる何か{keep:01}は、{speed:03}{delay}{speed:7F}{nl}同じ距離を保ちなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}一緒に移動してくるのがわか{keep:01}る。{waitline}俺の足は三歩目を踏み出すことが{nl}でき{keep:01}ず、{speed:03}{delay}{speed:7F}再び地面に凍り付い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}身体の震えが止まらな{keep:01}い。{waitline}これ以{keep:01}上、{speed:03}{delay}{speed:7F}前に歩くことができな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}全身がこのまま固{keep:01}まってしまいそう{keep:01}だ。{page}…俺は死ぬの{keep:01}か？{waitline}…振り返ろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}俺の後ろにいるものが何なの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}{keep:01}はっきりと確かめるべき{keep:01}だ。{waitline}俺は{keep:01}ゆっくりと後ろを振り向い{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "It stood right behind me and didn't move. In the silence, all I could hear was my own ragged breathing.{waitline}I wanted to go after Ichijo-san and Ueda-san, but my feet wouldn't budge, as if they'd been set in concrete.{page}I was shaking, and my feet wouldn't move. It was as if they'd put down roots.{waitline}Somehow I pried my frozen feet off the ground and slowly walked forward. ...One step. ...Two steps.{page}I could tell that the thing behind me was moving with me, always keeping the same distance.{waitline}My feet couldn't take a third step. They froze to the ground again. I couldn't stop shaking.{waitline}I couldn't walk any farther. My whole body felt as if it were about to go rigid.{page}...Am I going to die?{waitline}...I'll turn around. I should see for myself exactly what's behind me.{waitline}Slowly, I turned to look.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -673,8 +673,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の目{keep:01}が、{speed:03}{delay}{speed:7F}後ろに立つ{color:04}存在{color:7F}を{nl}捉えた瞬{keep:01}間、{speed:03}{delay}{speed:7F}俺の心は崩れ落{keep:01}ち、{speed:03}{delay}{speed:7F}{nl}そして精神は崩壊し{keep:01}た。{waitline}…それ{keep:01}は、{speed:03}{delay}{speed:7F}見てはならないも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}…この世に{keep:01}あってはならないも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}越えてはならぬ一線{keep:01}を、{speed:03}{delay}{speed:7F}{nl}俺は超えてし{keep:01}まったのだ…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The instant my eyes caught the {color:04}presence{color:7F} standing behind me, my heart crumbled, and my mind collapsed.{waitline}...It was something that must not be seen. ...Something that must not exist in this world. I had crossed a line that must never be crossed...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -688,8 +688,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}俺を指差したまま{nl}震えてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}目{keep:01}は、{speed:03}{delay}{speed:7F}俺を見ていな{keep:01}い。{speed:05}{delay}{speed:7F}俺を通り越し{nl}後ろにいる何かを凝視してい{keep:01}る。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}恐る恐る{nl}振り{keep:01}返ってみることにし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo-san was still pointing at me and trembling. His eyes weren't on me. They were looking past me, staring at something behind me.{waitline}Fearfully, I decided to turn around and see.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -703,8 +703,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そこに{keep:01}は、{speed:03}{delay}{speed:7F}一組の{keep:01}カップルが{nl}{keep:01}立ってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その青白い顔{keep:01}に、{speed:03}{delay}{speed:7F}俺は一瞬{nl}言葉を{keep:01}失っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...A couple was standing there. Their faces were so pale that for a moment I was lost for words.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -718,8 +718,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}……どう{keep:01}も」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...Hello.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -733,8 +733,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}ほんの少し開いた唇か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}ぼそぼそと蚊の泣くような声で呟い{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The man murmured it through barely parted lips, in a voice as faint as a mosquito's whine.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}ど、{speed:03}{delay}{speed:7F}どうも{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"H-Hello...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -763,8 +763,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "つられて俺も挨拶した{keep:01}が、{speed:03}{delay}{speed:7F}気味悪さが{nl}消えたわけではな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I found myself returning the greeting, but that didn't make it any less creepy.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -778,8 +778,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女{nl}{pair}「{indent}…道に{keep:01}迷ってし{keep:01}まっ{keep:01}て」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Woman{nl}\"...We've lost our way.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -793,8 +793,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女もま{keep:01}た、{speed:03}{delay}{speed:7F}消えてしまいそうな{nl}か細い声で呟い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}半開きの唇がほ{keep:01}とんど動かないの{keep:01}が、{speed:03}{delay}{speed:7F}{nl}より不気味{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The woman, too, murmured in a thin voice that seemed about to fade away. Her half-open lips hardly moved, which made it even eerier.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -808,8 +808,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}…あなたたち{keep:02}は？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...And you?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -823,8 +823,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}私たちも{keep:01}迷ってし{keep:01}まっ{keep:01}たんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}失礼です{keep:01}が、{speed:03}{delay}{speed:7F}このあたりに別荘は{nl}ありま{keep:01}せん{keep:01}か？{waitline}そうでなけれ{keep:01}ば、{speed:03}{delay}{speed:7F}どこか休める{nl}場所か何か…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"We've gotten lost as well. Pardon me for asking, but is there a villa anywhere around here?{waitline}Or if not, somewhere we could rest, or anything at all...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -838,8 +838,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}……さ{keep:01}あ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...Who knows?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "聞くだけ無駄{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}彼らもまた{nl}道に{keep:01}迷ってし{keep:01}まったの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}辺りの地理に詳しいはずがな{keep:01}い。{waitline}…しか{keep:01}し、{speed:03}{delay}{speed:7F}彼らは何のためにこの森に{nl}{keep:01}入ったのだろう{keep:01}か。{speed:05}{delay}{speed:7F}それ{keep:01}に、{speed:03}{delay}{speed:7F}{keep:01}まったく{nl}{keep:01}焦っているようには見えないのだ{keep:01}が。{page}どうし{keep:01}て、{speed:03}{delay}{speed:7F}こうも落ち着いて{nl}いられるのだろ{keep:01}う。{waitline}それにして{keep:01}も、{speed:03}{delay}{speed:7F}{keep:01}こんな状況で{nl}人と出会えることは心強{keep:01}い。{speed:05}{delay}{speed:7F}{nl}こういう時{keep:01}は、{speed:03}{delay}{speed:7F}１人でも多い方{keep:01}が、{speed:03}{delay}{speed:7F}{nl}安心できるもの{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There had been no point in asking. They were lost, too. They could hardly be familiar with the area.{waitline}...But what had they come into this forest for? And they didn't look the least bit worried.{page}How could they stay so calm?{waitline}Still, it was reassuring to run into somebody in a situation like this. At times like these, the more people there are, even by one, the safer you feel.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -868,8 +868,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}…それ{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}行きま{keep:01}しょう{keep:01}か」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...Well then, shall we go?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -883,8 +883,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}え？{speed:05}{delay}{speed:7F}　行{keep:01}くっ{keep:01}て、{speed:03}{delay}{speed:7F}どこへです{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Huh? Go? Go where?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -898,8 +898,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}…森の出口を探しにです{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...To look for the way out of the forest.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…{keep:01}あ、{speed:03}{delay}{speed:7F}は{keep:01}あ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Ah. Right.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -928,8 +928,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そういう{keep:01}と、{speed:03}{delay}{speed:7F}２人はまるで{nl}森から出られる方向でも{nl}{keep:01}知っているかのように{keep:01}ゆっくりと{nl}歩き始め{keep:01}た。{waitline}明かりもな{keep:01}い、{speed:03}{delay}{speed:7F}暗い森の海{keep:01}を。{speed:05}{delay}{speed:7F}{nl}それにして{keep:01}も、{speed:03}{delay}{speed:7F}何と不気味な{nl}{keep:01}カップルなのだろう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that, the two of them slowly began to walk, as if they actually knew which way led out of the forest.{waitline}Off into the dark sea of trees, without a light. What an eerie couple they were.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -943,8 +943,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}だ。{speed:05}{delay}{speed:7F}一条{keep:01}さんと植田{keep:02}さん。{speed:05}{delay}{speed:7F}{nl}気にな{keep:01}り、{speed:03}{delay}{speed:7F}俺は振り{keep:01}返っ{keep:01}た。{speed:05}{delay}{speed:7F}{waitline}…いな{keep:01}い。{speed:05}{delay}{speed:7F}どこに{keep:01}行っ{keep:01}たん{keep:01}だ？{page}今の今まで一緒にいたの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}まさか突然現れた{keep:01}カップルに驚いて{nl}逃げて{keep:01}いってし{keep:01}まったというの{keep:01}か。{waitline}{keep:01}そん{keep:01}な、{speed:03}{delay}{speed:7F}馬鹿{keep:01}な。{speed:05}{delay}{speed:7F}{nl}何{keep:01}も、{speed:03}{delay}{speed:7F}逃げなくてもいいだろう{keep:01}に。{speed:05}{delay}{speed:7F}{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}どこに{keep:01}行ったというの{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "That was right. Ichijo-san and Ueda-san. Suddenly concerned, I looked back.{waitline}...They were gone. Where did they go?{page}They'd been with me until just now. Had they been so startled by the couple appearing out of nowhere that they'd run away?{waitline}That was crazy. They didn't have to run. Where on earth had they gone?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -958,8 +958,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}…彼ら{keep:01}は、{speed:03}{delay}{speed:7F}も{keep:01}う、{speed:03}{delay}{speed:7F}行きまし{keep:01}た」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...They've already gone.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -973,8 +973,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "先程の男{keep:01}が、{speed:03}{delay}{speed:7F}突然耳元でささやい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The man from before suddenly whispered in my ear.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -988,8 +988,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:02}え？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Huh?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1003,8 +1003,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "行{keep:01}くっ{keep:01}て、{speed:03}{delay}{speed:7F}どこへ{keep:01}行っ{keep:01}たん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}…それ{keep:01}に、{speed:03}{delay}{speed:7F}どうしてそれを彼が{nl}{keep:01}知ってい{keep:01}るん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}彼{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}いったい何者{keep:01}なん{keep:01}だ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Gone? Gone where? ...And how did he know that? Who on earth was he?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1018,8 +1018,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "突{keep:01}然、{speed:03}{delay}{speed:7F}男は目の前に回り{keep:01}込んでき{keep:01}た。{speed:05}{delay}{speed:7F}{nl}滑るよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}…まるで氷の上でも歩くかのよう{keep:01}に。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "All at once the man came around in front of me. He seemed to glide... as if he were walking on ice.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1033,8 +1033,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}……私{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}いったい誰なのか……{waitline}{keep:01}今、{speed:03}{delay}{speed:7F}そう{keep:01}思ったで{keep:03}しょ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...'Who on earth is he?'...{waitline}That's what you were thinking just now, isn't it?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1048,8 +1048,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:02}え？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Huh?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1063,8 +1063,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "逃げなけれ{keep:01}ば！{speed:05}{delay}{speed:7F}{nl}この男は危険{keep:01}だ。{speed:05}{delay}{speed:7F}人間{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}俺の本能{keep:01}が、{speed:03}{delay}{speed:7F}そう忠告してい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}俺はきびすを返{keep:01}し、{speed:03}{delay}{speed:7F}振り向い{keep:01}た。{waitline}が…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I had to run! This man was dangerous. He wasn't human. My instincts were warning me. I turned on my heel and spun around.{waitline}But...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そこに{keep:01}は、{speed:03}{delay}{speed:7F}連れの女が待ち構えてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}女{keep:01}は、{speed:03}{delay}{speed:7F}不気味に{keep:01}笑ってい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There, lying in wait, was the woman who was with him. She was smiling eerily.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1093,8 +1093,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女{nl}{pair}「{indent}…ね{keep:01}え、{speed:03}{delay}{speed:7F}一緒にいま{keep:01}しょう{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:02}ねぇ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Woman{nl}\"...Stay with us, won't you? Please?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1108,8 +1108,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}女を振り払うとがむ{keep:01}しゃらに{nl}走り出し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}逃げなけれ{keep:01}ば。{speed:05}{delay}{speed:7F}こいつらか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}逃げなけれ{keep:01}ば！{waitline}俺は{keep:01}残った力を振り絞り森を{keep:01}走っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ただとにかく息の続く限{keep:01}り、{speed:03}{delay}{speed:7F}{nl}{keep:01}走っ{keep:01}た。{speed:05}{delay}{speed:7F}{keep:01}走っ{keep:01}た、{speed:03}{delay}{speed:7F}{keep:01}走っ{keep:01}た、{speed:03}{delay}{speed:7F}{keep:01}走った{keep:01}…。{waitline}そして…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I shook the woman off and broke into a frantic run. I had to get away. I had to get away from them!{waitline}I squeezed out every bit of strength I had left and ran through the forest. I just ran, for as long as my breath held out. I ran and ran and ran...{waitline}And then...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1123,8 +1123,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "まだ森は続いてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}森{keep:01}は、{speed:03}{delay}{speed:7F}見事に完成された迷宮とし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺を完全に飲み{keep:01}込んでし{keep:01}まったよう{keep:01}だ。{waitline}も{keep:01}う、{speed:03}{delay}{speed:7F}これ以上走れな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}がっくりとひざを落とし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The forest still went on. It was a labyrinth, perfect and complete, and it seemed to have swallowed me whole.{waitline}I couldn't run anymore. I dropped to my knees.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}…さ{keep:01}あ、{speed:03}{delay}{speed:7F}そろそろ行こう{keep:01}か」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...Now then, it's about time we were going.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1153,8 +1153,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{keep:01}は、{speed:03}{delay}{speed:7F}そこに{keep:01}立ってい{keep:01}た。{waitline}……い{keep:01}や、{speed:03}{delay}{speed:7F}足はな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}見えないのではな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}彼のひざから下は{keep:01}ぼんやりと{nl}透けてい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The man was standing there.{waitline}...No. He had no feet. It wasn't that I couldn't see them. From the knees down, he was hazy and transparent.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1168,8 +1168,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女{nl}{pair}「{indent}…さ{keep:01}あ、{speed:03}{delay}{speed:7F}行きま{keep:01}しょう{keep:01}よ。{speed:05}{delay}{speed:7F}私たちの世界{keep:01}へ」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "Woman{nl}\"...Come, let's go. To our world.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1183,8 +1183,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女{keep:01}も、{speed:03}{delay}{speed:7F}そこに浮いてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}同じ{keep:01}く、{speed:03}{delay}{speed:7F}ひざから下は消えてい{keep:01}た。{waitline}も{keep:01}う、{speed:03}{delay}{speed:7F}俺には逃げる気力は失せてい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The woman was there, too, floating. Like him, she faded away below the knees.{waitline}I no longer had the will to run.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1198,8 +1198,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}…僕たちの結婚を{keep:01}ね、{speed:03}{delay}{speed:7F}{nl}誰も許してくれな{keep:01}かっ{keep:01}たん{keep:01}だ。{waitline}愛する僕たち{keep:01}を、{speed:03}{delay}{speed:7F}{nl}{keep:01}みんなが引き裂こうとした…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...Nobody would let us get married, you see.{waitline}We loved each other, and they all tried to tear us apart...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1213,8 +1213,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女{nl}{pair}「{indent}…そ{keep:01}う。{speed:05}{delay}{speed:7F}そうな{keep:01}の。{speed:05}{delay}{speed:7F}{nl}だか{keep:01}ら、{speed:03}{delay}{speed:7F}２人で逃げた{keep:01}の。{speed:05}{delay}{speed:7F}この森{keep:01}に。{waitline}それから{keep:01}ずっ{keep:01}と、{speed:03}{delay}{speed:7F}この森から{nl}出られな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}出口を探し{keep:01}て、{speed:03}{delay}{speed:7F}出口を探して{nl}もうどれくらいさま{keep:01}よったかし{keep:01}ら。{waitline}で{keep:01}も、{speed:03}{delay}{speed:7F}出口は見つからな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}永遠に…{keep:01}…、{speed:03}{delay}{speed:7F}そ{keep:01}う、{speed:03}{delay}{speed:7F}永遠に…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Woman{nl}\"...Yes. That's right. So the two of us ran away. Into this forest.{waitline}And ever since, we haven't been able to leave. Looking for the way out, looking for the way out... I wonder how long we've been wandering.{waitline}But we can't find it. Not ever... No, not ever...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1228,8 +1228,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}…さ{keep:01}あ、{speed:03}{delay}{speed:7F}行こ{keep:01}う。{speed:05}{delay}{speed:7F}出口を探し{keep:01}に」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Man{nl}\"...Now, let's go. Let's look for the way out.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,8 +1243,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺はこの森で死{keep:01}に、{speed:03}{delay}{speed:7F}そして永遠の{nl}さまよい人となるのだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}待つの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}次に出口を探してくれるものを…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I would die in this forest, and then I would wander it forever. And I would wait. Wait for the next person who would look for the way out with us...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1258,8 +1258,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "しか{keep:01}し、{speed:03}{delay}{speed:7F}俺に大事な話が{nl}あるというのなら{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}このまま無視するわけにもいかな{keep:01}い。{waitline}まだ時間はある{keep:01}し、{speed:03}{delay}{speed:7F}{keep:02}ちょっと話を聞く{nl}程度なら構わないだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}それ{keep:01}に、{speed:03}{delay}{speed:7F}{keep:01}どんな話なのか興味があ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}噴水の側の彼女に近づい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Still, if she had something important to tell me, I couldn't very well just ignore her.{waitline}I had time to spare, and it couldn't hurt to hear her out for a bit. Besides, I was curious what it was about. I walked up to the girl by the fountain.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1273,8 +1273,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…あの{keep:01}う。{speed:05}{delay}{speed:7F}君か{keep:01}い？{speed:05}{delay}{speed:7F}{nl}僕に話があ{keep:01}るっていう子{keep:02}は？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"...Um, was it you? The girl who wanted to talk to me?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1288,8 +1288,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}{keep:03}きゃっ。{speed:05}{delay}{speed:7F}…恥ずかし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}で{keep:01}も、{speed:03}{delay}{speed:7F}そうで{keep:01}す。{speed:05}{delay}{speed:7F}あ{keep:01}あ、{speed:03}{delay}{speed:7F}どうしよ{keep:01}う」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Eek! ...I'm so embarrassed. But yes, that's me. Oh, what do I do?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1303,8 +1303,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そういう{keep:01}と、{speed:03}{delay}{speed:7F}彼女は頬を{keep:01}真っ赤に染め{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……{keep:01}か、{speed:03}{delay}{speed:7F}かわい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}なんてかわいい子{keep:01}なん{keep:01}だ。{page}まる{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}ドラ{keep:01}ゴンナイツ・グロリア{keep:01}ス』{unindent}の…{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "With that, she blushed bright red. ...S-So cute. What an incredibly cute girl.{page}It was as if she were from 'Dragon Knights Glorious.' She was just like...{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1318,8 +1318,8 @@
    "box": "choice",
    "max": null,
    "jp": "リリス・{keep:01}ランバル{keep:01}ディ",
-   "en": "",
-   "status": "todo",
+   "en": "Lilith Lambardi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1333,8 +1333,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ポー{keep:01}チェ・パト{keep:01}ラン{keep:01}ジュ",
-   "en": "",
-   "status": "todo",
+   "en": "Poche Patrange",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1348,8 +1348,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ティナ・カ{keep:01}ラット",
-   "en": "",
-   "status": "todo",
+   "en": "Tina Carat",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1363,8 +1363,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ボーボ・{keep:01}ゲンタツ",
-   "en": "",
-   "status": "todo",
+   "en": "Bobo Gentatsu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1378,8 +1378,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ボーボに{keep:01}そっくり{keep:01}じゃない{keep:01}か。{waitline}{keep:03}うーん、{speed:03}{delay}{speed:7F}{keep:01}ボーボがもし女{keep:01}だった{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}きっと{keep:01}こんな感じの女の子{keep:01}だったろ{keep:01}う。{waitline}俺はよ{keep:01}く、{speed:03}{delay}{speed:7F}人から美的感覚が異常だと{nl}いわれる{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}そんなことは{nl}お構いなし{keep:01}だ。{page}それにして{keep:01}も、{speed:03}{delay}{speed:7F}見れば見るほど{nl}{keep:01}ボーボに{keep:01}そっく{keep:01}り。{speed:05}{delay}{speed:7F}{nl}…{keep:03}うーん、{speed:03}{delay}{speed:7F}{keep:01}うっと{keep:01}り。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She was the spitting image of Bobo!{waitline}Mmm, if Bobo were a woman, I'm sure this is exactly the kind of girl he'd be.{waitline}People often tell me my sense of beauty is abnormal, but like I care.{page}Honestly, the more I looked at her, the more she looked like Bobo. ...Mmm, dreamy.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1393,8 +1393,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "リリスに{keep:01}そっくり{keep:01}じゃない{keep:01}か。{waitline}もし本当にリリスが現実に存在したとした{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}きっと{keep:01}こんな子{keep:01}だったに違いな{keep:01}い。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}何と{keep:01}いってもリリスの大{keep:02}ファン{nl}{keep:01}だったから{keep:01}な。{speed:05}{delay}{speed:7F}最近誰を見ても{nl}リリスに見える気もする{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなことはお構いなし{keep:01}だ。{page}よく食べる女の子{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}なん{keep:01}てっ{keep:01}たって{nl}一番{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She was the spitting image of Lilith!{waitline}If Lilith really existed, she would surely have been a girl just like this.{waitline}I was a huge Lilith fan, after all. Lately I'd been seeing Lilith in every girl I looked at, but like I care.{page}When all's said and done, a girl who eats a lot is the best kind of girl.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,8 +1408,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ティナに{keep:01}そっくり{keep:01}じゃない{keep:01}か。{waitline}あのタカ{keep:01}ビー{keep:01}女、{speed:03}{delay}{speed:7F}俺をずい{keep:01}ぶんと{nl}悩ませてくれ{keep:01}たっ{keep:01}け。{speed:05}{delay}{speed:7F}{nl}ああいう女の子のハイ{keep:01}ヒールで{nl}踏みつけられてみたい……{page}{keep:01}そんな願望が渦巻いていたよな{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}{keep:01}ゲームをしているとき{keep:01}は。{speed:05}{delay}{speed:7F}{nl}人に変態といわれよう{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなことはお構いなし{keep:01}だ。{page}男は女に尽くすために生きてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}それでいい{keep:01}じゃない{keep:01}か。{speed:05}{delay}{speed:7F}{nl}あ{keep:01}あ、{speed:03}{delay}{speed:7F}{keep:01}ティナ{keep:01}様。{speed:05}{delay}{speed:7F}{nl}{keep:01}もっ{keep:01}と、{speed:03}{delay}{speed:7F}俺をいじめて…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She was the spitting image of Tina!{waitline}That stuck-up woman sure had me in agony. I'd love a girl like that to grind me under her high heels...{page}Those were the desires swirling around inside me while I played the game. People can call me a pervert, but like I care.{page}Men live to serve women. What's wrong with that? Ahh, Tina-sama. Torment me more...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1423,8 +1423,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ポー{keep:01}チェに{keep:01}そっくり{keep:01}だ。{waitline}外見から性格ま{keep:01}で、{speed:03}{delay}{speed:7F}彼女は{keep:01}ポー{keep:01}チェの{nl}生き写し{keep:01}じゃない{keep:01}か。{speed:05}{delay}{speed:7F}{nl}{keep:01}ほんの少し話しただけなの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}そう思えてしま{keep:01}う。{page}実{keep:01}際、{speed:03}{delay}{speed:7F}現実に{keep:01}ポー{keep:01}チェがいたら彼女に{nl}{keep:01}そっくり…というよ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}彼女が{keep:01}ポー{keep:01}チェのモデル{keep:01}なん{keep:01}じゃないの{keep:01}か？{waitline}彼女を見ている{keep:01}と、{speed:03}{delay}{speed:7F}そう思えてしまう{nl}ほど{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She was the spitting image of Poche.{waitline}From her looks to her personality, she was Poche come to life. We'd only exchanged a few words, and I was already convinced.{page}In fact, if Poche were real, she'd look exactly like this girl... Or rather, wasn't this girl the model for Poche?{waitline}Looking at her, I could almost believe it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1438,8 +1438,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}…{keep:01}そんなに見つめないでくださ{keep:01}い、{speed:03}{delay}{speed:7F}{nl}恥ずかしく{keep:01}なっ{keep:01}ちゃ{keep:01}う、{speed:03}{delay}{speed:7F}坂上{keep:02}さん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"...Please don't stare at me like that. You're making me blush, Sakagami-san.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1453,8 +1453,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}{keep:02}え？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Huh?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1468,8 +1468,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂{keep:01}上？{waitline}突{keep:01}然、{speed:03}{delay}{speed:7F}坂上と呼ばれて驚い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}どうして彼女は俺の名前を{nl}{keep:01}知っているのだろ{keep:01}う。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}彼女のことを知らな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}なの{keep:01}に、{speed:03}{delay}{speed:7F}彼女は俺のことを{nl}{keep:01}知ってい{keep:01}る。{page}{keep:02}ひょっとし{keep:01}て、{speed:03}{delay}{speed:7F}彼女はまさか……{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami?{waitline}It startled me to hear my name all of a sudden. How did she know it?{waitline}I didn't know her. And yet she knew me.{page}Wait, could she possibly be...{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1483,8 +1483,8 @@
    "box": "choice",
    "max": null,
    "jp": "霊能力{keep:01}者？",
-   "en": "",
-   "status": "todo",
+   "en": "A psychic?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1498,8 +1498,8 @@
    "box": "choice",
    "max": null,
    "jp": "岩下{keep:02}さん？",
-   "en": "",
-   "status": "todo",
+   "en": "Iwashita-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1513,8 +1513,8 @@
    "box": "choice",
    "max": null,
    "jp": "ス{keep:01}トー{keep:02}カー？",
-   "en": "",
-   "status": "todo",
+   "en": "A stalker?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1528,8 +1528,8 @@
    "box": "choice",
    "max": null,
    "jp": "生き別れの{keep:01}妹？",
-   "en": "",
-   "status": "todo",
+   "en": "My long-lost sister?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1543,8 +1543,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}…もしかし{keep:01}て、{speed:03}{delay}{speed:7F}君の名前は{nl}岩下{keep:03}さん？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"...By any chance, is your name Iwashita-san?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1558,8 +1558,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}{keep:01}え？{speed:05}{delay}{speed:7F}　どなたです{keep:01}か、{speed:03}{delay}{speed:7F}その{keep:02}方？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Pardon? Who might that be?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1573,8 +1573,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}い{keep:01}や、{speed:03}{delay}{speed:7F}{keep:01}なんか思い付いた名前で{keep:01}…、{speed:03}{delay}{speed:7F}{nl}別に深い意味はないけれ{keep:01}ど」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Oh, it's just a name that came to me... It doesn't mean anything in particular.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1588,8 +1588,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "う{keep:01}…。{speed:05}{delay}{speed:7F}間{keep:01}違ってし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}なんか頭に{keep:01}ピンと浮{keep:01}かんだ名前を{nl}{keep:01}呼んでみたけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{keep:01}ぜん{keep:01}ぜん{nl}見当違い{keep:01}だったよう{keep:01}だ。{waitline}それにしても俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}何わけのわからないことを{nl}考えてい{keep:01}るん{keep:01}だ。{speed:05}{delay}{speed:7F}誰{keep:01}だ、{speed:03}{delay}{speed:7F}岩下{keep:01}さん{keep:01}て？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh... I'd gotten it wrong. I'd tried a name that popped into my head, but apparently I was way off the mark.{waitline}What was I thinking, anyway? It made no sense. Who's Iwashita-san?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1603,8 +1603,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "どうして俺の名前を{keep:01}知ってい{keep:01}るん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}いや{keep:01}…、{speed:03}{delay}{speed:7F}もしかしたら{nl}{keep:01}知ってい{keep:01}たん{keep:01}じゃなくて{nl}当てたのかもしれない{keep:01}ぞ。{waitline}……ということ{keep:01}は、{speed:03}{delay}{speed:7F}彼女は{nl}もしかしたら霊能力{keep:01}者{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "How did she know my name? No, wait... Maybe she didn't know it. Maybe she guessed it.{waitline}...Which meant that maybe she was a psychic!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1618,8 +1618,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…まず{keep:01}い。{speed:05}{delay}{speed:7F}{nl}俺はこの子のことを知らないの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}彼女は俺の名前を{keep:01}知ってい{keep:01}る。{waitline}まさ{keep:01}か、{speed:03}{delay}{speed:7F}彼{keep:01}女、{speed:03}{delay}{speed:7F}{keep:01}こんなかわいい顔して{nl}ス{keep:01}トー{keep:02}カー？{waitline}…{keep:01}そんなことあるわけないよ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}い{keep:01}や、{speed:03}{delay}{speed:7F}で{keep:01}も、{speed:03}{delay}{speed:7F}わからない{keep:01}ぞ。{speed:05}{delay}{speed:7F}{nl}気を付けなけれ{keep:01}ば。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...This was bad. I didn't know this girl, but she knew my name.{waitline}Don't tell me she was a stalker, with a cute face like that?{waitline}...No, there was no way. Well, but you never know. I'd better be careful.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1633,8 +1633,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…もし{keep:01}や、{speed:03}{delay}{speed:7F}彼女は俺の生き別れた妹…{nl}{keep:01}…っ{keep:01}て、{speed:03}{delay}{speed:7F}{keep:01}そんなのはいな{keep:01}いって{keep:01}ば。{speed:05}{delay}{speed:7F}{nl}{keep:02}ちょっ{keep:01}と、{speed:03}{delay}{speed:7F}危ない世界へ{nl}ト{keep:01}リップしそうに{keep:01}なってし{keep:01}まっ{keep:01}た。{waitline}で{keep:01}も、{speed:03}{delay}{speed:7F}どうして彼女は俺のことを{nl}{keep:01}知ってい{keep:01}るんだろう{keep:01}か？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Could she be my long-lost little sister...? ...Hold on, I don't have one. I'd almost tripped off into a dangerous world there.{waitline}But how did she know me?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1648,8 +1648,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}確かに僕は坂上だけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}どうして君は僕のことを{nl}{keep:01}知っている{keep:02}の？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"I'm Sakagami, all right, but how do you know who I am?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1663,8 +1663,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}あの…内緒で{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Um... it's a secret.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1678,8 +1678,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "内{keep:01}緒？{speed:05}{delay}{speed:7F}{nl}{keep:01}そん{keep:01}な、{speed:03}{delay}{speed:7F}みもふたもない答えかたを{nl}しなくてもいいだろう{keep:01}に。{waitline}見ず知らずの人間が俺の名前を{nl}{keep:01}知っている{keep:01}なんてメ{keep:01}チャク{keep:01}チャ{nl}気になる{keep:01}じゃない{keep:01}か。{speed:05}{delay}{speed:7F}{nl}そう{keep:01}だ。{speed:05}{delay}{speed:7F}それより{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A secret? She didn't have to shut me down that flatly.{waitline}When a total stranger knows my name, it bugs me like crazy. Oh, right. More to the point...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1693,8 +1693,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}それ{keep:01}で、{speed:03}{delay}{speed:7F}俺に大事な話があ{keep:01}るっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:01}どんな話な{keep:02}の？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"So, you said you had something important to tell me. What is it?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1708,8 +1708,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}あの…その…ここ{keep:01}じゃ恥ずかしくて{nl}いえま{keep:02}せん。{waitline}よろしけれ{keep:01}ば、{speed:03}{delay}{speed:7F}私の家まで{nl}きていただけま{keep:01}せん{keep:02}か？」{unindent}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Um... well... I'm too embarrassed to say it here.{waitline}If it's all right with you, would you come to my house?\"{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1723,8 +1723,8 @@
    "box": "choice",
    "max": null,
    "jp": "いいよ",
-   "en": "",
-   "status": "todo",
+   "en": "Sure",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1738,8 +1738,8 @@
    "box": "choice",
    "max": null,
    "jp": "それはだめだよ",
-   "en": "",
-   "status": "todo",
+   "en": "No, I can't do that",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1753,8 +1753,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}……それは{keep:02}ちょっと無理だな{keep:01}あ。{speed:05}{delay}{speed:7F}{nl}悪いけれ{keep:01}ど、{speed:03}{delay}{speed:7F}俺これから仕事{keep:01}なん{keep:01}だ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"...I'm afraid that's not really possible. Sorry, but I've got work now.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1768,8 +1768,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}は{keep:01}い。{speed:05}{delay}{speed:7F}{nl}それはも{keep:01}う、{speed:03}{delay}{speed:7F}よくわ{keep:01}かっていま{keep:01}す。{waitline}で{keep:01}も、{speed:03}{delay}{speed:7F}ぜひ私の家に{nl}来ていただきたいのですけれど…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Yes. I'm very well aware of that.{waitline}But I really would love for you to come to my house...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1783,8 +1783,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}困ったな{keep:01}あ。{speed:05}{delay}{speed:7F}{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}この子は何{keep:01}なん{keep:01}だ？{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "This was awkward. What was with this girl?{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1798,8 +1798,8 @@
    "box": "choice",
    "max": null,
    "jp": "わ{keep:01}かっ{keep:01}た。いいよ",
-   "en": "",
-   "status": "todo",
+   "en": "All right, sure",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1813,8 +1813,8 @@
    "box": "choice",
    "max": null,
    "jp": "だか{keep:01}ら、だめ{keep:01}なんだよ",
-   "en": "",
-   "status": "todo",
+   "en": "I told you, I can't",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1828,8 +1828,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}ご{keep:01}めん{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}俺、{speed:03}{delay}{speed:7F}どうしても仕事にいかなければ{nl}ならな{keep:01}いん{keep:01}だ。{speed:05}{delay}{speed:7F}だから{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"I'm sorry. I absolutely have to go to work. So...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1843,8 +1843,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"............\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1858,8 +1858,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "う{keep:01}わ、{speed:03}{delay}{speed:7F}この子泣き出し{keep:02}ちゃった{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}ま{keep:01}いったな{keep:01}あ。{speed:05}{delay}{speed:7F}これ{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}まるで俺が泣かしたみたい{keep:01}じゃない{keep:01}か。{speed:05}{delay}{speed:7F}{nl}た{keep:01}まんないな{keep:01}あ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, man, now she was crying. Give me a break. It looked as if I'd made her cry. I couldn't take this.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1873,8 +1873,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}そ、{speed:03}{delay}{speed:7F}{keep:01}そん{keep:01}な。{speed:05}{delay}{speed:7F}{nl}何も泣くことないだ{keep:01}ろ？{speed:05}{delay}{speed:7F}{nl}な{keep:01}あ、{speed:03}{delay}{speed:7F}泣かないでくれ{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"C-Come on. There's no need to cry, is there? Hey, please don't cry.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1888,8 +1888,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}…{keep:01}ご、{speed:03}{delay}{speed:7F}ご{keep:01}めんなさ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}変ですよ{keep:01}ね、{speed:03}{delay}{speed:7F}{keep:01}私っ{keep:01}て。{speed:05}{delay}{speed:7F}そうです{keep:01}よ、{speed:03}{delay}{speed:7F}{nl}坂上{keep:01}さんは忙し{keep:01}いんですも{keep:01}の。{waitline}{keep:01}私、{speed:03}{delay}{speed:7F}迷惑でしたよ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}…あ{keep:01}の、{speed:03}{delay}{speed:7F}これを{keep:01}読んでくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}それ{keep:01}じゃ{keep:02}あ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"...I-I'm sorry. I'm strange, aren't I? Of course. You're a busy man, Sakagami-san.{waitline}I must have been a bother to you. ...Um, please read this. Goodbye!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1903,8 +1903,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}キ{keep:02}ミ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Hey, wait!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1918,8 +1918,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼女は一枚の封筒{keep:01}を、{speed:03}{delay}{speed:7F}俺の手に{nl}滑り込ませる{keep:01}と、{speed:03}{delay}{speed:7F}恥ずかしそうに{nl}走り{keep:01}去ってし{keep:01}まっ{keep:01}た。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}渡された封筒をよく見{keep:01}た。{speed:05}{delay}{speed:7F}{nl}何だろう{keep:01}…。{speed:05}{delay}{speed:7F}手紙みたい{keep:01}だ。{speed:05}{delay}{speed:7F}しか{keep:01}し、{speed:03}{delay}{speed:7F}{nl}封筒の表には何も書いていな{keep:01}い。{page}{keep:01}おっ{keep:01}と！{speed:05}{delay}{speed:7F}　{keep:01}こんなことしている{nl}場合{keep:01}じゃない{keep:01}ぞ。{speed:05}{delay}{speed:7F}{nl}急がないと約束の時間に遅れてしま{keep:01}う。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}封筒をポ{keep:01}ケットにしまうと{nl}急いで待ち合わせ場所に向{keep:01}かっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She slipped an envelope into my hand and ran off bashfully.{waitline}I took a good look at the envelope she'd given me. What was it...? It seemed to be a letter. But there was nothing written on the front.{page}Whoops! This was no time to be standing around. If I didn't hurry, I'd be late for the meeting.{waitline}I put the envelope in my pocket and hurried to the meeting place.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1933,8 +1933,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "平日の昼下がりということも{keep:01}あっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}駅前{keep:01}に、{speed:03}{delay}{speed:7F}ほ{keep:01}とんど人影はな{keep:01}い。{waitline}……よ{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}お客様{keep:01}は、{speed:03}{delay}{speed:7F}{nl}まだいら{keep:02}しゃっていないよう{keep:01}だ。{waitline}別に遅刻したわけではない{keep:01}が、{speed:03}{delay}{speed:7F}{nl}たとえ{keep:01}ほんの少しの時間で{keep:01}も、{speed:03}{delay}{speed:7F}{nl}お客様をお待たせしたくはない{keep:01}…。{page}…さ{keep:01}て、{speed:03}{delay}{speed:7F}どこか目立つ場所で待つこと{nl}にしよ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}どこがいいか{keep:01}…。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}辺りを見回したその時{keep:01}…！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Since it was a weekday afternoon, there was hardly a soul in front of the station.{waitline}...Thank goodness. It didn't look like the clients had arrived yet.{waitline}Not that I was late, but I didn't want to keep them waiting, even for a moment...{page}...Now, then, I should wait somewhere easy to spot. Where would be good...? I was just looking around when...!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1948,8 +1948,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "うわ{keep:02}わっ！{speed:05}{delay}{speed:7F}{nl}{keep:01}な、{speed:03}{delay}{speed:7F}{keep:01}なんだ{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!{nl}Wh-What the...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1963,8 +1963,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……危ないではない{keep:03}かっ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...That was dangerous, you know!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1978,8 +1978,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "誰{keep:01}だっ{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}よろめきながら振り返る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこには…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Who was that...!? I staggered, turned around, and saw...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1993,8 +1993,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……変な男が{keep:01}立ってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}誰{keep:01}だ、{speed:03}{delay}{speed:7F}こいつ{keep:01}は。{speed:05}{delay}{speed:7F}{nl}{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}体臭が{keep:01}匂ってきそうな奴だ{keep:01}な。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...A weird man standing there. Who was this guy? He looked like the type you could smell coming.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2008,8 +2008,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}謝{keep:01}れ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Apologize.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2023,8 +2023,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "顔に見覚えは…………な{keep:01}い。{waitline}俺とぶつ{keep:01}かったのは彼だ{keep:01}な。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "His face... wasn't one I knew.{waitline}So he was the one who'd bumped into me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2038,8 +2038,8 @@
    "box": "choice",
    "max": null,
    "jp": "自分から謝る",
-   "en": "",
-   "status": "todo",
+   "en": "Apologize first",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2053,8 +2053,8 @@
    "box": "choice",
    "max": null,
    "jp": "男に謝らせる",
-   "en": "",
-   "status": "todo",
+   "en": "Make him apologize",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2068,8 +2068,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}…{keep:01}あ、{speed:03}{delay}{speed:7F}すいま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}よそ見をしていて…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"...Oh, I'm sorry. I wasn't looking where I was going...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2083,8 +2083,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…{keep:01}まった{keep:01}く、{speed:03}{delay}{speed:7F}{nl}気を付け{keep:01}るんだ{keep:01}な。{waitline}このわたしがケガでもした{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}この世が終{keep:01}わってしま{keep:01}う」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...Honestly. Do be careful.{waitline}Were I to be injured, it would be the end of the world.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2098,8 +2098,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…何を{keep:01}言っているのだろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}{keep:02}ひょっとした{keep:01}ら、{speed:03}{delay}{speed:7F}頭が危ないので{keep:01}は？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...What was he talking about? Maybe he wasn't right in the head.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2113,8 +2113,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}……{keep:01}君！{speed:05}{delay}{speed:7F}{nl}人にぶつ{keep:01}かったら{keep:01}謝ってほしい{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"...Hey, you! When you bump into someone, I'd like you to apologize.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2128,8 +2128,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……何だ{keep:01}と？{speed:05}{delay}{speed:7F}{nl}お前がよそ見をしていたからだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}やるなら{keep:01}ば、{speed:03}{delay}{speed:7F}相手になる{keep:02}ぞ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...What did you say? It happened because you weren't looking where you were going. If it's a fight you want, I shall oblige you.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2143,8 +2143,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2158,8 +2158,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…まずい{keep:01}な。{speed:05}{delay}{speed:7F}{nl}{keep:02}ちょっ{keep:01}と、{speed:03}{delay}{speed:7F}俺も熱く{keep:01}なってし{keep:01}まっ{keep:01}た。{waitline}{keep:01}こんなところ{keep:01}で、{speed:03}{delay}{speed:7F}揉め事を{nl}起こすわけにはいかな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ここ{keep:01}は、{speed:03}{delay}{speed:7F}おとなしくしておいた方が{nl}無難だ{keep:01}な。{speed:05}{delay}{speed:7F}仕方な{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}謝っておく{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...This was bad. I'd gotten a little heated myself.{waitline}I couldn't afford to cause a scene in a place like this. The safest thing was to back down quietly. No way around it, I'd have to apologize.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2173,8 +2173,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}…すいま{keep:01}せんでし{keep:01}た」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"...I'm sorry.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2188,8 +2188,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}そう{keep:01}だ、{speed:03}{delay}{speed:7F}それでいいの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}これからは気を付けるのだ{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Yes, that is as it should be. Be careful from now on.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2203,8 +2203,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼{keep:01}は、{speed:03}{delay}{speed:7F}俺が謝ると納得したの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}それ以上{keep:01}突っか{keep:01}かってはこな{keep:01}かっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe my apology satisfied him, because he didn't come at me any further.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2218,8 +2218,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}ま{keep:01}あ、{speed:03}{delay}{speed:7F}ここで知り{keep:01}合ったのも{nl}何かの縁{keep:01}だ。{speed:05}{delay}{speed:7F}{keep:01}せっかくだか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}自己紹介をしておこ{keep:01}う。{waitline}わたしの名は{keep:01}フォル{keep:01}キュア{keep:01}ス。{waitline}３月には{pair}『{indent}勇{keep:01}者』{unindent}とし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:01}カーレイル王国ではその名が{nl}知れ{keep:01}渡っているはず{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}{keep:01}はっ{keep:01}はっ{keep:02}は！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Well, it must be some kind of fate that we met here. Allow me to take this opportunity to introduce myself.{waitline}My name is Forcius.{waitline}Come March, it should be known far and wide in the Kingdom of Carleil as that of a 'Hero.' Ha ha ha!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2233,8 +2233,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……どうや{keep:01}ら、{speed:03}{delay}{speed:7F}ただの{nl}危ない人のよう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}これ以{keep:01}上、{speed:03}{delay}{speed:7F}深く関わらない方が{nl}いいだろ{keep:01}う。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Apparently he was just your average lunatic. I'd better not get any more involved with him.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2248,8 +2248,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}フォル{keep:01}キュアス{nl}{pair}「{indent}それで{keep:01}は、{speed:03}{delay}{speed:7F}わたしは急いでいるので{nl}ここで失礼す{keep:01}る。{waitline}くれぐれも３月を忘れないことだ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}私の活躍を見逃してしまう{keep:01}ぞ。{speed:05}{delay}{speed:7F}{nl}ま{keep:01}た、{speed:03}{delay}{speed:7F}会お{keep:02}う！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Forcius{nl}\"Well then, I am in a hurry, so I shall take my leave.{waitline}Whatever you do, do not forget March. You would miss my heroic exploits. Until we meet again!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2263,8 +2263,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼{keep:01}は、{speed:03}{delay}{speed:7F}そういう{keep:01}と、{speed:03}{delay}{speed:7F}そのまま{nl}いずこかへと消えて{keep:01}行っ{keep:01}た。{waitline}それにして{keep:01}も、{speed:03}{delay}{speed:7F}何{keep:01}だっ{keep:01}たんだろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}一方的に好きなことを喋りま{keep:01}くっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}そのままいなく{keep:01}なっ{keep:01}た。{page}勇者がどうとか{keep:01}いっていたが…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}勇者とは{keep:01}あんなに不細工なもの{nl}{keep:01}なんだろう{keep:01}か。{speed:05}{delay}{speed:7F}イ{keep:01}メージがかなり{nl}違{keep:01}うんだけれど…{keep:01}…。{waitline}そう{keep:01}か！{speed:05}{delay}{speed:7F}　コスプレ{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}あいつ{keep:01}は、{speed:03}{delay}{speed:7F}勇者になり{keep:01}きった{nl}コスプレイ{keep:01}ヤー{keep:01}なんだ{keep:01}な。{page}それにして{keep:01}も、{speed:03}{delay}{speed:7F}町中を変な奴が{nl}歩きまわるように{keep:01}なった{keep:01}もん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}日本はどう{keep:01}なって{nl}しま{keep:01}うんだろう{keep:01}か。{waitline}それにして{keep:01}も、{speed:03}{delay}{speed:7F}お客様は{keep:01}いっこうに{nl}{keep:01}やってくる気配がな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}いったいどうし{keep:01}たんだろう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that, he went off and disappeared somewhere.{waitline}What was that all about? He'd rattled on about whatever he liked, and then he was gone.{page}He'd said something about being a hero... Are heroes really that ugly? That's not how I picture them at all...{waitline}I get it! Cosplay. He was a cosplayer, completely in character as a hero.{page}Still, we've come to the point where weirdos like that go walking around town. What on earth is Japan coming to?{waitline}That aside, there was no sign of the clients turning up. What could have happened to them?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2278,8 +2278,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そのと{keep:01}き、{speed:03}{delay}{speed:7F}俺の携帯が鳴り出し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Just then, my cell phone started ringing.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2293,8 +2293,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}は{keep:01}い、{speed:03}{delay}{speed:7F}坂上です{keep:01}が」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Hello, Sakagami speaking.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2308,8 +2308,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "電話の声{nl}{pair}「{indent}{keep:02}おー！{speed:05}{delay}{speed:7F}{nl}お前{keep:01}なんてことをしてくれ{keep:01}たん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}すぐ{keep:01}戻ってこ{keep:02}い！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Voice on the Phone{nl}\"Hey! What the hell have you done? Get back here right now!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2323,8 +2323,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "電話の声{keep:01}は、{speed:03}{delay}{speed:7F}会社の上司の{nl}工藤部長{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}やたらと{keep:01}焦っているが{nl}何か{keep:01}あったのだろう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The voice on the phone was my boss at the company, Department Manager Kudo. He sounded awfully frantic. Had something happened?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2338,8 +2338,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}え？{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}もうすぐお客様が…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Huh? But the clients will be here any minute...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2353,8 +2353,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}{keep:01}そんなことはどうでもい{keep:01}い！{speed:05}{delay}{speed:7F}{nl}{keep:01}さっさと{keep:01}戻ってく{keep:01}るん{keep:02}だ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Never mind that! Just get yourself back here!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2368,8 +2368,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…偉い剣幕{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}本当に何が{keep:01}あっ{keep:01}たんだろ{keep:01}う。{waitline}{keep:01}さっきからわけのわからないこと{nl}ばかり{keep:01}じゃない{keep:01}か。{speed:05}{delay}{speed:7F}{nl}俺は取り急{keep:01}ぎ、{speed:03}{delay}{speed:7F}会社に戻ることにし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...He was furious. What in the world was going on?{waitline}Nothing had made any sense for a while now. I decided to get back to the office right away.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2383,8 +2383,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "戻るな{keep:01}り、{speed:03}{delay}{speed:7F}俺はいきなり社長室に{nl}連れて行かれ{keep:01}た。{wait}{keep:01}みん{keep:01}な、{speed:03}{delay}{speed:7F}{nl}顔色が{keep:01}真っ青で会社全体が何やら{nl}殺気{keep:01}立ってい{keep:01}る。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}工藤部長に恐る恐る質問し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "As soon as I got back, I was marched straight to the president's office.{wait} Everyone was white as a sheet, and the whole company seemed to be on edge.{waitline}Nervously, I tried asking Kudo.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2398,8 +2398,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}…あの{keep:01}～、{speed:03}{delay}{speed:7F}{keep:01}いったい何が{nl}{keep:01}あっ{keep:01}たんで{keep:01}しょう{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"...Ummm, what exactly happened?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2413,8 +2413,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}お前は{keep:01}黙ってここで{keep:01}待ってい{keep:01}るん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}いい{keep:02}な！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"You keep your mouth shut and wait here. Got that!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2428,8 +2428,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そし{keep:01}て、{speed:03}{delay}{speed:7F}俺は社長室に{nl}１人取り残され{keep:01}た。{speed:05}{delay}{speed:7F}{waitline}そして間もなく扉が開{keep:01}き、{speed:03}{delay}{speed:7F}{nl}そこに現れたのは…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "And with that, I was left alone in the president's office.{waitline}Before long the door opened, and in came...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2443,8 +2443,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}あ…{keep:01}…、{speed:03}{delay}{speed:7F}坂上{keep:02}さん。{speed:05}{delay}{speed:7F}{nl}先程はどう{keep:01}も」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Oh... Sakagami-san. Hello again.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2458,8 +2458,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}さっ{keep:01}き、{speed:03}{delay}{speed:7F}公園で{keep:01}あった女の子{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}で{keep:01}も、{speed:03}{delay}{speed:7F}どうして彼女がここ{keep:01}に？{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}彼女の後ろから{nl}現れたのは…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "It was the girl I'd met in the park earlier. But what was she doing here? And then, from behind her, there appeared...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2473,8 +2473,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}社{keep:02}長！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Mr. President!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2488,8 +2488,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "社長{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}相変わら{keep:01}ず、{speed:03}{delay}{speed:7F}いい体格{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}相変わらず怖そう{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "It was the president. As powerfully built as ever. And as scary-looking as ever.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2503,8 +2503,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "社長{nl}{pair}「{indent}坂上{keep:01}君。{speed:05}{delay}{speed:7F}キ{keep:01}ミ、{speed:03}{delay}{speed:7F}{nl}大変なことをしてくれた{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "President{nl}\"Sakagami-kun. Now you've really gone and done it.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2518,8 +2518,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……{keep:01}怒ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}とて{keep:01}も、{speed:03}{delay}{speed:7F}{keep:01}怒ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}このままでは殴られそう{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...He was angry. He was very angry. At this rate, he was going to hit me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2533,8 +2533,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "社長{nl}{pair}「{indent}こちらのお嬢様{keep:01}は、{speed:03}{delay}{speed:7F}本日{nl}お前と一緒に別荘に行くはず{keep:01}だった{nl}お得意様の一条すみれ様{keep:01}だ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "President{nl}\"This young lady is Sumire Ichijo-sama, the valued client you were supposed to take to the villa today.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2548,8 +2548,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:02}え！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"What!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2563,8 +2563,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…何というベタベタな展開{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}まるで{keep:01}マンガみた{keep:01}い。{wait}しか{keep:01}し、{speed:03}{delay}{speed:7F}いくら{nl}{keep:01}なんでもお得意様だからと{keep:01}いっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}他のお客様を{keep:01}ほったらかしにするの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}まず{keep:01}いん{keep:01}じゃないの{keep:01}か？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...What a corny plot twist. It was like something out of a manga.{wait} But valued client or not, wasn't it a bad idea to just abandon the other clients?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2578,8 +2578,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}……{keep:01}で、{speed:03}{delay}{speed:7F}でも他のお客様{keep:01}は、{speed:03}{delay}{speed:7F}あの{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"...B-But the other clients, um...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2593,8 +2593,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}それは心配ありま{keep:01}せん{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}同行する予定{keep:01}だった方々{keep:01}は、{speed:03}{delay}{speed:7F}{nl}全員ウチの使用人ですか{keep:01}ら」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"There's no need to worry about that. The people who were going to come along are all servants of ours.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2608,8 +2608,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……もは{keep:01}や、{speed:03}{delay}{speed:7F}どうにもならない展{keep:01}開。{speed:05}{delay}{speed:7F}{nl}様子からする{keep:01}と、{speed:03}{delay}{speed:7F}俺は彼女を怒らせて{nl}し{keep:01}まったらし{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...There was no saving this situation now. From the look of things, I'd made her angry.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2623,8 +2623,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "社長{nl}{pair}「{indent}{keep:01}で、{speed:03}{delay}{speed:7F}すみれお嬢{keep:01}様。{speed:05}{delay}{speed:7F}{nl}この馬鹿者がお嬢様のお誘いを{nl}お断りしたということです{keep:01}が、{waitline}当然ながら半殺しにした上で{nl}クビにいたしますの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}許していただけますで{keep:01}しょう{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "President{nl}\"Now then, Miss Sumire. I understand that this idiot turned down your invitation.{waitline}Naturally, we shall beat him half to death and then fire him. Would you be so kind as to forgive us?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2638,8 +2638,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}{keep:01}そん{keep:01}な、{speed:03}{delay}{speed:7F}半殺しだ{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}かわいそ{keep:01}う。{waitline}…{keep:01}いっそ全殺しにした方が{nl}いいと思いま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Oh my, half to death? The poor thing.{waitline}...I think it would be better to go all the way.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2653,8 +2653,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "社長{nl}{pair}「{indent}さすがはすみれお嬢{keep:01}様。{speed:05}{delay}{speed:7F}{nl}{keep:01}もっともなご意{keep:01}見、{speed:03}{delay}{speed:7F}{nl}ありがとうございま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "President{nl}\"That's our Miss Sumire. A most sensible opinion. Thank you very much.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2668,8 +2668,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}な、{speed:03}{delay}{speed:7F}{keep:01}なん{keep:01}だっ{keep:01}てぇ～{keep:01}～！{speed:05}{delay}{speed:7F}{nl}かわいい顔し{keep:01}て、{speed:03}{delay}{speed:7F}魔女みたいな{nl}女だな{keep:01}あ、{speed:03}{delay}{speed:7F}こい{keep:01}つ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Whaaaaat!? With that cute face of hers, she was an absolute witch!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2683,8 +2683,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "社長{nl}{pair}「{indent}…ということ{keep:01}だ、{speed:03}{delay}{speed:7F}坂上{keep:01}君。{speed:05}{delay}{speed:7F}{nl}キミの態度{keep:01}に、{speed:03}{delay}{speed:7F}お嬢様の怒りは{nl}大爆発なのだ{keep:01}よ。{waitline}さ{keep:01}あ、{speed:03}{delay}{speed:7F}覚悟したま{keep:01}え。{speed:05}{delay}{speed:7F}{nl}私の{keep:01}パンチを受けるの{keep:02}だ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "President{nl}\"...And there you have it, Sakagami-kun. Your attitude has made the young lady explode with rage.{waitline}Now, prepare yourself. Take my punch!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2698,8 +2698,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}社長{keep:02}さん。{speed:05}{delay}{speed:7F}{keep:01}もっと力{keep:01}いっぱい{nl}{keep:01}殴ってあげてください{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Oh, Mr. President. Do hit him with all your might, please.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2713,8 +2713,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "社長{nl}{pair}「{indent}{keep:02}はっ。{speed:05}{delay}{speed:7F}お嬢様のお怒{keep:01}り、{speed:03}{delay}{speed:7F}{nl}この鉄拳一発一発に心を込めさせて{nl}いただきま{keep:01}す。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "President{nl}\"Yes, miss! I shall put my whole heart, and all of your anger, into each and every blow of this iron fist.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2728,8 +2728,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "う{keep:01}りゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Take that! {wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2743,8 +2743,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "う{keep:01}りゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Take that! {wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2758,8 +2758,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "う{keep:01}りゃ{keep:02}あ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Take that!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2773,8 +2773,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…あ{keep:01}あ、{speed:03}{delay}{speed:7F}意識が遠のいてい{keep:01}く。{speed:05}{delay}{speed:7F}{nl}俺はこのまま{keep:01}死んでしまうの{keep:01}か。{waitline}{keep:01}あ、{speed:03}{delay}{speed:7F}そう言え{keep:01}ば、{speed:03}{delay}{speed:7F}あの手紙{nl}何{keep:01}だったのだろ{keep:01}う？{speed:05}{delay}{speed:7F}{nl}今さらだ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}手紙の内容が気に{keep:01}なってしまう…{keep:01}…。{waitline}さ…よう…な…ら……{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Ahh, I was slipping away. Was I going to die like this?{waitline}Oh, come to think of it, what was that letter? It was a bit late for it now, but I couldn't help wondering what it said...{waitline}Fare... thee... well......{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2788,8 +2788,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼女{keep:01}は、{speed:03}{delay}{speed:7F}すがるような目で俺を見{keep:01}る。{speed:05}{delay}{speed:7F}{nl}俺には仕事があるのだが…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:03}うーん、{speed:03}{delay}{speed:7F}{keep:01}悩んでしま{keep:01}う。{wait}{keep:01}が！{speed:05}{delay}{speed:7F}{nl}{keep:01}こんなかわいい子の頼みは断れな{keep:01}い！{waitline}そう{keep:01}だ、{speed:03}{delay}{speed:7F}これは俺にめ{keep:01}ぐってきた{nl}人生最大の{keep:02}チャンスなのかも{nl}しれない{keep:01}ぞ。{page}どう{keep:01}せ、{speed:03}{delay}{speed:7F}あまり気乗りしない{nl}仕事{keep:01}だっ{keep:01}たん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}人生は楽しまなけれ{keep:01}ば！{speed:05}{delay}{speed:7F}{nl}客{keep:01}なんか{keep:01}放っておこ{keep:01}う。{waitline}俺は彼女についていく{keep:01}ぞ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She looked at me with pleading eyes. I did have a job to do... Hmm, what a dilemma.{wait} But! I can't turn down a request from a girl this cute!{waitline}That's right, this might be the biggest chance I'll ever get in my life.{page}I hadn't been too keen on the job anyway. Life is for enjoying! Forget the clients.{waitline}I'm going with her.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2803,8 +2803,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}そうだ{keep:01}ね。{speed:05}{delay}{speed:7F}それ{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}{keep:01}ゆっくりとキミの話を聞こう{keep:01}か」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"You're right. In that case, let's take our time and hear what you have to say.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2818,8 +2818,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}{keep:01}ほんとうです{keep:01}か？{speed:05}{delay}{speed:7F}{nl}{keep:01}私、{speed:03}{delay}{speed:7F}すごく嬉しいで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}何だか夢を見ているみた{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Really? I'm so happy. I feel like I'm dreaming.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2833,8 +2833,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…{keep:01}か、{speed:03}{delay}{speed:7F}かわい{keep:01}い。{speed:05}{delay}{speed:7F}本当にかわい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}俺の選択は間{keep:01}違っていな{keep:01}かったよう{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...C-Cute. She was so cute. I'd clearly made the right choice.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2848,8 +2848,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}それで{keep:01}は、{speed:03}{delay}{speed:7F}どうぞ{nl}私についてきてくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}すぐそこですの{keep:01}で」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Then please, follow me. It's just over there.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2863,8 +2863,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は彼女に言われるま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}後をついて{keep:01}行っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I did as she said and followed her.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2878,8 +2878,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "公園を抜{keep:01}け、{speed:03}{delay}{speed:7F}彼女は住宅街を{nl}{keep:01}進んでい{keep:01}く。{speed:05}{delay}{speed:7F}…{keep:02}ちょっと待て{keep:01}よ？{speed:05}{delay}{speed:7F}{nl}確か{keep:01}こっちの方角は超高級の{nl}お屋敷街のはずだけれ{keep:01}ど。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "We left the park, and she led me into a residential area. ...Wait a second. If I remembered right, this was the way to the super-exclusive part of town, where all the mansions were.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2893,8 +2893,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}坂上{keep:02}さん、{speed:03}{delay}{speed:7F}お待たせしまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ここが私の家で{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Thank you for your patience, Sakagami-san. This is my house.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2908,8 +2908,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "で{keep:02}けぇ！{speed:05}{delay}{speed:7F}{nl}…何という門構{keep:01}え。{waitline}この辺の超高級住宅街の中で{keep:01}も、{speed:03}{delay}{speed:7F}{nl}{keep:01}トップクラス{keep:01}じゃない{keep:01}か。{speed:05}{delay}{speed:7F}{nl}この{keep:01}子、{speed:03}{delay}{speed:7F}{keep:01}いったい何者{keep:01}なん{keep:01}だ？{page}俺はちらりと表札を覗いてみ{keep:01}た。{waitline}{pair}『{indent}一{keep:01}条』{unindent}表札にはそう書かれてい{keep:01}た。{waitline}…一{keep:01}条。{speed:05}{delay}{speed:7F}一{keep:01}条？{speed:05}{delay}{speed:7F}　一条{keep:01}だっ{keep:01}て{interrobang}{speed:05}{delay}{speed:7F}{nl}まさ{keep:01}か、{speed:03}{delay}{speed:7F}今日待ち合わせていた{nl}お客様の名簿に{keep:01}載っていた一{keep:01}条？{waitline}だとした{keep:01}ら、{speed:03}{delay}{speed:7F}この子はそのお客様の{nl}関係{keep:01}者？{speed:05}{delay}{speed:7F}あわわわわ……こ{keep:01}りゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}えらいこと{keep:01}だ。{page}俺{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}こんなところで{keep:01}こんなこと{nl}していていいの{keep:01}か？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "It was huge! ...What a gate.{waitline}Even in this super-exclusive neighborhood, it had to be one of the top houses. Who on earth was this girl?{page}I stole a glance at the nameplate.{waitline}'Ichijo,' it said.{waitline}...Ichijo. Ichijo? Ichijo!? Not the Ichijo on the list of clients I was supposed to meet today?{waitline}If so, was this girl related to that client? Oh, oh, oh no... This was serious.{page}Was it really all right for me to be here, doing this?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2923,8 +2923,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}どうかされました{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Is something the matter?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2938,8 +2938,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……{keep:01}えー{keep:01}い、{speed:03}{delay}{speed:7F}{nl}ここまで来て引き返しては男{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}後{keep:01}は、{speed:03}{delay}{speed:7F}なるようになれ{keep:01}だ！{waitline}俺には運命の女神が付いている{nl}…はず{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Oh, what the heck! What kind of man would turn back after coming this far? Whatever happens, happens!{waitline}The goddess of fortune is on my side. ...I think.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2953,8 +2953,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}い{keep:01}や、{speed:03}{delay}{speed:7F}別に{keep:01}…。{speed:05}{delay}{speed:7F}{nl}何でもないよ……{keep:01}あ、{speed:03}{delay}{speed:7F}何でもないで{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"No, not really... It's nothing... I mean, nothing at all, miss.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2968,8 +2968,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}そ{keep:01}う、{speed:03}{delay}{speed:7F}よ{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}それで{keep:01}は、{speed:03}{delay}{speed:7F}中へどう{keep:01}ぞ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Oh, good. Then please, come in.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2983,8 +2983,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は誘われるままに門をく{keep:01}ぐっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}門には監視カメラがついてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}ドキドキ…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "At her invitation, I walked through the gate. There was a security camera on it. My heart was pounding...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2998,8 +2998,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "な……{keep:01}なん{keep:01}ちゅう家{keep:01}だ。{waitline}…これ{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}城？{speed:05}{delay}{speed:7F}{nl}ここ{keep:01}は、{speed:03}{delay}{speed:7F}日本{keep:01}か{interrobang}{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}自分の目を{keep:01}疑ってしま{keep:01}う。{speed:05}{delay}{speed:7F}{nl}何という豪邸{keep:01}だ。{waitline}それ{keep:01}に、{speed:03}{delay}{speed:7F}敷地も豪華な一戸建てが{nl}１００軒は楽に入りそうなほど{nl}ある{keep:01}じゃない{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Wh... What kind of house is this!?{waitline}...Is this a castle? Am I still in Japan!? I couldn't believe my eyes. It was palatial.{waitline}And the grounds! You could easily fit a hundred luxury homes in here.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3013,8 +3013,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}さ{keep:01}あ、{speed:03}{delay}{speed:7F}中{keep:01}へ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Come, this way.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3028,8 +3028,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "門前か{keep:01}ら、{speed:03}{delay}{speed:7F}家の扉まで歩くこと５{keep:01}分。{speed:05}{delay}{speed:7F}{nl}もは{keep:01}や、{speed:03}{delay}{speed:7F}想像のつかない世界{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}{keep:01}こんな家が日本に{keep:01}あった{keep:01}なん{keep:01}て。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "It was a five-minute walk from the gate to the door of the house. This was a world beyond my imagination. To think there were houses like this in Japan.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3043,8 +3043,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼女{keep:01}は、{speed:03}{delay}{speed:7F}扉の前に立{keep:01}ち、{speed:03}{delay}{speed:7F}{nl}呼び鈴を鳴らし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She stood in front of the door and rang the bell.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3058,8 +3058,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "間もなく扉が開{keep:01}き、{speed:03}{delay}{speed:7F}中から{nl}１人の老人が姿を見せ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Soon the door opened, and an old man appeared from inside.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3073,8 +3073,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}お嬢{keep:01}様、{speed:03}{delay}{speed:7F}お帰りなさいま{keep:01}せ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"Welcome home, miss.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3088,8 +3088,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}じ{keep:01}い。{speed:05}{delay}{speed:7F}こちらは坂上{keep:01}さんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}私の大事なお客様ですか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}失礼のないようにしてください{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Jii, this is Sakagami-san. He's a very important guest of mine, so please make sure you treat him with respect.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3103,8 +3103,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}かしこまりまし{keep:01}た」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"Certainly, miss.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3118,8 +3118,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人はまるで俺を{nl}品定めするかのよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}頭の{keep:01}てっ{keep:01}ぺんから足の爪先まで{nl}舐めるように視線を這わせ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The old man ran his eyes slowly over every inch of me, from the top of my head to the tips of my toes, as if he were appraising me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3133,8 +3133,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}それで{keep:01}は、{speed:03}{delay}{speed:7F}坂上{keep:01}様。{speed:05}{delay}{speed:7F}{nl}応接間へお通しいたしま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"Then allow me to show you to the drawing room, Sakagami-sama.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3148,8 +3148,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}じ{keep:01}い。{speed:05}{delay}{speed:7F}坂上{keep:01}さんは大事な{nl}お客様{keep:01}なんです{keep:01}よ。{speed:05}{delay}{speed:7F}直{keep:01}接、{speed:03}{delay}{speed:7F}私の部屋に{nl}お通ししてください{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Jii, Sakagami-san is an important guest. Show him straight to my room, please.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3163,8 +3163,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}直{keep:01}接、{speed:03}{delay}{speed:7F}{wait}お嬢様のお部屋に{nl}でございます{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"Straight{wait} to your room, miss?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3178,8 +3178,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}そうで{keep:01}す。{speed:05}{delay}{speed:7F}失礼のないように{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"That's right. And be respectful.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3193,8 +3193,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}……かしこまりまし{keep:01}た。{speed:05}{delay}{speed:7F}{waitline}それで{keep:01}は、{speed:03}{delay}{speed:7F}坂上{keep:01}様。{speed:05}{delay}{speed:7F}どう{keep:01}ぞ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"...Certainly, miss.{waitline}This way, then, Sakagami-sama.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3208,8 +3208,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}は、{speed:03}{delay}{speed:7F}は{keep:01}い。{speed:05}{delay}{speed:7F}失礼しま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Y-Yes. Thank you for having me.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3223,8 +3223,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の声{keep:01}は、{speed:03}{delay}{speed:7F}自分でも恥ずかしいほど{nl}上{keep:01}ずってい{keep:01}た。{waitline}もはや緊張などというものは通り越{keep:01}し、{speed:03}{delay}{speed:7F}{nl}自分が自分ではないみたい{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{waitline}そして俺{keep:01}は、{speed:03}{delay}{speed:7F}彼女の部屋に通され{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "My voice came out so high-pitched that even I was embarrassed.{waitline}I was way past being nervous by now. I didn't feel like myself at all.{waitline}And so I was shown to her room.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3238,8 +3238,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}何という美しい部屋だろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}まさにお姫様の部屋と呼ぶに{nl}ふさわしい気品があ{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...! What a beautiful room. It had an elegance truly worthy of being called a princess's chamber.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3253,8 +3253,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}あの{keep:01}…、{speed:03}{delay}{speed:7F}坂上{keep:02}さん。{speed:05}{delay}{speed:7F}{nl}{keep:01}そんなところに{keep:01}立ってない{keep:01}で、{speed:03}{delay}{speed:7F}{nl}どうぞ{keep:01}座ってくださ{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Um... Sakagami-san. Don't just stand there. Please, have a seat.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3268,8 +3268,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}あ{keep:01}あ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"O-Oh, right.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3283,8 +3283,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は促されるま{keep:01}ま、{speed:03}{delay}{speed:7F}彼女が{nl}用意してくれた椅子に腰を下ろし{keep:01}た。{waitline}そし{keep:01}て、{speed:03}{delay}{speed:7F}向かいに彼女が腰かけ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}ここは別世{keep:01}界。{speed:05}{delay}{speed:7F}俺には何もかもが{nl}初めての経験{keep:01}だっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "At her urging, I sat down on the chair she'd set out for me.{waitline}Then she took the seat across from me. This was another world. Everything here was a first for me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3298,8 +3298,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}それ{keep:01}で、{speed:03}{delay}{speed:7F}お話{keep:01}なんですけれど…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Now, about what I wanted to tell you...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3313,8 +3313,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{keep:01}すっかり忘れてい{keep:01}た。{waitline}彼女は大事な話があると{keep:01}いっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺をこの家に招い{keep:01}たん{keep:01}だ。{speed:05}{delay}{speed:7F}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}{nl}何なのだろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}そ{keep:01}の、{speed:03}{delay}{speed:7F}大事な話というの{keep:01}は。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right. I'd completely forgotten.{waitline}She'd invited me to this house because she had something important to tell me. What could it be, this important thing?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3328,8 +3328,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}その前{keep:01}に、{speed:03}{delay}{speed:7F}謝らなければ{nl}なりま{keep:01}せん{keep:01}ね。{waitline}坂上{keep:02}さん、{speed:03}{delay}{speed:7F}本当にご{keep:01}めんなさい{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}色々と無理なことを{keep:01}いってし{keep:01}まって{keep:01}…。{waitline}もうおわかりだと思いますけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}私の名前は一条すみれといいま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}今{keep:01}日、{speed:03}{delay}{speed:7F}本当は別荘に行くはずでした{nl}一条で{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Girl{nl}\"Before that, I have to apologize.{waitline}I'm truly sorry, Sakagami-san. I've made so many unreasonable demands...{waitline}I'm sure you've guessed by now, but my name is Sumire Ichijo. I'm the Ichijo who was supposed to go to the villa today.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3343,8 +3343,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:02}えっ！{speed:05}{delay}{speed:7F}　別荘に行くのは{nl}あなた{keep:01}だっ{keep:01}たんです{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"What!? You were the one going to the villa?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3358,8 +3358,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼女{keep:01}は、{speed:03}{delay}{speed:7F}頬を赤らめて{nl}こくりとうなずい{keep:01}た。{speed:05}{delay}{speed:7F}そう{keep:01}か、{speed:03}{delay}{speed:7F}{nl}なるほど俺のことを{keep:01}知っているわけ{keep:01}だ。{waitline}彼女が例のお得意様なら{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}俺の話が伝{keep:01}わっているのも当然だろ{keep:01}う。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}それをわ{keep:01}かっているな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}人が悪{keep:01}い。{speed:05}{delay}{speed:7F}他のお客様に対し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}急に申し訳なく思えてき{keep:01}た。{waitline}{keep:01}そんな俺の表情を見て{keep:01}取ったの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}慌てて彼女が口を開い{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She blushed and gave a little nod. I see. No wonder she knew who I was.{waitline}If she was that valued client, naturally she'd have been told about me.{page}But if she knew all that, it was mean of her not to say so. Suddenly I felt bad for the other clients.{waitline}Maybe she read it in my face, because she hurried to speak up.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3373,8 +3373,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}坂上{keep:01}さんは{keep:01}ちっとも{nl}悪くな{keep:01}いんです{keep:01}よ。{waitline}今日の仕事の心配をな{keep:01}さって{nl}い{keep:01}るんで{keep:01}しょ{keep:01}う？{speed:05}{delay}{speed:7F}大丈夫です{keep:01}よ。{waitline}今日の別荘下見ツ{keep:01}アーに行く予定{nl}{keep:01}だったの{keep:01}は、{speed:03}{delay}{speed:7F}全員ウチの使用人{nl}{keep:01}なんで{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Oh, you haven't done anything wrong at all, Sakagami-san.{waitline}You're worried about today's job, aren't you? It's all right.{waitline}The people who were going on today's villa tour are all servants of ours.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3388,8 +3388,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}そう{keep:01}だっ{keep:01}たんです{keep:01}か」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Oh, is that so?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3403,8 +3403,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それを聞い{keep:01}て、{speed:03}{delay}{speed:7F}俺は少し{keep:01}ほっとし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}よ{keep:01}かっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Hearing that, I was a little relieved. Thank goodness.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3418,8 +3418,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}それ{keep:01}で、{speed:03}{delay}{speed:7F}大事な話というの{keep:02}は？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"So, what was the important thing you wanted to tell me?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3433,8 +3433,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "安心して俺の方から話を切り出す{keep:01}と、{speed:03}{delay}{speed:7F}{nl}彼女はうつむき加減でもじもじ{nl}し始め{keep:01}た。{speed:05}{delay}{speed:7F}{keep:01}なんとも話しにくそう{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Now that I was at ease, I brought it up myself. She looked down and began to fidget. She seemed to be having a lot of trouble saying it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3448,8 +3448,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}あの…{keep:01}…、{speed:03}{delay}{speed:7F}{wait}その…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Um...{wait} well...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3463,8 +3463,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "視線をくるくると必要以上に動か{keep:01}し、{speed:03}{delay}{speed:7F}{nl}もじもじそわそわ落着かな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}で{keep:01}も、{speed:03}{delay}{speed:7F}その{keep:01}困った様子が{keep:01}とっても{nl}いじらし{keep:01}い。{speed:05}{delay}{speed:7F}{keep:01}か、{speed:03}{delay}{speed:7F}かわいい{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Her eyes darted around more than they needed to, and she squirmed and fidgeted restlessly. But seeing her so flustered was utterly endearing. S-So cute...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3478,8 +3478,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "突然扉が開{keep:01}き、{speed:03}{delay}{speed:7F}先程の老人が{nl}姿を現し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Suddenly the door opened, and the old man from before appeared.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3493,8 +3493,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}失礼いたしま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}お嬢{keep:01}様、{speed:03}{delay}{speed:7F}お茶をお持ちしまし{keep:01}た」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"Excuse me, miss. I have brought your tea.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3508,8 +3508,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}その{keep:01}テーブルの上に{nl}置いておいてください{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Just leave it on the table there, please.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3523,8 +3523,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}かしこまりまし{keep:01}た。{speed:05}{delay}{speed:7F}{waitline}それで{keep:01}は、{speed:03}{delay}{speed:7F}失礼いたしま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"Certainly, miss.{waitline}If you will excuse me.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3538,8 +3538,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人は俺の目の前に{keep:02}ティー{keep:01}セットを{nl}置く{keep:01}と、{speed:03}{delay}{speed:7F}再び扉の外に姿を消し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The old man set a tea set down in front of me and disappeared back out the door.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3553,8 +3553,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}さ{keep:01}あ、{speed:03}{delay}{speed:7F}どう{keep:01}ぞ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Here, let me pour.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3568,8 +3568,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼女は慣れた手つきでお茶を入れると{nl}{keep:02}ティー{keep:01}カップを{keep:01}そっと俺の前に{nl}差し出し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She made the tea with a practiced hand and gently placed a teacup in front of me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3583,8 +3583,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}どう{keep:01}ぞ。{speed:05}{delay}{speed:7F}お召し上がりくださ{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Please, help yourself.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3598,8 +3598,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}は{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Thank you.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3613,8 +3613,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}そのお茶を一口{keep:01}飲んでみ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……何だろ{keep:01}う、{speed:03}{delay}{speed:7F}このお{keep:01}茶？{speed:05}{delay}{speed:7F}{nl}今までに{keep:01}飲んだことのない味{keep:01}だ。{waitline}不思議な味だ{keep:01}が、{speed:03}{delay}{speed:7F}まずいというわけ{nl}ではな{keep:01}い。{speed:05}{delay}{speed:7F}何か特別な葉だろう{keep:01}か？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I took a sip of the tea. ...What was this? It didn't taste like anything I'd ever drunk before.{waitline}It was a strange flavor, but not a bad one. Maybe it was made from some special kind of leaf?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3628,8 +3628,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}……飲みました{keep:02}ね？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"...You drank it, didn't you?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3643,8 +3643,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:02}え？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Huh?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3658,8 +3658,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "どういう意味{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}彼女は目を輝かせ{keep:01}て、{speed:03}{delay}{speed:7F}お茶を飲む俺に{nl}興味津々という感じ{keep:01}だ。{waitline}まさ{keep:01}か、{speed:03}{delay}{speed:7F}{keep:01}毒{interrobang}{speed:05}{delay}{speed:7F}　俺は{keep:01}カップを持つ手が{nl}震え{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}カップが小刻みにカタカタ{keep:01}鳴っ{keep:01}た。{waitline}まさ{keep:01}か、{speed:03}{delay}{speed:7F}彼女は俺に毒を飲ませたの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}どう{keep:01}も、{speed:03}{delay}{speed:7F}{keep:01}そんな言い回し{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "What did she mean by that? Her eyes were sparkling. She seemed fascinated by the sight of me drinking tea.{waitline}Don't tell me it was poisoned!? The hand holding my cup shook. The cup began to rattle.{waitline}Had she made me drink poison? It certainly sounded like it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3673,8 +3673,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}坂上{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}{keep:01}サンブラ茶をご存知です{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Sakagami-san, have you ever heard of Sambra tea?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3688,8 +3688,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}サン…ブラ茶です{keep:01}か？{speed:05}{delay}{speed:7F}{nl}知らないですけれ{keep:01}ど」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Sam... bra tea? No, I haven't.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3703,8 +3703,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}そうです{keep:01}か。{speed:05}{delay}{speed:7F}{keep:01}サンブラ茶というのは{nl}とても怖いお茶{keep:01}なんで{keep:01}す。{waitline}あのお茶を飲む{keep:01}と、{speed:03}{delay}{speed:7F}体の中に寄生虫が{nl}わくという{keep:01}か、{speed:03}{delay}{speed:7F}皮膚と肉の間を{nl}糸のような虫が這いずり回るように{nl}{keep:01}なってしま{keep:01}うんです{keep:01}よ。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"I see. Sambra tea is a very scary tea.{waitline}When you drink it, parasites breed inside your body. Or rather, you end up with threadlike worms crawling around between your skin and your flesh.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3718,8 +3718,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ま{keep:01}あ、{speed:03}{delay}{speed:7F}一種の毒ですよ{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I suppose you could call it a kind of poison.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3733,8 +3733,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "何{keep:01}だっ{keep:01}て{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}まさかこのお茶は{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "What!? Then don't tell me this tea was...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3748,8 +3748,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}うふふ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}そんなお{keep:01}茶、{speed:03}{delay}{speed:7F}絶対に飲みたくない{nl}ですよ{keep:01}ね。{speed:05}{delay}{speed:7F}ね{keep:01}え、{speed:03}{delay}{speed:7F}坂上{keep:02}さん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Hee hee... You'd never, ever want to drink a tea like that, would you? Hmm, Sakagami-san?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3763,8 +3763,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼女は何を言いた{keep:01}い？{speed:05}{delay}{speed:7F}{nl}俺に毒を飲ませたの{keep:01}か？{speed:05}{delay}{speed:7F}{waitline}…そう言え{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}彼女はこのお茶を{keep:01}飲んでいな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "What was she trying to say? Had she made me drink poison?{waitline}...Come to think of it, she hadn't touched the tea herself.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3778,8 +3778,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}そのお茶{keep:01}は、{speed:03}{delay}{speed:7F}{nl}特別な{keep:01}アップル{keep:01}ティです{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}おいしいで{keep:03}しょ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"That tea is a special apple tea. Isn't it delicious?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3793,8 +3793,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}毒{wait}…で{keep:02}は？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"So it's not...{wait} poison?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3808,8 +3808,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の言葉を聞い{keep:01}て、{speed:03}{delay}{speed:7F}{nl}突然彼女は悲しい表情を見せ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "When she heard that, a look of sadness suddenly came over her face.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3823,8 +3823,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}ひど{keep:01}い！{speed:05}{delay}{speed:7F}　私がどうして坂上{keep:01}さんの{nl}お茶に毒を入れたりしな{keep:01}きゃ{nl}ならな{keep:01}いんです{keep:01}か？{waitline}…坂上{keep:02}さん、{speed:03}{delay}{speed:7F}私のことが{nl}嫌い{keep:01}なんです{keep:01}ね？{speed:05}{delay}{speed:7F}　それ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなひどいことをい{keep:01}うんです{keep:02}ね？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"How awful! Why would I ever put poison in your tea, Sakagami-san?{waitline}...You hate me, don't you, Sakagami-san? That's why you say such awful things, isn't it?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3838,8 +3838,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼女は今にも泣きそう{keep:01}だ。{speed:05}{delay}{speed:7F}{keep:01}そんなこと{nl}言われ{keep:01}たっ{keep:01}て、{speed:03}{delay}{speed:7F}意味ありげな話を{nl}始めたのは彼女{keep:01}じゃない{keep:01}か。{waitline}で{keep:01}も、{speed:03}{delay}{speed:7F}よく考えたらお茶に毒{keep:01}なんか{nl}入れてどうす{keep:01}るん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}{keep:01}そんなこ{keep:01}と、{speed:03}{delay}{speed:7F}あるわけない{keep:01}か。{waitline}{keep:01}まった{keep:01}く、{speed:03}{delay}{speed:7F}馬鹿なことを口{keep:01}走って{nl}し{keep:01}まっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "She was on the verge of tears. What did she expect? She was the one who'd started dropping dark hints.{waitline}But when I thought about it, what would be the point of poisoning my tea? No, it couldn't be.{waitline}Good grief, what a stupid thing to blurt out.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3853,8 +3853,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}す、{speed:03}{delay}{speed:7F}すいま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}私が悪{keep:01}かったで{keep:01}す。{waitline}すごい失礼なことを{keep:01}いってし{keep:01}まって…{nl}反省しま{keep:02}す！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"I-I'm sorry. It was my fault.{waitline}That was incredibly rude of me... I'll reflect on what I've done!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3868,8 +3868,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}まった{keep:01}く、{speed:03}{delay}{speed:7F}{keep:01}なんて失態{keep:01}だ。{speed:05}{delay}{speed:7F}{waitline}何だ{keep:01}か、{speed:03}{delay}{speed:7F}気まずい時間が流れ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺は{keep:01}黙っ{keep:01}て、{speed:03}{delay}{speed:7F}彼女がいれてくれた{nl}{keep:01}アップル{keep:01}ティを{keep:01}飲ん{keep:01}だ。{waitline}そし{keep:01}て、{speed:03}{delay}{speed:7F}しばらくするとおもむろに{nl}彼女が口を開い{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, what a blunder.{waitline}Some awkward time went by. I silently drank the apple tea she'd made for me.{waitline}Then, after a while, she slowly opened her mouth to speak.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3883,8 +3883,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}……すいま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}{keep:01}で、{speed:03}{delay}{speed:7F}あ{keep:01}の、{speed:03}{delay}{speed:7F}お話というのはですね…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"...I'm sorry. So, um, what I wanted to tell you is...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3898,8 +3898,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}は{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Ah, yes.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3913,8 +3913,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は身を乗り出して彼女の言葉に{nl}耳を向け{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I leaned forward to catch what she had to say.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3928,8 +3928,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}……私と付き{keep:01}合って{nl}いただけま{keep:01}せん{keep:01}か？{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"...Would you please go out with me?{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3943,8 +3943,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:03}きゃっ、{speed:03}{delay}{speed:7F}{keep:01}言っ{keep:02}ちゃっ{keep:02}た！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Eek, I said it!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3958,8 +3958,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そし{keep:01}て、{speed:03}{delay}{speed:7F}彼女は頬に手を添え{nl}恥ずかしそうにプルプルと震え{keep:01}た。{page}{keep:01}な、{speed:03}{delay}{speed:7F}何だ{keep:01}…？{speed:05}{delay}{speed:7F}{nl}何{keep:01}だ、{speed:03}{delay}{speed:7F}このいきなりな展開{keep:01}は。{waitline}まさ{keep:01}か、{speed:03}{delay}{speed:7F}これは夢ではないの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}いやい{keep:01}や、{speed:03}{delay}{speed:7F}待{keep:01}て。{speed:05}{delay}{speed:7F}これは{keep:01}きっと罠{keep:01}だ。{waitline}何か裏があるに違いな{keep:01}い。{speed:05}{delay}{speed:7F}{keep:01}そんな{nl}うまい話が転{keep:01}がっているわけが{nl}ない{keep:01}じゃない{keep:01}か。{page}俺は{keep:01}きっとからかわれているの{keep:01}だ。{waitline}付き合うと{keep:01}いって{keep:01}も、{speed:03}{delay}{speed:7F}普通の付き合い{nl}{keep:01}じゃな{keep:01}かったと{keep:01}か、{speed:03}{delay}{speed:7F}付き合うと{nl}{keep:01}とんでもないことになると{keep:01}か、{speed:03}{delay}{speed:7F}{nl}何か裏があるの{keep:01}だ。{page}…で{keep:01}も、{speed:03}{delay}{speed:7F}信じてもいいか{keep:01}も。{speed:05}{delay}{speed:7F}{nl}彼女のような美しい人{keep:01}が、{speed:03}{delay}{speed:7F}俺をだます{nl}わけ{keep:01}なんかな{keep:01}い。{wait}…そう{keep:01}さ。{speed:05}{delay}{speed:7F}{nl}それにもしだまされて{keep:01}も、{speed:03}{delay}{speed:7F}{nl}それはそれでいい{keep:01}じゃない{keep:01}か。{page}俺の人生{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}いくらでも{nl}やり直しがき{keep:01}く。{waitline}さ{keep:01}あ、{speed:03}{delay}{speed:7F}勇気を出していうの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺を玉の輿にさせてくださ{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}と！{speed:05}{delay}{speed:7F}{nl}あ…{keep:01}…！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Then she put her hands to her cheeks and quivered with embarrassment.{page}Wh-What...? What was this, out of the blue?{waitline}Could it be that I was dreaming? No, no, wait. This had to be a trap.{waitline}There must be a catch. Things that good don't just fall into your lap.{page}She had to be making fun of me.{waitline}Maybe by \"go out\" she didn't mean the normal kind of going out, or maybe something terrible would happen to me if I did. There was a catch somewhere.{page}...But maybe I could believe her. Someone as beautiful as she was would never deceive me.{wait} ...That's right. And even if she did, so what? I could live with that.{page}In this life of mine, I can always start over, as many times as I like.{waitline}Come on, pluck up your courage and say it. Please let me marry into your money! Ah...!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3973,8 +3973,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ど、{speed:03}{delay}{speed:7F}どうし{keep:01}たんだろ{keep:01}う。{speed:05}{delay}{speed:7F}突{keep:01}然、{speed:03}{delay}{speed:7F}{nl}お腹の調子が悪く{keep:01}なってき{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ト…トイレ{keep:01}は？{speed:05}{delay}{speed:7F}　トイレはどこ{keep:01}だ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What was wrong with me? All of a sudden, my stomach was acting up. The b... bathroom? Where was the bathroom?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3988,8 +3988,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}あの……すいま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}申し訳ありま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}トイレはどこで{keep:01}しょう{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"U-Um... excuse me. I'm terribly sorry, but where is the bathroom?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4003,8 +4003,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "すみれ{nl}{pair}「{indent}部屋を出{keep:01}て、{speed:03}{delay}{speed:7F}左に{keep:01}真っ直ぐ{keep:01}進んだら{waitline}突き当たりを左に曲{keep:01}がってそのまま{nl}{keep:01}真っ直ぐ{keep:01}進んだ右側にある３番目の{nl}扉で{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sumire{nl}\"Leave the room, go left, and head straight on.{waitline}Turn left at the end, keep going straight, and it's the third door on the right-hand side.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4018,8 +4018,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}は、{speed:03}{delay}{speed:7F}はあ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"R-Right...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4033,8 +4033,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "よくわからな{keep:01}かった{keep:01}が、{speed:03}{delay}{speed:7F}{nl}聞き返している暇はな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}かな{keep:01}り、{speed:03}{delay}{speed:7F}やばく{keep:01}なってき{keep:01}た。{speed:05}{delay}{speed:7F}{nl}我慢できな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I hadn't really followed that, but there was no time to ask again. Things were getting critical. I couldn't hold it.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4048,8 +4048,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}失礼しま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Excuse me.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4063,8 +4063,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}太股をこすり付け極端な内股で{nl}よちよちと歩きながらトイレを{nl}目指し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With my thighs clamped together and my knees knocking, I waddled off in search of the bathroom.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4078,8 +4078,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}た、{speed:03}{delay}{speed:7F}確か左{keep:01}だった{keep:01}な。{speed:05}{delay}{speed:7F}{nl}あ{keep:01}う！{speed:05}{delay}{speed:7F}　{keep:01}い、{speed:03}{delay}{speed:7F}急がない{keep:01}と。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I-I was pretty sure she'd said left. Augh! I-I had to hurry.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4093,8 +4093,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ああ{keep:01}～、{speed:03}{delay}{speed:7F}わからな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}わからなく{keep:01}なってし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}その場にうずく{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}も、{speed:03}{delay}{speed:7F}もう駄目だ…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aaagh, I didn't know. I didn't know the way anymore. I crouched down on the spot. I-I was done for...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4108,8 +4108,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}いかがなされまし{keep:02}た？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"Is something the matter, sir?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4123,8 +4123,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "あ{keep:01}あ、{speed:03}{delay}{speed:7F}{keep:01}さっきの人{keep:01}だ。{speed:05}{delay}{speed:7F}天の助け{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahh, it was the man from before. Heaven had sent me help.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4138,8 +4138,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}す、{speed:03}{delay}{speed:7F}すいま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}トイレを探しているのですが{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"E-Excuse me. I'm looking for the bathroom...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4153,8 +4153,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}トイレです{keep:01}か。{speed:05}{delay}{speed:7F}{nl}私がお連れいたしま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}どう{keep:01}ぞ、{speed:03}{delay}{speed:7F}こちらで{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"The bathroom, sir? Allow me to take you there. This way, please.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4168,8 +4168,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "その{keep:01}後、{speed:03}{delay}{speed:7F}俺は老人に連れられて何とか{nl}トイレにたどり着くことができ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ずい{keep:01}ぶんと歩かされたよう{keep:01}だった{keep:01}が、{speed:03}{delay}{speed:7F}{nl}今はそれどころではな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With the old man leading the way, I somehow managed to make it to the bathroom. It seemed like an awfully long walk, but I was in no state to care.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4183,8 +4183,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:07}ふぅーーーーっ、{speed:03}{delay}{speed:7F}生き{keep:01}返っ{keep:01}た。{waitline}まさ{keep:01}に、{speed:03}{delay}{speed:7F}間一髪{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}やれや{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}あの老人に出会わなければ今ごろ{nl}どう{keep:01}なっていたことか…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}感謝しなけれ{keep:01}ば。{page}それにして{keep:01}も、{speed:03}{delay}{speed:7F}{keep:01}なんて豪華なトイレ{nl}{keep:01}なんだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}{keep:01}こんなに大きなお風呂まで{nl}ついていて…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Phewwwww, back from the dead.{waitline}That was as close as it gets. Whew. If I hadn't run into that old man, who knows what would have happened by now... I owed him my thanks.{page}Still, what a luxurious bathroom. It even had this great big bathtub...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4198,8 +4198,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "バスタブを覗いて俺は思わず{nl}叫び声をあげ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そこに{keep:01}は、{speed:03}{delay}{speed:7F}いくつもの白骨が{nl}転{keep:01}がっていたの{keep:01}だ。{waitline}俺は思わずズ{keep:01}ボンの{keep:02}チャックを{nl}閉めるのも忘{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}トイレのノブに手をかけ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I looked into the bathtub and let out a scream. It was littered with bleached human bones.{waitline}Without even remembering to zip up my pants, I grabbed the bathroom doorknob.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4213,8 +4213,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}あ、{speed:03}{delay}{speed:7F}開かな{keep:01}い！{speed:05}{delay}{speed:7F}　どういうこと{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}外から鍵がか{keep:01}かっている{keep:01}じゃない{keep:01}か！{speed:05}{delay}{speed:7F}{nl}俺は閉じ込められたの{keep:01}か？{speed:05}{delay}{speed:7F}　俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}トイレに閉じ込められてし{keep:01}まったの{keep:01}か{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I-It wouldn't open! What was going on? It was locked from the outside! Was I trapped? Had I been locked in the bathroom!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4228,8 +4228,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}開けてく{keep:01}れ！{speed:05}{delay}{speed:7F}{nl}誰{keep:01}か、{speed:03}{delay}{speed:7F}ここを開けてく{keep:03}れっ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Open up! Somebody, open this door!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4243,8 +4243,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}おやお{keep:01}や、{speed:03}{delay}{speed:7F}どうされまし{keep:02}た？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Dear me, is something the matter?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4258,8 +4258,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "外か{keep:01}ら、{speed:03}{delay}{speed:7F}微かだ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}先程の老人の声が聞こえてき{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "From outside, faint though it was, came the voice of the old man from before.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4273,8 +4273,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}ここを開けてくださ{keep:01}い！{speed:05}{delay}{speed:7F}{nl}中に白骨死体があ{keep:01}るんで{keep:02}す！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Please open this door! There are skeletons in here!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4288,8 +4288,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}そうです{keep:01}か。{waitline}ま{keep:01}あ、{speed:03}{delay}{speed:7F}いずれあなたも{nl}そうな{keep:01}るんですか{keep:01}ら。{speed:05}{delay}{speed:7F}{nl}どう{keep:01}か、{speed:03}{delay}{speed:7F}仲良くして{keep:01}やってくださ{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"Is that so, sir?{waitline}Well, you will be one yourself before long. Do be so kind as to get along with them.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4303,8 +4303,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "何{keep:01}言っ{keep:01}てん{keep:01}だ？{speed:05}{delay}{speed:7F}…{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}こいつが俺を閉じ込めたの{keep:01}か{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "What was he talking about? ...Then he was the one who'd locked me in!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4318,8 +4318,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}お、{speed:03}{delay}{speed:7F}お{keep:01}い！{speed:05}{delay}{speed:7F}　開け{keep:02}ろっ！{speed:05}{delay}{speed:7F}{nl}{keep:01}あん{keep:01}た、{speed:03}{delay}{speed:7F}何考え{keep:01}てんだ{keep:01}よ！{waitline}{keep:01}こんなところに閉じ込め{keep:01}たっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}誰か来る{keep:02}ぞ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"H-Hey! Open up! What the hell are you thinking!?{waitline}You can lock me up in here, but somebody's going to come!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4333,8 +4333,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}いい{keep:01}え、{speed:03}{delay}{speed:7F}それが誰も来な{keep:01}いんで{keep:01}す。{waitline}この屋敷は{keep:01}とっても{nl}広うございますか{keep:01}ら。{speed:05}{delay}{speed:7F}ここに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}お嬢様は絶対にお見えになりま{keep:02}せん。{waitline}そし{keep:01}て、{speed:03}{delay}{speed:7F}あなたが{keep:01}どんなに叫ぼうとも{nl}その声は誰にも届きま{keep:02}せん。{speed:05}{delay}{speed:7F}あなたは{nl}ここで死ぬので{keep:01}す。{waitline}{keep:01}ゆっく{keep:01}り、{speed:03}{delay}{speed:7F}{keep:01}ゆっく{keep:01}り、{speed:03}{delay}{speed:7F}…{keep:01}ゆっくりと{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"Ah, but no one will, sir.{waitline}This is a very large estate, you see. The young lady will most certainly never come here.{waitline}And however much you scream, your voice will reach no one. You are going to die here.{waitline}Slowly, slowly... ever so slowly.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4348,8 +4348,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}{keep:01}お、{speed:03}{delay}{speed:7F}お{keep:01}い。{speed:05}{delay}{speed:7F}冗談{keep:01}じゃない{keep:01}ぞ！{speed:05}{delay}{speed:7F}{nl}{keep:01}こんなことし{keep:01}て、{speed:03}{delay}{speed:7F}どうす{keep:01}るって{nl}い{keep:01}うんだ{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:01}あん{keep:01}た、{speed:03}{delay}{speed:7F}頭おかしい{keep:02}よ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"H-Hey. This isn't funny! What do you think you'll get out of doing this? You're out of your mind!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4363,8 +4363,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "老人{nl}{pair}「{indent}私は{keep:01}ね、{speed:03}{delay}{speed:7F}お嬢様に付く虫を{nl}始末するのが役目{keep:01}なんです{keep:01}よ。{waitline}残念ですがあなたのような一般庶民を{nl}お嬢様に近づけることはできま{keep:02}せん。{waitline}私の用意した特別な{keep:01}アップル{keep:01}ティは{nl}おいし{keep:01}かったで{keep:01}しょ{keep:01}う？{speed:05}{delay}{speed:7F}{nl}それで{keep:01}は、{speed:03}{delay}{speed:7F}さような{keep:01}ら」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man{nl}\"It is my duty, you see, to dispose of the pests that cling to the young lady.{waitline}I regret to say that I cannot allow a mere commoner such as yourself anywhere near her.{waitline}The special apple tea I prepared was delicious, was it not? Well then, goodbye.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4378,8 +4378,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}お{keep:01}い、{speed:03}{delay}{speed:7F}お{keep:01}い、{speed:03}{delay}{speed:7F}お{keep:02}い！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Sakagami{nl}\"Hey. Hey. Hey!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4393,8 +4393,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それき{keep:01}り、{speed:03}{delay}{speed:7F}返事はな{keep:01}かっ{keep:01}た。{waitline}…今の話は本当なの{keep:01}か。{speed:05}{delay}{speed:7F}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}このバスタブに転{keep:01}がっている白骨{keep:01}は、{speed:03}{delay}{speed:7F}{nl}同じように彼女に愛を告白された{nl}男たちのなれの果{keep:01}て？{page}俺は死ぬまでこのトイレで暮らすの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}ふとバスタブに転がる死体に{nl}目を落とし{keep:01}た。{speed:05}{delay}{speed:7F}白骨に混{keep:01}じっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}薄汚れた服の切れ端が{keep:01}あっ{keep:01}た。{page}そこに名前が書いてあ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}細{keep:01}田』{unindent}そうか…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}細田君ていうの{keep:01}か、{speed:03}{delay}{speed:7F}前の犠牲者{keep:01}は。{waitline}かわいそうにトイレで死ぬ{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}よほどトイレに縁が{keep:01}あったのだろ{keep:01}う。{page}そし{keep:01}て、{speed:03}{delay}{speed:7F}次はこの俺{keep:01}か。{speed:05}{delay}{speed:7F}俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}意味もなくトイレの水を流し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}とりあえず飲み物には困らなそう{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There was no answer after that.{waitline}...Was what he'd said true? Then the bones lying in this bathtub were all that was left of other men she'd confessed her love to, just like me?{page}Was I going to live in this bathroom until I died? My eyes happened to fall on the bodies in the bathtub. In among the bones was a scrap of grimy clothing.{page}There was a name written on it. 'Hosoda.' I see... So the last victim's name was Hosoda-kun.{waitline}Poor guy, dying in a bathroom. He and toilets must have been bound by fate.{page}And next it was my turn. For no particular reason, I flushed the toilet. At least I wouldn't be short of drinking water.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4408,8 +4408,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}カップルの痴話{keep:01}げんか{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}{nl}興味な{keep:01}い。{speed:05}{delay}{speed:7F}聞かな{keep:01}い、{speed:03}{delay}{speed:7F}聞かな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}さ、{speed:03}{delay}{speed:7F}昼寝を続けよ{keep:01}う。{waitline}…………………{keep:02}…ん？{speed:05}{delay}{speed:7F}{nl}あの{keep:01}カップルはいなく{keep:01}なって{nl}いるようだけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}どれくらい寝たのか{keep:01}な？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I had no interest in some couple's lovers' quarrel. Not listening, not listening. Right, back to my nap.{waitline}............Hm? The couple seemed to be gone. How long had I been asleep?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4423,8 +4423,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "相変わら{keep:01}ず、{speed:03}{delay}{speed:7F}いい天気{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺は時計を見{keep:01}た。{waitline}！！！！！！{nl}もう{keep:01}こんな時{keep:01}間{interrobang}{speed:05}{delay}{speed:7F}{nl}し{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}こ{keep:02}りゃ、{speed:03}{delay}{speed:7F}走らなければ{nl}間に合わない{keep:01}ぞ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The weather was as fine as ever. I looked at my watch.{waitline}!!!!!! It was this late already!? Damn. I'd have to run or I wouldn't make it!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4438,8 +4438,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "平日の昼下がりということも{keep:01}あっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}駅前{keep:01}に、{speed:03}{delay}{speed:7F}ほ{keep:01}とんど人影はな{keep:01}い。{waitline}……よ{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}何とか間に{keep:01}合っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}お客様{keep:01}は、{speed:03}{delay}{speed:7F}{nl}まだいら{keep:02}しゃっていないよう{keep:01}だ。{waitline}別に遅刻したわけではない{keep:01}が、{speed:03}{delay}{speed:7F}{nl}たとえ{keep:01}ほんの少しの時間で{keep:01}も、{speed:03}{delay}{speed:7F}{nl}お客様をお待たせしたくはない{keep:01}…。{page}俺{keep:01}は、{speed:03}{delay}{speed:7F}少し呼吸を整{keep:01}え、{speed:03}{delay}{speed:7F}一呼吸付い{keep:01}た。{page}…さ{keep:01}て、{speed:03}{delay}{speed:7F}どこか目立つ場所で待つこと{nl}にしよ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}どこがいいか{keep:01}…。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}辺りを見回したその時{keep:01}…！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Since it was a weekday afternoon, there was hardly a soul in front of the station.{waitline}...Thank goodness. I'd made it, just barely. It didn't look like the clients had arrived yet.{waitline}Not that I was late, but I didn't want to keep them waiting, even for a moment...{page}I steadied my breathing a little and took a rest.{page}...Now then, I'd wait somewhere easy to spot. Where would be good...? It was then, as I was looking around...!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4453,8 +4453,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "うわ{keep:02}わっ！{speed:05}{delay}{speed:7F}{nl}{keep:01}な、{speed:03}{delay}{speed:7F}{keep:01}なんだ{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!{nl}Wh-What the...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4468,8 +4468,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……危ねえ{keep:02}なっ！{speed:05}{delay}{speed:7F}{nl}気を付けろ{keep:03}よっ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"...Watch it, damn it! Look where you're goin'!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4483,8 +4483,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "誰{keep:01}だっ{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}よろめきながら振り返る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこには…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Who was that...!? I staggered, turned around, and saw...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4498,8 +4498,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そこに{keep:01}は、{speed:03}{delay}{speed:7F}１人の男が{keep:01}立ってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}歳{keep:01}は、{speed:03}{delay}{speed:7F}俺と同じくらいか{keep:01}…？{waitline}ラフな服装だ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}それとなく高級品で構成されてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}顔に見覚えは…………な{keep:01}い。{waitline}俺とぶつ{keep:01}かったのは彼だ{keep:01}な。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A man was standing there. About the same age as me, maybe...?{waitline}His clothes were casual, but every piece was subtly high-end. His face... wasn't one I knew.{waitline}So he was the one who'd bumped into me.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4513,8 +4513,8 @@
    "box": "choice",
    "max": null,
    "jp": "自分から謝る",
-   "en": "",
-   "status": "todo",
+   "en": "Apologize first",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4528,8 +4528,8 @@
    "box": "choice",
    "max": null,
    "jp": "男に謝らせる",
-   "en": "",
-   "status": "todo",
+   "en": "Make him apologize",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4543,8 +4543,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{fx2}{pair}「{indent}{keep:02}ショーゴ",
-   "en": "",
-   "status": "todo",
+   "en": "{fx2}\"Shogo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4558,8 +4558,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4573,8 +4573,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "～この先{keep:01}は、現在制作中で{keep:02}す！！～{nl}今しばらくお待ちください・・・{page}",
-   "en": "",
-   "status": "todo",
+   "en": "-- What follows is currently in production!! --{nl}Please wait a little longer...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4588,8 +4588,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4603,8 +4603,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

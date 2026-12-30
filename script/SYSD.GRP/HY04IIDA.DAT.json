@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:02}やぁ、{speed:03}{delay}{speed:7F}{keep:01}こん{keep:01}ばん{keep:01}は。{speed:05}{delay}{speed:7F}{nl}いつも君の事を見ている{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}今日はゴミの日{keep:01}だっていうの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}寝坊して出すの忘れてたよ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}僕が代わりに出してあげたから{keep:01}ね。{page}仕事大変そうだ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}今{keep:01}日、{speed:03}{delay}{speed:7F}課長につまらない事で{nl}怒られてたで{keep:02}しょ。{speed:05}{delay}{speed:7F}{nl}あいつムカツクよ{keep:02}なー。{speed:06}{delay}{speed:7F}{nl}今度僕がこらしめといてあげる{keep:01}よ。{page}で{keep:01}も、{speed:03}{delay}{speed:7F}ストレス解消とか{keep:01}いっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}夜遅くまで{keep:01}遊んで{keep:01}ちゃダメだ{keep:02}よー。{speed:05}{delay}{speed:7F}{nl}女の子の夜の独り歩きは危な{keep:01}いんだか{keep:01}ら。{speed:05}{delay}{speed:7F}{nl}でも{keep:02}まぁ、{speed:03}{delay}{speed:7F}いざと{keep:01}なったら{nl}僕が{keep:01}守ってあげるけど{keep:02}ねっ！{page}あ{keep:01}と、{speed:03}{delay}{speed:7F}よけいなお世話かも知れないけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}{keep:01}コンビニのお惣菜{keep:01}ばっかり{keep:01}じゃ{nl}体によくない{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}女の子{keep:01}なんだし{keep:02}さぁ、{speed:03}{delay}{speed:7F}{nl}たまには自分で料理しないと{keep:02}ねっ。{speed:05}{delay}{speed:7F}{nl}僕も君の手料理食べてみたい{keep:01}し。{page}ところ{keep:01}で、{speed:03}{delay}{speed:7F}{keep:01}きっと{keep:01}今、{speed:03}{delay}{speed:7F}{nl}{keep:01}なんで自分の事を{keep:01}こんなに{keep:01}知ってる{keep:01}の？{speed:05}{delay}{speed:7F}{nl}って{keep:01}思ってるよ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}{keep:01}だっ{keep:01}て、{speed:03}{delay}{speed:7F}僕は{keep:02}ずーっと君のそばにい{keep:01}るんだ{keep:01}よ。{page}ほ{keep:01}ら、{speed:03}{delay}{speed:7F}この{keep:01}メール{keep:01}だっ{keep:01}て、{speed:03}{delay}{speed:7F}差出人のとこ{keep:01}ろ、{speed:03}{delay}{speed:7F}{nl}君の{keep:01}メールアドレスに{keep:01}なってるだ{keep:01}ろ？{speed:05}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}君のパソ{keep:01}コンを借りて書い{keep:01}たん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}君がこれを{keep:01}読んでる姿{keep:01}も、{speed:03}{delay}{speed:7F}{nl}{keep:03}ちゃーんと見てる{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}いつ{keep:01}だって僕はきみのそばにい{keep:01}るん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}いつ{keep:01}だっ{keep:01}て。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey there, good evening. I'm always watching you, you know. Today was garbage day, but you overslept and forgot to take yours out, didn't you? Don't worry, I took it out for you.{page}Your job sure looks tough. Your section chief yelled at you over some stupid little thing today, right? That guy really ticks me off. I'll teach him a lesson for you one of these days.{page}But hey, you shouldn't be out partying till late at night and calling it stress relief. It's dangerous for a girl to walk alone at night, you know. Well, if it ever comes down to it, I'll be there to protect you!{page}Oh, and maybe it's none of my business, but living on nothing but convenience store food isn't good for you. You're a girl, after all, so you've got to cook for yourself once in a while, okay? I'd love to try your home cooking, too.{page}By the way, right now I bet you're thinking, \"How does he know so much about me?\" Well, that's because I'm aaalways right by your side.{page}See, look at the sender on this e-mail. It's your own e-mail address, isn't it? I borrowed your computer to write it. And I'm watching you read this right now, too. I can see you juuust fine. I'm always right by your side. Always.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

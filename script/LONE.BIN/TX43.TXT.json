@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "ポーチェ　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Poche",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "私…負けません！　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "I... won't lose!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "ごめんなさいダイクさん…私、負けました。　　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Daiku-san... I lost.",
+   "status": "done",
    "notes": ""
   }
  ]

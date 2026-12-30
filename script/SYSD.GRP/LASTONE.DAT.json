@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チコ：{nl}お{keep:02}わっ！{speed:05}{delay}{speed:7F}　{keep:01}な、{keep:01}なん{keep:01}や？{waitline}この気色悪い世界{keep:04}はぁぁぁ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico:{nl}Whoa! Wh-What the heck?!{waitline}What's with this creepy wooorld?!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ダイク：{nl}何かこ{keep:01}こっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}凄まじいぐらい現実離れしてない{keep:02}か！？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku:{nl}Isn't this place kind of insanely far removed from reality!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}いるのよ{keep:02}ねぇ、{speed:04}{delay}{speed:7F}{nl}そう{keep:01}やって自分の基準だけで{waitline}ものを捉える奴がさ{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}There's always one, isn't there? Someone who only sees things{waitline}by their own standards.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}そうだよねえチル{keep:03}ちゃん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}That's so true, Chiru-chan.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも～{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomo~{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チコ：{nl}う{keep:02}わぁ！{speed:05}{delay}{speed:7F}　人の頭に勝手に{keep:01}乗んな{keep:01}や！{speed:05}{delay}{speed:7F}{nl}{keep:01}へんてこ{keep:01}モンス{keep:03}ター！！…{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico:{nl}Gyaah! Don't go climbin' on people's heads without askin', ya freaky monster!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}あんたみたいな獅子舞頭に{nl}言われたくないわね{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}I don't want to hear that from someone with a lion-dance head like yours.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チコ：{nl}{keep:01}な、{speed:04}{delay}{speed:7F}{keep:01}なんやとコ{keep:02}ラァ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico:{nl}Wh-Whaddaya say to me?!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}ホントだねチル{keep:03}ちゃん、{speed:04}{delay}{speed:7F}{nl}まるでお正月の気分だね{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}You're so right, Chiru-chan. It feels just like New Year's!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チコ：{nl}やかましいブ{keep:01}タ！　{waitline}焼き豚にして{keep:01}喰ってまう{keep:01}ど！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico:{nl}Shaddup, pig!{waitline}I'll roast ya and eat ya!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}助けてチル{keep:03}ちゃん。{waitline}ボキ恐いよ～あのシシマイが恐いよ～{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}Help me, Chiru-chan!{waitline}Me scared~ Me scared of that lion dancer~{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}あ{keep:01}ら、{speed:04}{delay}{speed:7F}丁度いい{keep:01}わ。{waitline}今獅子舞に噛まれる健康法が{nl}{keep:01}ブームだか{keep:01}ら、{waitline}{keep:01}ブッチも頭を思{keep:01}いっきり{nl}ガブリとしても{keep:01}らった{keep:01}ら？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Oh, perfect timing.{waitline}Getting bitten by a lion dancer is all the rage as a health cure right now,{waitline}so why don't you have him take a great big chomp out of your head, Butch?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}チル{keep:02}ちゃんがそう言うな{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}ボキの頭{keep:01}噛んでも{keep:01}らっ{keep:01}ちゃおうかなあ{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Butch:{nl}If you say so, Chiru-chan, maybe me will get my head bitten.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}頭蓋骨が砕けるまで{nl}{keep:01}噛んでもらいなさい…",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Have him keep biting until your skull shatters...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:04}{delay}{speed:7F}フフフ{page}",
-   "en": "",
-   "status": "todo",
+   "en": " Heheheh.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チコ：{nl}悪魔かおのれは…{speed:04}{delay}{speed:7F}{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico:{nl}What are ya, the devil...?{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "しかしブタの方は{nl}救いようのないアホやなあ{page}",
-   "en": "",
-   "status": "todo",
+   "en": "But geez, that pig's dumb beyond all hope.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも～{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Keroppa:{nl}Nmomomomomo~{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:02}えっ？　{speed:05}{delay}{speed:7F}獅子舞とラスト{keep:01}ワン{keep:01}で？　{speed:05}{delay}{speed:7F}{nl}いいわね…そ{keep:01}れ。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}Huh? Play Last One with the lion dancer? Ooh... I like it.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ということで勝負しててもらうわ{keep:01}よ。{waitline}わたしが{keep:01}勝った{keep:01}ら、{waitline}ダイクはわたしの{nl}専属垢すり{keep:01}マッ{keep:01}サージ師に{nl}{keep:01}なってもらうか{keep:01}ら、{speed:04}{delay}{speed:7F}そのつもりでね{page}",
-   "en": "",
-   "status": "todo",
+   "en": "So that settles it, you're going to play me.{waitline}If I win,{waitline}Daiku becomes my personal back-scrubber and masseur, so be ready for that.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,8 +312,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ダイク：{nl}え{keep:02}～っ！　{waitline}{keep:01}チ、{speed:04}{delay}{speed:7F}チコ{keep:01}なんとかしてく{keep:02}れぇ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku:{nl}Whaaat!?{waitline}Ch-Chico, do something!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チコ：{nl}俺に任{keep:01}せんか{keep:02}いっ！　{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico:{nl}Leave it to me!{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,8 +342,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}こんな{keep:01}へんてこな奴等相手に{nl}負け{keep:02}へんって{page}",
-   "en": "",
-   "status": "todo",
+   "en": "No way I'm losin' to a buncha weirdos like these.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -357,8 +357,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}{keep:01}あんた…{speed:04}{delay}{speed:7F}獅子舞のくせに{nl}言葉の暴力がすごいわよ{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chiru:{nl}You know... for a lion dancer, you're awfully violent with your words.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,8 +372,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "チコ：{nl}お前も人のこと言{keep:01}えんやろ{keep:02}がぁ！{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico:{nl}Like you're one to talk!{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……頭からか{keep:01}じったろかいな{keep:01}ホンマ{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Geez, I oughta chomp ya from the head down.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,8 +402,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

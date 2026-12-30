@@ -13,8 +13,8 @@
    "max": null,
    "jp": "序章・時は平安",
    "dup": "SLPS_025_00340",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: Heian Era",
+   "status": "done",
    "notes": ""
   },
   {
@@ -29,8 +29,8 @@
    "max": null,
    "jp": "序章・時は平安",
    "dup": "SLPS_025_00340",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: Heian Era",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}セーブする",
-   "en": "",
-   "status": "todo",
+   "en": "Save",
+   "status": "done",
    "notes": ""
   },
   {
@@ -59,8 +59,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}ロードする",
-   "en": "",
-   "status": "todo",
+   "en": "Load",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "choice",
    "max": null,
    "jp": "何もしない",
-   "en": "",
-   "status": "todo",
+   "en": "Do nothing",
+   "status": "done",
    "notes": ""
   },
   {
@@ -89,8 +89,8 @@
    "box": "credits",
    "max": null,
    "jp": "{spacing:01}{leading:02}　メ{keep:01}インプログラム{nl}　　大内　　崇{nl}　{nl}　プログラム{nl}　　小早川　大{nl}　　内野　裕介{nl}　{nl}　{keep:01}ゲームデザ{keep:01}イン{nl}　　會田　健二{nl}　{nl}　グラ{keep:02}フィック{nl}　　飯田　静可{nl}　　伊藤　幸子{nl}　　上野かおり{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{spacing:01}{leading:02} Main Program{nl}  Takashi Ouchi{nl} {nl} Program{nl}  Dai Kobayakawa{nl}  Yusuke Uchino{nl} {nl} Game Design{nl}  Kenji Aida{nl} {nl} Graphics{nl}  Shizuka Iida{nl}  Sachiko Ito{nl}  Kaori Ueno{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -104,8 +104,8 @@
    "box": "credits",
    "max": null,
    "jp": "{spacing:01}{leading:02}　　小川まゆみ{nl}　　奥友　孝充{nl}　　田中　瑞穂{nl}　　中島まゆみ{nl}　　鳴上　　晶{nl}　　八巻　祐樹{nl}　{nl}　サ{keep:01}ウンド{nl}　　三垣　敦史{nl}　　橋本　泰弘{nl}　　根本　一朗{nl}　　{spacing:07}渡来亜人{spacing:01}{nl}　{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{spacing:01}{leading:02}  Mayumi Ogawa{nl}  Takamitsu Okutomo{nl}  Mizuho Tanaka{nl}  Mayumi Nakajima{nl}  Akira Narukami{nl}  Yuki Yamaki{nl} {nl} Sound{nl}  Atsushi Migaki{nl}  Yasuhiro Hashimoto{nl}  Ichiro Nemoto{nl}  {spacing:07}Ajin Watarai{spacing:01}{nl} {nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -119,8 +119,8 @@
    "box": "credits",
    "max": null,
    "jp": "{spacing:01}{leading:02}　シナリオ{nl}　　大池　叙子{nl}　　{nl}　{keep:01}キャラク{keep:01}ターデザ{keep:01}イン{nl}　　Ｋ２商会{pair}（佐藤　圭{keep:01}子）　{nl}　イ{keep:01}ベント{keep:01}データ{nl}　　榊田　真一{nl}　　高木　　真{nl}　　石山　博貴{nl}　　西沢　　暁{nl}　　武藤　雅幸{nl}　{nl}　デ{keep:01}バッ{keep:01}ガー{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{spacing:01}{leading:02} Scenario{nl}  Nobuko Oike{nl}  {nl} Character Design{nl}  K2 Shokai (Keiko Sato) {nl} Event Data{nl}  Shinichi Sakakida{nl}  Makoto Takagi{nl}  Hiroki Ishiyama{nl}  Akira Nishizawa{nl}  Masayuki Muto{nl} {nl} Debuggers{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -134,8 +134,8 @@
    "box": "credits",
    "max": null,
    "jp": "{spacing:01}{leading:02}　　山田　雅一{nl}　　古賀　三朗{nl}　　徳永　公人{nl}　　北吉健太郎{nl}　　飯塚　敬太{nl}　{nl}　スペ{keep:01}シャル{keep:01}サンクス{nl}　　飯島　貞子{nl}　　小池　　等{nl}　　長郷　衣子{nl}　　大楽　桂子{nl}　　竹内　文子{nl}　　石川都也子{nl}　{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{spacing:01}{leading:02}  Masakazu Yamada{nl}  Saburo Koga{nl}  Kimito Tokunaga{nl}  Kentaro Kitayoshi{nl}  Keita Iizuka{nl} {nl} Special Thanks{nl}  Sadako Iijima{nl}  Hitoshi Koike{nl}  Kinuko Nagasato{nl}  Keiko Dairaku{nl}  Fumiko Takeuchi{nl}  Tsuyako Ishikawa{nl} {nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -149,8 +149,8 @@
    "box": "credits",
    "max": null,
    "jp": "{spacing:01}{leading:02}　{keep:01}ディレク{keep:02}ション{nl}　　和田　慶子{nl}　　入間川竜哉{nl}　　福田　順子{nl}　　宍倉　尚子{nl}　　藤野　香織{nl}　{nl}　{nl}　{nl}　プロ{keep:02}デュース{nl}　　飯島　健男{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{spacing:01}{leading:02} Direction{nl}  Keiko Wada{nl}  Tatsuya Irumagawa{nl}  Junko Fukuda{nl}  Naoko Shishikura{nl}  Kaori Fujino{nl} {nl} {nl} {nl} Produced by{nl}  Takeo Iijima{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -164,8 +164,8 @@
    "box": "credits",
    "max": null,
    "jp": "{spacing:01}{leading:02}　　　製作著作{nl}　　　株式会社{keep:01}パンドラ{keep:01}ボックス{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{spacing:01}{leading:02}   Production & Copyright{nl}   Pandora Box Co., Ltd.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -179,8 +179,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -194,8 +194,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

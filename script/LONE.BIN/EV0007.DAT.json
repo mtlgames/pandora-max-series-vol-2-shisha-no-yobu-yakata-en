@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "ラストワンで見事優勝したチコに{nl}『ダイクとの日曜日お出かけ権』{nl}が与えられた。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico, the splendid winner of Last One, was granted the 'Right to a Sunday Out with Daiku.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「どうや、これが俺様の実力やぁ！」{page}拳を上げ喜ぶチコ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"How's that? That's what I'm made of!\"{page}Chico raised his fist in joy.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「ほなダイク、{nl}俺と一緒にでかけよか！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"Awright, Daiku, let's head out together!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：「う…うん」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: \"Y... Yeah.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "こうして、ダイクにさんざん{nl}食事をおごらせながらも、{nl}楽しい時間をすごせて満足する{nl}チコであった。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "And so, while making Daiku treat him to one meal after another, Chico had himself a fun time and was satisfied.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "しかし次の日、{nl}研修所内で変なウワサが飛び交っていた。{nl}『ダイクとチコはできている』{page}当然、このウワサは本人達を驚かせた。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The next day, however, a strange rumor was flying around the training center. 'Daiku and Chico are an item.'{page}Naturally, this rumor startled the two of them.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「な、なんや！？{nl}なんで俺とダイクがカップルやねんっ！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"Wh-What the?! How come me and Daiku are a couple?!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "event",
    "max": 511,
    "jp": "ビリー：「ようチコ、お前ダイクとラブラブらしいじゃねぇか。大事にしてやれよ！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Billy: \"Yo, Chico, I hear you and Daiku are all lovey-dovey. Take good care of him!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「しばくぞコラァ！　…あっ、もしかして{nl}ウワサを流したのはお前かっ！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"I'll clobber ya! ...Hey, was it you who spread that rumor?!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "event",
    "max": 511,
    "jp": "ビリー：「さあ、なんのことだ？{nl}ま、お互い頑張ってくれや、じゃあなぁ！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Billy: \"Hmm, whatever do you mean? Well, best of luck to the both of you. See ya!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「ビリーの野郎いつか殺したる…」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"That bastard Billy. I'm gonna kill him someday...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：「チコ、一体どうなってんだよ！？」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: \"Chico, what on earth is going on?!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「おうダイクか！{nl}大変なことになってしもうたでぇ」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"Oh, Daiku! We're in a whole heap of trouble!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -179,8 +179,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：「チコとデキているなんて、{nl}う…気持ち悪い」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: \"Me, an item with Chico... Ugh... I feel sick.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「ドアホ！　その言葉そっくり返すわ！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"Ya moron! Right back at ya, word for word!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -205,8 +205,8 @@
    "box": "event",
    "max": 511,
    "jp": "２人はウワサがデマであることを{nl}告げて回ったが、一向に消える気配をみせぬまま{nl}実地訓練当日をむかえた。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The two of them went around telling everyone that the rumor was false, but it showed no sign of dying down, and the day of field training arrived.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -218,8 +218,8 @@
    "box": "event",
    "max": 511,
    "jp": "この日の訓練場所であるヴィゴの岩壁で、{nl}訓練内容の説明を終えたタートスが、{nl}ダイクとチコを手招きで呼んだ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "At Vigo Rock Wall, the training site for the day, Tartos finished explaining the exercise and beckoned Daiku and Chico over.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "box": "event",
    "max": 511,
    "jp": "タートス：「お前達の事は{nl}いろいろ聞いている。まぁ、なんだ…{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Tartos: \"I've heard all sorts of things about you two. Well, how should I put it...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -244,8 +244,8 @@
    "box": "event",
    "max": 511,
    "jp": "愛の形は人それぞれだから{page}訓練に支障がない程度に、{nl}２人の仲を育んでほしい以上だ！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Love takes a different form for each person, so{page}as long as it doesn't interfere with training, I want you two to nurture your relationship. That is all!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -257,8 +257,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク・チコ「………。」{page}返す言葉も見つからない２人であった。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku and Chico: \"...\"{page}The two of them couldn't find a single word to say in reply.{page}",
+   "status": "done",
    "notes": ""
   }
  ]

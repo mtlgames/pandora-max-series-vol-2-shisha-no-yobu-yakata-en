@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "殺人現場などで死体を{keep:01}撮った写真{keep:01}が、{speed:03}{delay}{speed:7F}{nl}どこで現像されているか{keep:01}知っています{keep:01}か？{speed:05}{delay}{speed:7F}{nl}もち{keep:01}ろん警察や大手の新聞社では{nl}大抵自前の現像設備を{keep:01}持っていま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}地方紙やフ{keep:01}リーの写真家はもち{keep:02}ろん、{speed:03}{delay}{speed:7F}{nl}そう{keep:01}いった大手の機関で{keep:01}も、{speed:03}{delay}{speed:7F}たま{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ごく普通の写真屋に現像を{nl}依頼することがあるそうで{keep:01}す。{page}Ｓ君は当{keep:01}時、{speed:03}{delay}{speed:7F}写真屋で{nl}アルバイトをしていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その日も普段通{keep:01}り、{speed:03}{delay}{speed:7F}特に変{keep:01}わったこともなく{nl}過ぎ去{keep:01}り、{speed:03}{delay}{speed:7F}{keep:01}ちょうど閉店の準備をしていた{nl}ときのことで{keep:01}す。{page}一人の男性が現{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}現像を{keep:01}頼んでいきまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}Ｓ君が男性から受け{keep:01}取った{keep:01}フィルムの中身{keep:01}は、{speed:03}{delay}{speed:7F}何体もの死体を撮影したものでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}目が飛び出しているも{keep:01}の、{speed:03}{delay}{speed:7F}{nl}内臓がむき出しに{keep:01}なっているも{keep:01}の、{speed:03}{delay}{speed:7F}{nl}顔の原形さえ判らないもの{keep:01}…。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}{keep:01}そんな数々のおぞましい写真の中{keep:01}で、{speed:03}{delay}{speed:7F}{nl}なぜか一枚だけ安らかに微{keep:01}笑んでいる{nl}女性の写真が{keep:01}あったそうで{keep:01}す。{page}しかもその写真{keep:01}は、{speed:03}{delay}{speed:7F}どの角度から見ても{nl}Ｓ君に微笑みかけて来るので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}Ｓ君はその日か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}写真屋に姿を見せなくなりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その女性の写真{keep:01}も、{speed:03}{delay}{speed:7F}{nl}なぜか同時に消えていたそうで{keep:01}す。{page}店長がその写真の欠落に気づいたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}現像した{keep:01}フィルムを{nl}男性に渡した直後でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}店長{keep:01}は、{speed:03}{delay}{speed:7F}すぐにその男性へ謝罪の電話を{nl}入れたのです{keep:01}が、{speed:03}{delay}{speed:7F}不思議な事{keep:01}に、{speed:03}{delay}{speed:7F}{nl}彼は{keep:01}そんな写真は最初から出していない{nl}というので{keep:01}す。{page}不思議に{keep:01}思った店長{keep:01}は、{speed:03}{delay}{speed:7F}{nl}もう一人のアルバイト・Ｋ君{keep:01}に、{speed:03}{delay}{speed:7F}Ｓ君の様子を{nl}見て来るように{keep:01}頼んだそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}何か嫌な予感がしたＫ君でした{keep:01}が、{speed:03}{delay}{speed:7F}{nl}Ｓ君のア{keep:01}パートの中から{keep:01}は、{speed:03}{delay}{speed:7F}{nl}楽しそうな笑い声が聞こえてくるの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{pair}「{indent}{keep:02}ホッ」{unindent}と胸をなで下ろしまし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Do you know where photographs of dead bodies, taken at murder scenes and the like, get developed? The police and the major newspapers, of course, mostly have their own developing facilities. But local papers and freelance photographers, and once in a while even those major organizations, will apparently send their film to a perfectly ordinary photo shop.{page}At the time, S-kun was working part-time at a photo shop. That day, too, had gone by as usual, with nothing much out of the ordinary, and he was just getting ready to close up.{page}A man came in, asked for some film to be developed, and left. The film S-kun had taken from him turned out to contain pictures of one dead body after another. Bodies with their eyes popping out, bodies with their organs exposed, bodies whose faces were no longer recognizable as faces...{page}But among all those gruesome photographs, for some reason, there was a single one of a woman smiling peacefully.{page}What's more, no matter what angle he looked at it from, the woman in the photograph smiled at S-kun. From that day on, S-kun stopped showing up at the photo shop. And for some reason, the photograph of the woman had disappeared at the same time.{page}The manager noticed that the photograph was missing right after he had handed the developed film over to the man. He called the man at once to apologize, but strangely enough, the man said that he had never handed in any such photograph in the first place.{page}Puzzled, the manager asked his other part-timer, K-kun, to go and see how S-kun was doing. K-kun had a bad feeling about it, but he could hear cheerful laughter coming from inside S-kun's apartment, so he breathed a sigh of relief.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "しか{keep:01}し、{speed:03}{delay}{speed:7F}何度{keep:01}チャイムを鳴らして{keep:01}も、{speed:03}{delay}{speed:7F}{nl}一向に出てくる気配がありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}奇妙に{keep:01}思ったＫ君{keep:01}は、{speed:03}{delay}{speed:7F}ドアの横の窓から{nl}中の様子を伺いまし{keep:01}た。{page}そこに{keep:01}は、{speed:03}{delay}{speed:7F}楽しそうに写真に問い掛けている{nl}やつれたＳ君の姿{keep:01}が！{speed:05}{delay}{speed:7F}{nl}…驚きながらも目線を写真に移した{nl}Ｋ君の目に飛び{keep:01}込んできたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}あの薄い写真の中{keep:01}で、{speed:03}{delay}{speed:7F}{nl}こちらに向き直り微笑みかけてき{keep:01}た、{speed:03}{delay}{speed:7F}{nl}あの女性の笑顔{keep:01}だったそうで{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "But no matter how many times he rang the bell, there was no sign of anyone coming to the door. Finding this odd, K-kun peeked in through the window beside it.{page}There was S-kun, haggard, talking happily to a photograph! ...Shocked as he was, K-kun shifted his gaze to the photograph. And what leapt out at him, they say, was the smiling face of that woman, who, inside that thin photograph, had turned to face him and smiled.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

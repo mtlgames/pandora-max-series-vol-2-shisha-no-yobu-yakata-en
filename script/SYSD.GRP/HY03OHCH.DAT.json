@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "東京の会社に就職した私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}その日ま{keep:01}で、{speed:03}{delay}{speed:7F}田舎へ帰省していまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}その帰り{keep:01}道、{speed:03}{delay}{speed:7F}私の車はふとしたことか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}知らない山道に入り{keep:01}込んでしまいまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}田舎のことですから{nl}あたりに明かりは全くない{keep:01}し、{speed:03}{delay}{speed:7F}{nl}時刻は夜中の２時をとうに過ぎてお{keep:01}り、{speed:03}{delay}{speed:7F}{nl}対向車も{keep:01}走ってきま{keep:02}せん。{page}しばらく{keep:01}走っている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}後部座席から奇妙な音が{nl}聞こえ始めまし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I'd found a job at a company in Tokyo, and I had been back home in the country until that day. On the drive back, by some chance, my car ended up on a mountain road I didn't know. This was the countryside, so there were no lights around whatsoever. It was well past two in the morning, and there were no cars coming the other way.{page}After I'd been driving for a while, I began to hear a strange sound from the back seat.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}がさが{keep:01}さ」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Rustle, rustle.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:05}{delay}{speed:7F}{nl}そこには実家からも{keep:01}らってきた{nl}米や野菜などが置いて{keep:01}あったの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}た{keep:01}ぶんその袋の音だろうと思{keep:01}い、{speed:03}{delay}{speed:7F}{nl}特に気にしま{keep:01}せんでし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}There was rice and vegetables and such back there that my parents had given me, so I figured it was probably just the bags, and I didn't pay it much attention.{nl}But then,{speed:03}{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}がさ………がさがさ……がさがさが{keep:01}さ」{unindent}{speed:05}{delay}{speed:7F}{nl}{keep:01}だん{keep:01}だん音のなる間隔が速く{keep:01}なってきまし{keep:01}た。{page}道がわからないことと相{keep:01}まって{nl}イライラしてきたので音の原因を探ろう{keep:01}と、{speed:03}{delay}{speed:7F}{nl}後部座席に手を伸ばしまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}そのとき私は確かに感じまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{speed:07}{delay}{speed:7F}{font:01}冷た{keep:01}い{speed:05}{delay}{speed:7F}、{speed:03}{delay}{speed:05}{delay}{speed:7F}人の手の感触{keep:01}を。{font:00}{page}私はそのまま{keep:01}ガード{keep:01}レールに{nl}激突したようで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}次に気がついたときには{nl}病院の{keep:01}ベッドの上でし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Rustle... rustle, rustle... rustle-rustle-rustle.\"{nl}The sound was coming at shorter and shorter intervals.{page}What with being lost on top of that, I was getting irritated, so I reached into the back seat to find out what was making the noise. And at that moment, I felt it, beyond any doubt.{nl}{font:01}The cold {speed:03}touch of a human hand.{font:00}{page}It seems I crashed straight into the guardrail. The next time I came to, I was in a hospital bed.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

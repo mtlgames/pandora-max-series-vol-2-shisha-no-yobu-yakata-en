@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "小さい{keep:01}頃、{speed:03}{delay}{speed:7F}{nl}寺の玉砂利の中か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}変{keep:01}わった形の石を見つけ{keep:01}た。{page}{keep:01}真っ白{keep:01}で、{speed:03}{delay}{speed:7F}平ら{keep:01}で、{speed:03}{delay}{speed:7F}曲{keep:01}がってい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}つるつるしてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}一緒に{keep:01}遊んでた子{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{pair}「{indent}それ骨だ{keep:01}よ、{speed:03}{delay}{speed:7F}捨てておい{keep:01}で」{unindent}{nl}と言わ{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}どこに捨てたらいいかわからず泣い{keep:01}た。{page}数年{keep:01}後、{speed:03}{delay}{speed:7F}火葬に立ち{keep:01}会っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}鋏で掴むた{keep:01}び、{speed:03}{delay}{speed:7F}骨はカサカサ{keep:01}いっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あの石とは{keep:01}ぜん{keep:01}ぜん違{keep:01}う」{unindent}{nl}と{keep:01}思っ{keep:01}た。{page}石の形は今でもかなり鮮明に覚えてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}私の知る{pair}《{keep:01}骨》と違うの{keep:01}は、{speed:03}{delay}{speed:7F}手触りだけ{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "When I was little, I found an oddly shaped stone among the pebbles on the grounds of a temple.{page}It was pure white, flat and curved, and it was smooth and slippery. The kid I was playing with told me, \"That's a bone. Go throw it away.\" I didn't know where I was supposed to throw it, and I cried.{page}Several years later, I attended a cremation. Each time I picked one up with the tongs, the bones made a dry, rustling sound.{nl}\"They're nothing like that stone,\" I thought.{page}I can still remember the shape of that stone quite vividly. The only thing about it that differs from the 'bones' I know is how it felt to the touch.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

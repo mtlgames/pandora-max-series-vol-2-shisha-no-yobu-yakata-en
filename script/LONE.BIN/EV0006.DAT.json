@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "ラストワンで見事、優勝したチコに{nl}『ダイクとの日曜日お出かけ権』{nl}が与えられた。出かける２人が最初によったのは酒場『レッドシャーク』。{nl}まずはこの店で腹ごしらえをすることにした。{page}無論、食事代はダイクが全部支払うので{nl}遠慮なく食べまくるチコ、……しかし。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico, the splendid winner of Last One, was granted the 'Right to a Sunday Out with Daiku.' The first place the two of them stopped at was the tavern 'Red Shark.' They decided to begin by filling their stomachs there.{page}Naturally, Daiku was paying for the entire meal, so Chico stuffed himself without holding back. ...However.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「いやあ～、勝利の後のメシは格別にウマイな～！{page}…あっ、すんまへん『あつあつキュスト』に{nl}『キラーラビットの姿焼き』と{page}『スライムゼリー』持ってきてやぁ、{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"Maaan, food tastes extra good after a victory!{page}...Oh, 'scuse me! Bring us some 'Piping Hot Kyust' and 'Whole Roast Killer Rabbit'{page}and 'Slime Jelly,' will ya?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "ん！？　ダイクどうしたん、顔色わるいでぇ」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?! What's wrong, Daiku? Ya look pale.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：「……レッドシャークに来る途中、サイフをどっかで落としたみたいなんだ」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: \"...I think I dropped my wallet somewhere on the way to the Red Shark.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「な、なんやてぇ、それホンマかいな！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"Wh-Whaaat?! Are ya serious?!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：「チコ、お前お金持ってきてる？」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: \"Chico, did you bring any money?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「アホ！　持ってきてるわけないやろ。{nl}お前におごっ…いや、忘れてもうたんや。{page}それよりどないしよ、{nl}この店のマスター言うたら…」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"Ya moron! 'Course I didn't. You were gonna trea-- I mean, I forgot it.{page}Never mind that, what do we do? The master of this place is...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：「町でも評判の乱暴者だよ」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: \"A brute with a reputation all over town.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「シャレにならん！　あの暴力バカに{nl}金ないなんて言ったら血の雨ふるがな！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"This ain't funny! If we tell that violent moron we got no money, it's gonna rain blood!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "event",
    "max": 511,
    "jp": "ノース：「暴力バカがなんだって？」{page}チコ・ダイク：「ゲッ！　……」{page}後ろを振り向くと、『暴力バカ』ことノースが凄い形相で立っていた。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "North: \"What's that about a violent moron?\"{page}Chico and Daiku: \"Urk! ...\"{page}When they turned around, North, alias the 'violent moron,' was standing there with a ferocious look on his face.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "box": "event",
    "max": 511,
    "jp": "ノース：「君達の話は全て聞かせてもらったよ。無銭飲食とはけしからんことだな。」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "North: \"I heard everything you two said. Dining and dashing is an outrage.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：「む、無銭飲食ちゃいます。{nl}サイフを忘れただけですぅ！」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: \"I-It ain't dining and dashing! We just forgot our wallet, sir!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "box": "event",
    "max": 511,
    "jp": "ノース：「問答無用だ、{nl}覚悟はできているな」{page}チコ・ダイク：「……あわわわわわわわ」{page}",
-   "en": "",
-   "status": "todo",
+   "en": "North: \"Save your excuses. You're prepared for this, I trust.\"{page}Chico and Daiku: \"...Awawawawawawawa.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -179,8 +179,8 @@
    "box": "event",
    "max": 511,
    "jp": "ドカッ！　バキッ！　グシャッ！{nl}……２人にとって、{nl}忘れられぬ日曜日となった。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Wham! Crack! Crunch!{nl}...For the two of them, it became a Sunday they would never forget.{page}",
+   "status": "done",
    "notes": ""
   }
  ]

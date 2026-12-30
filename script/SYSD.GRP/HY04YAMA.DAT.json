@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ある高校に{keep:01}こんな噂がありまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}深夜２時　生物準備室の{nl}大鏡の前に立つと死{keep:01}ぬ』{unindent}{speed:05}{delay}{speed:7F}{nl}その噂を確かめようと数人の生徒が{nl}遊び気分で学校に忍び{keep:01}込んだ{nl}ときのことで{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "At a certain high school, there was a rumor.{nl}'If you stand in front of the big mirror in the biology prep room at two in the morning, you die.'{nl}This happened when several students sneaked into the school, just for fun, to find out whether the rumor was true.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}{keep:01}よーし２時に{keep:01}なっ{keep:01}た。{speed:05}{delay}{speed:7F}ん{keep:02}じゃ、{speed:03}{delay}{speed:7F}{nl}ゆう{keep:01}き。{speed:05}{delay}{speed:7F}お前から{keep:01}な」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:03}オゥ！」{unindent}{speed:05}{delay}{speed:7F}{nl}その生徒たち{keep:01}は、{speed:03}{delay}{speed:7F}一人づつ交代で{nl}大鏡の前に立{keep:01}ち、{speed:03}{delay}{speed:7F}噂が本当か確かめようと{nl}していたので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}一人目の生徒が生物準備室へと{nl}{keep:01}入っていきまし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Okay, it's two o'clock. Right, Yuki, you're up first.\"{nl}\"You got it!\"{nl}The students were going to take turns standing in front of the big mirror, one at a time, to see if the rumor was true. The first student went into the biology prep room.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}この奥{keep:01}か。{speed:05}{delay}{speed:7F}　{keep:01}お！　ホルマ{keep:01}リンづ{keep:01}け」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}鮒』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}蛙』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}・・・の膵{keep:01}臓』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}う{keep:02}わっ、{speed:03}{delay}{speed:7F}気持わ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}お{keep:01}い！{speed:04}{delay}{speed:7F}　{keep:01}こっちに{keep:01}なんかの内臓がある{keep:01}ぞ」{unindent}{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}他の生徒達の返事はありま{keep:02}せん。{page}{pair}「{keep:01}{indent}った{keep:01}く、{speed:03}{delay}{speed:7F}シカトか{keep:01}よ。{speed:04}{delay}{speed:7F}{nl}…{keep:02}おっ、{speed:03}{delay}{speed:7F}まだある{keep:01}ぞ」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}・・・の膀{keep:01}胱』{unindent}{speed:05}{delay}{speed:7F}{nl}その生徒は導かれるかのように{nl}奥へと{keep:01}進んでいきまし{keep:01}た。{page}{pair}「{indent}しか{keep:01}し、{speed:03}{delay}{speed:7F}これ何の内臓だ{keep:01}よ。{speed:04}{delay}{speed:7F}{nl}文字がかすれて読めねえ{keep:01}よ」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}・・・の{keep:01}腸』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}・・きの{keep:01}胃』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{keep:02}{indent}ん？{pair}『{indent}き』{keep:01}{unindent}って{keep:01}なん{keep:02}だ？」{unindent}{page}{pair}『{indent}・・きの{keep:01}肺』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}・うきの肝{keep:01}臓』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{pair}『{indent}うき』{keep:01}{unindent}、{speed:03}{delay}{speed:7F}{pair}『{indent}うき』{keep:01}{unindent}、{speed:03}{delay}{speed:7F}{pair}『{indent}うき』{keep:02}{unindent}？」{unindent}{page}{pair}『{indent}・うきの眼{keep:01}球』{unindent}{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Is it in the back here? Whoa! Stuff in formaldehyde.\"{nl}'Carp'{nl}'Frog'{nl}'...'s pancreas'{nl}\"Ugh, gross. Hey! There's some kind of organs over here!\"{nl}But there was no answer from the other students.{page}\"Damn, ignoring me, huh? ...Oh, there's more.\"{nl}'...'s bladder'{nl}As if something were leading him on, the student went further and further in.{page}\"But what are these organs from, anyway? The writing's so faded I can't read it.\"{nl}'...'s intestines'{nl}'...ki's stomach'{nl}\"Huh? What's 'ki'?\"{page}'...ki's lungs'{nl}'...uki's liver'{nl}\"'Uki'... 'uki'... 'uki'?\"{page}'...uki's eyeballs'{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{keep:01}{indent}っ{keep:01}な、{speed:03}{delay}{speed:7F}{keep:01}こ、{speed:03}{delay}{speed:7F}こ{keep:01}れ、{speed:03}{delay}{speed:7F}{keep:01}う、{speed:03}{delay}{speed:7F}動いて・・{keep:01}・」{unindent}{speed:07}{delay}{delay}{speed:7F}{nl}{pair}『{indent}{color:04}ゆうきの心{keep:01}臓{color:07}』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:03}えっ？」{unindent}{speed:05}{delay}{speed:7F}{nl}自分の名前が書いてあるホルマ{keep:01}リンづけの{nl}心臓を見て驚いて手を胸に当てる{keep:01}と、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あ{keep:02}れっ？{speed:04}{delay}{speed:7F}　{keep:01}へ、{speed:03}{delay}{speed:7F}へ{keep:01}こんで{keep:01}る？{speed:04}{delay}{speed:7F}　…う{keep:04}わぁ！！」{unindent}{page}何かの存在に気づき横を見る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}それ{keep:01}は、{speed:03}{delay}{speed:7F}あの大鏡に写し出された{nl}見るも無残な自分の姿でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}全身の皮を剥がさ{keep:01}れ、{speed:03}{delay}{speed:04}{delay}{speed:7F}{nl}眼球は飛び出て垂れ下が{keep:01}り、{speed:03}{delay}{speed:04}{delay}{speed:7F}{nl}腹は裂か{keep:01}れ、{speed:03}{delay}{speed:04}{delay}{speed:7F}{nl}あるはずの内臓がな{keep:01}い。{page}{pair}「{indent}うわ{keep:02}あぁぁ・・{keep:01}・」{unindent}{speed:05}{delay}{speed:7F}{nl}その生徒{keep:01}は、{speed:03}{delay}{speed:7F}鏡の前に{keep:01}立って{nl}し{keep:01}まっていたので{keep:01}す。{page}その{keep:01}後、{speed:03}{delay}{speed:7F}他の生徒達がこの生徒を{nl}探しましたが結局見つから{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}先に{keep:01}帰ったのだろうと自分達も{nl}{keep:01}帰ってしまいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}翌{keep:01}日、{speed:03}{delay}{speed:7F}この生徒は生物準備室の{nl}大鏡の前{keep:01}で、{speed:03}{delay}{speed:7F}遺体で発見されまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}内臓をグ{keep:01}チャグ{keep:01}チャに{nl}押し込まれた状態で…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Wh-What the, th-this one, it's m-moving...\"{beat:072}{nl}'{color:04}Yuki's heart{color:07}'{nl}\"Huh?\"{nl}Shocked at the sight of a heart in formaldehyde with his own name on it, he put a hand to his chest.{speed:03}{nl}\"Huh? It's, it's caved in? ...Waaah!!\"{page}Sensing something there, he looked to the side. What he saw was himself, reflected in that big mirror, in a state too horrible to look at. The skin had been peeled off his entire body,{speed:03} his eyeballs had popped out and were dangling,{speed:03} his belly had been slit open,{speed:03} and the organs that should have been inside were gone.{page}\"Waaaaah...\"{nl}The student had been standing in front of the mirror all along.{page}Afterward, the other students looked for him, but they never found him. Figuring he must have gone home ahead of them, they went home too. The next day, however, he was found dead in front of the big mirror in the biology prep room. His organs had been stuffed back inside him in a mangled mess...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

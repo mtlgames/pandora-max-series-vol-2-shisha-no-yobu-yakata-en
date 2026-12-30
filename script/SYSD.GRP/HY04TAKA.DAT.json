@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それ{keep:01}は、{speed:03}{delay}{speed:7F}生暖かい空気が身にまとわりつく{nl}とても熱い熱帯夜のことで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}その{keep:01}日、{speed:03}{delay}{speed:7F}仕事に疲れた私は{nl}何もやる気がせ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}冷房機具を一切つけないま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}その疲れ{keep:01}きった体を{keep:01}ベッドに投げ出しまし{keep:01}た。{page}熱い空気が体にまとわりつく不快感を{nl}覚えているのです{keep:01}が、{speed:03}{delay}{speed:7F}不思議なことに{nl}寝苦しいこともな{keep:01}く、{speed:03}{delay}{speed:7F}ものの数分{keep:01}で、{speed:03}{delay}{speed:7F}{nl}自分が深い眠りに落ちていくのを感じまし{keep:01}た。{page}その暗闇の中{keep:01}に、{speed:03}{delay}{speed:7F}私が寝ている部屋が{nl}映し出されまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}（あ{keep:01}あ、{speed:03}{delay}{speed:7F}私は夢を見てい{keep:01}るんだ{keep:02}なぁ）{speed:05}{delay}{speed:7F}{nl}{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}のんきに考えていたのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}現実の私の部屋にはな{keep:01}い、{speed:03}{delay}{speed:7F}{nl}い{keep:01}や、{speed:03}{delay}{speed:7F}{keep:01}あってはいけない物が{nl}一つだけありまし{keep:01}た。{page}{pair}『{indent}棺{keep:01}桶』{unindent}で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}棺{keep:01}桶』{unindent}が私の寝ている{keep:01}ベッドの下に{nl}存在していたので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}私は直感的{keep:01}に、{speed:03}{delay}{speed:7F}これはヤバイと感じまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}{keep:01}が、{speed:03}{delay}{speed:7F}夢の中からは{nl}一向に抜け出す事ができま{keep:02}せん。{page}言い表せない恐怖と歯痒さを感じている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}その棺桶の蓋が{keep:01}ゆっくりとずれ始めまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}私{keep:01}は、{speed:03}{delay}{speed:7F}自分の心臓の鼓動が{nl}速く{keep:01}なっていくのを感じまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}棺桶{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}そんな私の恐怖をあおるかのよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}なおも{keep:01}ゆっくりと蓋をずらしていきま{keep:01}す。{page}{keep:01}ほんの数秒{keep:01}か、{speed:03}{delay}{speed:7F}あるいは何十分も{keep:01}経った{nl}で{keep:01}しょう{keep:01}か、{speed:03}{delay}{speed:7F}棺桶の蓋がずれ落ちた瞬{keep:01}間。{speed:05}{delay}{speed:7F}{nl}白装束を着た髪の長い女{keep:01}が、{speed:03}{delay}{speed:7F}棺桶から{nl}{pair}「{indent}ずる{keep:01}り」{unindent}と軟体動物のように抜け出{keep:01}し、{speed:03}{delay}{speed:7F}{nl}夢の中の私に覆い被さろうとした{keep:01}時、{speed:03}{delay}{speed:7F}{nl}私の胸を",
-   "en": "",
-   "status": "todo",
+   "en": "It happened on a sweltering tropical night, when the warm, damp air clings to your body. I was worn out from work that day and didn't feel like doing anything. Without turning on a single thing to cool the room, I threw my exhausted body onto the bed.{page}I was aware of how unpleasant the hot air felt as it clung to me, but strangely enough, I had no trouble getting to sleep. In just a few minutes, I felt myself sinking into a deep slumber.{page}In that darkness, the room I was sleeping in appeared before me. (Ah, I'm having a dream,) I thought, without a care. But there was just one thing there that wasn't in my real room. No, one thing that must not be there.{page}A 'coffin.' There was a 'coffin' under the bed I was sleeping in. I knew by instinct that this was bad. But try as I might, I couldn't get out of the dream.{page}As I lay there feeling a fear and frustration I can't put into words, the lid of the coffin slowly began to slide. I felt my heart beating faster and faster. As if to feed my fear, the coffin went on slowly sliding its lid open.{page}Was it just a few seconds, or was it dozens of minutes? The moment the coffin lid slid off and fell, a long-haired woman in white burial clothes came slithering out of the coffin like some boneless creature. And just as she was about to cover the me in the dream, my chest was hit by",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "本物の衝撃",
-   "en": "",
-   "status": "todo",
+   "en": " a real blow",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "が襲{keep:01}い、{speed:03}{delay}{speed:7F}{nl}私の意識は一瞬にして現実に戻されまし{keep:01}た。{page}夢と胸を叩いた衝撃とのタイ{keep:01}ミングが{nl}あまりによすぎたた{keep:01}め、{speed:03}{delay}{speed:7F}私は恐怖のあま{keep:01}り、{speed:03}{delay}{speed:7F}{nl}目を開けることもできないま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}気を{keep:01}失ってし{keep:01}まったようで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}翌{keep:01}朝、{speed:03}{delay}{speed:7F}私は自分の胸を見て固{keep:01}まって{nl}しまいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そこに{keep:01}は、{speed:03}{delay}{speed:7F}小さなアザが出来ていたので{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": ", and in an instant I was jolted back to reality.{page}The timing of the dream and the blow to my chest was just too perfect. I was so terrified that I couldn't even open my eyes, and it seems I fainted like that. The next morning, I looked at my chest and froze. There was a small bruise there.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

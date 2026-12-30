@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "近頃葬式の際に清め塩を配るのを止めよ{keep:01}う、{speed:03}{delay}{speed:7F}{nl}という運動がおきているらし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}死{keep:01}を、{speed:03}{delay}{speed:7F}特に肉親の死をタ{keep:01}ブー視するのは{nl}良くない{keep:01}と。{speed:05}{delay}{speed:7F}{nl}死は全ての人々が平等に必ず迎える{nl}事であ{keep:01}り、{speed:03}{delay}{speed:7F}葬式とはそれに伴う{nl}神聖な儀式である{keep:01}と。{page}しかる{keep:01}に、{speed:03}{delay}{speed:7F}塩をまくという事は{nl}邪悪なものを遠ざける行為であ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}神聖であるはずの儀式の終わりに{nl}何故塩をまくか{keep:01}…。{speed:05}{delay}{speed:7F}{nl}昨日まで共に暮らした人の死に対{keep:01}し、{speed:03}{delay}{speed:7F}{nl}何故塩をまくか{keep:01}…。{page}…なるほ{keep:01}ど。{speed:04}{delay}{speed:7F}{nl}一理あるような気もす{keep:01}る。{speed:05}{delay}{speed:7F}{nl}しかしこう{keep:01}いった風習は{nl}なかなか変えられないものであ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}特に恐怖心が伴うと{keep:01}…。{page}以{keep:01}前、{speed:03}{delay}{speed:7F}仕事の関係者の葬儀に{nl}立ち{keep:01}会った事があ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}急な事で職場の同僚と大慌てで葬儀に{nl}参列{keep:01}し、{speed:03}{delay}{speed:7F}そのま{keep:01}ま、{speed:03}{delay}{speed:7F}また仕事に{keep:01}戻っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}忙しい一日が終わ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}自宅でくつろいでいる{keep:01}時、{speed:03}{delay}{speed:7F}{nl}ふ{keep:01}と、{speed:03}{delay}{speed:7F}清めの塩を使うのを{nl}忘れていたことに気がつい{keep:01}た。{page}{pair}「{indent}まずい{keep:01}な」{unindent}とは{keep:01}思ったけれど仕方がな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}どうせ{keep:01}こんなもの迷信{keep:01}さ。{speed:04}{delay}{speed:7F}{nl}と{keep:01}思っている{keep:01}と、{speed:03}{delay}{speed:7F}足元に何かパサリと{nl}落ちてき{keep:01}て{speed:05}{delay}{speed:7F}、{speed:05}{delay}{speed:7F}よくよく見れば葬式の会場で{nl}配られた白い{keep:01}ハンカチ{keep:01}…。{page}おかし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ダイ{keep:01}ニング{keep:01}テーブルの上に{nl}置いておいたはずなの{keep:01}に。{speed:05}{delay}{speed:7F}{nl}そう{keep:01}思ったと{keep:01}たんに背筋がゾ{keep:02}～ッ。{speed:05}{delay}{speed:7F}{nl}部屋中に盛り塩をしてし{keep:01}まっ{keep:01}た。{page}いつか清め塩を配るのを止める事が{nl}一般的に{keep:01}なったら{nl}{speed:04}・・・・・・{speed:03}{nl}葬儀の帰りに塩を{keep:01}配ってもらえな{keep:01}かったら{nl}{speed:04}・・・・・・{speed:03}{speed:04}・・・・・・{speed:03}{nl}{keep:01}ずっと家に入れないかもしれな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Apparently there's a movement these days to stop handing out purifying salt at funerals. It isn't good, they say, to treat death as taboo, especially the death of a family member. Death comes to every person equally and without fail, and a funeral is the sacred ceremony that goes with it.{page}And yet scattering salt is an act meant to keep evil things away. Why scatter salt at the end of what ought to be a sacred ceremony...? Why scatter salt over the death of someone you were living with until yesterday...?{page}...I see. I feel like they may have a point. But customs like this aren't easily changed. Especially when there's fear involved...{page}Once, I attended the funeral of someone I knew through work. It was all very sudden, so my coworkers and I rushed to the service, then went straight back to work. When the busy day was over and I was relaxing at home, I suddenly realized I'd forgotten to use the purifying salt.{page}\"That's not good,\" I thought, but there was nothing to be done about it. It's only a superstition anyway. Just as I was telling myself that, something fluttered down at my feet. I took a good look, and it was the white handkerchief they'd handed out at the funeral...{page}Strange. I was sure I'd left it on the dining table. The moment that thought hit me, a chill ran down my spine. I ended up putting little piles of salt all over the apartment.{page}If it ever becomes normal to stop handing out purifying salt{nl}{speed:04}......{speed:03}{nl}and they don't give me any on my way home from a funeral{nl}{speed:04}......{speed:03}{speed:04}......{speed:03}{nl}I might never be able to go inside my own home again.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

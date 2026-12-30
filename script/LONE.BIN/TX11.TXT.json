@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "ギルティ　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Gildy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "……来い。　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "...Come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "……負けた。　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "...I lost.",
+   "status": "done",
    "notes": ""
   }
  ]

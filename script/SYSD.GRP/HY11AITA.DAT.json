@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "眠る{keep:01}前、{speed:03}{delay}{speed:7F}縁側を通る人魂を見{keep:01}た。{waitline}すこしし{keep:01}て、{speed:03}{delay}{speed:7F}母が亡く{keep:01}なっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Before I went to sleep, I saw a ghostly flame drift along the veranda.{waitline}A little while later, my mother passed away.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

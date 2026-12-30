@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…とにか{keep:01}く、{speed:03}{delay}{speed:7F}{nl}この手を掘り出してみま{keep:01}しょ{keep:01}う」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...In any case, let's try digging this hand up.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…ちく{keep:01}しょう{nl}{keep:01}やっ{keep:01}ぱ、{speed:03}{delay}{speed:7F}それしか{keep:01}ねぇの{keep:01}か」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Damn it. Guess that's all we can do, huh.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺達{keep:01}は、{speed:03}{delay}{speed:7F}その場に屈み込む{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}手』{unindent}のまわりの土を掘り始め{keep:01}た。{speed:05}{delay}{speed:7F}{waitline}幸{keep:01}い、{speed:03}{delay}{speed:7F}土は柔らかく{keep:01}湿ってい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}素手でも簡単に掘ることができ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}俺達は必死に{keep:01}なっ{keep:01}て、{speed:03}{delay}{speed:7F}土を掘り続け{keep:01}た。{page}これ{keep:01}は、{speed:03}{delay}{speed:7F}木の{keep:01}根っこ{keep:01}…？{speed:05}{delay}{speed:7F}{nl}{keep:01}根っこに絡{keep:01}まってるのは…{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "We crouched down on the spot and started digging away the soil around the 'hand.'{waitline}Luckily, the soil was soft and damp, easy to dig even with our bare hands. We dug on and on, desperately.{page}Were these... tree roots...? And tangled up in the roots was...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}こ、{speed:03}{delay}{speed:7F}これは……{wait}まさ{keep:03}かっ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Th-This is...{wait} It can't be!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…驚いて振り返る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこに{keep:01}は、{speed:03}{delay}{speed:7F}神田{keep:01}さんが{keep:01}立ってい{keep:01}た。{waitline}神田{keep:01}さんは驚愕の表情を浮かべたまま{nl}凍りついてし{keep:01}まったかのよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}立ちつくしている{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Startled, I turned around, and there stood Kanda-san.{waitline}She just stood there, a look of utter shock on her face, as if she had frozen solid...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}{speed:03}……直樹{keep:01}さん{speed:7F}…な{keep:01}の？{speed:05}{delay}{speed:7F}{nl}そこにいるのは…{keep:01}…、{speed:03}{delay}{speed:7F}{nl}{speed:03}直樹{keep:01}さん…{speed:7F}{keep:01}なんで{keep:01}しょ{keep:02}う？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"{speed:03}...Naoki-san{speed:7F}...? Is that you there...? {speed:03}Naoki-san...{speed:7F} it is you, isn't it?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}服装{keep:01}や、{speed:03}{delay}{speed:7F}わずかに{keep:01}残っている面影{keep:01}が、{speed:03}{delay}{speed:7F}{nl}この遺体が遠藤{keep:01}さんであること{keep:01}を、{speed:03}{delay}{speed:7F}{nl}伝えてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}この遺体{keep:01}は、{speed:03}{delay}{speed:7F}遠藤{keep:01}さんに間違いな{keep:01}い！{waitline}で{keep:01}も、{speed:03}{delay}{speed:7F}{keep:01}たった半日{keep:01}で、{speed:03}{delay}{speed:7F}{nl}人間{keep:01}が、{speed:03}{delay}{speed:7F}ミイラになる{keep:01}なんて本当に{nl}考えられるの{keep:01}か{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. The clothes, and what little was left of his features, told us that this body was Endo-san's. There was no mistake. This body was Endo-san!{waitline}But could a human being really turn into a mummy in just half a day!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}直樹{keep:01}さん{keep:01}…！{speed:05}{delay}{speed:7F}{nl}{keep:02}ねぇ、{speed:03}{delay}{speed:7F}返事をして{keep:01}よ！{speed:05}{delay}{speed:7F}　直樹{keep:02}さん{bang}{nl}返事をし{keep:01}てった{keep:01}ら{bang}{waitline}{speed:03}{keep:01}ずっ{keep:01}と、{speed:03}{delay}{speed:7F}{speed:7F}私のそばにいてくれ{keep:01}るって{nl}約束した{keep:01}じゃない{keep:01}…！{speed:05}{delay}{speed:7F}{nl}私{keep:01}を、{speed:03}{delay}{speed:7F}ひとり{keep:01}ぼっちにしな{keep:01}いっ{keep:01}て！{waitline}{speed:03}………{speed:7F}一緒に{keep:01}死んでくれ{keep:01}るっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}約束した{keep:01}じゃな{keep:02}い！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"Naoki-san...! Please, answer me! Naoki-san!! I said answer me!!{waitline}You promised you'd {speed:03}always{speed:7F} stay by my side...! That you'd never leave me all alone!{waitline}{speed:03}...{speed:7F}You promised you'd die with me!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "その{keep:01}時、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんは遠藤{keep:01}さんの遺体を{nl}踏みつけ始め{keep:01}た！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "At that moment, Kanda-san began to stomp on Endo-san's body!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…それなの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ひとりで先に{keep:01}死ん{keep:01}じゃう{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}ズルイわよ{keep:01}…！{waitline}こ{keep:02}のっ、{speed:03}{delay}{speed:7F}卑怯者{keep:02}…{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"...And yet you went and died first, all by yourself. That's not fair...!{waitline}You... you coward...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}私{keep:01}を、{speed:03}{delay}{speed:7F}だましたの{keep:01}ね？{speed:05}{delay}{speed:7F}{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"You deceived me, didn't you?{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…私のこ{keep:01}と、{speed:03}{delay}{speed:7F}だまされやす{keep:01}い、{speed:03}{delay}{speed:7F}{nl}バカな女{keep:01}だって{keep:01}思って{keep:01}たんで{keep:02}しょ{interrobang}{speed:05}{delay}{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...You thought I was just some stupid, gullible woman, didn't you!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}怒りの言葉を吐きながら{nl}遠藤{keep:01}さんの遺体{keep:01}を、{speed:03}{delay}{speed:7F}{nl}何度{keep:01}も、{speed:03}{delay}{speed:7F}何度{keep:01}も、{speed:03}{delay}{speed:7F}踏みつけてい{keep:01}る。{waitline}…そのたび{keep:01}に、{speed:03}{delay}{speed:7F}{nl}木の枝が折れるような音を立て{keep:01}て、{speed:03}{delay}{speed:7F}{nl}遠藤{keep:01}さんの遺体が崩れてい{keep:01}く！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Spitting out words of rage, Kanda-san stomped on Endo-san's body, again and again and again.{waitline}...And each time, with a sound like snapping branches, Endo-san's body crumbled away!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "choice",
    "max": null,
    "jp": "やめてくださ{keep:01}い、神田{keep:02}さん！",
-   "en": "",
-   "status": "todo",
+   "en": "Please stop, Kanda-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "choice",
    "max": null,
    "jp": "……………",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "choice",
    "max": null,
    "jp": "違いま{keep:01}す！{leading:01}{nl}遠藤{keep:01}さん{keep:01}じゃありま{keep:02}せん！{leading:08}",
-   "en": "",
-   "status": "todo",
+   "en": "You're wrong!{nl}That isn't Endo-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "choice",
    "max": null,
    "jp": "………{keep:01}…。",
-   "en": "",
-   "status": "todo",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}神田{keep:02}さん！{speed:05}{delay}{speed:7F}　違いま{keep:01}す！{speed:05}{delay}{speed:7F}{nl}これは遠藤{keep:01}さん{keep:01}じゃありま{keep:03}せん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Kanda-san! You're wrong! This isn't Endo-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}この遺体{keep:01}が、{speed:03}{delay}{speed:7F}遠藤{keep:01}さんであるはずがな{keep:01}い！{speed:05}{delay}{speed:7F}{nl}{keep:01}たった半日{keep:01}で、{speed:03}{delay}{speed:7F}{nl}人間{keep:01}が、{speed:03}{delay}{speed:7F}ミイラになる{keep:01}なんて{nl}考えられる{keep:01}もん{keep:01}か！{speed:05}{delay}{speed:7F}{waitline}……で{keep:01}も、{speed:03}{delay}{speed:7F}それならこの遺体{keep:01}は、{speed:03}{delay}{speed:7F}{nl}誰の{keep:01}…？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. There was no way this body could be Endo-san! As if a human being could turn into a mummy in just half a day!{waitline}...But in that case, whose body was this...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}違うわ{keep:01}…！{speed:05}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}直樹{keep:01}さんなの{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}直樹{keep:01}さん{keep:01}…！{waitline}{keep:02}ねぇ、{speed:03}{delay}{speed:7F}返事をして{keep:01}よ！{speed:05}{delay}{speed:7F}　直樹{keep:02}さん{bang}{nl}返事をし{keep:01}てった{keep:02}らぁ{bang}{nl}{speed:03}{keep:01}ずっ{keep:01}と、{speed:03}{delay}{speed:7F}{speed:7F}私のそばにいてくれ{keep:01}るって{nl}約束した{keep:01}じゃない{keep:01}…！{waitline}私{keep:01}を、{speed:03}{delay}{speed:7F}ひとり{keep:01}ぼっちにしな{keep:01}いっ{keep:01}て！{speed:05}{delay}{speed:7F}{nl}一緒に{keep:01}死んでくれ{keep:01}るっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}約束した{keep:01}じゃな{keep:01}い！{speed:05}{delay}{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"No...! This is Naoki-san! Naoki-san...!{waitline}Please, answer me! Naoki-san!! I said answer meee!! You promised you'd {speed:03}always{speed:7F} stay by my side...!{waitline}That you'd never leave me all alone! You promised you'd die with me!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,8 +312,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "その{keep:01}時、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんは遠藤{keep:01}さんの遺体を{nl}踏みつけ始め{keep:01}た！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "At that moment, Kanda-san began to stomp on Endo-san's body!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…それなの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ひとりで先に{keep:01}死ん{keep:01}じゃう{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}ズルイわよ{keep:01}…！{waitline}こ{keep:02}のっ、{speed:03}{delay}{speed:7F}卑怯者{keep:01}…{bang}{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"...And yet you went and died first, all by yourself. That's not fair...!{waitline}You... you coward...!!{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,8 +342,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "私{keep:01}を、{speed:03}{delay}{speed:7F}だましたの{keep:01}ね？{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "You deceived me, didn't you?{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -357,8 +357,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…私のこ{keep:01}と、{speed:03}{delay}{speed:7F}だまされやす{keep:01}い、{speed:03}{delay}{speed:7F}{nl}バカな女{keep:01}だって{keep:01}思って{keep:01}たんで{keep:03}しょ{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...You thought I was just some stupid, gullible woman, didn't you!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,8 +372,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}怒りの言葉を吐きながら{nl}遠藤{keep:01}さんの遺体{keep:01}を、{speed:03}{delay}{speed:7F}{nl}何度{keep:01}も、{speed:03}{delay}{speed:7F}何度{keep:01}も、{speed:03}{delay}{speed:7F}踏みつけてい{keep:01}る。{waitline}…そのたび{keep:01}に、{speed:03}{delay}{speed:7F}{nl}木の枝が折れるような音を立て{keep:01}て、{speed:03}{delay}{speed:7F}{nl}遠藤{keep:01}さんの遺体が崩れてい{keep:01}く！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Spitting out words of rage, Kanda-san stomped on Endo-san's body, again and again and again.{waitline}...And each time, with a sound like snapping branches, Endo-san's body crumbled away!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}やめてくださ{keep:01}い、{speed:03}{delay}{speed:7F}神田{keep:03}さん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Please stop, Kanda-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,8 +402,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は神田{keep:01}さんを{keep:01}やっとのことで{nl}押さえつけ{keep:01}た。{speed:05}{delay}{speed:7F}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "At last I managed to hold Kanda-san down.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}ひどい…ひどい{keep:01}わ。{waitline}今度こ{keep:01}そ、{speed:03}{delay}{speed:7F}今度こそ{nl}大丈{keep:01}夫って………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}ずっと信じてたのに…{nl}直樹{keep:01}さん…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"How cruel... how cruel of you.{waitline}This time, I thought, this time it would be all right... I believed in you all along... Naoki-san...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -432,8 +432,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田{keep:01}さんは俺の胸に顔を埋め{keep:01}て、{speed:03}{delay}{speed:7F}{nl}泣き出してし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}肩を振るわせて{nl}泣いている神田{keep:01}さんから{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}さっきの恐ろしい姿{keep:01}なんて{nl}想像もできな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kanda-san buried her face in my chest and burst into tears. As she wept with her shoulders trembling, I could hardly imagine the terrifying figure she had been moments before.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}お{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}この女に{nl}何を{keep:01}言っても無駄だ{keep:01}ぜ。{waitline}それに…このミイラも{keep:01}よ、{speed:03}{delay}{speed:7F}{nl}{keep:01}根っこが絡みついち{keep:01}まって{keep:01}て、{speed:03}{delay}{speed:7F}{nl}どうしようも{keep:01}ねぇ{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Hey. It's no use sayin' anything to her right now.{waitline}Besides... this mummy's all tangled up in roots too. Ain't nothin' we can do.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,8 +477,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}{speed:03}…な…お…き…さ{keep:01}…ん{keep:01}…{speed:7F}」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "\"{speed:03}...Na...o...ki...-san...{speed:7F}\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田{keep:01}さんが呟い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}今の彼女{keep:01}は、{speed:03}{delay}{speed:7F}この遺体が遠藤{keep:01}さんだと{nl}{keep:01}すっかり信じてし{keep:01}まっている{keep:01}…。{speed:05}{delay}{speed:7F}{nl}俺や一条{keep:01}さん{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}どんなに説得しても{nl}彼女{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}まったく聞き入れな{keep:01}かっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kanda-san murmured. By now she was completely convinced that this body was Endo-san... No matter how hard Ichijo-san and I tried to persuade her, she wouldn't listen to a word.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -507,8 +507,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}直樹{keep:01}さん…{speed:03}どうして{nl}私より先に…{speed:03}{keep:01}死んでし{keep:01}まった{keep:01}の？{speed:05}{delay}{speed:7F}{nl}私はまだ…{speed:03}{keep:01}死んでないの{keep:01}…。{waitline}…私が…{speed:03}あなたを殺して…{nl}あなたが…{speed:03}私を殺してくれる{nl}はず{keep:01}だったのに{keep:01}…。{waitline}あなたは…{speed:03}私を…{speed:03}{nl}殺してくれな{keep:01}かった{keep:01}…。{speed:05}{delay}{speed:7F}{nl}…{speed:03}私は…{speed:03}あなたを{speed:03}殺したの{keep:02}…{speed:7F}？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"Naoki-san... {speed:03}why did you... {speed:03}die before me? I'm still... {speed:03}not dead...{waitline}...I was supposed to... {speed:03}kill you... and you were supposed to... {speed:03}kill me...{waitline}You... {speed:03}you didn't... {speed:03}kill me... ...{speed:03}Did I... {speed:03}kill... {speed:03}you...{speed:7F}?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -522,8 +522,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}神田{keep:03}さん{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Kanda-san!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -537,8 +537,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:00}神田　美沙{speed:7F}{nl}{pair}「{indent}い{keep:11}やぁぁぁぁぁぁぁぁぁっ！！！！！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}Misa Kanda{speed:7F}{nl}\"Noooooooooooo!!!!!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -552,8 +552,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "悲鳴を上げると同時{keep:01}に、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんは失神してし{keep:01}まっ{keep:01}た。{page}俺と一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}意識を{keep:01}失った神田{keep:01}さんを連{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}途中で合流した植田{keep:01}さんと一緒に{nl}館へ{keep:01}戻っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The moment she screamed, Kanda-san fainted.{page}Ichijo-san and I carried the unconscious Kanda-san, and together with Ueda-san, who joined us along the way, we returned to the mansion.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -567,8 +567,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}え{keep:02}えっ{bang}　あたしがいない間{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなことが…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Whaaat!! All that happened while I was gone...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,8 +582,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…{keep:01}とん{keep:01}だ、{speed:03}{delay}{speed:7F}ツ{keep:01}アーを{keep:01}組んでくれた{nl}{keep:01}もんだ{keep:01}な、{speed:03}{delay}{speed:7F}{family:00}{keep:01}さん{keep:02}よ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Hell of a tour you've put together for us, {family:00}-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,8 +597,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{speed:03}……{keep:01}…{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"{speed:03}...{speed:7F}\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,8 +612,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}でも…神田{keep:02}さん、{speed:03}{delay}{speed:7F}自分が遠藤{keep:01}さんを{nl}殺したと思い込む{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}そうとう{keep:02}ショック{keep:01}だっ{keep:01}たんだ{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"But... for Kanda-san to convince herself she killed Endo-san... It must've been a huge shock, huh.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…{speed:03}…ふ{keep:01}ふ、{speed:03}{delay}{speed:7F}わ{keep:01}かってる{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}いつ{keep:01}も、{speed:03}{delay}{speed:7F}{speed:03}こうなの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}私って{speed:03}運が悪いから{keep:01}…。{waitline}…わ{keep:01}かっていた{keep:01}の。{speed:05}{delay}{speed:7F}{nl}も{keep:01}う、{speed:03}{delay}{speed:7F}{speed:03}不幸には慣れてし{keep:01}まった{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}{keep:01}ほんの…{speed:03}少しの幸運さ{keep:01}え、{speed:03}{delay}{speed:7F}{nl}私の手からは…{speed:03}零れ落ちてしま{keep:01}う。{waitline}この手で直樹{keep:01}さん…{speed:03}を殺し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}自分だけ…{speed:03}生き{keep:01}残ってしまう{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}誰かが私を…{speed:03}{keep:01}呪ってい{keep:01}るんだ{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}{speed:03}そうに決{keep:01}まってるの{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"...{speed:03}Heheh, I know. It's always {speed:03}like this. I've always been {speed:03}such an unlucky woman...{waitline}...I knew it. By now {speed:03}I've grown used to misfortune. Even... {speed:03}the smallest bit of good luck... {speed:03}slips through my fingers.{waitline}To kill Naoki-san... {speed:03}with these hands, and be the only one... {speed:03}left alive... Someone must have... {speed:03}put a curse on me. Yes, {speed:03}I'm sure that's what it is...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -642,8 +642,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "館に{keep:01}戻った神田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}部屋に戻ると中から鍵をかけてし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}遠藤{keep:01}さんという唯一の支え{keep:01}を、{speed:03}{delay}{speed:7F}{nl}{keep:01}失ってし{keep:01}まった彼女の心{keep:01}は、{speed:03}{delay}{speed:7F}{nl}２度と元には戻らないのだろう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Back at the mansion, Kanda-san went into her room and locked the door from the inside. Endo-san had been her only support, and she had lost him. Would her heart ever be whole again?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…{keep:01}ま、{speed:03}{delay}{speed:7F}こう{keep:01}なってから{keep:02}じゃ、{speed:03}{delay}{speed:7F}{nl}俺達{keep:01}じゃ{keep:01}なんともできない{keep:01}ぜ。{speed:05}{delay}{speed:7F}{nl}{keep:01}放っとくしかない{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Well, once it's come to this, there ain't a thing we can do. Just gotta leave her be.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…そうです{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...I suppose so.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,8 +687,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}で、{speed:03}{delay}{speed:7F}俺はもう{keep:01}こんなバケモノ{nl}屋敷に{keep:01}は、{speed:03}{delay}{speed:7F}いるつもりない{keep:01}ぜ！{speed:05}{delay}{speed:7F}{nl}命がいくつ{keep:01}あっても足りないし{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Anyway, I ain't stayin' in this house of monsters any longer! I'd need more lives than I've got.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -702,8 +702,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}何{keep:01}言っ{keep:01}てん{keep:01}の！{speed:05}{delay}{speed:7F}{nl}神田{keep:01}さん{keep:01}や、{speed:03}{delay}{speed:7F}可奈{keep:02}ちゃん達{keep:01}を、{speed:03}{delay}{speed:7F}{nl}置いて行けるわけない{keep:01}じゃな{keep:01}い{bang}{waitline}こういう時は誰か男{keep:01}が、{speed:03}{delay}{speed:7F}{nl}助けを呼びに行く{keep:01}もんな{keep:01}の{bang}{nl}そうで{keep:02}しょ、{speed:03}{delay}{speed:7F}{given:00}？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"What are you talking about!? We can't just leave Kanda-san and Kana-chan and the others behind!!{waitline}At a time like this, it's a man's job to go get help!! Isn't that right, {given:00}?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -717,8 +717,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}えっ{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Huh...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -732,8 +732,8 @@
    "box": "choice",
    "max": null,
    "jp": "一条{keep:01}さんの意見に賛成する",
-   "en": "",
-   "status": "todo",
+   "en": "Agree with Ichijo-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -747,8 +747,8 @@
    "box": "choice",
    "max": null,
    "jp": "植田{keep:01}さんの意見に賛成する",
-   "en": "",
-   "status": "todo",
+   "en": "Agree with Ueda-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -762,8 +762,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}お{keep:01}い、{speed:03}{delay}{speed:7F}一体これからどう{keep:01}すんだ{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Hey, what the hell do we do now?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}さんが落ち着きなく{nl}俺に声をかけ{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo-san called to me restlessly.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}今は…遠藤{keep:01}さんを探しま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}これが誰だとして{keep:01}も、{speed:03}{delay}{speed:7F}もう亡く{keep:01}なって{nl}いることは明白ですか{keep:01}ら」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"For now... let's look for Endo-san. Whoever this is, it's plain that they're already dead.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,8 +807,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}このミイラのこと{keep:01}は、{speed:03}{delay}{speed:7F}{nl}後からに{keep:01}すんだ{keep:01}な？{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"So we're leavin' this mummy for later, yeah?{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -822,8 +822,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "でも…待て{keep:01}よ、{speed:03}{delay}{speed:7F}まさかこいつが{nl}当の遠藤…{keep:01}なんてことはないよ{keep:02}な？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "But... hold on, this couldn't be Endo himself... could it?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -837,8 +837,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}え{keep:03}えっ{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"What!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -852,8 +852,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "これが遠藤{keep:01}さん{keep:01}…。{speed:05}{delay}{speed:7F}{keep:01}そんなはずは…{nl}で{keep:01}も、{speed:03}{delay}{speed:7F}確かにその可能性は{nl}ゼロでは…な{keep:01}い。{speed:05}{delay}{speed:7F}{nl}確認をしてみなくては{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "This, Endo-san...? It couldn't be... But the possibility certainly... wasn't zero. I had to make sure...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}急いでここを離れま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}ミイラだ{keep:01}なんて…{nl}普通{keep:01}じゃありま{keep:03}せん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Let's get away from here, quickly. A mummy... This isn't normal!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…確かにそのとおりだ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}逃げる{keep:02}ぞ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...You got that right. Run for it!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -897,8 +897,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺達{keep:01}は、{speed:03}{delay}{speed:7F}ミイラを{nl}そのままにして逃げ出し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺も一条{keep:01}さんも{nl}ただ前だけを向いて{keep:01}走っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}パ{keep:01}ニック状態で森の中を{nl}{keep:01}走っていたか{keep:01}ら、{speed:03}{delay}{speed:7F}館に戻るまでに{nl}普段より時間がか{keep:01}かってし{keep:01}まっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "We left the mummy where it was and fled. Ichijo-san and I both ran with our eyes fixed straight ahead. But we were running through the forest in a panic, so it took us longer than usual to get back to the mansion.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -912,8 +912,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}２人と{keep:01}も{bang}{nl}ここ{keep:02}よ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Ah, you two!! Over here!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -927,8 +927,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}植田{keep:02}さん！{speed:05}{delay}{speed:7F}{nl}{keep:01}戻ってらし{keep:01}たんです{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ueda-san! You were already back!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -942,8 +942,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}マ{keep:01}イ！{speed:05}{delay}{speed:7F}{nl}大変なことが起{keep:01}こっ{keep:01}たん{keep:02}だ{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Mai! Somethin' terrible's happened!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{keep:01}え{interrobang}{speed:05}{delay}{speed:7F}{nl}どうした{keep:02}の？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Huh!? What's wrong?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -972,8 +972,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…{keep:01}ミ、{speed:03}{delay}{speed:7F}ミイラが{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...A m-mummy...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -987,8 +987,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{keep:01}{indent}{interrobang}{wait}{keep:01}　{given:00}、{speed:03}{delay}{speed:7F}{nl}{keep:01}あんた{keep:01}達、{speed:03}{delay}{speed:7F}遠藤{keep:01}さん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}ミイラに{keep:01}なって{keep:01}たってこ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}何で{keep:01}知ってる{keep:02}の{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"!?{wait} {given:00}, how do you two know Endo-san got turned into a mummy!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1002,8 +1002,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…遠藤{keep:01}さん{keep:02}が{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Endo-san did!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1017,8 +1017,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は一条{keep:01}さんと顔を見合わせ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}あの時のミイラ{keep:01}は、{speed:03}{delay}{speed:7F}遠藤{keep:01}さん{nl}{keep:01}だっ{keep:01}たん{keep:01}だ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo-san and I looked at each other. That mummy had been Endo-san!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1032,8 +1032,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}なあマ{keep:01}イ。{speed:05}{delay}{speed:7F}{keep:01}なんであれが{nl}遠藤{keep:01}だってわ{keep:01}かっ{keep:01}たんだ{keep:02}よ？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Hey, Mai. How'd ya know that thing was Endo?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1047,8 +1047,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…神田{keep:01}さんが掘り返したの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}そした{keep:01}ら、{speed:03}{delay}{speed:7F}服装が{keep:01}おんなじで{keep:01}…。{waitline}すご{keep:01}かっ{keep:01}たんだか{keep:01}ら。{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}直樹{keep:01}さんがいる』{keep:01}{unindent}って{nl}素手で掘るの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}正に鬼気迫る感じ{keep:01}だった{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...Kanda-san dug it up. And it was wearing the same clothes...{waitline}It was unreal. She kept saying, 'Naoki-san is here,' and digging with her bare hands. It was like she was possessed...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}神田{keep:01}さんはどうされ{keep:01}たんで{keep:02}す{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"What happened to Kanda-san!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,8 +1077,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}ま{keep:01}だ、{speed:03}{delay}{speed:7F}…遠藤{keep:01}さんの{nl}ところにいる{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}あ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"She's still... with Endo-san. Ah...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}{speed:03}……{keep:01}…{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"{speed:03}...{speed:7F}\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1107,8 +1107,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "見ると森の方か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}ふらふらと神田{keep:01}さんが現れ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}全身泥だらけに{keep:01}なった{page}神田{keep:01}さんの目は虚ろ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}俺達{keep:01}なんか{keep:01}まった{keep:01}く、{speed:03}{delay}{speed:7F}{nl}見えていないかのよう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}神田{keep:01}さんはそのまま館の中へ{nl}{keep:01}入って{keep:01}いってし{keep:01}まっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I looked, and saw Kanda-san come staggering out of the forest, covered in mud from head to toe.{page}Her eyes were vacant, as if she didn't see us at all. She walked straight on into the mansion.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}あ{keep:01}りゃ{keep:01}…、{speed:03}{delay}{speed:7F}ダメだ{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Yeah... she's done for.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1137,8 +1137,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}仕方ないわ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}自分の婚約者{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}あんな姿に{keep:01}なって{nl}発見され{keep:01}たんだか{keep:01}ら」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Can you blame her? Her own fiance was found looking like that.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1152,8 +1152,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{speed:03}{pair}「{indent}…{speed:7F}これからどうしま{keep:02}す？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}{speed:03}\"...{speed:7F}What do we do now?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1167,8 +1167,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}もち{keep:01}ろん脱出{keep:01}だ！{waitline}俺はもう{keep:01}こんなバケモノ{nl}屋敷に{keep:01}は、{speed:03}{delay}{speed:7F}いるつもりない{keep:01}ぜ！{speed:05}{delay}{speed:7F}{nl}命がいくつ{keep:01}あっても足りないし{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"We get the hell out, what else!?{waitline}I ain't stayin' in this house of monsters any longer! I'd need more lives than I've got.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}何{keep:01}言っ{keep:01}てん{keep:01}の！{speed:05}{delay}{speed:7F}{nl}神田{keep:01}さん{keep:01}や、{speed:03}{delay}{speed:7F}可奈{keep:02}ちゃん達{keep:01}を、{speed:03}{delay}{speed:7F}{nl}置いて行けるわけない{keep:01}じゃな{keep:01}い{bang}{waitline}こういう時は誰か男{keep:01}が、{speed:03}{delay}{speed:7F}{nl}助けを呼びに行く{keep:01}もんな{keep:01}の{bang}{nl}そうで{keep:02}しょ、{speed:03}{delay}{speed:7F}{given:00}？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"What are you talking about!? We can't just leave Kanda-san and Kana-chan and the others behind!!{waitline}At a time like this, it's a man's job to go get help!! Isn't that right, {given:00}?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1197,8 +1197,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}えっ{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Huh...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,8 +1212,8 @@
    "box": "choice",
    "max": null,
    "jp": "一条{keep:01}さんの意見に賛成する",
-   "en": "",
-   "status": "todo",
+   "en": "Agree with Ichijo-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1227,8 +1227,8 @@
    "box": "choice",
    "max": null,
    "jp": "植田{keep:01}さんの意見に賛成する",
-   "en": "",
-   "status": "todo",
+   "en": "Agree with Ueda-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1242,8 +1242,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1257,8 +1257,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}信じてたのに{keep:01}…！{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "\"I believed in you...!{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,8 +1272,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "信じてたのに{keep:01}…！{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "I believed in you...!{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "信じてたの{keep:01}にィ{keep:01}…！{speed:05}{delay}{speed:7F}」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "I believed in youuu...!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田{keep:01}さんの般若のような形相に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ただならぬ殺気がこ{keep:01}もってい{keep:01}る。{waitline}そして…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kanda-san's face was twisted like the mask of a hannya demon, and filled with a deadly intent.{waitline}And then...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1317,8 +1317,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1332,8 +1332,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}信じてたの{keep:0D}にィィィィィッ！！！！！！」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "\"I believed in youuuuuu!!!!!!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "短い悲鳴のような音を立て{keep:01}て、{speed:03}{delay}{speed:7F}{nl}遠藤{keep:01}さんの遺体{keep:01}は、{speed:03}{delay}{speed:7F}{nl}粉々に砕け{keep:01}散ってし{keep:01}まっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With a sound like a short scream, Endo-san's body shattered to pieces.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1362,8 +1362,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}……あ…ああ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"...Ah... aah...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1377,8 +1377,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:00}神田　美沙{speed:7F}{nl}{pair}「{indent}い{keep:11}やぁぁぁぁぁぁぁぁぁっ！！！！！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}Misa Kanda{speed:7F}{nl}\"Noooooooooooo!!!!!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1392,8 +1392,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}やめてくださ{keep:01}い、{speed:03}{delay}{speed:7F}神田{keep:03}さん！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Please stop, Kanda-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1407,8 +1407,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は神田{keep:01}さんを{keep:01}やっとのことで{nl}押さえつけ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "At last I managed to hold Kanda-san down.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1422,8 +1422,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}ひどい…ひどい{keep:01}わ。{waitline}今度こ{keep:01}そ、{speed:03}{delay}{speed:7F}今度こそ{nl}大丈{keep:01}夫って………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}ずっと信じてたのに…{nl}直樹{keep:01}さん…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"How cruel... how cruel of you.{waitline}This time, I thought, this time it would be all right... I believed in you all along... Naoki-san...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1437,8 +1437,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田{keep:01}さんは俺の胸に顔を埋め{keep:01}て、{speed:03}{delay}{speed:7F}{nl}泣き出してし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}肩を振るわせて{nl}泣いている神田{keep:01}さんから{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}さっきの恐ろしい姿{keep:01}なんて{nl}想像もできな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kanda-san buried her face in my chest and burst into tears. As she wept with her shoulders trembling, I could hardly imagine the terrifying figure she had been moments before.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}お{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}この女に{nl}何を{keep:01}言っても無駄だ{keep:01}ぜ。{waitline}それに…このミイラも{keep:01}よ、{speed:03}{delay}{speed:7F}{nl}{keep:01}根っこが絡みついち{keep:01}まって{keep:01}て、{speed:03}{delay}{speed:7F}{nl}どうしようも{keep:01}ねぇ{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Hey. It's no use sayin' anything to her right now.{waitline}Besides... this mummy's all tangled up in roots too. Ain't nothin' we can do.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,8 +1467,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1482,8 +1482,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}{speed:03}…な…お…き…さ{keep:01}…ん{keep:01}…{speed:7F}」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "\"{speed:03}...Na...o...ki...-san...{speed:7F}\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1497,8 +1497,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田{keep:01}さんが呟い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}今の彼女{keep:01}は、{speed:03}{delay}{speed:7F}この遺体が遠藤{keep:01}さんだと{nl}{keep:01}すっかり信じてし{keep:01}まっている{keep:01}…。{speed:05}{delay}{speed:7F}{nl}俺や一条{keep:01}さん{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}どんなに説得しても{nl}彼女{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}まったく聞き入れな{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kanda-san murmured. By now she was completely convinced that this body was Endo-san... No matter how hard Ichijo-san and I tried to persuade her, she wouldn't listen to a word.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1512,8 +1512,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}直樹{keep:01}さん…{speed:03}どうして{nl}私より先に…{speed:03}{keep:01}死んでし{keep:01}まった{keep:01}の？{speed:05}{delay}{speed:7F}{nl}私はまだ…{speed:03}{keep:01}死んでないの{keep:01}…。{waitline}…私が…{speed:03}あなたを殺して…{nl}あなたが…{speed:03}私を殺してくれる{nl}はず{keep:01}だったのに{keep:01}…。{waitline}あなたは…{speed:03}私を…{speed:03}{nl}殺してくれな{keep:01}かった{keep:01}…。{speed:05}{delay}{speed:7F}{nl}…{speed:03}私は…{speed:03}あなたを{speed:03}殺したの{keep:02}…{speed:7F}？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"Naoki-san... {speed:03}why did you... {speed:03}die before me? I'm still... {speed:03}not dead...{waitline}...I was supposed to... {speed:03}kill you... and you were supposed to... {speed:03}kill me...{waitline}You... {speed:03}you didn't... {speed:03}kill me... ...{speed:03}Did I... {speed:03}kill... {speed:03}you...{speed:7F}?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1527,8 +1527,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}神田{keep:03}さん{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Kanda-san!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1542,8 +1542,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:00}神田　美沙{speed:7F}{nl}{pair}「{indent}い{keep:11}やぁぁぁぁぁぁぁぁぁっ！！！！！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}Misa Kanda{speed:7F}{nl}\"Noooooooooooo!!!!!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1557,8 +1557,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "悲鳴を上げると同時{keep:01}に、{speed:03}{delay}{speed:7F}{nl}俺と一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}意識を{keep:01}失った神田{keep:01}さんを連{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}途中で合流した植田{keep:01}さんと一緒に{nl}館へ{keep:01}戻っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The moment she screamed, Ichijo-san and I took the unconscious Kanda-san, and together with Ueda-san, who joined us along the way, we returned to the mansion.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1572,8 +1572,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…{keep:01}とん{keep:01}だ、{speed:03}{delay}{speed:7F}ツ{keep:01}アーを{keep:01}組んでくれた{nl}{keep:01}もんだ{keep:01}な、{speed:03}{delay}{speed:7F}{family:00}{keep:01}さん{keep:02}よ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Hell of a tour you've put together for us, {family:00}-san!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1587,8 +1587,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{speed:03}……{keep:01}…{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"{speed:03}...{speed:7F}\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1602,8 +1602,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}でも…神田{keep:02}さん、{speed:03}{delay}{speed:7F}自分が遠藤{keep:01}さんを{nl}殺したと思い込む{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}そうとう{keep:02}ショック{keep:01}だっ{keep:01}たんだ{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"But... for Kanda-san to convince herself she killed Endo-san... It must've been a huge shock, huh.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…{speed:03}…ふ{keep:01}ふ、{speed:03}{delay}{speed:7F}わ{keep:01}かってる{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}いつ{keep:01}も、{speed:03}{delay}{speed:7F}{speed:03}こうなの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}私って{speed:03}運が悪いから{keep:01}…。{waitline}…わ{keep:01}かっていた{keep:01}の。{speed:05}{delay}{speed:7F}{nl}も{keep:01}う、{speed:03}{delay}{speed:7F}{speed:03}不幸には慣れてし{keep:01}まった{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}{keep:01}ほんの…{speed:03}少しの幸運さ{keep:01}え、{speed:03}{delay}{speed:7F}{nl}私の手からは…{speed:03}零れ落ちてしま{keep:01}う。{waitline}この手で直樹{keep:01}さん…{speed:03}を殺し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}自分だけ…{speed:03}生き{keep:01}残ってしまう{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}誰かが私を…{speed:03}{keep:01}呪ってい{keep:01}るんだ{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}{speed:03}そうに決{keep:01}まってるの{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Misa Kanda{nl}\"...{speed:03}Heheh, I know. It's always {speed:03}like this. I've always been {speed:03}such an unlucky woman...{waitline}...I knew it. By now {speed:03}I've grown used to misfortune. Even... {speed:03}the smallest bit of good luck... {speed:03}slips through my fingers.{waitline}To kill Naoki-san... {speed:03}with these hands, and be the only one... {speed:03}left alive... Someone must have... {speed:03}put a curse on me. Yes, {speed:03}I'm sure that's what it is...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,8 +1632,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "館に{keep:01}戻った神田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}部屋に戻ると中から鍵をかけてし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}遠藤{keep:01}さんという唯一の支え{keep:01}を、{speed:03}{delay}{speed:7F}{nl}{keep:01}失ってし{keep:01}まった彼女の心{keep:01}は、{speed:03}{delay}{speed:7F}{nl}２度と元には戻らないのだろう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Back at the mansion, Kanda-san went into her room and locked the door from the inside. Endo-san had been her only support, and she had lost him. Would her heart ever be whole again?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,8 +1647,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…{keep:01}ま、{speed:03}{delay}{speed:7F}こう{keep:01}なってから{keep:02}じゃ、{speed:03}{delay}{speed:7F}{nl}俺達{keep:01}じゃ{keep:01}なんともできない{keep:01}ぜ。{speed:05}{delay}{speed:7F}{nl}{keep:01}放っとくしかない{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Well, once it's come to this, there ain't a thing we can do. Just gotta leave her be.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,8 +1662,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…そうです{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...I suppose so.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1677,8 +1677,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}で、{speed:03}{delay}{speed:7F}俺はもう{keep:01}こんなバケモノ{nl}屋敷に{keep:01}は、{speed:03}{delay}{speed:7F}いるつもりない{keep:01}ぜ！{speed:05}{delay}{speed:7F}{nl}命がいくつ{keep:01}あっても足りないし{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Anyway, I ain't stayin' in this house of monsters any longer! I'd need more lives than I've got.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1692,8 +1692,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}何{keep:01}言っ{keep:01}てん{keep:01}の！{speed:05}{delay}{speed:7F}{nl}神田{keep:01}さん{keep:01}や、{speed:03}{delay}{speed:7F}可奈{keep:02}ちゃん達{keep:01}を、{speed:03}{delay}{speed:7F}{nl}置いて行けるわけない{keep:01}じゃな{keep:01}い{bang}{waitline}こういう時は誰か男{keep:01}が、{speed:03}{delay}{speed:7F}{nl}助けを呼びに行く{keep:01}もんな{keep:01}の{bang}{nl}そうで{keep:02}しょ、{speed:03}{delay}{speed:7F}{given:00}？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"What are you talking about!? We can't just leave Kanda-san and Kana-chan and the others behind!!{waitline}At a time like this, it's a man's job to go get help!! Isn't that right, {given:00}?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1707,8 +1707,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}えっ{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Huh...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1722,8 +1722,8 @@
    "box": "choice",
    "max": null,
    "jp": "一条{keep:01}さんの意見に賛成する",
-   "en": "",
-   "status": "todo",
+   "en": "Agree with Ichijo-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1737,8 +1737,8 @@
    "box": "choice",
    "max": null,
    "jp": "植田{keep:01}さんの意見に賛成する",
-   "en": "",
-   "status": "todo",
+   "en": "Agree with Ueda-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1752,8 +1752,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1767,8 +1767,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

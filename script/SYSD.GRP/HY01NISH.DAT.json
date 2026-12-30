@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "去年の{keep:01}夏、{speed:03}{delay}{speed:7F}友人と二人でとある海水浴場へ{nl}遊びに{keep:01}行った時のお話で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}この場所{keep:01}は、{speed:03}{delay}{speed:7F}海が綺麗と評判の場所{keep:01}で、{speed:03}{delay}{speed:7F}{nl}毎年この時期になると多くの海水浴客で{nl}賑わいま{keep:01}す。{page}この日は休日ということも{keep:01}あっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}浜辺は足の踏み場もないぐらいの{nl}混雑なの{keep:01}で、{speed:03}{delay}{speed:7F}私と友人は{nl}浜辺から２キロほど離れた岩場まで{nl}歩くことにしまし{keep:01}た。{page}目的の場所に到着すると案の{keep:01}定、{speed:03}{delay}{speed:7F}{nl}周辺に人はおら{keep:01}ず、{speed:03}{delay}{speed:7F}さらに進むと{nl}小さな白い砂浜が見えまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}早{keep:01}速、{speed:03}{delay}{speed:7F}その砂浜に荷物を置いて{nl}水着に着替{keep:01}え、{speed:03}{delay}{speed:7F}海に飛び込みまし{keep:01}た。{page}時間が経過{keep:01}し、{speed:03}{delay}{speed:7F}泳ぎ疲れた私は一{keep:01}旦、{speed:03}{delay}{speed:7F}{nl}砂浜へ上がりました{keep:01}が、{speed:03}{delay}{speed:7F}友人の方は{nl}疲れた様子もなく泳いでいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}それを眺めながら寝そ{keep:01}べっていた{nl}その時で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}気持ち良さそうに泳いでいたはずの友人{keep:01}が、{speed:03}{delay}{speed:7F}突然すごい勢いで{keep:01}沈んだので{keep:01}す。{page}しばらくし{keep:01}て、{speed:03}{delay}{speed:7F}頭と両腕が出ると{nl}必死の形相{keep:01}で、{speed:03}{delay}{speed:7F}もがきながら叫びまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:01}た、{speed:03}{delay}{speed:7F}たすけてく{keep:01}れ！{speed:04}{delay}{speed:7F}　マジでやば{keep:02}い！」{unindent}{speed:05}{delay}{speed:7F}{nl}最初は私を騙す為の悪ふざけかと{nl}{keep:01}思ったのです{keep:01}が、{speed:03}{delay}{speed:7F}騙すにしてはあまりにも{nl}様子が変でし{keep:01}た。{page}危険を感じた私は急いで海に飛び込{keep:01}み、{speed:03}{delay}{speed:7F}{nl}沈みかけている友人の両脇を{keep:01}掴んで{nl}砂浜へ引き上げまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}幸い友人{keep:01}は、{speed:03}{delay}{speed:7F}少量の海水を{keep:01}飲んだだけで{nl}無事でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}私がどうして溺れたのか尋ねる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}彼は怯えた口調でこう言うので{keep:01}す。{page}{pair}「{indent}{keep:01}さっき泳いでた{keep:01}ら、{speed:03}{delay}{speed:7F}誰かが俺の両足を{nl}水中から{keep:01}引っ{keep:01}張っ{keep:01}たんだ{keep:01}よ」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:01}引っ張られ{keep:02}た？」{unindent}{speed:05}{delay}{speed:7F}{nl}物凄い力で水中に引き摺り込まれた彼{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}足元を見まわしたが姿も形もな{keep:01}かっ{keep:01}た』{unindent}{nl}といいま{keep:01}す。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}彼の両足首には{nl}物凄い力で{keep:01}掴んだような手形のアザが{nl}浮{keep:01}かんでいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}海に潜む何かが彼を引き込もうと{nl}したので{keep:01}しょう{keep:01}か？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "This happened last summer, when a friend and I went to a certain beach for a swim. The place is famous for its beautiful water, and every year at that season it's bustling with swimmers.{page}It was a holiday, and the beach was so crowded that there was hardly room to set foot on it, so my friend and I decided to walk to a rocky stretch of shore about two kilometers away.{page}When we got there, there was nobody around, just as we'd expected, and a little farther on we saw a small beach of white sand. We put our things down on it right away, changed into our swimsuits, and dove into the sea.{page}Time passed, and I got tired of swimming and went back up onto the sand for a while. My friend was still swimming, with no sign of being tired. I was lying there watching him when it happened. One moment he was swimming along happily, and the next he went under with terrible force.{page}After a while, his head and both arms came up. He was thrashing about with a desperate look on his face, and he screamed.{nl}\"H-Help me! I'm in real trouble here!\"{nl}At first I thought he was fooling around, trying to trick me, but he looked far too strange for it to be a trick.{page}Sensing danger, I rushed into the sea, grabbed my sinking friend under both arms, and dragged him up onto the sand. Luckily, he had only swallowed a little seawater and was all right. When I asked him how he'd come to be drowning, he told me this in a frightened voice.{page}\"I was swimming just now, and somebody pulled on both my legs from under the water.\"{nl}\"Pulled on them?\"{nl}He'd been dragged down into the water with tremendous force, he said, but 'I looked all around my feet, and there was nothing there at all.'{page}And yet, around both of his ankles, bruises were rising in the shape of hands, as though something had gripped them with tremendous force. Had something lurking in the sea been trying to drag him in?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

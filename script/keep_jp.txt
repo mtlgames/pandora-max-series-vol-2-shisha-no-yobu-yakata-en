@@ -1,0 +1,1 @@
+SLPS_025_00028 data label read by the code, never drawn (docs/re/text.md)

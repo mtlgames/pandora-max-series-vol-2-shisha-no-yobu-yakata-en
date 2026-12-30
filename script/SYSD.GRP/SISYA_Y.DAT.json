@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それ{keep:01}は、現実と悪夢が交錯する所{keep:01}だった…",
-   "en": "",
-   "status": "todo",
+   "en": "It was where nightmare met reality...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それ{keep:01}は、覆いかぶさる闇そのもの{keep:01}だった…",
-   "en": "",
-   "status": "todo",
+   "en": "It was the very darkness closing in...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "深い森の中をさまよう男女７{keep:01}人。",
-   "en": "",
-   "status": "todo",
+   "en": "Seven men and women roam deep woods.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼らのいるこの森{keep:01}は、",
-   "en": "",
-   "status": "todo",
+   "en": "This forest they are in,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一度入ると出られないと噂される",
-   "en": "",
-   "status": "todo",
+   "en": "said to let no one out once they enter,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　　　と呼ばれる場所{keep:01}だっ{keep:01}た。",
-   "en": "",
-   "status": "todo",
+   "en": "               is what people call it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "しか{keep:01}し、一行{keep:01}は、",
-   "en": "",
-   "status": "todo",
+   "en": "But there, deep within the",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "の中{keep:01}で、一軒の屋敷を発見す{keep:01}る。",
-   "en": "",
-   "status": "todo",
+   "en": ", the group discovers a lone mansion.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "その住人らしき老人に促されるま{keep:01}ま、",
-   "en": "",
-   "status": "todo",
+   "en": "An old man, its resident, it seems,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "屋敷に立ち{keep:01}入った彼らが見たものは…",
-   "en": "",
-   "status": "todo",
+   "en": "urges them in, and what they see is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一行を襲う恐怖の{keep:01}影！",
-   "en": "",
-   "status": "todo",
+   "en": "A shadow of terror stalks the group!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "同行者を次々と手にかけるこの影と{keep:01}は？",
-   "en": "",
-   "status": "todo",
+   "en": "What shadow kills them one by one?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　異常な殺人鬼なの{keep:01}か？",
-   "en": "",
-   "status": "todo",
+   "en": "   A deranged killer?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　　　　　森に潜む魔性の存在{keep:01}か{interrobang}",
-   "en": "",
-   "status": "todo",
+   "en": "       Or a demon lurking in the forest!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "館からの脱出は可能{keep:01}か？",
-   "en": "",
-   "status": "todo",
+   "en": "Can they escape from the mansion?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　死を待つしかないの{keep:01}か。",
-   "en": "",
-   "status": "todo",
+   "en": "   Or can they only wait for death?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "　太古の怨念渦巻く森{keep:01}に、恐怖と幻想の",
-   "en": "",
-   "status": "todo",
+   "en": " In woods where ancient grudges swirl,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　　舞台{keep:01}が、{keep:01}今、幕を開ける…{keep:01}…。",
-   "en": "",
-   "status": "todo",
+   "en": "  a stage of terror and fantasy opens...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "妖しい洋館を舞台{keep:01}に、惨劇の宴が始{keep:01}まっ{keep:01}た。果",
-   "en": "",
-   "status": "todo",
+   "en": "An eerie mansion hosts a grim feast.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "たして迫りくる魔の手を振り払い生き残るの",
-   "en": "",
-   "status": "todo",
+   "en": "Who will shake off evil's hand and",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,8 +312,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "は誰{keep:01}だ。{pair}『{indent}学校で{keep:01}あった怖い{keep:01}話』{unindent}のス{keep:01}タッフ{keep:01}が、",
-   "en": "",
-   "status": "todo",
+   "en": "live? Gakkou de Atta Kowai Hanashi's",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "正統派ホ{keep:01}ラーの面白さを余すことなく追求し",
-   "en": "",
-   "status": "todo",
+   "en": "staff take classic horror to its limits",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,8 +342,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}た、プレイス{keep:01}テー{keep:02}ション用ソフト…",
-   "en": "",
-   "status": "todo",
+   "en": "in this game for PlayStation...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -357,8 +357,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "－",
-   "en": "",
-   "status": "todo",
+   "en": "- Between",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,8 +372,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{font:FF}ウツシヨ{font:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "{font:FF}This World{font:7F}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "と",
-   "en": "",
-   "status": "todo",
+   "en": "and",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,8 +402,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{font:FF}トコヨ{font:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "{font:FF}the Next World{font:7F}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "の狭間にようこそ{keep:01}…－",
-   "en": "",
-   "status": "todo",
+   "en": ", we bid you welcome... -",
+   "status": "done",
    "notes": ""
   },
   {
@@ -432,8 +432,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "　{nl}　{nl}　{nl}　　　　制作担当者より一{keep:01}言。{page}",
-   "en": "",
-   "status": "todo",
+   "en": " {nl} {nl} {nl}    A word from the person in charge of production.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}《百物{keep:01}語》をここまでお読みくだ{keep:01}さって{nl}ありがとうございま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}プレイ中の皆{keep:01}さん{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ここでひとつお詫びをしなくてはなりま{keep:02}せん。{page}この百物語{keep:01}は、{speed:03}{delay}{speed:7F}実際に複数の人間から{nl}怪談を募集することで作られていま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}本当の百物語に近い形式というわけで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}数えた人はお気づきかも{nl}知れま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}実は怪談は九十九個しか{nl}{keep:01}入っておりま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}作品のひとつを没にした結果で{keep:01}す。{page}集{keep:01}まったもののう{keep:01}ち、{speed:03}{delay}{speed:7F}その作品だけが{nl}無記名{keep:01}だったた{keep:01}め、{speed:03}{delay}{speed:7F}今回の収録を{nl}見送らせて頂きまし{keep:01}た。{nl}ご了承くださ{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you for reading 'Hyakumonogatari' this far. However, there is one thing we must apologize for to everyone playing.{page}This Hyakumonogatari was made by actually collecting ghost stories from a number of different people. In other words, its form is close to that of the real thing. But as those of you who kept count may have noticed, there are in fact only ninety-nine ghost stories here. That is because we rejected one of the entries.{page}Of all the stories we gathered, that one alone was unsigned, so we decided to leave it out of this collection. We ask for your understanding.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

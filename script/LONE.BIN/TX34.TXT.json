@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "葵　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "皆さん、どうかお手柔らかに…。　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone, please go easy on me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "面白かったです。　また、お手合わせ願いたいですわ。　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "That was fun. I should like to play you again.",
+   "status": "done",
    "notes": ""
   }
  ]

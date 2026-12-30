@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "その晩うとうと{keep:01}と、{speed:03}{delay}{speed:7F}男はまど{keep:01}ろんでい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}部屋の中を何気なく見る{keep:01}と、{speed:03}{delay}{speed:7F}天井か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}手が出てい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}寝惚けていた男{keep:01}は、{speed:03}{delay}{speed:7F}別に驚くこともなく{nl}それを見てい{keep:01}た。{page}{pair}「{indent}どこかで見たような手だな{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}夢うつつに男は{keep:01}思っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}同時{keep:01}に、{speed:03}{delay}{speed:7F}とても寂しい気持ちに{keep:01}なっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}つぎの{keep:01}日、{speed:03}{delay}{speed:7F}妻の手が動かなく{keep:01}なってい{keep:01}た。{page}それから何年かが過ぎ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その晩もうとうと{keep:01}と、{speed:03}{delay}{speed:7F}男はまど{keep:01}ろんでい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}部屋の中を何気なく見る{keep:01}と、{speed:04}{delay}{speed:7F}{nl}天井か{keep:01}ら、{speed:03}{delay}{speed:7F}顔がでてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}男の顔{keep:01}だっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "That night, the man was drifting in and out of sleep. He happened to glance around the room, and a hand was sticking out of the ceiling. Half asleep, he wasn't particularly surprised. He just looked at it.{page}\"I feel like I've seen that hand somewhere...\" the man thought, half in a dream. At the same time, he felt terribly lonely. The next day, his wife could no longer move her hand.{page}Several years went by. That night, too, the man was drifting in and out of sleep. He happened to glance around the room, and a face was sticking out of the ceiling. It was the man's face.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

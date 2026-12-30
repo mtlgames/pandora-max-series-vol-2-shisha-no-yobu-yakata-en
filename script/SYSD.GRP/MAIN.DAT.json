@@ -12,8 +12,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "０００１～",
-   "en": "",
-   "status": "todo",
+   "en": "0001-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "１００１～",
-   "en": "",
-   "status": "todo",
+   "en": "1001-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "１Ｘ０２～",
-   "en": "",
-   "status": "todo",
+   "en": "1X02-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "１０１３～",
-   "en": "",
-   "status": "todo",
+   "en": "1013-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "１０１６～",
-   "en": "",
-   "status": "todo",
+   "en": "1016-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "１０２６～",
-   "en": "",
-   "status": "todo",
+   "en": "1026-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "２００１～",
-   "en": "",
-   "status": "todo",
+   "en": "2001-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "２００５～",
-   "en": "",
-   "status": "todo",
+   "en": "2005-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "２０１７～",
-   "en": "",
-   "status": "todo",
+   "en": "2017-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "２０１９～",
-   "en": "",
-   "status": "todo",
+   "en": "2019-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "２Ｘ０１～",
-   "en": "",
-   "status": "todo",
+   "en": "2X01-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３００１～",
-   "en": "",
-   "status": "todo",
+   "en": "3001-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０１３～",
-   "en": "",
-   "status": "todo",
+   "en": "3013-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０３０～",
-   "en": "",
-   "status": "todo",
+   "en": "3030-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０３６～",
-   "en": "",
-   "status": "todo",
+   "en": "3036-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０４７～",
-   "en": "",
-   "status": "todo",
+   "en": "3047-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０５９ＥＥ～",
-   "en": "",
-   "status": "todo",
+   "en": "3059EE-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,8 +282,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０６０～",
-   "en": "",
-   "status": "todo",
+   "en": "3060-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０６３Ａ～",
-   "en": "",
-   "status": "todo",
+   "en": "3063A-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,8 +312,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０６４～",
-   "en": "",
-   "status": "todo",
+   "en": "3064-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０６８Ｂ～",
-   "en": "",
-   "status": "todo",
+   "en": "3068B-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,8 +342,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０７３～",
-   "en": "",
-   "status": "todo",
+   "en": "3073-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -357,8 +357,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "３０７８～",
-   "en": "",
-   "status": "todo",
+   "en": "3078-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,8 +372,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "８００８～",
-   "en": "",
-   "status": "todo",
+   "en": "8008-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "９００１～",
-   "en": "",
-   "status": "todo",
+   "en": "9001-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,8 +402,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "９１１９～",
-   "en": "",
-   "status": "todo",
+   "en": "9119-",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "外伝１",
-   "en": "",
-   "status": "todo",
+   "en": "Side Story 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -432,8 +432,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,8 +477,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -507,8 +507,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -522,8 +522,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -537,8 +537,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -552,8 +552,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -567,8 +567,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,8 +582,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,8 +597,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,8 +612,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -642,8 +642,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,8 +687,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -702,8 +702,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -717,8 +717,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -732,8 +732,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -747,8 +747,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -762,8 +762,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,8 +807,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -822,8 +822,8 @@
    "box": "debug_choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -837,8 +837,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}{keep:01}ムー{keep:01}ビー{keep:01}ループ",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}Movie Loop",
+   "status": "done",
    "notes": ""
   },
   {
@@ -852,8 +852,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}一日目",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}Day 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}何か音が聞こえる",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}I hear a noise",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "box": "choice",
    "max": null,
    "jp": "{leading:00}デ{keep:01}バッグリスト",
-   "en": "",
-   "status": "todo",
+   "en": "{leading:00}Debug List",
+   "status": "done",
    "notes": ""
   },
   {
@@ -897,8 +897,8 @@
    "box": "choice",
    "max": null,
    "jp": "色々ラベル{keep:02}ジャンプ",
-   "en": "",
-   "status": "todo",
+   "en": "Various Label Jumps",
+   "status": "done",
    "notes": ""
   },
   {
@@ -912,8 +912,8 @@
    "box": "choice",
    "max": null,
    "jp": "実験",
-   "en": "",
-   "status": "todo",
+   "en": "Experiment",
+   "status": "done",
    "notes": ""
   },
   {
@@ -927,8 +927,8 @@
    "box": "choice",
    "max": null,
    "jp": "戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -942,8 +942,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "立てていない選択肢ラベルを表示しま{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Showing the choice labels that have not been set.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "おしまいで{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "That's all.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -972,8 +972,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "フラグ{number:22}番が{keep:01}立っていま{keep:02}せん。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Flag No. {number:22} is not set.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -987,8 +987,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ダ{keep:01}ミーだみよ{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Dummy, dummy, it's a dummy.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1002,8 +1002,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その０",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 0",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1017,8 +1017,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その１",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1032,8 +1032,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その２",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1047,8 +1047,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その３",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 3",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その４",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 4",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,8 +1077,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その５",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 5",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その６",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 6",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1107,8 +1107,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その８",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 8",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その９",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 9",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1137,8 +1137,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}その１０",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Part 10",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1152,8 +1152,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}ラビ戦闘",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Rubbish Battle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1167,8 +1167,8 @@
    "box": "choice",
    "max": null,
    "jp": "{speed:00}{spacing:00}{leading:00}戻る",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}{spacing:00}{leading:00}Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:00}{keep:01}ロードが終了しまし{keep:01}た。タイトルに戻りま{keep:01}す。",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}Loading is complete. Returning to the title screen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1197,8 +1197,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{nl}本編を開始するときは{pair}「{indent}つづきか{keep:01}ら」{unindent}{keep:01}を、{nl}おまけで遊びたいときは{pair}「{indent}おま{keep:01}け」{unindent}を{nl}{keep:01}選んでくださ{keep:01}い。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Select \"Continue\" to start the main story, or \"Extras\" to play the bonus content.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,8 +1212,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{nl}本編を開始するときは{pair}「{indent}はじめか{keep:01}ら」{unindent}{keep:01}を、{nl}おまけで遊びたいときは{pair}「{indent}おま{keep:01}け」{unindent}を{nl}{keep:01}選んでくださ{keep:01}い。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Select \"New Game\" to start the main story, or \"Extras\" to play the bonus content.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1227,8 +1227,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1242,8 +1242,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

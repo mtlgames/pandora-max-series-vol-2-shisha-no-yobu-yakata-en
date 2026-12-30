@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "この{keep:01}ゲームを暗闇の中で一人で{speed:05}{delay}{speed:7F}{nl}プレイすることは避けてくださ{keep:01}い。{page}制作{keep:01}中、{speed:03}{delay}{speed:7F}既に数名のス{keep:01}タッフが{speed:05}{delay}{speed:7F}{nl}不幸にも志し半ばにして{speed:05}{delay}{speed:7F}{nl}帰らぬ人に{keep:01}なってしまいまし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Please avoid playing this game alone in the dark.{page}During production, several members of the staff have already, sadly, passed away with their dreams left unfulfilled.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

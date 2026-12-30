@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}あ{keep:01}あ、{speed:03}{delay}{speed:7F}{keep:01}なんか重い{keep:01}な。{speed:05}{delay}{speed:7F}{nl}また{keep:01}なんかいる{keep:01}な」{unindent}{speed:05}{delay}{speed:7F}{nl}金縛りには何度も{keep:01}会ったことがあるた{keep:01}め、{speed:03}{delay}{speed:7F}{nl}また来た{keep:01}な、{speed:03}{delay}{speed:7F}程度にしか{nl}{keep:01}思っていま{keep:01}せんでし{keep:01}た。{page}全力で体を動かそうとする{keep:01}と、{speed:03}{delay}{speed:7F}{nl}いつも動けるようになるの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}今度も全身に力を込めまし{keep:01}た。{page}{pair}「{indent}あ{keep:01}れ？{speed:04}{delay}{speed:7F}　動かないぞ{speed:06}{delay}{speed:7F}{nl}よ{keep:01}し！{speed:03}{delay}{speed:7F}　もう一{keep:01}度」{unindent}{speed:05}{delay}{speed:7F}{nl}何度{keep:01}やっても同じでし{keep:01}た。{speed:04}{delay}{speed:7F}{nl}動かな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}どうしてなのだろ{keep:01}う？{page}{font:01}？？？{pair}「{indent}フフフ{keep:01}…」{unindent}{font:00}{speed:05}{delay}{speed:7F}{nl}…な{keep:01}…、{speed:03}{delay}{speed:04}{delay}{speed:7F}{keep:01}なんか聞こえたような気が{keep:03}…{page}{font:01}？？？{pair}「{indent}フフフ…{speed:05}{delay}{speed:7F}{nl}フフフフフ{keep:01}…」{unindent}{font:00}{speed:05}{delay}{speed:7F}{nl}…{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}やばそうだ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}今までつ{keep:01}ぶっていた目を開いて{nl}周りを見回してみる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}部屋の中に少女が{keep:01}立っていま{keep:01}す。{page}{font:01}女の子{pair}「{indent}ね{keep:01}え、{speed:03}{delay}{speed:7F}一緒に遊ぼう{keep:01}よ」{unindent}{font:00}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}おいお{keep:01}い、{speed:03}{delay}{speed:7F}勘弁してくれ{keep:01}よ」{unindent}{speed:05}{delay}{speed:7F}{nl}さすが{keep:01}に、{speed:03}{delay}{speed:7F}いつもとは違う{keep:01}な、{speed:03}{delay}{speed:7F}と思いまし{keep:01}た。{page}{pair}「{indent}やばい{keep:01}なぁ{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}{font:01}女の子{pair}「{indent}ね{keep:01}え、{speed:03}{delay}{speed:7F}鞠で遊ぼう{keep:01}よ」{unindent}{font:00}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:01}遊んではあげられない{keep:01}よ」{unindent}{speed:05}{delay}{speed:7F}{nl}そこ{keep:01}に、{speed:03}{delay}{speed:7F}女の人が現れまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その人{keep:01}は、{speed:03}{delay}{speed:7F}女の子に一言二言話してか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}女の子と共{keep:01}に、{speed:03}{delay}{speed:7F}消えてしまいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}女の人は消える間際{keep:01}に、{speed:03}{delay}{speed:7F}{nl}僕に会釈をしていたようでし{keep:01}た。{page}ちなみに{keep:01}…、{speed:03}{delay}{speed:7F}{nl}僕の部屋の近くに{keep:01}は、{speed:03}{delay}{speed:7F}斎場が二軒ありま{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Ugh, something's heavy. Guess something's here again.\" I'd had sleep paralysis plenty of times, so all I thought was, here it comes again.{page}If I tried to move with all my might, I could always move again, so this time, too, I put my whole body into it.{page}\"Huh? I can't move. All right! One more time.\" No matter how many times I tried, it was the same. I couldn't move. How come?{page}{font:01}???: \"Heeheehee...\"{font:00}{nl}...Wh-- {speed:03}I feel like I just heard something...{page}{font:01}???: \"Heeheehee... Heeheeheeheehee...\"{font:00}{nl}...This looks kind of bad. I'd had my eyes shut until then, but I opened them and looked around, and there was a girl standing in my room.{page}{font:01}Girl: \"Hey, let's play together.\"{font:00}{nl}\"Whoa, hey, give me a break.\" Even I could tell this wasn't like the other times.{page}\"This is bad...\"{nl}{font:01}Girl: \"Hey, let's play with a ball.\"{font:00}{nl}\"I can't play with you.\"{nl}Then a woman appeared. She said a few words to the girl, and then vanished together with her. Just before she disappeared, the woman seemed to give me a little bow.{page}By the way...{nl}there are two funeral halls near my place.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

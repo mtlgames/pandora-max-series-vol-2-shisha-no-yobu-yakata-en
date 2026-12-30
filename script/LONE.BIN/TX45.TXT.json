@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "マリアン　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Marian",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "あたし、結構強いからね！　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "I'm pretty strong, you know!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "あんた強いね。くやしいけどあたしの負けだよ。　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "You're strong. I hate to say it, but I lose.",
+   "status": "done",
    "notes": ""
   }
  ]

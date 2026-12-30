@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "これ{keep:01}は、{speed:03}{delay}{speed:7F}私が以前{keep:01}住んでいた{nl}ア{keep:01}パートで体験した話で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{speed:07}{delay}{speed:7F}私の部屋に{keep:01}は、{speed:03}{delay}{speed:7F}東側に{nl}大きな窓があるのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}見える{keep:01}人』{unindent}…つまり霊感の{nl}強い人の話で{keep:01}は、{speed:03}{delay}{speed:7F}{nl}その窓の外側を大きな霊道が{nl}{keep:01}通っているのだそうで{keep:01}す。{page}そのせいかどうか知りま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}私はこの部屋でいくつかの{nl}不思議な体験をしまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}あまり自覚はありま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}何回かは金縛りにもか{keep:01}かっていたようで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}今回{keep:01}は、{speed:03}{delay}{speed:7F}その中でも私が{nl}特に{keep:01}ゾッとした体験をお話ししま{keep:01}す。{page}残暑が厳しい９月の夜でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}私の部屋には{keep:01}クー{keep:01}ラー{keep:01}なんて贅沢品はな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}生温い風を扇風機が{nl}かき混ぜているだけ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}深夜に{keep:01}なっても私は寝付け{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}何度も寝返りを{keep:01}うっていまし{keep:01}た。{page}それでも時間が経つと共{keep:01}に、{speed:03}{delay}{speed:7F}{nl}まぶたが重くな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}次第に意識が{keep:01}ぼんやりとしていきました{keep:01}…。{page}どれくらい{keep:01}眠っていたで{keep:01}しょうか{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{speed:07}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "This is something that I experienced in an apartment where I used to live. My room had a large window on its east side, and according to 'people who can see'... that is, people with a strong sixth sense, a great spirit path ran just outside that window.{page}I don't know if that was the reason, but I had a number of strange experiences in that room. I wasn't very aware of it, but it seems I was even paralyzed in my sleep a few times. This time, I'd like to tell you about the one that sent the worst chill through me.{page}It was a September night, and the lingering summer heat was fierce. My room had no such luxury as an air conditioner, only an electric fan stirring the lukewarm air... Even late at night I couldn't fall asleep, and I tossed and turned over and over.{page}Still, as time went by, my eyelids grew heavy, and little by little my mind grew hazy...{page}I wonder how long I had been asleep...{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}（……{keep:02}…？）{speed:05}{delay}{speed:7F}{nl}ふいに身体を揺すられ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}私は目が覚めまし{keep:01}た。{page}当時は一人暮らしをしていたの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}眠っている私を起こす人{keep:01}なんて{nl}いるはずがありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}{pair}（友人が泊りに来ることはありましたが{nl}その夜は私１人でし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}熱帯夜{keep:01}に、{speed:03}{delay}{speed:7F}{keep:01}クー{keep:01}ラーのない部屋に{nl}泊りに来るような酔狂な友人は{nl}いま{keep:01}せんでしたから{keep:01}…）{page}だか{keep:01}ら、{speed:03}{delay}{speed:7F}{keep:01}眠っている私を起こす人など{nl}本当にいるはずがな{keep:01}かったので{keep:01}す。{page}{pair}（気のせい{keep:02}…？）{speed:05}{delay}{speed:7F}{nl}すぐ{keep:01}に、{speed:03}{delay}{speed:7F}そう思いまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…です{keep:01}が、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}{speed:07}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "(...?){nl}Suddenly someone was shaking me, and I woke up.{page}I was living alone at the time, so there couldn't have been anyone there to wake me. (Friends did come to stay sometimes, but that night I was by myself. I had no friends eccentric enough to come and spend a sweltering night in a room with no air conditioner...){page}So there really, truly couldn't have been anyone there to wake me from my sleep.{page}(Was it my imagination...?){nl}That was my first thought. ...But{speed:03}{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それ{keep:01}は、{speed:03}{delay}{speed:7F}気のせい{keep:01}なんか{keep:01}じゃ{nl}ありま{keep:01}せんでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{speed:07}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "it was not my imagination at all.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "確かに誰か{keep:01}が、{speed:03}{delay}{speed:7F}{nl}私の右肩を揺{keep:01}すっているので{keep:01}す。{page}{pair}『{indent}誰か{keep:01}が、{speed:03}{delay}{speed:7F}私の肩をつ{keep:01}かんで{keep:01}る』{unindent}{speed:05}{delay}{speed:7F}{nl}そう意識した瞬間{keep:01}…！{speed:05}{delay}{speed:7F}{nl}{speed:05}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "Someone was definitely shaking my right shoulder.{page}'Someone's got hold of my shoulder.'{nl}The instant I realized that...!{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "私{keep:01}は、{speed:03}{delay}{speed:7F}身体が急に重く{keep:01}なっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}動かせなくなる感覚に襲われまし{keep:01}た。{page}金縛り…と{keep:01}は、{speed:03}{delay}{speed:7F}少し違うようでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}身体が{pair}『{indent}全く動かな{keep:01}い』{unindent}のではな{keep:01}く、{speed:03}{delay}{speed:04}{delay}{speed:7F}{nl}{pair}『{indent}動かそうと思えば動く{keep:01}が、{speed:03}{delay}{speed:7F}{nl}とてつもなく動かしにく{keep:01}い』{unindent}{nl}状態に{keep:01}なってし{keep:01}まったので{keep:01}す。{page}私は全神経を集中して右腕を動か{keep:01}し、{speed:03}{delay}{speed:7F}{nl}{keep:01}そっと自分の右肩を{keep:01}触ってみまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}すると{keep:01}…？{page}そこには確かに{pair}『{indent}{keep:01}手』{unindent}がありまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}くっきりと浮き出た筋の跡{keep:01}…。{speed:05}{delay}{speed:7F}{nl}皮膚の{keep:01}緩んだ独特の感触{keep:01}…。{speed:05}{delay}{speed:7F}{nl}間違いなくその{pair}『{indent}{keep:01}手』{unindent}{keep:01}は、{speed:03}{delay}{speed:7F}{nl}やせた老人のものでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}（女の人だ{keep:01}…）{speed:05}{delay}{speed:7F}{nl}ワケもな{keep:01}く、{speed:03}{delay}{speed:7F}私はそう感じまし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "My body suddenly grew heavy, and I was overcome by a feeling that I could no longer move.{page}It didn't seem to be quite the same as sleep paralysis. It wasn't that my body 'could not move at all.'{speed:03} Rather, 'it would move if I tried, but moving it was incredibly hard.'{page}Focusing every nerve, I moved my right arm and gently touched my own right shoulder. And then...?{page}There was indeed a 'hand' there. The sharply raised lines of the tendons... The distinctive feel of loosened skin... There was no mistaking it, that 'hand' belonged to a thin, elderly person.{nl}(It's a woman...){nl}For no reason at all, that was what I felt.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "グ{keep:01}グッと私の肩をつかむ{pair}『{indent}{keep:01}手』{unindent}に力が{nl}込められま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}どうや{keep:01}ら、{speed:03}{delay}{speed:7F}その{pair}『{indent}{keep:01}手』{unindent}{keep:01}は、{speed:03}{delay}{speed:7F}{nl}私の身体をどこかへ{keep:01}引っ{keep:01}張って行こうと{nl}しているようでし{keep:01}た。{page}{pair}（{keep:01}いったいどこへ{keep:02}…？）{speed:05}{delay}{speed:7F}{nl}{speed:07}{delay}{speed:7F}{pair}『{indent}{keep:01}手』{unindent}が{keep:01}引っ{keep:01}張って行こうとする先に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}あの大きな窓がありま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{pair}（窓の外にあるのは{keep:01}…）{speed:05}{delay}{speed:7F}{nl}私{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}ハッとして{pair}『{indent}{keep:01}手』{unindent}に{nl}抵抗しようとしまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}窓の外には霊道が{keep:01}通っているので{keep:01}す。{page}{pair}（このまま連れて行かれた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}私は{keep:01}死んでしまう{keep:02}…！）{speed:05}{delay}{speed:7F}{nl}私は思{keep:01}いっき{keep:01}り、{speed:03}{delay}{speed:7F}{nl}その{pair}『{indent}{keep:01}手』{unindent}をつねりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{speed:05}{delay}{speed:7F}……{speed:05}{delay}{speed:7F}{nl}する{keep:01}と、{speed:03}{delay}{speed:7F}私の右肩をつ{keep:01}かんでいた{nl}{pair}『{indent}{keep:01}手』{unindent}の感触が{keep:01}フッと消えたので{keep:01}す。{page}{pair}（良{keep:01}かった…これで{keep:01}やっと眠れる{keep:01}…）{speed:05}{delay}{speed:7F}{nl}こうし{keep:01}て、{speed:03}{delay}{speed:7F}私は再び眠りについたので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}今度{keep:01}は、{speed:03}{delay}{speed:7F}朝まで{keep:01}ぐっすり眠れまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}起きた時には{keep:01}すっか{keep:01}り、{speed:03}{delay}{speed:7F}{nl}例の{pair}『{indent}{keep:01}手』{unindent}のことなど忘れ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}いつもと同じように大学へ行{keep:01}き、{speed:03}{delay}{speed:7F}{nl}講義を受け……{page}そして…夕{keep:01}方。{speed:05}{delay}{speed:7F}{nl}大学から{keep:01}戻った私が目にしたものは{nl}黒と白の垂れ幕と白い菊の花輪でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}私のア{keep:01}パートの隣にある家{keep:01}で、{speed:03}{delay}{speed:7F}{nl}お葬式が行われていたので{keep:01}す。{page}亡く{keep:01}なったの{keep:01}は、{speed:03}{delay}{speed:7F}その家のおばあ{keep:01}さんでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}おばあ{keep:01}さんの遺体{keep:01}は、{speed:03}{delay}{speed:7F}私の部屋の窓の{nl}{keep:01}ちょうど向かい側にある部屋に{nl}安置されていたのだそうで{keep:01}す。{page}何故おばあ{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}何の面識もない私を{nl}連れて行こうとしたので{keep:01}しょう{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The 'hand' gripping my shoulder tightened. It seemed to be trying to drag my body away somewhere.{page}(But where...?){nl}In the direction the 'hand' was trying to drag me was that large window.{nl}(And outside the window is...){nl}With a start, I tried to resist the 'hand.' Outside the window ran the spirit path.{page}(If it takes me away like this, I'll die...!){nl}I pinched that 'hand' as hard as I could.{nl}...{nl}And then the feel of the 'hand' that had been gripping my right shoulder suddenly vanished.{page}(Thank goodness... Now I can finally sleep...){nl}And so I went back to sleep. This time, I slept soundly until morning. When I woke up, I had completely forgotten about that 'hand.' I went to my university the same as always, sat through my lectures...{page}And then... evening came. What I saw when I got back from the university was black-and-white funeral curtains and wreaths of white chrysanthemums. A funeral was being held at the house next door to my apartment building.{page}The one who had died was the old woman of that house. I was told that her body had been laid out in the room directly across from my window.{page}Why did that old woman try to take me with her, when we had never even met...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

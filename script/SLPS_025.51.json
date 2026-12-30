@@ -23,8 +23,8 @@
    "box": "system",
    "max": 34,
    "jp": "オーバーレイファイルの読み込み失敗",
-   "en": "",
-   "status": "todo",
+   "en": "Overlay file failed to load",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "disc_title",
    "max": 26,
    "jp": "ドラゴンナイツ・グロリアス",
-   "en": "",
-   "status": "todo",
+   "en": "Dragon Knights Glorious",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "system",
    "max": 58,
    "jp": "見慣れないモードを呼び出そうとしていました。あぶないなぁ。",
-   "en": "",
-   "status": "todo",
+   "en": "Tried to call a strange mode. That was dangerous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,8 +64,8 @@
    "box": "item",
    "max": 16,
    "jp": "消毒用アルコール",
-   "en": "",
-   "status": "todo",
+   "en": "Rubbing Alcohol",
+   "status": "done",
    "notes": ""
   },
   {
@@ -79,8 +79,8 @@
    "box": "item",
    "max": 8,
    "jp": "小さな鍵",
-   "en": "",
-   "status": "todo",
+   "en": "Tiny Key",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,8 +94,8 @@
    "box": "title",
    "max": 18,
    "jp": "１日目・３人で出発",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Three Set Out",
+   "status": "done",
    "notes": ""
   },
   {
@@ -109,8 +109,8 @@
    "box": "title",
    "max": 12,
    "jp": "見知らぬ少女",
-   "en": "",
-   "status": "todo",
+   "en": "Unfamiliar Girl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "box": "title",
    "max": 20,
    "jp": "１日目・可奈のパズル",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Kana's Puzzle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "box": "title",
    "max": 16,
    "jp": "１日目・神経衰弱",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Concentration",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "box": "title",
    "max": 18,
    "jp": "１日目・ラストワン",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Last One",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "title",
    "max": 22,
    "jp": "１日目・植田さんの占い",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Ueda-san's Omens",
+   "status": "done",
    "notes": ""
   },
   {
@@ -184,8 +184,8 @@
    "box": "title",
    "max": 14,
    "jp": "序章・時は平安",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: Heian Era",
+   "status": "done",
    "notes": ""
   },
   {
@@ -199,8 +199,8 @@
    "box": "title",
    "max": 16,
    "jp": "３日目・突入準備",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Break-In Prep",
+   "status": "done",
    "notes": ""
   },
   {
@@ -214,8 +214,8 @@
    "box": "title",
    "max": 12,
    "jp": "３日目・人質",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Hostage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -229,8 +229,8 @@
    "box": "title",
    "max": 26,
    "jp": "３日目・「ひとりで逃げて」",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: \"Run, Alone\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -244,8 +244,8 @@
    "box": "title",
    "max": 20,
    "jp": "３日目・植田さんの声",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Ueda-san's Voice",
+   "status": "done",
    "notes": ""
   },
   {
@@ -259,8 +259,8 @@
    "box": "title",
    "max": 22,
    "jp": "３日目・可奈ちゃん捜索",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Find Kana-chan",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,8 +274,8 @@
    "box": "title",
    "max": 16,
    "jp": "３日目・巨木の前",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: The Giant Tree",
+   "status": "done",
    "notes": ""
   },
   {
@@ -289,8 +289,8 @@
    "box": "title",
    "max": 18,
    "jp": "３日目・射抜かれて",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Shot Through",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,8 +304,8 @@
    "box": "title",
    "max": 18,
    "jp": "３日目・襲撃犯発見",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Attacker Found",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "box": "title",
    "max": 12,
    "jp": "３日目・襲撃",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: The Attack",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "box": "title",
    "max": 20,
    "jp": "３日目・「殺すわよ」",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: \"I'll Kill You\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -350,8 +350,8 @@
    "box": "title",
    "max": 18,
    "jp": "３日目・消えた死体",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Vanished Corpse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -365,8 +365,8 @@
    "box": "title",
    "max": 16,
    "jp": "３日目・一条さん",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Ichijo-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -380,8 +380,8 @@
    "box": "title",
    "max": 20,
    "jp": "３日目・葵さんの部屋",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Aoi-san's Room",
+   "status": "done",
    "notes": ""
   },
   {
@@ -395,8 +395,8 @@
    "box": "title",
    "max": 20,
    "jp": "３日目・葵さんの元へ",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Going to Aoi-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -410,8 +410,8 @@
    "box": "title",
    "max": 24,
    "jp": "３日目・「知りたい…？」",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: \"Wanna Know...?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -426,8 +426,8 @@
    "box": "title",
    "max": 20,
    "jp": "３日目・佐倉老人死亡",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Sakura's Death",
+   "status": "done",
    "notes": ""
   },
   {
@@ -441,8 +441,8 @@
    "box": "title",
    "max": 12,
    "jp": "３日目・起床",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Waking Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -456,8 +456,8 @@
    "box": "title",
    "max": 12,
    "jp": "２日目・夕食",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Dinner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -471,8 +471,8 @@
    "box": "title",
    "max": 22,
    "jp": "２日目・扉の向こうから",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Beyond the Door",
+   "status": "done",
    "notes": ""
   },
   {
@@ -486,8 +486,8 @@
    "box": "title",
    "max": 20,
    "jp": "２日目・神田さん失神",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Kanda-san Faints",
+   "status": "done",
    "notes": ""
   },
   {
@@ -501,8 +501,8 @@
    "box": "title",
    "max": 12,
    "jp": "２日目・転倒",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: A Fall",
+   "status": "done",
    "notes": ""
   },
   {
@@ -516,8 +516,8 @@
    "box": "title",
    "max": 16,
    "jp": "２日目・森の捜索",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Forest Search",
+   "status": "done",
    "notes": ""
   },
   {
@@ -532,8 +532,8 @@
    "box": "title",
    "max": 22,
    "jp": "２日目・可奈ちゃん失踪",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Kana-chan Gone",
+   "status": "done",
    "notes": ""
   },
   {
@@ -547,8 +547,8 @@
    "box": "title",
    "max": 20,
    "jp": "２日目・捜索場所選択",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Where to Search",
+   "status": "done",
    "notes": ""
   },
   {
@@ -562,8 +562,8 @@
    "box": "title",
    "max": 22,
    "jp": "２日目・神田さんの不安",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Kanda-san's Fear",
+   "status": "done",
    "notes": ""
   },
   {
@@ -577,8 +577,8 @@
    "box": "title",
    "max": 12,
    "jp": "２日目・起床",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Waking Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -592,8 +592,8 @@
    "box": "title",
    "max": 14,
    "jp": "１日目・夕食後",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: After Dinner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -607,8 +607,8 @@
    "box": "title",
    "max": 20,
    "jp": "１日目・神経衰弱終了",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Card Game Ends",
+   "status": "done",
    "notes": ""
   },
   {
@@ -622,8 +622,8 @@
    "box": "title",
    "max": 12,
    "jp": "１日目・夕食",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Dinner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -637,8 +637,8 @@
    "box": "title",
    "max": 20,
    "jp": "１日目・隠し階段発見",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Hidden Stairs",
+   "status": "done",
    "notes": ""
   },
   {
@@ -652,8 +652,8 @@
    "box": "title",
    "max": 14,
    "jp": "１日目・鍵発見",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Key Found",
+   "status": "done",
    "notes": ""
   },
   {
@@ -667,8 +667,8 @@
    "box": "title",
    "max": 22,
    "jp": "１日目・緒方さんの部屋",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Ogata-san's Room",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "title",
    "max": 18,
    "jp": "１日目・館探索開始",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Explore Mansion",
+   "status": "done",
    "notes": ""
   },
   {
@@ -697,8 +697,8 @@
    "box": "title",
    "max": 14,
    "jp": "１日目・夕暮れ",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Dusk",
+   "status": "done",
    "notes": ""
   },
   {
@@ -712,8 +712,8 @@
    "box": "title",
    "max": 20,
    "jp": "１日目・謎の老人登場",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Strange Old Man",
+   "status": "done",
    "notes": ""
   },
   {
@@ -727,8 +727,8 @@
    "box": "title",
    "max": 14,
    "jp": "１日目・館発見",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Mansion Found",
+   "status": "done",
    "notes": ""
   },
   {
@@ -742,8 +742,8 @@
    "box": "title",
    "max": 18,
    "jp": "１日目・別荘へ出発",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Off to the Villa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "title",
    "max": 14,
    "jp": "１日目・無人駅",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Unmanned Station",
+   "status": "done",
    "notes": ""
   },
   {
@@ -774,8 +774,8 @@
    "box": "title",
    "max": 20,
    "jp": "序章・待ち合わせ場所",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: Meeting Place",
+   "status": "done",
    "notes": ""
   },
   {
@@ -789,8 +789,8 @@
    "box": "title",
    "max": 10,
    "jp": "序章・公園",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: The Park",
+   "status": "done",
    "notes": ""
   },
   {
@@ -802,8 +802,8 @@
    "box": "system",
    "max": 24,
    "jp": "帰るところはありません。",
-   "en": "",
-   "status": "todo",
+   "en": "Nowhere to return to.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "system",
    "max": 25,
    "jp": "データが開けなかった！998",
-   "en": "",
-   "status": "todo",
+   "en": "Couldn't open data! 998",
+   "status": "done",
    "notes": ""
   },
   {
@@ -828,8 +828,8 @@
    "box": "system",
    "max": 52,
    "jp": "文章式選択肢をスレッドに追加することに失敗しました。",
-   "en": "",
-   "status": "todo",
+   "en": "Failed to add a text-style choice to the thread.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -841,8 +841,8 @@
    "box": "system",
    "max": 52,
    "jp": "キー連打待ちをスレッドに追加することに失敗しました。",
-   "en": "",
-   "status": "todo",
+   "en": "Failed to add the key-mash wait to the thread.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -854,8 +854,8 @@
    "box": "system",
    "max": 10,
    "jp": "んなアホな",
-   "en": "",
-   "status": "todo",
+   "en": "No waaay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "box": "system",
    "max": 24,
    "jp": "こんな時になんてことを！",
-   "en": "",
-   "status": "todo",
+   "en": "What a time to do that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "box": "system",
    "max": 16,
    "jp": "ミニゲームエラー",
-   "en": "",
-   "status": "todo",
+   "en": "Minigame error",
+   "status": "done",
    "notes": ""
   },
   {
@@ -893,8 +893,8 @@
    "box": "system",
    "max": 35,
    "jp": "オーバーレイファイルの読み込み失敗a",
-   "en": "",
-   "status": "todo",
+   "en": "Overlay file failed to load a",
+   "status": "done",
    "notes": ""
   },
   {
@@ -906,8 +906,8 @@
    "box": "system",
    "max": 35,
    "jp": "オーバーレイファイルの読み込み失敗b",
-   "en": "",
-   "status": "todo",
+   "en": "Overlay file failed to load b",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,8 +919,8 @@
    "box": "system",
    "max": 42,
    "jp": "リプレイにて開けないファイルがありました。",
-   "en": "",
-   "status": "todo",
+   "en": "A file couldn't be opened in replay.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -932,8 +932,8 @@
    "box": "convert",
    "max": 14,
    "jp": "ＣＯＮＶＥＲＴ",
-   "en": "",
-   "status": "todo",
+   "en": "CONVERT",
+   "status": "done",
    "notes": ""
   },
   {
@@ -945,8 +945,8 @@
    "box": "convert",
    "max": 12,
    "jp": "はい{nl}いいえ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes{nl}No",
+   "status": "done",
    "notes": ""
   },
   {
@@ -958,8 +958,8 @@
    "box": "convert",
    "max": 14,
    "jp": "読む{nl}読まない",
-   "en": "",
-   "status": "todo",
+   "en": "Read{nl}Skip",
+   "status": "done",
    "notes": ""
   },
   {
@@ -971,8 +971,8 @@
    "box": "convert",
    "max": 10,
    "jp": "スロット１",
-   "en": "",
-   "status": "todo",
+   "en": "Slot 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -984,8 +984,8 @@
    "box": "convert",
    "max": 84,
    "jp": "パンドラＭＡＸシリーズの{nl}データコンバートを行います{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "Converting data from the Pandora Max Series.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -997,8 +997,8 @@
    "box": "convert",
    "max": 138,
    "jp": "ＭＡＸシリーズのデータが入った{nl}メモリーカードをスロットに挿入して{nl}{color:04}○{color:07}ボタンを押してください。{nl}（{color:01}×{color:07}ボタンでキャンセルします）",
-   "en": "",
-   "status": "todo",
+   "en": "Insert a Memory Card with Max Series data and press the {color:04}○{color:07} button. ({color:01}×{color:07} button to cancel)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1010,8 +1010,8 @@
    "box": "convert",
    "max": 48,
    "jp": "データコンバートを終了して{nl}ゲームを始めますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Finish converting data{nl}and start the game?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "box": "convert",
    "max": 38,
    "jp": "スロット１のメモリーカードを検索中です",
-   "en": "",
-   "status": "todo",
+   "en": "Searching the Memory Card in Slot 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1036,8 +1036,8 @@
    "box": "convert",
    "max": 70,
    "jp": "スロット１にメモリーカードがありません{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "There is no Memory Card in Slot 1.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1049,8 +1049,8 @@
    "box": "convert",
    "max": 88,
    "jp": "スロット１のメモリーカードは{nl}フォーマットされていません{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "The Memory Card in Slot 1{nl}is not formatted.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "convert",
    "max": 88,
    "jp": "スロット１のメモリーカードの{nl}データロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "Failed to load data from the Memory Card in Slot 1.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1075,8 +1075,8 @@
    "box": "convert",
    "max": 80,
    "jp": "スロット１のメモリーカードに{nl}変換可能なデータを見つけました{nl}データを変換します",
-   "en": "",
-   "status": "todo",
+   "en": "Found convertible data on the Memory Card in Slot 1.{nl}Converting the data.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1088,8 +1088,8 @@
    "box": "convert",
    "max": 96,
    "jp": "スロット１のメモリーカードには{nl}変換可能なデータが見つかりません{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "No convertible data found on the Memory Card in Slot 1.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1101,8 +1101,8 @@
    "box": "convert",
    "max": 64,
    "jp": "データの変換を終了しました。{nl}ほかのデータをコンバートしますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Data conversion is complete.{nl}Convert other data?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1114,8 +1114,8 @@
    "box": "convert",
    "max": 42,
    "jp": "コンバートを行います。{nl}説明を読みますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Starting conversion.{nl}Read the guide?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1127,8 +1127,8 @@
    "box": "convert",
    "max": 328,
    "jp": "過去のパンドラＭＡＸシリーズを遊んだ{nl}パンドラＭＡＸシリーズでは、{nl}ゲームの「コンバート」が可能です。{nl}これは、過去にＭＡＸシリーズで{nl}遊んだデータがメモリーカードに{nl}ある場合、それを読み込んで、{nl}パラメータやアイテム、おまけを{nl}より充実させるシステムです。{nl}（元のデータには、影響を与えません）{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "The Pandora Max Series lets you 'convert' past games. If a Memory Card has data from a Max Series game you played, it is read to enrich stats, items and extras. (The original data is not affected.){nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,8 +1142,8 @@
    "box": "disc",
    "max": 36,
    "jp": "{clear}『{string}』{nl}のＤＩＳＣをいれてください",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}Please insert the{nl}'{string}' disc.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,8 +1157,8 @@
    "box": "disc",
    "max": 32,
    "jp": "{clear}ＤＩＳＣのチェックをしています",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}Checking the disc.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1170,8 +1170,8 @@
    "box": "disc",
    "max": 34,
    "jp": "{clear}『{string}』{nl}のＤＩＳＣではありません",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}This is not the{nl}'{string}' disc.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1183,8 +1183,8 @@
    "box": "disc",
    "max": 18,
    "jp": "{clear}キャンセルします",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}Canceling.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1196,8 +1196,8 @@
    "box": "disc",
    "max": 26,
    "jp": "{clear}データをロードしています",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}Loading data.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1209,8 +1209,8 @@
    "box": "disc_title",
    "max": 12,
    "jp": "死者の呼ぶ館",
-   "en": "",
-   "status": "todo",
+   "en": "Shisha no Yobu Yakata",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1222,8 +1222,8 @@
    "box": "save_title",
    "max": 46,
    "jp": "死者の呼ぶ館　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Shisha no Yobu Yakata",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1235,8 +1235,8 @@
    "box": "card",
    "max": 8,
    "jp": "ＳＡＶＥ",
-   "en": "",
-   "status": "todo",
+   "en": "SAVE",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1248,8 +1248,8 @@
    "box": "card",
    "max": 8,
    "jp": "ＬＯＡＤ",
-   "en": "",
-   "status": "todo",
+   "en": "LOAD",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1261,8 +1261,8 @@
    "box": "card",
    "max": 22,
    "jp": "ＳＬＯＴ１{nl}ＳＬＯＴ２",
-   "en": "",
-   "status": "todo",
+   "en": "SLOT 1{nl}SLOT 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1274,8 +1274,8 @@
    "box": "card",
    "max": 54,
    "jp": "メモリーカードをチェックしています{nl}抜かないでください",
-   "en": "",
-   "status": "todo",
+   "en": "Checking Memory Card.{nl}Please do not remove it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "box": "card",
    "max": 66,
    "jp": "メモリーカードがフォーマットされていません{nl}フォーマットしますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Memory Card not formatted.{nl}Format it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1300,8 +1300,8 @@
    "box": "card",
    "max": 76,
    "jp": "メモリーカードがフォーマットされていません。{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "Memory Card not formatted.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1313,8 +1313,8 @@
    "box": "card",
    "max": 12,
    "jp": "はい{nl}いいえ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes{nl}No",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1326,8 +1326,8 @@
    "box": "card",
    "max": 58,
    "jp": "メモリーカードがありません{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "There is no Memory Card.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1339,8 +1339,8 @@
    "box": "card",
    "max": 62,
    "jp": "メモリーカードが交換されました{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "The Memory Card was changed.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1352,8 +1352,8 @@
    "box": "card",
    "max": 58,
    "jp": "メモリーカードをフォーマットしています{nl}抜かないでください",
-   "en": "",
-   "status": "todo",
+   "en": "Formatting Memory Card.{nl}Please do not remove it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1365,8 +1365,8 @@
    "box": "card",
    "max": 92,
    "jp": "メモリーカードに空きブロックがありません{nl}１ブロック必要です。{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "No free Memory Card blocks.{nl}1 block needed. Press {color:04}○{color:07}.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1378,8 +1378,8 @@
    "box": "card",
    "max": 52,
    "jp": "メモリーカードにセーブしています{nl}抜かないでください",
-   "en": "",
-   "status": "todo",
+   "en": "Saving to Memory Card.{nl}Please do not remove it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1391,8 +1391,8 @@
    "box": "card",
    "max": 54,
    "jp": "メモリーカードからロードしています{nl}抜かないでください",
-   "en": "",
-   "status": "todo",
+   "en": "Loading from Memory Card.{nl}Please do not remove it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1404,8 +1404,8 @@
    "box": "card",
    "max": 52,
    "jp": "セーブに失敗しました{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "Save failed.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1417,8 +1417,8 @@
    "box": "card",
    "max": 52,
    "jp": "ロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "Load failed.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1430,8 +1430,8 @@
    "box": "card",
    "max": 52,
    "jp": "セーブが終了しました{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "Save complete.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1443,8 +1443,8 @@
    "box": "card",
    "max": 44,
    "jp": "ロードしました{nl}このデータでよろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Loaded.{nl}Is this data all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1456,8 +1456,8 @@
    "box": "card",
    "max": 52,
    "jp": "既にデータが存在します{nl}上書きしてもよろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Data already exists here.{nl}Overwrite it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1469,8 +1469,8 @@
    "box": "card",
    "max": 66,
    "jp": "メモリーカードにデータがありません{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "No data on the Memory Card.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1482,8 +1482,8 @@
    "box": "card",
    "max": 134,
    "jp": "設定を変更しました。{nl}他のセーブデータをロードした場合も、{nl}この設定が優先されるので注意してください。{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "The settings were changed. Note that they stay in effect even if you load other save data.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1495,8 +1495,8 @@
    "box": "card",
    "max": 88,
    "jp": "以前の設定を優先したので、{nl}設定はロードしませんでした。{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "Your earlier settings were kept, so none were loaded.{nl}Press the {color:04}○{color:07} button.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1508,8 +1508,8 @@
    "box": "card",
    "max": 44,
    "jp": "{string}{nl}{string}{string}{xy:B010}ＴＩＭＥ{decimal:03}：{decimal:02}：{decimal:02}{xy:E800}{decimal:03}回目",
-   "en": "",
-   "status": "todo",
+   "en": "{string}{nl}{string}{string}{xy:B010}TIME{decimal:03}:{decimal:02}:{decimal:02}{xy:E800}No.{decimal:03}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1521,8 +1521,8 @@
    "box": "card",
    "max": 44,
    "jp": "　このデータの続きを始める{nl}　タイトルに戻る",
-   "en": "",
-   "status": "todo",
+   "en": "  Continue from this data{nl}  Return to title",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1534,8 +1534,8 @@
    "box": "system",
    "max": 4,
    "jp": "むふ",
-   "en": "",
-   "status": "todo",
+   "en": "Heh",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1550,8 +1550,8 @@
    "box": "name",
    "max": 6,
    "jp": "みどり",
-   "en": "",
-   "status": "todo",
+   "en": "Midori",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1566,8 +1566,8 @@
    "box": "name",
    "max": 4,
    "jp": "家隆",
-   "en": "",
-   "status": "todo",
+   "en": "Ietaka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1582,8 +1582,8 @@
    "box": "name",
    "max": 4,
    "jp": "雅経",
-   "en": "",
-   "status": "todo",
+   "en": "Masatsune",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1598,8 +1598,8 @@
    "box": "name",
    "max": 2,
    "jp": "聡",
-   "en": "",
-   "status": "todo",
+   "en": "Satoshi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1616,8 +1616,8 @@
    "box": "name",
    "max": 4,
    "jp": "佐倉",
-   "en": "",
-   "status": "todo",
+   "en": "Sakura",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,8 +1632,8 @@
    "box": "name",
    "max": 2,
    "jp": "葵",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1648,8 +1648,8 @@
    "box": "name",
    "max": 4,
    "jp": "可奈",
-   "en": "",
-   "status": "todo",
+   "en": "Kana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1666,8 +1666,8 @@
    "box": "name",
    "max": 4,
    "jp": "緒方",
-   "en": "",
-   "status": "todo",
+   "en": "Ogata",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1682,8 +1682,8 @@
    "box": "name",
    "max": 4,
    "jp": "浩二",
-   "en": "",
-   "status": "todo",
+   "en": "Koji",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1698,8 +1698,8 @@
    "box": "name",
    "max": 4,
    "jp": "神田",
-   "en": "",
-   "status": "todo",
+   "en": "Kanda",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1714,8 +1714,8 @@
    "box": "name",
    "max": 4,
    "jp": "美沙",
-   "en": "",
-   "status": "todo",
+   "en": "Misa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1730,8 +1730,8 @@
    "box": "name",
    "max": 4,
    "jp": "遠藤",
-   "en": "",
-   "status": "todo",
+   "en": "Endo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1746,8 +1746,8 @@
    "box": "name",
    "max": 4,
    "jp": "直樹",
-   "en": "",
-   "status": "todo",
+   "en": "Naoki",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1762,8 +1762,8 @@
    "box": "name",
    "max": 4,
    "jp": "植田",
-   "en": "",
-   "status": "todo",
+   "en": "Ueda",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1778,8 +1778,8 @@
    "box": "name",
    "max": 4,
    "jp": "舞子",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1794,8 +1794,8 @@
    "box": "name",
    "max": 4,
    "jp": "一条",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1810,8 +1810,8 @@
    "box": "name",
    "max": 4,
    "jp": "省吾",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1826,8 +1826,8 @@
    "box": "name",
    "max": 4,
    "jp": "秋山",
-   "en": "",
-   "status": "todo",
+   "en": "Akiyama",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1842,8 +1842,8 @@
    "box": "name",
    "max": 4,
    "jp": "圭介",
-   "en": "",
-   "status": "todo",
+   "en": "Keisuke",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,8 +1857,8 @@
    "box": "item",
    "max": 6,
    "jp": "マッチ",
-   "en": "",
-   "status": "todo",
+   "en": "Matches",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1872,8 +1872,8 @@
    "box": "item",
    "max": 2,
    "jp": "斧",
-   "en": "",
-   "status": "todo",
+   "en": "Axe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1887,8 +1887,8 @@
    "box": "item",
    "max": 4,
    "jp": "お酒",
-   "en": "",
-   "status": "todo",
+   "en": "Liquor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1902,8 +1902,8 @@
    "box": "item",
    "max": 6,
    "jp": "クルミ",
-   "en": "",
-   "status": "todo",
+   "en": "Walnut",
+   "status": "done",
    "notes": ""
   }
  ]

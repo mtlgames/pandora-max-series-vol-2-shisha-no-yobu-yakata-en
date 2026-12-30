@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『ふう、なんとか勝ったでぇ！{nl}いくらなんでも、もう誰もこんやろ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Phew, I won somehow! There's no way anybody else is gonna show up now.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "シグナス：『俺達を忘れちゃあ困るぜ{nl}お前さん』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Cygnus: 'Don't you go forgetting about us, pal.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『なんで酔っ払いのおっさんが{nl}来んねん』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'What's a drunk old man doing here?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "バーナード：『チコ君って言ったっけ？{page}僕もダイク君とは、{nl}是非１度お出かけしたいと{page}思ってたところなんだ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Bernard: 'Chico-kun, was it?{page}I'd actually been thinking that I'd very much like{page}to go out with Daiku-kun sometime, too.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "シグナス：『そういう事だから、{nl}勝負してもらうぜ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Cygnus: 'So that's the story. You're gonna play us.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "タートス：『研修生の身でありながら随分と{nl}余裕だな、この腰抜けどもが！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Tartos: 'You're taking it mighty easy for a bunch of trainees, you spineless cowards!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『うわっ！{nl}なんで教官までが来るんや』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Whoa! Why's even the instructor here?!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "event",
    "max": 511,
    "jp": "シグナス：『よーし、{nl}人数もそろったところで１つ提案がある。{page}ここからは、《勝利方法を変更》して{nl}決着をつけようじゃないか？　』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Cygnus: 'All right, now that everybody's here, I've got a proposal.{page}From here on, how about we 'change how you win' and settle this?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『酔っ払いが勝手に決めんなや！{page}ま、やり方変えようが何しようが俺は負けへんでぇ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Don't go deciding stuff on your own, ya drunk!{page}Well, change the rules or whatever ya want, I ain't losing!'{page}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "高校の{keep:01}頃、{speed:03}{delay}{speed:7F}友人と怪談話に{nl}花{pair}{keep:02}（？）を咲かせていた時のこ{keep:01}と。{page}{keep:01}めったに金縛りになど{nl}{keep:01}なったことのな{keep:01}かった私は{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}金縛{keep:01}り？{speed:05}{delay}{speed:7F}　{keep:01}そぉ{keep:01}～んなもの恐くな{keep:01}いっ{keep:01}て。{speed:05}{delay}{speed:7F}{nl}やれる{keep:01}もんなら{keep:01}やってみ{keep:01}ろって{keep:01}のー{nl}アハハハ{keep:02}ハッ」{unindent}と{keep:01}言っていた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}その晩ひどい耳鳴りがして{nl}金縛りになりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}金縛りといえどもあなどれま{keep:02}せん。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Back in high school, my friends and I were having a lively (?) time telling ghost stories.{page}I'd hardly ever had sleep paralysis, so I was going, \"Sleep paralysis? Pfff, that's nooothing to be scared of. Go ahead and get me if you can! Ahahahaha!\" That night, I got a terrible ringing in my ears, and then sleep paralysis. Even sleep paralysis is not to be taken lightly.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

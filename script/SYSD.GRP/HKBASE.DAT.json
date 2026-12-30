@@ -12,8 +12,8 @@
    "box": "choice",
    "max": null,
    "jp": "次の物語へ",
-   "en": "",
-   "status": "todo",
+   "en": "Go to the next story",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}セーブして終了",
-   "en": "",
-   "status": "todo",
+   "en": "Save and quit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "choice",
    "max": null,
    "jp": "{keep:01}セーブせず終了",
-   "en": "",
-   "status": "todo",
+   "en": "Quit without saving",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{font:01}{color:04}百物語制覇お疲れ様でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}この{keep:01}データを{keep:01}セーブしておく{keep:01}と、{speed:03}{delay}{speed:7F}{nl}ＭＡＸシ{keep:01}リーズの次回作{speed:03}{delay}{speed:7F}{nl}{pair}《ラ{keep:01}ビッ{keep:01}シュ・ブレイ{keep:02}ズン》にて{speed:03}{delay}{speed:7F}{nl}さらなる恐怖を体験できることで{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}それで{keep:01}は、その日まで{speed:04}{delay}さようなら{keep:01}…。{speed:7F}{page}{font:00}{color:07}",
-   "en": "",
-   "status": "todo",
+   "en": "{font:01}{color:04}Congratulations on conquering the Hyakumonogatari. If you save this data, you will be able to experience even greater terror in the next game of the Max Series, 'Rubbish Blazon.' Until that day comes, {speed:04}farewell...{speed:7F}{page}{font:00}{color:07}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "－百物語　番号を選{keep:01}択－{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Hyakumonogatari{nl}Select a number{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{color:06}上下{color:07}：±１　　　{color:04}○{color:07}：決定{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{color:06}Up/Down{color:07}: +/-1{nl}{color:04}○{color:07}: Select{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{color:06}左右{color:07}：±１０{spacing:05}　　{color:01}×{color:07}{spacing:01}：終了",
-   "en": "",
-   "status": "todo",
+   "en": "{color:06}Left/Right{color:07}: +/-10{nl}{spacing:05}{color:01}×{color:07}{spacing:01}: Quit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:00}物語Ｎ{keep:01}ｏ．",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}Story No.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

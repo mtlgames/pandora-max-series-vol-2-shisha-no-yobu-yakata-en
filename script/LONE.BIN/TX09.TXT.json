@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "ルーベンガルツ　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Rubengalz",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "私の美貌と才能に太刀打ちできるかな？ハハハッ。　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Can you match my beauty and talent? Hahaha.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "私といる方が絶対にいいんだ！　ダイク君、道をあやまるなよ。　",
-   "en": "",
-   "status": "todo",
+   "en": "You're better off with me! Don't stray, Daiku-kun.",
+   "status": "done",
    "notes": ""
   }
  ]

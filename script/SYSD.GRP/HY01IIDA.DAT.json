@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "私が中学生の時の話で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}夜寝ている{keep:01}時、{speed:03}{delay}{speed:7F}突然体の上に{nl}何か重い物が{keep:01}乗ってき{keep:01}たんです{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}目を開ける{keep:01}と、{speed:03}{delay}{speed:7F}お腹の上辺りになぜか{nl}日本人形が{keep:01}乗ってい{keep:01}て、{speed:03}{delay}{speed:7F}私の顔を見て{nl}にた{keep:01}～っと……{page}恐{keep:01}かったけ{keep:01}ど、{speed:03}{delay}{speed:7F}声を出そうとしても出せない{keep:01}し、{speed:03}{delay}{speed:7F}体も金縛り状態で動かなく{keep:01}なってし{keep:01}まっ{keep:01}て。{speed:05}{delay}{speed:7F}{nl}仕方ないので諦めて寝{keep:02}ちゃっ{keep:01}たんです{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}次の日起きてみる{keep:01}と、{speed:03}{delay}{speed:7F}布団の上には{nl}分厚い百科事典が{keep:01}…！{speed:05}{delay}{speed:7F}{nl}{keep:01}なん{keep:01}だ、{speed:03}{delay}{speed:7F}これ{keep:01}かぁ{keep:01}～。{speed:04}{delay}{speed:7F}{nl}これのせいで変な夢見{keep:02}ちゃっ{keep:01}たんだ{keep:01}な、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}{keep:01}と、{speed:03}{delay}{speed:7F}一人納得し{keep:01}たんですけ{keep:01}ど。{page}で{keep:01}も、{speed:03}{delay}{speed:7F}この百科事典{keep:01}て、{speed:03}{delay}{speed:7F}普段使わな{keep:01}いん{keep:01}で、{speed:03}{delay}{speed:7F}{nl}押し入れにし{keep:01}まって{keep:01}たんですけど{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}何故これが布団の上に{keep:01}あったのかは{nl}永遠の{keep:01}謎。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "This is from when I was in middle school. I was asleep one night when all of a sudden, something heavy got on top of me. I opened my eyes, and for some reason there was a Japanese doll sitting right around my stomach, and it looked at my face and gave me this sloooow grin...{page}I was scared, but I couldn't get my voice out even when I tried, and my body was frozen in sleep paralysis, so I couldn't move either. There was nothing I could do, so I gave up and went to sleep. When I woke up the next day, there on top of my futon was a thick encyclopedia...! Oh, so it was just thiiis. This is what gave me that weird dream, {speed:03}I told myself, and that was that.{page}But you know, I never really used that encyclopedia, so it was put away in the closet. Why it was on top of my futon is an eternal mystery.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

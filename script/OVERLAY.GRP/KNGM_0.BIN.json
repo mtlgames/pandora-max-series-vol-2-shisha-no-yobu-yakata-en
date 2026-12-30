@@ -10,8 +10,8 @@
    "box": "king",
    "max": 60,
    "jp": "リタイアしますか？{xy:0010}△ボタン　リタイア{xy:0020}□ボタン　続ける",
-   "en": "",
-   "status": "todo",
+   "en": "Quit?{xy:0010}△: Quit{xy:0020}□: Go on",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "king",
    "max": 34,
    "jp": "{color:04}○{color:07}：選択　{color:01}×{color:07}：取り消し",
-   "en": "",
-   "status": "todo",
+   "en": "{color:04}○{color:07}: Select  {color:01}×{color:07}: Cancel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "king",
    "max": 40,
    "jp": "{color:02}△{color:07}：トランプを引く　{color:05}□{color:07}：決定",
-   "en": "",
-   "status": "todo",
+   "en": "{color:02}△{color:07}: Draw {color:05}□{color:07}: OK",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "king",
    "max": 30,
    "jp": "上下：一枚取り、二枚取りの選択",
-   "en": "",
-   "status": "todo",
+   "en": "Up/Down: take 1 or 2 cards",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "king",
    "max": 30,
    "jp": "Ｌ１：一枚取り　Ｒ１：二枚取り",
-   "en": "",
-   "status": "todo",
+   "en": "L1: take 1  R1: take 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "rules",
    "max": 1256,
    "jp": "『＠Ｑ』と『＠Ｋ』をくっつける恋占いゲームです。{nl}２枚の間に立ちはだかる５０枚のカードを{nl}取り除いて、{nl}『＠Ｋ』を『＠Ｑ』のもとへ導いてあげましょう。{page}１：{nl}△ボタンでＱの横にカードを並べます。{nl}ボタン１回につき１枚のカードを置きます。{nl}ちなみにＫは、５１枚目{nl}（最後の１枚）として出ます。{page}２：{nl}列の中に、『同じ数字』か『同じ模様』に{nl}挟まれた、{nl}１枚または２枚並びのカードがあれば、{nl}それを取り除くことができます。{nl}方向キーの上下で取り除く枚数を選び{nl}（画面下の『１枚』『２枚』表示で確認できます）、{nl}カーソルをカードに合わせ○ボタンで{nl}指定してください。{page}３：{nl}取り除けるカードは、枚数によって{nl}色分けしてあります。{nl}オレンジ…１枚取り除くことができます。{nl}ブルー…２枚取り除くことができます。{nl}ピンク…１枚・２枚の両方を示します。{page}４：{nl}カードを指定して□ボタンを押すと、{nl}そのカードが取り除かれます。{page}５：{nl}Ｋが出た後で取り除けるカードがなくなると、{nl}その時点でゲームは終了します。{nl}ＱとＫの間に残った枚数が少ないほど好成績となります。{page}{color:04}操作方法{color:07}：{nl}方向キー・左右…カードのスクロール{nl}方向キー・上下…取り除くカードの枚数選択{nl}○ボタン…カードの指定{nl}×ボタン…指定したカードのキャンセル{nl}△ボタン…カードを引く（並べる）{nl}□ボタン…指定したカードを取り除く（確定）{nl}Ｌ１・Ｒ１ボタン…取り除くカードの枚数選択{nl}ＳＴＡＲＴボタン…リタイア{page}",
-   "en": "",
-   "status": "todo",
+   "en": "This is a love fortune-telling game in which you bring the 'Queen of Hearts' and the 'King of Hearts' together. Clear away the 50 cards standing between the two and lead the King to his Queen.{page}1:{nl}Press △ to lay cards beside the Queen, one card per press. The King comes out as the 51st and last card.{page}2:{nl}When one card, or two side by side, sits between cards of the 'same number' or the 'same suit,' you can remove it. Choose how many to remove with Up and Down (shown at the bottom of the screen), then move the cursor to the card and press ○.{page}3:{nl}Removable cards are color-coded by number.{nl}Orange: 1 card can be removed.{nl}Blue: 2 cards can be removed.{nl}Pink: either 1 or 2 cards.{page}4:{nl}With a card selected, press □ to remove it.{page}5:{nl}Once the King is out and no more cards can be removed, the game ends. The fewer cards left between the Queen and King, the better your result.{page}{color:04}Controls{color:07}:{nl}Left/Right: scroll the cards{nl}Up/Down: number of cards to remove{nl}○: select a card{nl}×: cancel the selection{nl}△: draw (lay) a card{nl}□: remove the selected card{nl}L1/R1: number of cards to remove{nl}START: quit{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "rules",
    "max": 196,
    "jp": "バラバラになっている１５枚のパネルを、{nl}うまく組み合わせてイラストを{nl}完成させましょう。{page}{color:04}操作方法{color:07}：{nl}方向キー…カーソルを上下左右に移動{nl}○ボタン…パネルの移動{nl}ＳＴＡＲＴボタン…リタイア{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Fit the 15 scattered panels together to complete the picture.{page}{color:04}Controls{color:07}:{nl}Directional buttons: move the cursor{nl}○: move a panel{nl}START: quit{page}",
+   "status": "done",
    "notes": ""
   }
  ]

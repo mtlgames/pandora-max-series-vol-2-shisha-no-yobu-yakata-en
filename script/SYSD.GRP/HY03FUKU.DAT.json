@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "例えば{keep:01}マン{keep:02}ションの一室で{nl}首を{keep:01}つった死体が発見されたと{keep:01}か、{speed:03}{delay}{speed:7F}{nl}屋上から誰かが飛び降りたとかいう場{keep:01}合、{speed:03}{delay}{speed:7F}{nl}死体の臭いよ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}付近一帯に散布される消毒用の{nl}白い粉の方が殺人的に臭いらし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}隣人たちが{keep:01}引っ越して行くのは{nl}その異臭の方が原因だとか{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Say someone's found hanged in an apartment, or somebody jumps off the roof. In cases like that, they say it isn't the smell of the corpse that's murder. It's the white disinfectant powder they scatter all over the area. Apparently that stench is the real reason the neighbors move away...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

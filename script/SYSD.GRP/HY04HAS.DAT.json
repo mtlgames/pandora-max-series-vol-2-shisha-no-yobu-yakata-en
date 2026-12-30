@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "Ｓ県の山奥を走る{keep:01}ローカル電車{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ある時間のある区間だけ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}誰も乗ることがないと言われていまし{keep:01}た。{page}その電車は幽霊電車と呼ばれてお{keep:01}り、{speed:03}{delay}{speed:7F}{nl}地元の人たちも気味悪{keep:01}がっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}誰も乗ることがな{keep:01}かったのだそうで{keep:01}す。{page}ある一つの奇妙な噂がありま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}その時間のその区間に乗る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}辺りの景色が変わ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}そのままあの世まで連れていかれて{nl}しまうというので{keep:01}す。{page}{keep:01}そんな噂が立つにつ{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}誰もその時間に乗る人はいなくなり{page}廃線が決まりまし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There was a local train that ran deep in the mountains of S Prefecture, and it was said that at a certain time, on a certain stretch of the line, nobody ever rode it.{page}It was known as the ghost train, and even the locals found it so eerie that none of them would ever get on.{page}There was one strange rumor. If you rode that stretch at that time, the scenery around you would change, and you'd be carried straight off to the next world.{page}As the rumor spread, people stopped riding at that hour altogether,{page}and it was decided that the line would be shut down.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

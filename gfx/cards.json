@@ -1,0 +1,29 @@
+{
+ "defaults": {"font": "LiberationSerif-Bold.ttf", "fill": [255, 255, 255], "stroke": [0, [0, 0, 0]]},
+ "images": {
+  "SIGRAPH.GRP/N018.DIV#0": {"jp": "DAY (1) 日目 ONE", "ops": [
+    {"clear": [92, 0, 164, 64]},
+    {"copy": [178, 12, 62, 38], "to": [100, 4], "scale": 1.5}]},
+  "SIGRAPH.GRP/N019.DIV#0": {"jp": "DAY (2) 日目 TWO", "ops": [
+    {"clear": [92, 0, 164, 64]},
+    {"copy": [178, 10, 62, 38], "to": [100, 4], "scale": 1.5}]},
+  "SIGRAPH.GRP/N020.DIV#0": {"jp": "DAY (3) 日目 THREE", "ops": [
+    {"clear": [92, 0, 164, 64]},
+    {"copy": [175, 12, 76, 38], "to": [100, 4], "scale": 1.5},
+    {"clear": [100, 4, 1, 57]}, {"clear": [101, 4, 1, 8]}, {"clear": [101, 48, 1, 13]}, {"clear": [102, 4, 1, 3]}, {"clear": [102, 52, 1, 9]}, {"clear": [103, 54, 2, 7]}]},
+  "SIGRAPH.GRP/N038.DIV#0": {"jp": "死者の呼ぶ館 完", "ops": [
+    {"clear": [122, 50, 42, 40], "with": "inpaint", "ink": [[255, 255, 255, 170]], "grow": 2},
+    {"clear": [128, 56, 32, 28], "with": [24, 57, 189]},
+    {"box": [119, 51, 50, 40], "text": "The\nEnd", "size": 19, "stroke": [1, [24, 49, 156]]}]},
+  "SIGRAPH.GRP/SISHALG.DIV#0": {"jp": "死者の呼ぶ館", "keep": "game logo; no official English version (decision D5)"},
+  "SIGRAPH.GRP/SISHALG.DIV#1": {"jp": "死者の呼ぶ館", "keep": "game logo; no official English version (decision D5)"},
+  "SIGRAPH.GRP/SISHALG.DIV#2": {"jp": "死者の呼ぶ館", "keep": "game logo; no official English version (decision D5)"},
+  "SIGRAPH.GRP/SISHALG.DIV#3": {"jp": "死者の呼ぶ館", "keep": "game logo; no official English version (decision D5)"},
+  "SIGRAPH.GRP/SISHALG.DIV#4": {"jp": "死者の呼ぶ館", "keep": "game logo; no official English version (decision D5)"},
+  "SIGRAPH.GRP/SISHALG.DIV#5": {"jp": "死者の呼ぶ館", "keep": "game logo; no official English version (decision D5)"},
+  "SYSG.GRP/WARNING.TIM#0": {"jp": "Warning!! 画像欠落 原因 ・画像が無い。 ・メモリが無い。", "fill": [0, 0, 0], "aa": false, "ops": [
+    {"clear": [0, 22, 128, 106], "with": [255, 0, 0]},
+    {"box": [4, 26, 120, 58], "text": "IMAGE\nMISSING", "size": 25, "font": "LiberationSans-Bold.ttf"},
+    {"box": [8, 86, 116, 40], "text": "Cause:\n- no image\n- no memory", "size": 12, "align": "l", "font": "LiberationSans-Bold.ttf"}]}
+ }
+}

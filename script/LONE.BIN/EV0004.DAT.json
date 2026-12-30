@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『カードは俺の方が一枚上手やなぁ！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'When it comes to cards, I've got the upper hand!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "グリッケン：『お前の連勝をストップさせて{nl}見せよう』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Gricken: 'I will put a stop to your winning streak.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "ルーベンガルツ：『ダイク君どうだね？{nl}私と一緒なら優雅な休日を約束しよう』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Rubengalz: 'How about it, Daiku-kun? Come with me, and I promise you an elegant day off.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "ギルディ：『…来るがいい』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Gildy: '...Come.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『なんで、《暁の三竜士》がここに{nl}おんねん！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'What the heck are the 'Three Dragon Knights of Dawn' doing here?!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "グリッケン：『理由など要らん！{nl}男はしゃべるよりだまって動け！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Gricken: 'I need no reason! A man shuts up and acts instead of talking!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "ルーベンガルツ：『ダイク君に個人的な{nl}興味があるとだけ言っておこう』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Rubengalz: 'Let us just say that I have a personal interest in Daiku-kun.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "event",
    "max": 511,
    "jp": "ギルディ：『…今の発言、誤解を招くぞ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Gildy: '...That remark invites misunderstanding.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『はいはい、バトルやりますよ～』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Yeah, yeah, let's get this battle going~!'{page}",
+   "status": "done",
    "notes": ""
   }
  ]

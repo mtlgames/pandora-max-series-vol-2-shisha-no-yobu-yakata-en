@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "ビリー　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Billy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "このビリー様が相手をしてやる。ありがたく思いなっ貧乏人！　　",
-   "en": "",
-   "status": "todo",
+   "en": "Billy-sama will play you. Be grateful, pauper!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "お前のような貧乏人に負けるなんてぇ…くそぉ！　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Losing to a pauper like you... Damn it!",
+   "status": "done",
    "notes": ""
   }
  ]

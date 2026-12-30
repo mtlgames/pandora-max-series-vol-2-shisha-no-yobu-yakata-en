@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "郊外のある山{keep:01}に、{speed:03}{delay}{speed:7F}{nl}老夫婦がドライブに{keep:01}行ったそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}日も暮れか{keep:01}け、{speed:03}{delay}{speed:7F}ガソ{keep:01}リンも残り少なく{nl}{keep:01}なってきたの{keep:01}で、{speed:03}{delay}{speed:7F}そろそろ帰ろうかと{nl}山を{keep:01}下って行きまし{keep:01}た。{page}ところ{keep:01}が、{speed:03}{delay}{speed:7F}一本道のはずなのに{nl}行けども行けども景色は同{keep:01}じ。{speed:05}{delay}{speed:7F}{nl}もう充分山を下りられるくらいの{nl}時間は{keep:01}経ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}老夫婦はおかしいなと思いつつ{keep:01}も、{speed:03}{delay}{speed:7F}{nl}ガソ{keep:01}リンが少ないた{keep:01}め、{speed:03}{delay}{speed:7F}{nl}とりあえず先を急ぎまし{keep:01}た。{page}しかし間もな{keep:01}く、{speed:03}{delay}{speed:7F}プ{keep:02}スッ、{speed:03}{delay}{speed:7F}プ{keep:02}スッ、{speed:03}{delay}{speed:7F}という{nl}音と共にとうとう車は止{keep:01}まってしまいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}辺りは{keep:01}すっかり{keep:01}真っ暗に{keep:01}なっていま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}お爺{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}ここで{keep:01}じっとしていても{nl}しかたがないと思{keep:01}い、{speed:03}{delay}{speed:7F}{nl}お婆{keep:01}さんを車に待たせ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}近くに人家がないか探しに行きまし{keep:01}た。{page}どれくらい時間が{keep:01}経ったで{keep:01}しょうか{keep:01}…。{speed:06}{delay}{speed:7F}{nl}お爺{keep:01}さんは{keep:01}戻ってきま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}お婆{keep:01}さんは心配で気が気では{nl}ありま{keep:01}せんでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}そんな時で{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "They say that an old couple once went for a drive on a certain mountain in the suburbs. The sun was going down and they were getting low on gas, so they decided it was about time to go home and started down the mountain.{page}But although there was only the one road, the scenery stayed the same no matter how far they went. More than enough time had passed for them to have reached the bottom. The old couple thought it was strange, but with so little gas left, they hurried on for the time being.{page}Before long, though, the car sputtered, sputtered again, and finally came to a stop. By now it was pitch dark all around. The old man decided there was no use just sitting there. He left the old woman waiting in the car and went to see if there was a house nearby.{page}How much time had passed...? The old man did not come back. The old woman was beside herself with worry. And that was when it happened.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}と、{speed:03}{delay}{speed:7F}何かが車にぶつかりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}続いて",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Something struck the car. And then{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ともう一{keep:01}度。{speed:05}{delay}{speed:7F}{nl}お婆{keep:01}さんは{keep:01}びっくりして辺りを見回し{nl}ました{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}真っ暗で何も見えま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}お爺{keep:01}さんが{keep:01}戻って何かしているのだろうとも{nl}{keep:01}思ったのです{keep:01}が、{speed:03}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}once again. The old woman looked around in fright, but it was pitch dark and she couldn't see a thing. She thought that perhaps the old man had come back and was doing something out there, but{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}と、{speed:03}{delay}{speed:7F}{nl}次々ぶつけられてい{keep:01}る。{page}お爺{keep:01}さんではないようで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{font:01}…そう{keep:01}思った瞬{keep:01}間、{speed:03}{delay}{speed:7F}お婆{keep:01}さんは急に気味悪{keep:01}く、{speed:03}{delay}{speed:7F}{nl}怖くな{keep:01}り、{speed:03}{delay}{speed:7F}震えながら座席の足元に{nl}うずく{keep:01}まってしまいまし{keep:01}た。{font:00}{page}{font:01}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}one after another, the blows kept coming.{page}It did not seem to be the old man.{nl}{font:01}...The moment that thought came to her, the old woman was seized with a sudden, eerie dread, and she curled up trembling on the floor in front of her seat.{font:00}{page}{font:01}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{nl}……………………{keep:01}…。{font:00}{page}朝に{keep:01}なってようやく音が治{keep:01}まったこ{keep:01}ろ、{speed:03}{delay}{speed:7F}{nl}お婆{keep:01}さんは恐る恐る目を開{keep:01}け、{speed:03}{delay}{speed:7F}{nl}辺りを見回しまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}が、{speed:03}{delay}{speed:7F}見た瞬間気を失{keep:01}い、{speed:03}{delay}{speed:7F}{nl}そのまま息を引き{keep:01}取ってしまいまし{keep:01}た。{page}{font:01}お婆{keep:01}さんが見たものとは………………{keep:01}…。{font:00}{page}{font:01}車の回りは一面血の{keep:01}海。{font:00}{speed:05}{delay}{speed:7F}{nl}{font:01}そしてそこにバラバラにされたお爺{keep:01}さんが{nl}転{keep:01}がっていたところ{keep:01}だったそうで{keep:01}す。{font:00}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}... ... ...{font:00}{page}When morning came and the noise had finally died down, the old woman timidly opened her eyes and looked around. But the moment she saw it, she fainted, and she passed away without ever waking up.{page}{font:01}And what the old woman saw was...{font:00}{page}{font:01}All around the car, a sea of blood.{font:00}{nl}{font:01}And lying there in it, they say, was the old man, torn to pieces.{font:00}{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:00}{pair}「{indent}{keep:04}ドン！！」{unindent}{speed:05}{delay}{delay}{speed:7F}",
-   "en": "",
-   "status": "todo",
+   "en": "{speed:00}\"THUD!!\" {beat:052}",
+   "status": "done",
    "notes": ""
   }
  ]

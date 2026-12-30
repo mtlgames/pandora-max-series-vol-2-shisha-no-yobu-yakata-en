@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "舞子：『あっ！ここでもラストワンしてるぅ。{nl}あたしも混ぜてぇ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko: 'Ah! They're playing Last One here too! Let me in on iiit!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "葵：『私も参加してよろしいですの？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi: 'Might I join in as well?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "佐倉老人：『面白そうですね、{nl}私も是非参加させていただきます』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura: 'This looks most amusing. By all means, allow me to take part as well.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『この人達、一体誰？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'Who on earth are these people?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『な、なんやダイク。{nl}お前の知り合いちゃうんか？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Wh-What, Daiku? Ain't they friends of yours?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『いや、初対面だけど…』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'No, we've never met...'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "舞子：『ふーん、あんた達よ～く見ると、{nl}結構イイ線いってんじゃん。』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko: 'Hmmm, now that I get a gooood look at you two, you're not half bad.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "event",
    "max": 511,
    "jp": "葵：『確かに…{nl}２人とも元気があって、かわいいですね』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi: 'Indeed... You are both so lively and sweet.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『まいったなあ、{nl}ホンマのこと言われたら照れるがなぁ。{page}あんたら人を見る目っちゅうもんがあるようやの{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Aw, geez, ya make me blush, telling the truth like that.{page}Looks like you folks got a real eye for people{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "event",
    "max": 511,
    "jp": "…って何言わすんじゃ、お前ら一体{nl}誰やねん！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Hey, what are ya making me say?! Who the heck are you people?!'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "box": "event",
    "max": 511,
    "jp": "佐倉老人：『さあ、{nl}ゲームを始めるとしましょうか』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Old Man Sakura: 'Now then, shall we begin the game?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『仕切んなやジジィ！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Don't go running the show, gramps!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "box": "event",
    "max": 511,
    "jp": "…ったくかなわんなあ。{page}まあええわ、{nl}まとめて相手したるで本気できいや！』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Geez, I can't deal with this.{page}Ah, whatever. I'll take ya all on at once, so come at me for real!'{page}",
+   "status": "done",
    "notes": ""
   }
  ]

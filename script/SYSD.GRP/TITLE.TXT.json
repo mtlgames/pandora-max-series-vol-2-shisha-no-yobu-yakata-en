@@ -11,8 +11,8 @@
    "max": null,
    "jp": "序章・公園",
    "dup": "SLPS_025_0067C",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: The Park",
+   "status": "done",
    "notes": ""
   },
   {
@@ -25,8 +25,8 @@
    "max": null,
    "jp": "序章・待ち合わせ場所",
    "dup": "SLPS_025_00664",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: Meeting Place",
+   "status": "done",
    "notes": ""
   },
   {
@@ -39,8 +39,8 @@
    "max": null,
    "jp": "１日目・無人駅",
    "dup": "SLPS_025_00654",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Unmanned Station",
+   "status": "done",
    "notes": ""
   },
   {
@@ -53,8 +53,8 @@
    "max": null,
    "jp": "１日目・別荘へ出発",
    "dup": "SLPS_025_00640",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Off to the Villa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -67,8 +67,8 @@
    "max": null,
    "jp": "１日目・館発見",
    "dup": "SLPS_025_00630",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Mansion Found",
+   "status": "done",
    "notes": ""
   },
   {
@@ -81,8 +81,8 @@
    "max": null,
    "jp": "１日目・謎の老人登場",
    "dup": "SLPS_025_00618",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Strange Old Man",
+   "status": "done",
    "notes": ""
   },
   {
@@ -95,8 +95,8 @@
    "max": null,
    "jp": "１日目・夕暮れ",
    "dup": "SLPS_025_00608",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Dusk",
+   "status": "done",
    "notes": ""
   },
   {
@@ -109,8 +109,8 @@
    "max": null,
    "jp": "１日目・館探索開始",
    "dup": "SLPS_025_005F4",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Explore Mansion",
+   "status": "done",
    "notes": ""
   },
   {
@@ -123,8 +123,8 @@
    "max": null,
    "jp": "１日目・緒方さんの部屋",
    "dup": "SLPS_025_005DC",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Ogata-san's Room",
+   "status": "done",
    "notes": ""
   },
   {
@@ -137,8 +137,8 @@
    "max": null,
    "jp": "１日目・鍵発見",
    "dup": "SLPS_025_005CC",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Key Found",
+   "status": "done",
    "notes": ""
   },
   {
@@ -151,8 +151,8 @@
    "max": null,
    "jp": "１日目・隠し階段発見",
    "dup": "SLPS_025_005B4",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Hidden Stairs",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "max": null,
    "jp": "１日目・夕食",
    "dup": "SLPS_025_005A4",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Dinner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -179,8 +179,8 @@
    "max": null,
    "jp": "１日目・神経衰弱終了",
    "dup": "SLPS_025_0058C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Card Game Ends",
+   "status": "done",
    "notes": ""
   },
   {
@@ -193,8 +193,8 @@
    "max": null,
    "jp": "１日目・夕食後",
    "dup": "SLPS_025_0057C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: After Dinner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "max": null,
    "jp": "２日目・起床",
    "dup": "SLPS_025_0056C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Waking Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -221,8 +221,8 @@
    "max": null,
    "jp": "２日目・神田さんの不安",
    "dup": "SLPS_025_00554",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Kanda-san's Fear",
+   "status": "done",
    "notes": ""
   },
   {
@@ -235,8 +235,8 @@
    "max": null,
    "jp": "２日目・捜索場所選択",
    "dup": "SLPS_025_0053C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Where to Search",
+   "status": "done",
    "notes": ""
   },
   {
@@ -249,8 +249,8 @@
    "max": null,
    "jp": "２日目・可奈ちゃん失踪",
    "dup": "SLPS_025_00524",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Kana-chan Gone",
+   "status": "done",
    "notes": ""
   },
   {
@@ -263,8 +263,8 @@
    "max": null,
    "jp": "２日目・可奈ちゃん失踪",
    "dup": "SLPS_025_00524",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Kana-chan Gone",
+   "status": "done",
    "notes": ""
   },
   {
@@ -277,8 +277,8 @@
    "max": null,
    "jp": "２日目・森の捜索",
    "dup": "SLPS_025_00510",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Forest Search",
+   "status": "done",
    "notes": ""
   },
   {
@@ -291,8 +291,8 @@
    "max": null,
    "jp": "２日目・転倒",
    "dup": "SLPS_025_00500",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: A Fall",
+   "status": "done",
    "notes": ""
   },
   {
@@ -305,8 +305,8 @@
    "max": null,
    "jp": "２日目・神田さん失神",
    "dup": "SLPS_025_004E8",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Kanda-san Faints",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "max": null,
    "jp": "２日目・扉の向こうから",
    "dup": "SLPS_025_004D0",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Beyond the Door",
+   "status": "done",
    "notes": ""
   },
   {
@@ -333,8 +333,8 @@
    "max": null,
    "jp": "２日目・夕食",
    "dup": "SLPS_025_004C0",
-   "en": "",
-   "status": "todo",
+   "en": "Day 2: Dinner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -347,8 +347,8 @@
    "max": null,
    "jp": "３日目・起床",
    "dup": "SLPS_025_004B0",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Waking Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -361,8 +361,8 @@
    "max": null,
    "jp": "３日目・佐倉老人死亡",
    "dup": "SLPS_025_00498",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Sakura's Death",
+   "status": "done",
    "notes": ""
   },
   {
@@ -375,8 +375,8 @@
    "max": null,
    "jp": "３日目・佐倉老人死亡",
    "dup": "SLPS_025_00498",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Sakura's Death",
+   "status": "done",
    "notes": ""
   },
   {
@@ -389,8 +389,8 @@
    "max": null,
    "jp": "３日目・「知りたい…？」",
    "dup": "SLPS_025_0047C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: \"Wanna Know...?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -403,8 +403,8 @@
    "max": null,
    "jp": "３日目・葵さんの元へ",
    "dup": "SLPS_025_00464",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Going to Aoi-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "max": null,
    "jp": "３日目・葵さんの部屋",
    "dup": "SLPS_025_0044C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Aoi-san's Room",
+   "status": "done",
    "notes": ""
   },
   {
@@ -431,8 +431,8 @@
    "max": null,
    "jp": "３日目・一条さん",
    "dup": "SLPS_025_00438",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Ichijo-san",
+   "status": "done",
    "notes": ""
   },
   {
@@ -445,8 +445,8 @@
    "max": null,
    "jp": "３日目・消えた死体",
    "dup": "SLPS_025_00424",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Vanished Corpse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -459,8 +459,8 @@
    "max": null,
    "jp": "３日目・「殺すわよ」",
    "dup": "SLPS_025_0040C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: \"I'll Kill You\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "max": null,
    "jp": "３日目・「殺すわよ」",
    "dup": "SLPS_025_0040C",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: \"I'll Kill You\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -487,8 +487,8 @@
    "max": null,
    "jp": "３日目・襲撃",
    "dup": "SLPS_025_003FC",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: The Attack",
+   "status": "done",
    "notes": ""
   },
   {
@@ -501,8 +501,8 @@
    "max": null,
    "jp": "３日目・襲撃犯発見",
    "dup": "SLPS_025_003E8",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Attacker Found",
+   "status": "done",
    "notes": ""
   },
   {
@@ -515,8 +515,8 @@
    "max": null,
    "jp": "３日目・射抜かれて",
    "dup": "SLPS_025_003D4",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Shot Through",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,8 +529,8 @@
    "max": null,
    "jp": "３日目・巨木の前",
    "dup": "SLPS_025_003C0",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: The Giant Tree",
+   "status": "done",
    "notes": ""
   },
   {
@@ -543,8 +543,8 @@
    "max": null,
    "jp": "３日目・可奈ちゃん捜索",
    "dup": "SLPS_025_003A8",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Find Kana-chan",
+   "status": "done",
    "notes": ""
   },
   {
@@ -557,8 +557,8 @@
    "max": null,
    "jp": "３日目・植田さんの声",
    "dup": "SLPS_025_00390",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Ueda-san's Voice",
+   "status": "done",
    "notes": ""
   },
   {
@@ -571,8 +571,8 @@
    "max": null,
    "jp": "３日目・「ひとりで逃げて」",
    "dup": "SLPS_025_00374",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: \"Run, Alone\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -585,8 +585,8 @@
    "max": null,
    "jp": "３日目・人質",
    "dup": "SLPS_025_00364",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Hostage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -599,8 +599,8 @@
    "max": null,
    "jp": "３日目・突入準備",
    "dup": "SLPS_025_00350",
-   "en": "",
-   "status": "todo",
+   "en": "Day 3: Break-In Prep",
+   "status": "done",
    "notes": ""
   },
   {
@@ -613,8 +613,8 @@
    "max": null,
    "jp": "序章・時は平安",
    "dup": "SLPS_025_00340",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: Heian Era",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "max": null,
    "jp": "１日目・植田さんの占い",
    "dup": "SLPS_025_00328",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Ueda-san's Omens",
+   "status": "done",
    "notes": ""
   },
   {
@@ -641,8 +641,8 @@
    "max": null,
    "jp": "１日目・ラストワン",
    "dup": "SLPS_025_00314",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Last One",
+   "status": "done",
    "notes": ""
   },
   {
@@ -655,8 +655,8 @@
    "max": null,
    "jp": "１日目・神経衰弱",
    "dup": "SLPS_025_00300",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Concentration",
+   "status": "done",
    "notes": ""
   },
   {
@@ -669,8 +669,8 @@
    "max": null,
    "jp": "１日目・可奈のパズル",
    "dup": "SLPS_025_002E8",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Kana's Puzzle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -683,8 +683,8 @@
    "max": null,
    "jp": "見知らぬ少女",
    "dup": "SLPS_025_002D8",
-   "en": "",
-   "status": "todo",
+   "en": "Unfamiliar Girl",
+   "status": "done",
    "notes": ""
   },
   {
@@ -697,8 +697,8 @@
    "max": null,
    "jp": "序章・待ち合わせ場所",
    "dup": "SLPS_025_00664",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue: Meeting Place",
+   "status": "done",
    "notes": ""
   },
   {
@@ -711,8 +711,8 @@
    "max": null,
    "jp": "１日目・無人駅",
    "dup": "SLPS_025_00654",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Unmanned Station",
+   "status": "done",
    "notes": ""
   },
   {
@@ -725,8 +725,8 @@
    "max": null,
    "jp": "１日目・３人で出発",
    "dup": "SLPS_025_002C4",
-   "en": "",
-   "status": "todo",
+   "en": "Day 1: Three Set Out",
+   "status": "done",
    "notes": ""
   }
  ]

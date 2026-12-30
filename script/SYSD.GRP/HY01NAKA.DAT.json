@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "この百物語の原稿を課せら{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}夜{keep:01}ベッドで横になりながら{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}怖い話{keep:01}なんて{keep:01}そんなに知らないよ{keep:02}なー」{unindent}{speed:05}{delay}{speed:7F}{nl}などとつらつら考えていた{keep:01}ら、{speed:03}{delay}{speed:06}{delay}{speed:7F}後ろから{speed:05}{delay}{speed:7F}{nl}{font:01}{speed:04}{pair}「{indent}聞きた{keep:02}い？」{unindent}{font:00}{speed:05}{delay}{speed:7F}{nl}という女の声がし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……聞きたくな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I'd been assigned to write a piece for this very Hyakumonogatari, and I was lying in bed one night, turning it over in my head. \"I don't really know that many scary stories...\" I was thinking, when {speed:03}from behind me{nl}{font:01}{speed:04}\"Want to hear one?\"{font:00}{nl}said a woman's voice.{nl}...No, I do not.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

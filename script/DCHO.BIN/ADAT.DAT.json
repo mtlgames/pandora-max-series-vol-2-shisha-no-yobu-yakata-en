@@ -10,8 +10,8 @@
    "box": "answer",
    "max": 229,
    "jp": "ゲームクリアに直接関係ありませんが、彼らの詩を全部聞いてあげれば、お礼にアイテム類をもらうことができます。",
-   "en": "",
-   "status": "todo",
+   "en": "It has no direct bearing on clearing the game, but if you listen to all of their poems, they'll thank you with items.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "answer",
    "max": 229,
    "jp": "ハルキリアスにある『ＤＫＦＣ・ソウルラバーズ』で{nl}ドラゴンナイツについてお勉強しましょう。",
-   "en": "",
-   "status": "todo",
+   "en": "Study up on the Dragon Knights at 'DKFC Soul Lovers' in Harkirias.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "answer",
    "max": 229,
    "jp": "『ごちゃちる』はパンドラＭＡＸの連載作品です。次回作以降も毎号１話ずつ収録されているの{nl}で、チルちゃん達の愉快な活躍をお楽しみに！",
-   "en": "",
-   "status": "todo",
+   "en": "'Gochachiru' is a Pandora Max serial. Every volume from here on will have one episode, so look forward to more merry antics from Chiru-chan and friends!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "answer",
    "max": 229,
    "jp": "ハルキリアスには２軒の宿屋があるので立ち寄ってみましょう。２軒とも満室と言われたら、『ブルーグラス』にいるポーチェを訪ねましょう。",
-   "en": "",
-   "status": "todo",
+   "en": "Harkirias has two inns, so try stopping by. If you're told both are full, pay a visit to Poche at the 'Bluegrass.'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "answer",
    "max": 229,
    "jp": "敵にも得意攻撃は存在します。その為、仕掛けられると受けるダメージは結構大きいものになります。",
-   "en": "",
-   "status": "todo",
+   "en": "Enemies have specialty attacks too. That's why you take pretty heavy damage when they use one on you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "answer",
    "max": 229,
    "jp": "各迷路コースにはパターンがあるので、{nl}うまく目印を置いてルートを覚えると楽にクリアできます。",
-   "en": "",
-   "status": "todo",
+   "en": "Each maze course has a pattern. Place markers wisely and learn the route, and you'll clear it with ease.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "answer",
    "max": 229,
    "jp": "デートできる女の子の数は合計５人です。{nl}あれっ？　と思われた方はよーく考えてみましょう。そう、ダイクの身近にいる人…",
-   "en": "",
-   "status": "todo",
+   "en": "You can date five girls in all. If that made you go 'Huh?', think it over carefully. That's right, someone close to Daiku...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "answer",
    "max": 229,
    "jp": "キャラクターとの相性度は見られませんが、会話内容が微妙に変化している場合は相性度の数値が動いていると思ってください。",
-   "en": "",
-   "status": "todo",
+   "en": "You can't view your affinity with characters, but if their dialogue has changed slightly, assume that the affinity value is moving.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "answer",
    "max": 229,
    "jp": "エンディングはグッドからバッドまでと全２５通りあります。内容はあなた自身で見てください。ちなみに全部見るとおまけが１個追加されます。",
-   "en": "",
-   "status": "todo",
+   "en": "There are 25 endings in all, from good to bad. See for yourself what they are. By the way, seeing them all adds one more extra.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "answer",
    "max": 229,
    "jp": "連打系は結構キツイですよね。アドバイスと言ってはなんですが、コントローラを置いて連打してみてはいかがでしょうか？手に持って押すよりは、押し易いと思いますが。",
-   "en": "",
-   "status": "todo",
+   "en": "Button mashing is pretty tough, isn't it? If we may offer some advice, try putting the controller down to mash. It should be easier than holding it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "box": "answer",
    "max": 229,
    "jp": "『毒針』『爆弾』『電流』『火炎』『小刀』『ＴＰ吸収』などがあります。",
-   "en": "",
-   "status": "todo",
+   "en": "There are 'Poison Needle,' 'Bomb,' 'Shock,' 'Flame,' 'Knife,' 'TP Drain' and others.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "box": "answer",
    "max": 229,
    "jp": "役ができたらダブルアップの『ＢＩＧ　ＯＲ　ＳＭＡＬＬ』を選び、連続で当てる方法が確実でしょう。後はあなたの運次第です。",
-   "en": "",
-   "status": "todo",
+   "en": "Once you have a hand, the surest way is to pick 'BIG OR SMALL' to double up and keep guessing right. The rest is up to your luck.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -166,8 +166,8 @@
    "box": "answer",
    "max": 229,
    "jp": "１００ゴールドずつ賭けられるぐらいの余裕があるなら、プレイしてみてはいかかでしょうか？",
-   "en": "",
-   "status": "todo",
+   "en": "If you can afford to bet 100 gold at a time, why not give it a try?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -179,8 +179,8 @@
    "box": "answer",
    "max": 229,
    "jp": "長時間つぎ込んでもスリーセブンが揃わない場合は１度中断し、再度挑戦しましょう。",
-   "en": "",
-   "status": "todo",
+   "en": "If you've put in a lot of time and still can't line up triple sevens, stop for a while and try again later.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "answer",
    "max": 229,
    "jp": "ポーチェとのエンディングを迎えたい人はアルバイトをしましょう。連日続けてアルバイトすれば、彼女との相性度はグングン上がります。さらにメニューを全部当てるともっと上がりますよ。",
-   "en": "",
-   "status": "todo",
+   "en": "If you want Poche's ending, work part-time. Do it day after day and your affinity with her will soar. Get every menu item right and it rises even more.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -205,8 +205,8 @@
    "box": "answer",
    "max": 229,
    "jp": "プリルの質問は主人公のステータスを振り分けるものです。答えの選択によってＨＰ・ＴＰ・各ステータス・隠しパラメータの初期数値の設定が変わります。",
-   "en": "",
-   "status": "todo",
+   "en": "Prill's questions allot the hero's stats. Your answers change the starting values of your HP, TP, each stat and each hidden stat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -218,8 +218,8 @@
    "box": "answer",
    "max": 229,
    "jp": "実は武器屋のアルバイトを５０回以上すると、『スターソード』という強力な武器をもらえます。頑張ってチャレンジしてください。",
-   "en": "",
-   "status": "todo",
+   "en": "Actually, if you work at the weapon shop 50 times or more, you get a powerful weapon called the 'Star Sword.' Do your best and go for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "box": "answer",
    "max": 229,
    "jp": "女の子によって様々ですが、共通点でいえば相性度を上げることと、会話でベストな選択をすることです。ちなみにベストな選択をすると隠しスキルである『話術』の数値が上昇することがあります。",
-   "en": "",
-   "status": "todo",
+   "en": "It varies by girl, but they all need high affinity and the best choices in conversation. The best choices may also raise your hidden skill, 'Speech.'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -244,8 +244,8 @@
    "box": "answer",
    "max": 229,
    "jp": "残念ですが彼らと闘うことはできません。",
-   "en": "",
-   "status": "todo",
+   "en": "Unfortunately, you can't fight them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -257,8 +257,8 @@
    "box": "answer",
    "max": 229,
    "jp": "４週目の実地訓練場所である、『タッタリア遺跡』はモンスターがお金や経験値を沢山くれるので絶好の場所と言えます。５週目の『キロックリフの森』でも稼げますが、制限時間があるので余裕のある方だけどうぞ。",
-   "en": "",
-   "status": "todo",
+   "en": "The week 4 field training site, 'Tattaria Ruins,' is ideal: its monsters give lots of money and EXP. Week 5's 'Kirokliff Forest' pays too, but it's timed, so only go if you can spare it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -270,8 +270,8 @@
    "box": "answer",
    "max": 229,
    "jp": "隠しパラメータである『登る』スキルの数値が一定の基準に達していないと、崖に登る事はできません。",
-   "en": "",
-   "status": "todo",
+   "en": "You can't climb the cliff unless your 'Climbing' skill, a hidden stat, has reached a certain level.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "answer",
    "max": 229,
    "jp": "本編中ミニゲームで遊んだデータがあれば、タイトル画面の『おまけ』から『ミニゲーム』を選択すると遊ぶ事ができます。",
-   "en": "",
-   "status": "todo",
+   "en": "If you have data from playing the minigames in the main story, you can play them by choosing 'Extras' on the title screen, then 'Minigames.'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -296,8 +296,8 @@
    "box": "answer",
    "max": 229,
    "jp": "特殊効果を持つ武器や、特定攻撃に効果を発揮する武器（例えば『槍』なら『突き』）がねらい目です。店で値段が極端に高い武器は縦・横・突きのいずれかの攻撃力が優れています。",
-   "en": "",
-   "status": "todo",
+   "en": "Aim for weapons with special effects or a favored attack (a 'spear' for 'thrusts'). The priciest ones in shops excel at vertical, horizontal or thrust attacks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -309,8 +309,8 @@
    "box": "answer",
    "max": 229,
    "jp": "このゲームには、制限時間のある質問や、時間経過によって選択肢が増減する質問が{nl}あります。自分は早く解きたいんだ！　という人もたまにはゆっくり選択してはいかがでしょうか？",
-   "en": "",
-   "status": "todo",
+   "en": "Some questions have a time limit, and some gain or lose choices as time passes. Even if you want to solve things fast, why not take it slow now and then?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -322,8 +322,8 @@
    "box": "answer",
    "max": 229,
    "jp": "『マークザポイント』をお勧めします。防御から繰り出すこの技は、一見遠回りのようですが、かなり大きなダメージを与えます。おまけに前のターンから防御を選択することで、敵から受けるダメージを押さえます。",
-   "en": "",
-   "status": "todo",
+   "en": "We suggest 'Mark the Point.' Used from a guard, it seems roundabout but deals huge damage. Plus, guarding from the turn before reduces the damage you take.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -335,8 +335,8 @@
    "box": "answer",
    "max": 229,
    "jp": "失敗するのはティナとの相性度が低いから{nl}です。まずはレッドシャークでアルバイトをして彼女との相性度を上げましょう。ただし、かなりの根気が必要です。",
-   "en": "",
-   "status": "todo",
+   "en": "You fail because your affinity with Tina is low. First, work part-time at the Red Shark to raise it. It takes a good deal of patience, though.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -348,8 +348,8 @@
    "box": "answer",
    "max": 229,
    "jp": "最終章の対マイケル戦は、マイケル・ラムゼイ・ガベロの３人構成となっていますが、まずは回復魔法を使うラムゼイ、次にガベロ、そしてマイケルの順に倒していきましょう。とはいえ彼らは強敵なので回復をこまめにすることを忘れずに。",
-   "en": "",
-   "status": "todo",
+   "en": "In the final chapter you face Michael, Ramsey and Gabello. Beat Ramsey first, since he uses healing magic, then Gabello, then Michael. They're tough, so remember to heal often.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -361,8 +361,8 @@
    "box": "answer",
    "max": 229,
    "jp": "隠しパラメータは全部で６つあります。まずキャラとの『相性度』と『登る』『泳ぐ』『判断力』『器用さ』『話術』の各スキルです。これらの数値がある程度あるとゲーム進行が面白くなります。",
-   "en": "",
-   "status": "todo",
+   "en": "There are six hidden stats: 'affinity' and the skills 'Climbing,' 'Swimming,' 'Judgment,' 'Dexterity' and 'Speech.' Decent values make the game more fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "box": "answer",
    "max": 229,
    "jp": "イベントやモンスターとの戦闘終了後にも入手できます。しかも、お店では入手できない物も多数あります。",
-   "en": "",
-   "status": "todo",
+   "en": "You can also get them from events and after battles with monsters. What's more, many of them can't be found in shops.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "answer",
    "max": 229,
    "jp": "宝石は崖の頂上です。途中、太い『つた』が生えてますので、それに掴まって登ると頂上までたどり着くことができます。",
-   "en": "",
-   "status": "todo",
+   "en": "The jewel is at the top of the cliff. Thick 'vines' grow partway up, so grab hold of them and climb to reach the top.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -400,8 +400,8 @@
    "box": "answer",
    "max": 229,
    "jp": "研修生ランキングでダイクが１位になると、チャランポから『ハナマル認定証』が貰えます。これを持ってティナと『ビビの噴水広場』へ行くとチャランポに会うイベントが発生します。",
-   "en": "",
-   "status": "todo",
+   "en": "If Daiku tops the trainee ranking, Charampo gives you a 'Gold Star Certificate.' Take it to 'Bibi's Fountain Plaza' with Tina for an event with Charampo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -413,8 +413,8 @@
    "box": "answer",
    "max": 229,
    "jp": "１：重なった敵キャラと逆方向へ行くと、ダメージを軽減できます。２：ダイクをあまり移動させず、敵の移動速度に合わせて攻撃します。３：それでも勝てないという人は、レベルをあげて再チャレンジという手もあります。",
-   "en": "",
-   "status": "todo",
+   "en": "1: Move away from overlapping enemies to cut damage. 2: Keep Daiku fairly still and attack at the enemies' pace. 3: If you still can't win, level up and retry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -426,8 +426,8 @@
    "box": "answer",
    "max": 229,
    "jp": "まず、周囲との交流を深めることと、筆記試験に力を入れましょう。そうすれば、ランキングの順位もおのずと上がっているでしょう。",
-   "en": "",
-   "status": "todo",
+   "en": "First, get to know the people around you better and put effort into the written exams. Do that, and your ranking should rise naturally.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -439,8 +439,8 @@
    "box": "answer",
    "max": 229,
    "jp": "雑貨屋では、ウィンドウ内に表示される指示は１つなのでテンポよく押してください。マジックショップでは、複数の指示が表示されますが焦らずリズムをつけて押していけばクリアできます。",
-   "en": "",
-   "status": "todo",
+   "en": "At the general store, one prompt shows at a time, so press at a brisk tempo. At the magic shop, several show, but stay calm and press in rhythm to clear it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -452,8 +452,8 @@
    "box": "answer",
    "max": 229,
    "jp": "第３章で『ロンゴ海商店街』内にある『海鮮問屋シーラグーン』に１人で行けば再び彼女と会うことができます。",
-   "en": "",
-   "status": "todo",
+   "en": "In Chapter 3, go alone to the 'Sea Lagoon Seafood Wholesaler' in the 'Longo Sea Shopping Street' and you can meet her again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -465,8 +465,8 @@
    "box": "answer",
    "max": 229,
    "jp": "エンディング内容にもよりますが、平均で２５ぐらいでしょうか。",
-   "en": "",
-   "status": "todo",
+   "en": "It depends on the ending, but perhaps around 25 on average.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -478,8 +478,8 @@
    "box": "answer",
    "max": 229,
    "jp": "まず、女の子の好きなスポットを探すのが先決。いろいろな所を回ってみましょう。あと会話の選択も慎重に！",
-   "en": "",
-   "status": "todo",
+   "en": "The first step is to find the girl's favorite spots. Try going all over the place. And choose your words carefully, too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -491,8 +491,8 @@
    "box": "answer",
    "max": 229,
    "jp": "あらゆる地区（例・『デュポン大公園』『アルル商店街』など）を５ヶ所回ると、デートイベントは終了します。",
-   "en": "",
-   "status": "todo",
+   "en": "The date event ends once you've visited five places in any of the districts (such as 'Dupont Grand Park' or 'Arles Shopping Street').",
+   "status": "done",
    "notes": ""
   },
   {
@@ -504,8 +504,8 @@
    "box": "answer",
    "max": 229,
    "jp": "１度ゲームをクリアして、そのデータで再スタートすると取れるようになります。今度はお取り逃しのないように。",
-   "en": "",
-   "status": "todo",
+   "en": "Clear the game once and restart with that data, and you'll be able to get it. Be sure not to miss it this time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "box": "answer",
    "max": 229,
    "jp": "隠しパラメータである『器用さ』スキルが高い数値であれば解除の確率が高くなります。",
-   "en": "",
-   "status": "todo",
+   "en": "If your 'Dexterity' skill, a hidden stat, is high, you'll have a better chance of disarming it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "answer",
    "max": 229,
    "jp": "隠しパラメータである『泳ぐ』スキルが一定の数値に達していれば、泳ぐことができます。",
-   "en": "",
-   "status": "todo",
+   "en": "He can swim if your 'Swimming' skill, a hidden stat, has reached a certain level.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -543,8 +543,8 @@
    "box": "answer",
    "max": 229,
    "jp": "一部の重要アイテム類は、パンドラＭＡＸシリーズ第３弾『ラビッシュ・ブレイズン』などで使用できるようになりますので、現在持っているデータは大切に保管してください。",
-   "en": "",
-   "status": "todo",
+   "en": "Some key items can be used in 'Rubbish Blazon,' Vol. 3 of the Pandora Max Series, and other games, so take good care of the data you have now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -556,8 +556,8 @@
    "box": "answer",
    "max": 229,
    "jp": "まずはパットとの相性度を上げなくてはいけません。それには筆記と実地は積極的に参加し毎週日曜は彼と出掛けましょう。湖以外の所を歩き回り、会話はベスト選択を心がけます。うまく行けば第３週目でパットもボートに乗ってくれます。",
-   "en": "",
-   "status": "todo",
+   "en": "Raise your affinity with Pat first. Do the written and field tests and go out with him every Sunday. Avoid the lake and pick the best replies. If all goes well, he'll board in week 3.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -569,8 +569,8 @@
    "box": "answer",
    "max": 229,
    "jp": "最終章まで進んであるグッドエンドを迎えると、おまけの中に『外伝』が追加されます。",
-   "en": "",
-   "status": "todo",
+   "en": "Reach the final chapter and get a certain good ending, and a 'Side Story' will be added to the Extras.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,8 +582,8 @@
    "box": "answer",
    "max": 229,
    "jp": "ストーリー上のラストボスは最終試験に出てくる３人組ですが、それを遥かに凌ぐ強さを持つキャラもいます。特殊な条件でのみ登場するキャラもいますので探してみてください。",
-   "en": "",
-   "status": "todo",
+   "en": "The story's last boss is the trio in the final exam, but some characters are far stronger. A few appear only under special conditions, so go find them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -595,8 +595,8 @@
    "box": "answer",
    "max": 229,
    "jp": "第１章で脱獄するよう選択をすれば、第２章でタートス教官と闘う事ができます。ただし相手は教官、非常に強いのでレベルを高くしてから挑みましょう。",
-   "en": "",
-   "status": "todo",
+   "en": "Choose to break out of jail in Chapter 1 and you can fight Instructor Tartos in Chapter 2. He's an instructor and very strong, so raise your level first.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -608,8 +608,8 @@
    "box": "answer",
    "max": 229,
    "jp": "倒せますが、攻撃力が人間離れしているので、こちらも相当のレベルじゃないと倒せません。ですが知力の数値は低いので攻略法としては回復系の呪文・道具でＨＰをフルの状態にしながら、最強攻撃呪文を放ち続ければ勝てるでしょう。",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, but her attack is inhuman, so you need a high level. Her intelligence is low, so keep your HP full by healing and keep casting your strongest attack spell.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -621,8 +621,8 @@
    "box": "answer",
    "max": 229,
    "jp": "リリスの好きな食べ物は『桃源郷の桃』です。入手方法は第２章の酒場『レッドシャーク』で『しみじみ飲んでいる男』に話しかけ、会話の内容通り実行しましょう。そこから先はあなたが確認してください。",
-   "en": "",
-   "status": "todo",
+   "en": "Lilith loves the 'Shangri-La Peach.' To get it, talk to the 'man drinking pensively' at the 'Red Shark' tavern in Chapter 2 and do as he says. See the rest for yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -634,8 +634,8 @@
    "box": "answer",
    "max": 229,
    "jp": "一部の重要アイテム以外はちゃんと引き継がれます。",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, everything except some key items is carried over.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -647,8 +647,8 @@
    "box": "answer",
    "max": 229,
    "jp": "ダイクの『ドラゴンロア』が最強の技です。横斬りから『エアストライク』『アヴォイディング』『ノーブルランス』の順で繰り出すと発動します。是非、試してください。",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku's 'Dragon Roar' is the strongest. It triggers if you follow a horizontal slash with 'Air Strike,' 'Avoiding' and 'Noble Lance,' in that order. Do give it a try.",
+   "status": "done",
    "notes": ""
   }
  ]

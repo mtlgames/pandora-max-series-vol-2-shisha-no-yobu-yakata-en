@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "私の地元には航空自衛隊の基地が{keep:01}あった{keep:01}り、{speed:03}{delay}{speed:7F}{nl}隣の市にはＮ空港を統制する航空管制塔が{nl}あるせい{keep:01}か、{speed:03}{delay}{speed:7F}ＵＦＯが比較的頻繁に{nl}見られるとの{keep:01}噂。{speed:05}{delay}{speed:7F}{nl}私も１回だ{keep:01}け、{speed:03}{delay}{speed:7F}{nl}オ{keep:01}レンジ色のＵＦＯを見たことがありま{keep:01}す。{page}でもこれは不思議な話{keep:01}で、{speed:03}{delay}{speed:7F}{nl}怖い話ではない{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}{keep:01}じゃあ続き{keep:01}で。{speed:05}{delay}{speed:7F}{nl}その航空自衛隊基地に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}空軍兵士や戦没者の霊{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}やっぱり出るらしい{keep:01}よ。{speed:06}{delay}{speed:7F}{nl}{keep:01}ほん{keep:01}と。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There's an Air Self-Defense Force base in my hometown, and the next city over has a control tower that handles air traffic for N Airport. Maybe that's why there's a rumor that UFOs get spotted around there fairly often. I've seen an orange UFO myself, just once.{page}But that's a strange story, not a scary one, huh? Okay, here's the rest. That Air Self-Defense Force base is haunted, too, of course, by the ghosts of airmen and the war dead. Really.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

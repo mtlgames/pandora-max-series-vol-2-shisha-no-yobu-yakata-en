@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}ようや{keep:01}く、{speed:03}{delay}{speed:7F}時が満ちた{keep:01}な。{speed:05}{delay}{speed:7F}{nl}夢占の巫女よ…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"At last, the time has come. Dream-reading shrine maiden...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "夢占の巫女…{keep:01}…？{waitline}……それ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}俺の夢に出てくる美しい女性…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}夢の中で会{keep:01}う、{speed:03}{delay}{speed:7F}俺の恋人…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そして…葵のかつての……{wait}呼び名{keep:01}だ。{waitline}………なぜ{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}な{keep:01}ぜ、{speed:03}{delay}{speed:7F}一条{keep:01}が、{speed:03}{delay}{speed:7F}{nl}その名を{keep:01}知ってい{keep:01}るんだ…{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Dream-reading shrine maiden...?{waitline}...That was the beautiful woman who appeared in my dreams... The lover I met in those dreams... And... it was what Aoi {wait}had once been called.{waitline}...Why? Why did Ichijo know that name...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}一条{keep:01}さん…{keep:01}…。{speed:05}{delay}{speed:7F}{waitline}い{keep:01}え、{speed:03}{delay}{speed:7F}今は{pair}『{indent}家隆{keep:01}様』{unindent}{keep:01}と、{speed:03}{delay}{speed:7F}{nl}お呼びした方がよろしいか{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"Ichijo-san...{waitline}No. Would it be better now to call you 'Ietaka-sama'...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……{keep:01}知って{keep:01}おった{keep:01}か。{speed:05}{delay}{speed:7F}{nl}さすが{keep:01}は、{speed:03}{delay}{speed:7F}評判の巫{keep:01}女。{waitline}我{keep:01}は、{speed:03}{delay}{speed:7F}どちらでもかまわ{keep:01}ぬ。{speed:05}{delay}{speed:7F}{nl}今の我{keep:01}は、{speed:03}{delay}{speed:7F}{color:06}家隆{color:7F}でもあ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}{color:06}省吾{color:7F}でもあるのだから{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...So you knew. I would expect no less of the renowned shrine maiden.{waitline}Either name will do. For I am now both {color:06}Ietaka{color:7F} and {color:06}Shogo{color:7F}.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……どういうこと{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}一条が…家隆…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さんはそれを{keep:01}知っていて…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そして…{wait}そ{keep:01}う、{speed:03}{delay}{speed:7F}俺の名は雅経……{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...What was going on? Ichijo was... Ietaka...? Aoi-san had known that, and...{nl}And...{wait} yes, my name was Masatsune...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…家隆{keep:01}様、{waitline}あなた様まで迷い出て来られるとは{nl}この世{keep:01}に、{speed:03}{delay}{speed:7F}{nl}何の未練があるので{keep:02}す？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...Ietaka-sama.{waitline}That even you should come wandering back... What regret still binds you to this world?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}決{keep:01}まってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}そこにいる{given:00}…い{keep:01}や！{speed:05}{delay}{speed:7F}{nl}雅経のこと{keep:02}だ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Is it not plain? It is {given:00}, who stands there... No! It is Masatsune!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}俺の…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Me...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…そう{keep:01}だ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...Yes.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……あの{keep:01}時、{speed:03}{delay}{speed:7F}{nl}我{keep:01}は、{speed:03}{delay}{speed:7F}確かに雅経へ向け{keep:01}て、{speed:03}{delay}{speed:7F}{nl}矢を{keep:01}放ったはず…{keep:01}…。{waitline}だ{keep:01}が、{speed:03}{delay}{speed:7F}その矢はすべ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}葵殿の身体を貫いていた…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...That day, it was at Masatsune that I loosed my arrows. Of that I am certain...{waitline}And yet every one of those arrows had pierced the body of Aoi-dono...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…そなたらは知らぬの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}あの後…我{keep:01}が、{speed:03}{delay}{speed:7F}どのようにつら{keep:01}く、{speed:03}{delay}{speed:7F}{nl}苦しい思いをしたか……{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...You two do not know. You do not know what bitter, painful days I endured... after that...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}巫女を射殺してし{keep:01}まったこと{keep:01}を、{speed:03}{delay}{speed:7F}{nl}御門に激しく咎めら{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}はるか西国へ下{keep:01}り、{waitline}生涯{keep:01}を、{speed:03}{delay}{speed:7F}その地で終え{keep:01}た」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"For shooting the shrine maiden dead, I was harshly rebuked by the Emperor. I went down to the distant western provinces,{waitline}and there I ended my days.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}無念の思いを抱いたまま…{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"With my heart still full of regret...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}無念……{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Regret......?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}あ{keep:01}あ、{speed:03}{delay}{speed:7F}そう{keep:01}さ。{speed:05}{delay}{speed:7F}{nl}{keep:01}こんなことに{keep:01}なったのは全{keep:01}部、{speed:03}{delay}{speed:7F}{nl}雅経を射殺せな{keep:01}かったから{keep:01}だ。{waitline}この次{keep:01}は、{speed:03}{delay}{speed:7F}絶対に失敗しない{keep:01}ぞ。{speed:05}{delay}{speed:7F}{nl}………{keep:01}…って{keep:01}な。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Yeah, that's right. This whole mess happened 'cause I couldn't shoot Masatsune dead.{waitline}Next time, I ain't gonna screw it up, no matter what. ......That's what I told myself.{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "だから…今回は失敗しないように{nl}{keep:01}もっと近くか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}射ることにし{keep:01}たん{keep:01}だ。{waitline}だが…それもまた失敗しち{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…{keep:01}…っとについて{keep:01}ねぇよ{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "So this time... to make sure I didn't screw up, I figured I'd shoot from closer in.{waitline}But... I went and screwed that up, too. ...Damn, I got no luck at all.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}言って一条{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ポ{keep:01}ケットから何かを出し{keep:01}た。{waitline}あれは…{keep:01}…？{waitline}あれは…矢尻{keep:01}だ！{speed:05}{delay}{speed:7F}{nl}{keep:01}なんで一条{keep:01}が、{speed:03}{delay}{speed:7F}矢尻{keep:01}なんか…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that, Ichijo took something out of his pocket.{waitline}Was that...?{waitline}That was... an arrowhead! What was Ichijo doing with an arrowhead...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}一条{keep:01}さん…{keep:01}…。{waitline}い{keep:01}え、{speed:03}{delay}{speed:7F}今は{pair}『{indent}家隆{keep:01}様』{unindent}{keep:01}と、{speed:03}{delay}{speed:7F}{nl}お呼びした方がよろしいか{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"Ichijo-san...{waitline}No. Would it be better now to call you 'Ietaka-sama'...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}『{indent}家隆{keep:01}様』{unindent}…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そう呼ばれた{keep:01}時、{speed:03}{delay}{speed:7F}{nl}一条が一瞬見せた表{keep:01}情。{speed:05}{delay}{speed:7F}{nl}悲しみと{keep:01}も、{speed:03}{delay}{speed:7F}切なさともつかない{keep:01}…。{speed:05}{delay}{speed:7F}{nl}一条{keep:01}は、{speed:03}{delay}{speed:7F}絞り出すように言葉を返{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "'Ietaka-sama'... The look that crossed Ichijo's face for an instant when she called him that. It could have been sorrow, or it could have been heartache... Ichijo answered as if wringing out the words.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……葵…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"......Aoi......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,8 +312,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"......?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}これほど{keep:01}想っているのに…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Though I yearn for you this deeply...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,8 +342,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ポ{keep:01}ケットから矢尻を取り出し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}………{keep:02}…ッ！{speed:05}{delay}{speed:7F}{nl}あの{keep:01}時、{speed:03}{delay}{speed:7F}{nl}俺に矢を射かけたのは彼{keep:01}だったの{keep:01}か！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo took an arrowhead out of his pocket. ......!! So he was the one who'd shot those arrows at me back then!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -357,8 +357,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}これほど長く引き離されて…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Though we were kept apart for so long...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,8 +372,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}は、{speed:03}{delay}{speed:7F}葵{keep:01}さんを{nl}思いつめた目で見つめてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}愛情{keep:01}と、{speed:03}{delay}{speed:7F}悲しみと{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}{keep:01}こっち{keep:01}へ、{speed:03}{delay}{speed:7F}い{keep:01}や、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんに向{keep:01}かって{keep:01}進んでく{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo was gazing at Aoi-san with desperate eyes. There was love in them, and sorrow... And he was coming toward me. No, toward Aoi-san.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}やっと再び出会えたというのに{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"And though at last we have met again...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,8 +402,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条の目か{keep:01}ら、{speed:03}{delay}{speed:7F}一筋の涙が零れ{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A single tear spilled from Ichijo's eye.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}私を{keep:01}待っていてくれたのでは{nl}ないのです{keep:01}か、{speed:03}{delay}{speed:7F}{nl}葵……殿{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Were you not waiting for me, Aoi...-dono...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -432,8 +432,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "何{keep:01}だっ{keep:01}て{interrobang}{speed:05}{delay}{speed:7F}{nl}俺は思わず葵{keep:01}さんを見{keep:01}た。{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さん{keep:01}も、{speed:03}{delay}{speed:7F}言葉を{keep:01}失ってい{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "What!? I looked at Aoi-san without thinking. She, too, was lost for words.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}うつせみの…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Though on this fleeting life...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}さんの唇{keep:01}が、{speed:03}{delay}{speed:7F}震えてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}目{keep:01}に、{speed:03}{delay}{speed:7F}みるみる涙が溜{keep:01}まってゆ{keep:01}く。{speed:05}{delay}{speed:7F}{nl}一条{keep:01}は、{speed:03}{delay}{speed:7F}一歩一歩距離を詰めてく{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi-san's lips were trembling. Her eyes were rapidly filling with tears. Step by step, Ichijo closed the distance.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,8 +477,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……命かけてと契りしも…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...we swore our vow...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}は、{speed:03}{delay}{speed:7F}{nl}矢の届く距離まで{keep:01}迫ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}悲しみと怒りで乱れた息遣いま{keep:01}で、{speed:03}{delay}{speed:7F}{nl}手に取るように分かる距離{keep:01}だ。{waitline}で{keep:01}も、{speed:03}{delay}{speed:7F}俺の目{keep:01}は、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんに釘付けられてい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo had come close enough for the arrow to reach. So close that I could clearly make out his breathing, ragged with sorrow and anger.{waitline}But my eyes were riveted on Aoi-san.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -507,8 +507,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}さんの瞳か{keep:01}ら、{speed:03}{delay}{speed:7F}涙が一筋零れ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}震えの止まらない唇か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}絞り出される言{keep:01}葉。{waitline}一条の涙{keep:01}に、{speed:03}{delay}{speed:7F}{nl}言葉{keep:01}に、{speed:03}{delay}{speed:7F}{nl}合わせるように{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A single tear spilled from Aoi-san's eye. From lips that wouldn't stop trembling, words were wrung out.{waitline}As if to join with Ichijo's tears, and with his words...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -522,8 +522,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵・省吾{nl}{pair}「{indent}…散り逝く花の姿哀し{keep:01}き」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi and Shogo{nl}\"...how sorrowful the blossoms as they fall.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -537,8 +537,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}雅経…様{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"Masatsune...-sama...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -552,8 +552,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……………葵殿………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"......Aoi-dono......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -567,8 +567,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}さんと一条{keep:01}は、{speed:03}{delay}{speed:7F}{nl}俺などいないかのように{nl}見詰め{keep:01}合ってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}１秒{keep:01}か、{speed:03}{delay}{speed:7F}１分か{keep:01}…。{speed:05}{delay}{speed:7F}{nl}１０００年の時間を取り戻すよう{keep:01}に。{waitline}見詰め合う２人…{nl}俺はその光景{keep:01}を、{speed:03}{delay}{speed:7F}{nl}１０００年前から{keep:01}知ってい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi-san and Ichijo gazed at each other as if I weren't even there. A second, or a minute... As if to win back a thousand years of time.{waitline}The two of them, gazing at each other... It was a sight I had known for a thousand years.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,8 +582,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{nl}{pair}「{indent}{keep:01}我、{speed:03}{delay}{speed:7F}戻ら{keep:01}じ。{speed:05}{delay}{speed:7F}{nl}この者とともにありてこ{keep:01}そ、{speed:03}{delay}{speed:7F}{nl}我が{keep:01}身、{speed:03}{delay}{speed:7F}我が{keep:01}心、{speed:03}{delay}{speed:7F}我が命な{keep:02}り！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi{nl}\"I shall not go back. Only at this man's side do I have my body, my heart, my life!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,8 +597,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "雅経{nl}{pair}「{indent}我が心{keep:01}は、{speed:03}{delay}{speed:7F}決して変わら{keep:01}ぬ。{speed:05}{delay}{speed:7F}{nl}この者と夫婦となるためなら{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}家などいらぬ…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Masatsune{nl}\"My heart shall never change. If she and I may be husband and wife, I have no need of my house...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,8 +612,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そうだ…俺が{keep:01}…。{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さんを…巫女を{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "That's right... I was the one... Aoi-san... The shrine maiden... I...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}うわあああああああああああ{keep:05}あ！！！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Uwaaaaaaaaaaaaaaaah!!!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -642,8 +642,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の悲鳴を聞いた２人は{keep:01}ゆっくりと{nl}こちらを向い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そして１歩１歩近づいてく{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Hearing my scream, the two of them slowly turned to face me. And then, step by step, they came closer.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…どうやら思い出したようだな{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...It seems that you have remembered...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…来るな{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Stay back...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,8 +687,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}友人で{keep:01}あった我と巫女の仲を{nl}取り持つとみせかけ{waitline}…其の{keep:01}実、{speed:03}{delay}{speed:7F}我らの事を御門に逐一{nl}報告してい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}己の地位と引き換えにな{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"I was your friend, and you made a show of bringing the shrine maiden and me together...{waitline}...when in truth, you were reporting our every move to the Emperor. In exchange for your own rank...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -702,8 +702,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…やめろ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Stop...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -717,8 +717,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}あなた様{keep:01}は、{speed:03}{delay}{speed:7F}{nl}地位を得る為に我を射殺した{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"To gain that rank, you shot me dead...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -732,8 +732,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…やめろ…やめてくれ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Stop it... Please, stop...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -747,8 +747,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…その上…現世では…罪も無い{nl}人々の命まで{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...And not only that... In this life... you took even the lives of innocent people...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -762,8 +762,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…俺{keep:01}じゃない{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...It wasn't me...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}酷い…酷いお方{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"Cruel... You are a cruel man...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}俺は…不動産屋に勤める平凡な{nl}サラ{keep:01}リー{keep:02}マン、{speed:03}{delay}{speed:7F}{family:00}{given:00}{keep:01}…。{waitline}平安時代に生まれた{pair}『{indent}家{keep:01}隆』{unindent}{keep:01}じゃな{keep:01}い！{speed:05}{delay}{speed:7F}{nl}俺は{keep:01}…、{speed:03}{delay}{speed:7F}俺は違う…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"I'm... just an ordinary salaryman who works for a real estate agency, {given:00} {family:00}...{waitline}I'm not some 'Ietaka' born in the Heian period! I'm... I'm not him......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,8 +807,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…俺{keep:01}じゃない…{nl}{fx2}俺{keep:01}じゃな{keep:01}いんだあああああああ{keep:02}あ！！{endfx2}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...It wasn't me... {fx2}It wasn't meeeeeeeeee!!{endfx2}\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -822,8 +822,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "待てよ…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}あの矢尻の形{keep:01}は、{speed:03}{delay}{speed:7F}{nl}今日の{keep:01}昼、{speed:03}{delay}{speed:7F}館の玄関で俺を{keep:01}襲った{nl}不審な人影が{keep:01}使っていた矢{keep:01}だ！{waitline}…そう{keep:01}か！{speed:05}{delay}{speed:7F}{nl}あの時の人影は奴{keep:01}だったの{keep:01}か！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Wait a minute...! The shape of that arrowhead. It was the same as the arrows used by the shadowy figure who attacked me at the front door of the mansion this afternoon!{waitline}...That was it! That figure had been him!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -837,8 +837,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}もう…これ以{keep:01}上、{speed:03}{delay}{speed:7F}{nl}失敗するわけにはいか{keep:02}ねぇん{keep:01}だ。{waitline}{keep:02}なぁ、{speed:03}{delay}{speed:7F}{given:00}…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}いいか{keep:01}げんあきらめ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺に殺されてくれ{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"I can't... I can't afford to screw this up again.{waitline}Hey, {given:00}...? How 'bout ya quit fightin' it and just let me kill ya?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -852,8 +852,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}ふざける{keep:02}なっ！{speed:05}{delay}{speed:7F}{nl}殺されてたまる{keep:03}か！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Don't be ridiculous! Like hell I'll let you kill me!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{keep:01}{indent}んだ{keep:01}とぉ…{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"The hell you say...!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう叫ぶな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}一条{keep:01}が、{speed:03}{delay}{speed:7F}掴みか{keep:01}かってき{keep:01}た。{waitline}俺の首に両手を回{keep:01}し、{speed:03}{delay}{speed:7F}{nl}じわじわと絞め上げてく{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "No sooner had he shouted this than Ichijo came at me.{waitline}He wrapped both hands around my neck and slowly began to squeeze.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -897,8 +897,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……{keep:03}グッ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"...Guh!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -912,8 +912,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……{keep:02}さぁ、{speed:03}{delay}{speed:7F}{keep:01}死ん{keep:02}じゃってくれ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}頼むから{keep:01}さぁ…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...C'mon, just die already. I'm beggin' ya...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -927,8 +927,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ググググ{keep:01}グッ{keep:01}…！{speed:05}{delay}{speed:7F}{nl}グ{keep:02}ホッ！{speed:05}{delay}{speed:7F}　{keep:01}い、{speed:03}{delay}{speed:7F}息が……でき…な{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{speed:03}こ…この…ま…ま……{keep:01}じゃ……{keep:01}…。{speed:7F}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Gggggh...! Gahh! I c-can't... breathe... {speed:03}At... At this... ra...te......{speed:7F}{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -942,8 +942,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{color:04}{pair}「{indent}……かわいそう{keep:01}…」{unindent}{color:7F}{waitline}白濁してゆく意識の{keep:01}中、{speed:03}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}葵{keep:01}さんが呟く声を耳にし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{color:04}\"...You poor thing...\"{color:7F}{waitline}As my mind clouded over with white, I heard Aoi-san's murmuring voice.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……………{keep:01}か、{speed:03}{delay}{speed:7F}{waitline}か{speed:03}わ……{speed:7F}い…{speed:03}そう………{keep:01}…{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"......Y-{waitline}Y{speed:03}ou...{speed:7F} poor... {speed:03}thing......{speed:7F}\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -972,8 +972,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……………{keep:03}…ッ{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"......!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -987,8 +987,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………{keep:01}…？{speed:05}{delay}{speed:7F}{nl}一条の…力が{keep:01}緩んだ…{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}今が…{keep:02}チャンス{keep:03}だっ！！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "......? Ichijo's... grip had loosened...!? Now... Now was my chance!!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1002,8 +1002,8 @@
    "box": "choice",
    "max": null,
    "jp": "突き飛ばす",
-   "en": "",
-   "status": "todo",
+   "en": "Shove her away",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1017,8 +1017,8 @@
    "box": "choice",
    "max": null,
    "jp": "蹴り飛ばす",
-   "en": "",
-   "status": "todo",
+   "en": "Kick him away",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1032,8 +1032,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "思{keep:01}いっきり突き飛ばすか{keep:01}…？{speed:05}{delay}{speed:7F}{nl}思{keep:01}いっきり蹴り飛ばすか{keep:01}…？{waitline}……だめ{keep:01}だ、{speed:03}{delay}{speed:7F}{keep:01}そんなことはできな{keep:01}い。{waitline}たとえ…一条{keep:01}が、{speed:03}{delay}{speed:7F}{nl}俺を殺そうとしているか{keep:01}らっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺が一条を{keep:01}殴っていい理由に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}絶対にならな{keep:01}い。{page}俺{keep:01}は、{speed:03}{delay}{speed:7F}抵抗するのをや{keep:01}め、{speed:03}{delay}{speed:7F}{nl}身体から力を抜いた…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}…………する{keep:01}と、{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Shove him away as hard as I could...? Kick him away as hard as I could...?{waitline}...No. I couldn't do that.{waitline}Even if... Ichijo was trying to kill me, that didn't give me any right to hit him. None whatsoever.{page}I stopped resisting and let my body go limp... ......And then,{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1047,8 +1047,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の首を絞め上げてい{keep:01}た、{speed:03}{delay}{speed:7F}{nl}一条の手が{keep:01}ゆっくりと外され{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo's hands, which had been squeezing my neck, slowly came away.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は思{keep:01}いっき{keep:01}り、{speed:03}{delay}{speed:7F}{nl}一条を突き飛ばし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I shoved Ichijo away as hard as I could.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,8 +1077,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条は壁に衝突{keep:01}し、{speed:03}{delay}{speed:7F}{nl}そのま{keep:01}ま、{speed:03}{delay}{speed:7F}そこにもたれか{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺はそれ以{keep:01}上、{speed:03}{delay}{speed:7F}{nl}追い打ちをかける気にもなれ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}た{keep:01}だ、{speed:03}{delay}{speed:7F}一条を見つめ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo slammed into the wall and slumped against it. I didn't have the heart to go after him any further. I just looked at him.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は思{keep:01}いっき{keep:01}り、{speed:03}{delay}{speed:7F}{nl}一条を蹴り飛ばそうとし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I tried to kick Ichijo away as hard as I could.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1107,8 +1107,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}こんなヤワイ攻{keep:01}撃、{speed:03}{delay}{speed:7F}{nl}くらう{keep:01}かっ{keep:01}てん{keep:02}だ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Like a wimpy move like that's ever gonna hit me!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "だ{keep:01}が、{speed:03}{delay}{speed:7F}俺の蹴りは{keep:01}あっさり{keep:01}と、{speed:03}{delay}{speed:7F}{nl}一条にかわされてし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}実力が違い過ぎる{keep:01}…。{speed:05}{delay}{speed:7F}{nl}俺は攻撃するのをや{keep:01}め、{speed:03}{delay}{speed:7F}{nl}両腕を下ろし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "But Ichijo dodged my kick with ease. He was way out of my league... I gave up attacking and lowered both arms.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1137,8 +1137,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}一条…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Ichijo...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1152,8 +1152,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}な、{speed:03}{delay}{speed:7F}何だよ…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}文句があ{keep:01}るんなら言え{keep:04}よっ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Wh-What...! If you got somethin' to say, then say it!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1167,8 +1167,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}………かわいそうな人{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"......You poor man...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…{keep:01}…んだ{keep:03}とぉ{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...The hell you say!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1197,8 +1197,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…あなた{keep:01}は、{speed:03}{delay}{speed:7F}かわいそうな{keep:01}人」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...You... You poor man.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,8 +1212,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}その目だ{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}何もかも見透かしているよう{keep:01}な、{speed:03}{delay}{speed:7F}{nl}その目がイヤ{keep:01}なん{keep:02}だ！！{waitline}{keep:01}アンタは…{keep:01}昔っからそう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺のこと{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんな目で見るくせ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}雅経に{keep:01}は、{speed:03}{delay}{speed:7F}微笑みかけ{keep:01}るん{keep:01}だ。{waitline}俺のこと{keep:01}を、{speed:03}{delay}{speed:7F}{nl}小心者で退屈な奴だ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}蔑んでるくせ{keep:01}に！{speed:05}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"It's those eyes! Those eyes of yours, like you can see right through everything. I can't stand 'em!!{waitline}You've... always been like that. You look at me with those eyes, but for Masatsune, you've got a smile.{waitline}You look down on me! You think I'm just some boring little coward!{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1227,8 +1227,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "その目で俺を見る{keep:07}なァァァッ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't you look at me with those eyeeees!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1242,8 +1242,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条の絶叫に反応し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}周囲を取り巻く根{keep:01}が、{speed:03}{delay}{speed:7F}激しく震え{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "In answer to Ichijo's scream, the roots surrounding us shook violently.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1257,8 +1257,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "………そし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}その揺れがおさ{keep:01}まった時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}一条は…その場にペタリ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}座り{keep:01}込んでし{keep:01}まってい{keep:01}た。{waitline}焦点の合わない目{keep:01}で、{speed:03}{delay}{speed:7F}{nl}宙空を{keep:01}ぼんやりと見てい{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "......And by the time the shaking stopped, Ichijo... had sunk down to the floor, right where he was.{waitline}He was staring blankly into space with unfocused eyes.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,8 +1272,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……………かわいそうな人…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"......You poor man......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……葵の言葉だけ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}彼の上を通り過ぎてい{keep:01}く。{waitline}一条の心{keep:01}は、{speed:03}{delay}{speed:7F}{nl}壊れてし{keep:01}まったのだろうか…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Only Aoi's words passed over him.{waitline}Had Ichijo's mind been broken......?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:02}ちょっ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}アンタ達{keep:01}…！{speed:05}{delay}{speed:7F}{nl}あたしの大事な{keep:02}ショーゴ{keep:01}を、{speed:03}{delay}{speed:7F}{nl}いじめないでくれ{keep:02}る？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Hey, you two...! Would you quit picking on my precious Shogo?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1317,8 +1317,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…その声は……マイ……{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"...That voice... Mai......?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1332,8 +1332,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}そうよ……{keep:02}ショー{keep:01}ゴ？{speed:05}{delay}{speed:7F}{nl}早{keep:01}く、{speed:03}{delay}{speed:7F}{keep:01}こっちへ来なさい{keep:01}よ。{waitline}{keep:01}こっちへ来れ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}あたしが{keep:01}守ってあげるわ{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"That's right... Shogo? Hurry up and come over here.{waitline}Come over here, and I'll protect you, okay?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}こっち…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Over here...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1362,8 +1362,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "声のする方{keep:01}へ、{speed:03}{delay}{speed:7F}首を巡らせ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}する{keep:01}と、{speed:03}{delay}{speed:7F}そこには…{keep:01}…、{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I turned my head toward the voice. And there I saw...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1377,8 +1377,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}う、{speed:03}{delay}{speed:7F}植田{keep:01}さん…{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"U-Ueda-san...!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1392,8 +1392,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "いつの間に現れたの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}部屋の中央に…{wait}植田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}い{keep:01}た。{waitline}植田{keep:01}さんの周囲に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}細い鞭のような根がひしめき合{keep:01}い、{speed:03}{delay}{speed:7F}{nl}ヘビのようにのた{keep:01}うってい{keep:01}る。{waitline}……まる{keep:01}で、{speed:03}{delay}{speed:7F}{nl}別の意志を{keep:01}持った生き物のよう{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I had no idea when she'd appeared, but in the center of the room...{wait} there was Ueda-san.{waitline}All around her, thin, whip-like roots jostled together, writhing like snakes.{waitline}...It was as if they were living creatures with a will of their own.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1407,8 +1407,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}ここにい{keep:01}たんです{keep:01}ね、{speed:03}{delay}{speed:7F}植田{keep:02}さん！{speed:05}{delay}{speed:7F}{nl}よ{keep:01}かっ{keep:01}た、{speed:03}{delay}{speed:7F}あなたが見つ{keep:01}かって{keep:01}…。{waitline}……{keep:02}さぁ、{speed:03}{delay}{speed:7F}私達と一緒に{nl}ここから脱出しま{keep:01}しょ{keep:02}う！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"So this is where you were, Ueda-san! Thank goodness we've found you...{waitline}...Come on, let's get out of here together!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1422,8 +1422,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}脱{keep:01}出？{speed:05}{delay}{speed:7F}　どうして…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}ここはも{keep:01}う、{speed:03}{delay}{speed:7F}あたしのお城なの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}なんで出て行かな{keep:01}きゃいけない{keep:02}の？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Get out? How come...? This place is my castle now. Why would I have to leave?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1437,8 +1437,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}ここが…植田{keep:01}さんのお{keep:01}城？{speed:05}{delay}{speed:7F}{nl}何を…{keep:01}言って{keep:01}るんで{keep:01}す？{speed:05}{delay}{speed:7F}{nl}ここ{keep:01}は、{speed:03}{delay}{speed:7F}葵{keep:01}さんの家{keep:01}じゃないです{keep:01}か」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"This place is... your castle, Ueda-san? What... are you talking about? This is Aoi-san's home.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}ヤ{keep:02}ダッ！{speed:05}{delay}{speed:7F}{nl}それ{keep:01}は、{speed:03}{delay}{speed:7F}{color:06}今まで{color:7F}の話で{keep:02}しょ？{waitline}{color:06}今から{color:7F}ここ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}あたしのお城になるのよ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"No waaay! That's how it was {color:06}until now{color:7F}, right?{waitline}{color:06}From now on{color:7F}, this place is gonna be my castle...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,8 +1467,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}なんだ…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}どういうこと{keep:01}なん{keep:01}だ{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "What...? What on earth was going on!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1482,8 +1482,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}ウフフフ{keep:01}…！{speed:05}{delay}{speed:7F}{nl}これから{keep:01}は、{speed:03}{delay}{speed:7F}{nl}このあたしがこの家の主人{keep:01}…。{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Hee hee hee...! From now on, I'm the one who's master of this house...{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1497,8 +1497,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そうで{keep:01}しょ{keep:01}う？{speed:05}{delay}{speed:7F}　お前達…{keep:03}…！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't that right? All of you...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1512,8 +1512,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田{keep:01}さんの言葉に反応し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}周囲の根{keep:01}が、{speed:03}{delay}{speed:7F}踊るようにうね{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "In answer to Ueda-san's words, the roots around us rippled as though dancing.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1527,8 +1527,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そし{keep:01}て、{speed:03}{delay}{speed:7F}次の瞬間…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}無数に伸びた根{keep:01}が、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さんの身体を覆い隠すよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}絡み付き始め{keep:01}た。{waitline}無数の根に覆われ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さんの姿{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}どん{keep:01}どん隠されてい{keep:01}く。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "And then, in the next instant...! Countless roots stretched out and began to coil around Ueda-san, as if to hide her body from sight.{waitline}Covered by countless roots, she was quickly disappearing from view.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1542,8 +1542,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}ああ…ああ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Ah, aah... aah......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1557,8 +1557,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}……あたし{keep:01}ね、{speed:03}{delay}{speed:7F}{nl}この館と取り引きし{keep:01}たん{keep:01}だ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...So, like, I made a deal with this mansion.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1572,8 +1572,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}取り引き{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"A deal...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1587,8 +1587,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}……そ{keep:01}う、{speed:03}{delay}{speed:7F}{nl}館{keep:01}は、{speed:03}{delay}{speed:7F}新しい{pair}『{indent}巫{keep:01}女』{unindent}を{keep:01}望んでい{keep:01}た。{waitline}あたし{keep:01}は、{speed:03}{delay}{speed:7F}大事な{pair}『{indent}{keep:02}ショー{keep:01}ゴ』{unindent}{keep:01}を、{speed:03}{delay}{speed:7F}{nl}{keep:01}アンタに取られたくな{keep:01}かった{keep:01}…。{speed:05}{delay}{speed:7F}{nl}お互いの利害が一致し{keep:01}たってわけ{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"...Yep. The mansion wanted a new 'shrine maiden.'{waitline}And I didn't want you taking my precious 'Shogo' away from me... So we both had something to gain, see?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1602,8 +1602,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}それは……{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"But that is......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}まだわからない{keep:01}の{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}アンタは館に捨てられた{keep:01}の！{waitline}も{keep:01}う、{speed:03}{delay}{speed:7F}いらないの{keep:02}よ！！{nl}供物を捧げられない{pair}『{indent}巫{keep:01}女』{unindent}{keep:01}なんて{nl}{keep:01}そんな{keep:01}の、{speed:03}{delay}{speed:7F}価値がないもの{keep:02}ね！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"You still don't get it!? The mansion dumped you!{waitline}It doesn't need you anymore!! I mean, a 'shrine maiden' who can't make any offerings is totally worthless!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,8 +1632,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…………{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"...............\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,8 +1647,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}そ{keep:01}う、{speed:03}{delay}{speed:7F}館は{keep:01}言った{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}あたし{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}巫{keep:01}女』{unindent}に{keep:01}なって欲し{keep:01}いっ{keep:01}て。{waitline}あたしは{keep:01}アンタと…{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}{given:00}を殺し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}新しい{pair}『{indent}巫{keep:01}女』{unindent}になるの{keep:02}よ！！{waitline}…{keep:02}ショー{keep:01}ゴ？{speed:05}{delay}{speed:7F}{nl}あなた{keep:01}は、{speed:03}{delay}{speed:7F}あたしの{pair}『{indent}{keep:01}夫』{unindent}になる{keep:01}の。{speed:05}{delay}{speed:7F}{nl}{keep:01}とってもステキで{keep:02}しょ？{waitline}{keep:01}ねぇ…{keep:02}ショー{keep:01}ゴ、{speed:03}{delay}{speed:7F}{nl}あなたも早く…い{keep:01}らっ{keep:01}しゃいよ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}家{keep:01}隆』{unindent}{keep:01}だった頃の記憶{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}{nl}きれいに忘れさせてあげるわよ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"That's right, the mansion told me. It said it wants me to be the 'shrine maiden.'{waitline}I'm gonna kill you... and {given:00} too, and then I'll be the new 'shrine maiden'!!{waitline}...Shogo? You're gonna be my 'husband.' Isn't that just wonderful?{waitline}Hey... Shogo, hurry up and... come over here... I'll make you forget all about those memories of when you were 'Ietaka'...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,8 +1662,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}いけま{keep:01}せん{keep:01}…！{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}巫{keep:01}女』{unindent}は延々と供物を呼び続{keep:01}け、{waitline}{pair}『{indent}{keep:01}夫』{unindent}{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}巫{keep:01}女』{unindent}の世話をしなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}生気を吸われてしま{keep:01}うんです{keep:01}よ！{waitline}あなた…それでい{keep:01}いんです{keep:01}か？{speed:05}{delay}{speed:7F}{nl}それ{keep:01}で、{speed:03}{delay}{speed:7F}幸せ{keep:01}なんです{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"You must not...! The 'shrine maiden' must go on calling offerings without end,{waitline}and the 'husband' has his life force drained away as he looks after the 'shrine maiden'!{waitline}Are you... truly content with that? Would that make you happy!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1677,8 +1677,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{keep:01}アンタの時{keep:01}が、{speed:03}{delay}{speed:7F}どう{keep:01}だったかは{nl}知らないけど…{nl}館はあたしと約束した{keep:01}の。{waitline}あたしと{keep:02}ショーゴには{nl}一{keep:01}切、{speed:03}{delay}{speed:7F}手を出さな{keep:01}いっ{keep:02}て！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"I dunno how it was in your day, but... the mansion made me a promise.{waitline}It said it won't lay a finger on me or Shogo, ever!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1692,8 +1692,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}嘘で{keep:01}す！{speed:05}{delay}{speed:7F}　そう{keep:01}やっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}甘い言葉をかけておい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}館は人を手なずけ{keep:01}るんで{keep:02}す！！{waitline}私の…私の時{keep:01}だっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}供物が人間だ{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}館は教えてくれな{keep:01}かっ{keep:01}た。{waitline}ただ{pair}『{indent}巫{keep:01}女』{unindent}になれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}生を授けてくれると{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そうすれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}あの人にいつか会えるからと{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"It is a lie! That is how the mansion tames people, by whispering sweet words to them!!{waitline}When it was me... even then, the mansion never told me that the offerings would be human.{waitline}Only that if I became the 'shrine maiden,' it would grant me life... And that if I did, I would be able to meet him again someday...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1707,8 +1707,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そう{keep:01}だったの{keep:01}か。{speed:05}{delay}{speed:7F}{nl}つら{keep:01}かっただろう{keep:01}な、{speed:03}{delay}{speed:7F}葵{keep:01}さん{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...So that was it. It must have been so hard for you, Aoi-san...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1722,8 +1722,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}おだま{keep:01}り！{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}巫{keep:01}女』{unindent}の座を取られたくないから{nl}{keep:01}そんなこと言{keep:01}うんで{keep:02}しょ{interrobang}{waitline}自分が死にたくないか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}いつまでも{pair}『{indent}巫{keep:01}女』{unindent}でいたいか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}あたしを騙そうとして{keep:01}るんで{keep:02}しょ？{waitline}{keep:01}アンタ{keep:01}なんかに…{nl}{keep:01}アンタ{keep:01}なんかに…{nl}騙されな{keep:01}いんだか{keep:02}ら！！{waitline}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Shut up! You're only saying that 'cause you don't want me taking your place as the 'shrine maiden,' right!?{waitline}You don't wanna die, and you wanna be the 'shrine maiden' forever, so you're trying to trick me, aren't you?{waitline}Like I'd ever... Like I'd ever let someone like you fool me!!{waitline}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1737,8 +1737,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:02}さぁ、{speed:03}{delay}{speed:7F}{keep:02}ショー{keep:01}ゴ！{speed:05}{delay}{speed:7F}{nl}{keep:01}こっちに早く来て{keep:03}…！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, Shogo! Hurry up and get over here...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1752,8 +1752,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}お、{speed:03}{delay}{speed:7F}俺は…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"I-I......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1767,8 +1767,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{keep:02}さぁ、{speed:03}{delay}{speed:7F}{keep:02}ショー{keep:01}ゴ。{speed:05}{delay}{speed:7F}{nl}{keep:01}こっちへおいでよ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Come on, Shogo. Come over here to me...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1782,8 +1782,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}今…行くよ………マ{keep:01}イ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"I'm... comin'...... Mai.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1797,8 +1797,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}は、{speed:03}{delay}{speed:7F}ヨロリと立ち上がる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}フラフラした足取り{keep:01}で、{speed:03}{delay}{speed:7F}{nl}１{keep:01}歩、{speed:03}{delay}{speed:7F}また１歩と歩き始め{keep:01}た。{waitline}その表情{keep:01}は、{speed:03}{delay}{speed:7F}{nl}どこか{keep:01}ぼんやりとしてい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}背筋が寒くな{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Ichijo staggered to his feet and began to walk, tottering forward one step, then another.{waitline}There was something so vacant in his expression that it sent a chill down my spine.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1812,8 +1812,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}そう{keep:01}よ、{speed:03}{delay}{speed:7F}{keep:02}ショー{keep:01}ゴ。{speed:05}{delay}{speed:7F}{nl}{keep:01}こっちへ来て…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"That's right, Shogo. Come to me...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1827,8 +1827,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}あ{keep:01}あ、{speed:03}{delay}{speed:7F}今…行くよ……{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"Yeah, I'm... comin'......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1842,8 +1842,8 @@
    "box": "choice",
    "max": null,
    "jp": "省吾を止める",
-   "en": "",
-   "status": "todo",
+   "en": "Stop Shogo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1857,8 +1857,8 @@
    "box": "choice",
    "max": null,
    "jp": "省吾を止めない",
-   "en": "",
-   "status": "todo",
+   "en": "Don't stop Shogo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1872,8 +1872,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}俺は…嫌{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}お前はマイ{keep:01}じゃな{keep:01}い。{waitline}俺の{keep:01}知ってるマイは…{nl}{keep:01}そん{keep:01}なん{keep:01}じゃな{keep:02}い！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"I... don't wanna. You ain't Mai.{waitline}The Mai I know... ain't like that!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1887,8 +1887,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{keep:02}ショーゴ…{nl}悲しいこと言わないで…{nl}あたし{keep:01}は、{speed:03}{delay}{speed:7F}あた{keep:01}し。{waitline}さ{keep:01}あ、{speed:03}{delay}{speed:7F}一緒になりま{keep:01}しょう{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko Ueda{nl}\"Shogo... Don't say such sad things... I'm still me.{waitline}Come on, let's be together, okay...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1902,8 +1902,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田{keep:01}さんの声に反応し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}彼女を取り巻いていた根{keep:01}が、{speed:03}{delay}{speed:7F}{nl}するりと一条の身体をとらえ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "In answer to Ueda-san's voice, the roots that surrounded her slithered out and seized Ichijo's body.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1917,8 +1917,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}嫌だ…{keep:01}た、{speed:03}{delay}{speed:7F}助けてく{keep:03}れ！！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo Ichijo{nl}\"No... H-Help me!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1932,8 +1932,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "根は触手のように一条に絡みつ{keep:01}き、{speed:03}{delay}{speed:7F}{nl}その身体をぐいぐいと絞め付け{keep:01}る。{waitline}…このまま{keep:02}じゃ、{speed:03}{delay}{speed:7F}一条が…{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}俺達までが取り込まれてしま{keep:01}う！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The roots coiled around Ichijo like tentacles, squeezing his body tighter and tighter.{waitline}...At this rate, Ichijo would... And then we'd all be swallowed up, too!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1947,8 +1947,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵{keep:02}さん！{speed:05}{delay}{speed:7F}　何とかして植田{keep:01}さんを{nl}止める方法はな{keep:01}いんです{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Aoi-san! Isn't there some way to stop Ueda-san!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1962,8 +1962,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}彼女を止めるに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}古木の呪縛を解くしかありま{keep:02}せん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Sakura{nl}\"The only way to stop her is to break the spell of the ancient tree.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1977,8 +1977,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}呪縛を…解く…{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00} {family:00}{nl}\"Break... the spell...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1992,8 +1992,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2007,8 +2007,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

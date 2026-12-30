@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "知人が占い師に運勢判断をしても{keep:01}らった{keep:01}時、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あなたは一年程後に大事故に遭うか{nl}死ぬか生きるかの大病をする{nl}可能性がありま{keep:01}す。{speed:05}{delay}{speed:7F}　気をつけなさ{keep:01}い」{unindent}{speed:05}{delay}{speed:7F}{nl}と言われ{keep:01}たんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しかも一度や二度ではな{keep:01}いんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}最{keep:01}近、{speed:03}{delay}{speed:7F}彼女と連絡がとれま{keep:02}せん。{speed:06}{delay}{speed:7F}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "When an acquaintance of mine had her fortune told,{speed:03}{nl}\"About a year from now, you may have a terrible accident, or come down with an illness that puts you between life and death. Be careful,\" the fortune-teller said. And it wasn't just once or twice that she was told this, either. Lately, I haven't been able to get in touch with her.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

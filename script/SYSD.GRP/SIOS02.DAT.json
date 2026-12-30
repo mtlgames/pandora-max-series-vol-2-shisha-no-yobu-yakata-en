@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…それ{keep:01}は、{speed:03}{delay}{speed:7F}１本の電話で始{keep:01}まっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...It all began with a single phone call.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}お{keep:01}い、{speed:03}{delay}{speed:7F}電話が{keep:01}鳴ってる{keep:02}ぞ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Hey, the phone's ringing!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}いつもありがとうございま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}こちら…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"Thank you for your continued patronage. This is...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}もしもし{keep:01}…{interrobang}{speed:04}{delay}{speed:7F}　もしもし{keep:01}…{bang}{speed:05}{delay}{speed:7F}{nl}…お{keep:01}お、{keep:01}やっと出た{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"Hello...!? Hello...!! ...Ah, somebody's picked up at last.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "グロリアス社員{nl}{pair}「{indent}こち{keep:01}ら、{nl}{pair}『{indent}賃貸のグロリアス・{keep:04}チェーン』{unindent}で{nl}ございま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Glorious Employee{nl}\"You have reached 'Glorious Chain Rentals'.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}{keep:01}そんなことはわ{keep:01}かっとりま{keep:01}す！{speed:05}{delay}{speed:7F}{nl}{keep:01}こっちは急ぎの用{keep:01}なんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{keep:01}もっと早く出ら{keep:01}れんのです{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "???{nl}\"I know that much! This here's urgent. Can't you folks pick up any faster!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "グロリアス社員{nl}{pair}「{indent}あの…失礼です{keep:01}が、{speed:04}{delay}{speed:7F}{nl}……どちら様で{keep:01}しょう{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Glorious Employee{nl}\"Um... Excuse me, but... may I ask who's calling?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}わしです{keep:01}か？　わし{keep:01}は、{speed:03}{delay}{speed:7F}北{keep:01}村。{speed:05}{delay}{speed:7F}{nl}おたくの別荘の管理をまかされとる{nl}北村宗一{keep:01}郎っ{keep:01}ちゅう者で{keep:02}す！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Who, me? Name's Kitamura. Soichiro Kitamura, the fella you folks've got lookin' after your villa!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "グロリアス社員{nl}{pair}「{indent}別荘管理人の…{speed:03}{delay}{speed:7F}北村…{speed:03}{delay}{speed:7F}様です{keep:01}ね？{speed:05}{delay}{speed:7F}{nl}少々お待ちくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ただ{keep:01}今、{speed:03}{delay}{speed:7F}担当の者と代わりま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Glorious Employee{nl}\"The villa's caretaker... Kitamura... -sama, was it? One moment, please. I'll put you through to the person in charge.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}は{keep:01}い、{speed:03}{delay}{speed:7F}お電話代わりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}管理部の工藤で{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Hello, thank you for holding. This is Kudo, from the Management Department.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}お{keep:01}お、{speed:03}{delay}{speed:7F}工藤{keep:01}さんか{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Ah, Kudo-san, is it...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}いつもご苦労様で{keep:01}す、{speed:03}{delay}{speed:7F}北村{keep:02}さん。{speed:05}{delay}{speed:7F}{nl}どうされ{keep:01}たんです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}あなたに{keep:01}は、{speed:03}{delay}{speed:7F}確か今日から…{keep:01}…{speed:03}{delay}{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Thank you for all your hard work, Kitamura-san. Is something the matter? If I'm not mistaken, starting today you were supposed to...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}{pair}『{indent}別荘見学ツ{keep:02}アー』{unindent}{keep:01}で、{speed:03}{delay}{speed:7F}{nl}客が６人と社員が１{keep:01}人。{speed:05}{delay}{speed:7F}{nl}{keep:01}こっちへ来るか{keep:01}ら、{waitline}案内を頼{keep:01}むぅ申され{keep:01}たん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}確か…{speed:05}{delay}{speed:7F}工藤{keep:01}さん{keep:02}じゃったはず{nl}です{keep:02}が？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"The 'Villa Viewing Tour', six clients and one employee. They're headed out this way,{waitline}so show 'em around. I reckon it was you who asked me to do that... wasn't it, Kudo-san?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}そうです{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}…{speed:03}{delay}{speed:7F}それ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}お客様の反応はいかがです{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Yes, that's right. ...So, how are the clients liking it?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}……{speed:03}{delay}{speed:7F}……{speed:03}{delay}{speed:7F}……{keep:01}…{speed:03}{delay}{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}北村{speed:03}{delay}{speed:7F}{keep:01}さん{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Kitamura-san...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}わしを…から{keep:01}かっと{keep:01}るんです{speed:03}{delay}{speed:7F}{keep:01}か？{nl}……{speed:05}{delay}{speed:7F}客な{keep:01}ど、{speed:03}{delay}{speed:7F}誰も来{keep:01}ちゃおりま{keep:01}せん{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"You... pullin' my leg? ...There ain't no clients. Not a soul's shown up.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}{keep:01}えっ……{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"What...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}約束の時間どころ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}最終電車が{keep:01}行って３０分{keep:01}たっても{nl}誰も{keep:01}来んので{keep:01}す！{waitline}おかげ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}こっちは今まで待ちぼうけ{nl}く{keep:01}らっ{keep:01}たんです{keep:01}ぞ！{nl}{speed:04}{delay}{speed:7F}{nl}{keep:01}いったいどう{keep:01}なっと{keep:01}るんですか{keep:01}…{interrobang}{waitline}…{keep:01}そっちの都合{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}ツ{keep:02}アー』{unindent}は中止に{keep:01}なったと{keep:01}か、{speed:03}{delay}{speed:7F}{nl}言{keep:01}うん{keep:01}じゃないで{keep:01}しょうな{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Never mind the time we agreed on, it's been thirty minutes since the last train left, and still nobody's come!{waitline}You've had me standin' around waitin' for nothin' all this time! What in blazes is goin' on here...!?{waitline}...You ain't about to tell me you folks went and called off the 'tour' for your own convenience, are you...!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}…{keep:01}い、い{keep:01}え！{speed:03}{delay}{speed:7F}決して{keep:01}そんなことは…{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"...N-No! Absolutely not...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -312,8 +312,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}それ{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}{keep:01}なんで客は{keep:01}来んのです{keep:01}か？{waitline}…客だけ{keep:02}じゃぁな{keep:01}い、{speed:03}{delay}{speed:7F}{nl}おたくの社員{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}いったい何をしと{keep:01}るんです{keep:01}か{interrobang}{speed:03}{delay}{speed:7F}{nl}{keep:01}まった{keep:01}く、{speed:03}{delay}{speed:7F}これだから都会の…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Then how come there's no clients?{waitline}...And not just the clients, what in the world is that employee of yours up to!? Honest to goodness, this is why city folk...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -327,8 +327,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}とにか{keep:01}く、{speed:03}{delay}{speed:7F}そちらへ向かう途中{keep:01}で、{speed:03}{delay}{speed:7F}{nl}何か手違いが起{keep:01}こっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}到着が遅れてるのかもしれま{keep:02}せん。{waitline}…{speed:03}{delay}{speed:7F}私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}関係者に確認を{keep:01}取ってみま{keep:01}す。{waitline}申し訳ありま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}北村{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}もう一{keep:01}度、{speed:03}{delay}{speed:7F}{nl}駅の方へ{keep:01}行っていただけま{keep:01}せん{keep:01}か？{waitline}それ{keep:01}で、{speed:03}{delay}{speed:7F}誰もいないようでした{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}別荘で{keep:01}待っていてくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}明日に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}私{keep:01}が、そちらへ向かいますので{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"In any case, there may have been some mix-up on the way there, and they've simply been delayed.{waitline}...I'll check with the people involved.{waitline}I'm sorry to ask this, Kitamura-san, but could you go back to the station one more time?{waitline}And if there's no one there, please wait at the villa. I'll be heading out there myself tomorrow...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -342,8 +342,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}…{speed:03}{delay}{speed:7F}…{speed:03}{delay}{speed:7F}わかりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}工藤{keep:01}さんがそう申され{keep:01}るんなら{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"...All right. If you say so, Kudo-san...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -357,8 +357,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}何か{keep:01}あった{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}すぐに連絡をくださ{keep:01}い」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"If anything happens, please contact me right away.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -372,8 +372,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}…え{keep:01}え、{speed:03}{delay}{speed:7F}そちら{keep:01}さんも{nl}お願いしま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"...Yep, and you do the same.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -387,8 +387,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "話{keep:01}は、{speed:03}{delay}{speed:7F}３０分前にさかのぼ{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Our story goes back thirty minutes.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -402,8 +402,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "最終電車も{keep:01}行ってし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}遅{keep:01}い！{speed:05}{delay}{speed:7F}　遅すぎる{keep:01}…{bang}{speed:03}{delay}{speed:7F}{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}いつに{keep:01}なった{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}来{keep:01}るん{keep:01}じゃ{keep:01}…{interrobang}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The last train had already gone. They were late! Much too late...!! When in blazes were they going to get here...!?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -417,8 +417,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（{indent}わし{keep:01}は、{speed:03}{delay}{speed:7F}{keep:02}ちゃんと時間通りに…{speed:03}{delay}{speed:7F}{nl}い{keep:01}や、{speed:03}{delay}{speed:7F}約束の時間よ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}２０分は早くここに来て{keep:01}おった{keep:01}ぞ。{speed:05}{delay}{speed:7F}{waitline}待ち合わせの相手{keep:01}は、{speed:03}{delay}{speed:7F}客だから{keep:01}な。{speed:05}{delay}{speed:7F}{nl}…客を待たせるわけにはい{keep:02}かん。{waitline}しかし…{speed:03}{delay}{speed:7F}遅{keep:01}い。{waitline}都会の人間は時間にうるさい…{keep:01}と、{speed:05}{delay}{speed:7F}{nl}聞いて{keep:01}おった{keep:01}が、{speed:03}{delay}{speed:7F}{nl}あれは嘘{keep:01}だったの{keep:01}か？{waitline}それとも…{speed:03}{delay}{speed:7F}待ち合わせの相手{keep:01}が、{speed:03}{delay}{speed:7F}{nl}どうせ田舎者だから{keep:01}と、{speed:03}{delay}{speed:7F}{nl}高を括られておるのか{keep:02}…？）{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(I got here right on time... No, a good twenty minutes before the time we agreed on.{waitline}It's clients I'm meetin', after all. Can't go keepin' clients waitin'.{waitline}Still... they're late.{waitline}I'd always heard city folk were sticklers for time. Was that a lie?{waitline}Or is it... that they figure the fella they're meetin' is just some country bumpkin, so they can take me lightly...?){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -432,8 +432,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "落ち着きな{keep:01}く、{speed:03}{delay}{speed:7F}そこら中{keep:01}を、{speed:03}{delay}{speed:7F}{nl}うろつき{keep:01}回っていた北村{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ふ{keep:01}と{speed:03}{delay}{speed:7F}、胸ポ{keep:01}ケットに手を入れ{keep:01}た。{speed:03}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{speed:7F}　{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura had been pacing restlessly all over the place, when he happened to slip a hand into his breast pocket.{beat:038} {nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -447,8 +447,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこに入れておいた紙切れ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}かすかな音を立て{keep:01}る。{speed:05}{delay}{speed:7F}{nl}本社から送られてき{keep:01}た、{speed:03}{delay}{speed:7F}売り別荘の{nl}宣伝用のチラシ{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...The scrap of paper he had put there gave a faint rustle. It was a flyer sent from the head office, advertising the villas for sale.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "疲れたあなた{keep:01}へ、{speed:03}{delay}{speed:7F}{nl}最後に泣いたのはいつです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}最後に{keep:01}笑ったのはいつです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}素顔の自分を受け入れて欲しい…{speed:03}{delay}{speed:7F}{nl}そう{keep:01}思ったことはありま{keep:01}せん{keep:01}か？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "To you, who are weary:{nl}When did you last cry?{nl}When did you last laugh?{nl}Have you ever wished that someone would accept you as you really are...?{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -477,8 +477,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:02}さぁ、{speed:03}{delay}{speed:7F}都会の喧騒を離{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}大自然の懐へ戻りま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}山{keep:01}が、{speed:03}{delay}{speed:7F}森{keep:01}が、{speed:03}{delay}{speed:7F}あなたを{keep:01}待っていま{keep:01}す！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Come, leave behind the hustle and bustle of the city, and return to the embrace of Mother Nature. The mountains and the forest are waiting for you!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（{indent}{keep:01}こん{keep:01}な、{speed:03}{delay}{speed:7F}ペラペラの紙切れ１枚{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}みんな騙されてしま{keep:01}うん{keep:02}じゃ。{speed:05}{delay}{speed:7F}{nl}わし{keep:01}も、{speed:03}{delay}{speed:7F}そう{keep:02}じゃった…{speed:03}{delay}{speed:7F}{keep:01}…。{waitline}リストラ後{keep:01}に、{speed:03}{delay}{speed:7F}{nl}再就職先を探していた時{nl}避暑地にある別荘{keep:01}で、{speed:03}{delay}{speed:7F}{nl}臨時{keep:01}オー{keep:01}ナーを募集してると聞{keep:01}き、{waitline}応募したはず{keep:02}じゃっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ところ{keep:01}が、{speed:03}{delay}{speed:7F}ただの雇われ管理人{keep:01}…。{speed:05}{delay}{speed:7F}{nl}おかげ{keep:01}で、{speed:03}{delay}{speed:7F}{keep:01}こんな田舎暮らし{keep:02}じゃ。{waitline}あの時か{keep:01}ら、{speed:03}{delay}{speed:7F}都会者{keep:01}は、{speed:03}{delay}{speed:7F}{nl}信用し{keep:01}ちゃい{keep:01}かんと{keep:01}思っと{keep:01}る。{waitline}…だいた{keep:01}い、{speed:03}{delay}{speed:7F}{nl}このうたい文句が気に入{keep:02}らん。{waitline}なに{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}都会の喧騒を離{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}大自然の懐へ戻りま{keep:01}しょ{keep:01}う』{unindent}{keep:02}じゃ！{waitline}ここ{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}そんな御大層{keep:01}な、{speed:03}{delay}{speed:7F}{nl}場所なものか{keep:01}い！{waitline}ここ{keep:01}は、{speed:03}{delay}{speed:7F}急激な過疎化が進{keep:01}み、{speed:03}{delay}{speed:7F}{nl}廃村寸前の寂れた田舎に過{keep:02}ぎん。{waitline}……{speed:03}{delay}{speed:7F}{keep:01}そんなこ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}突{keep:01}然、{speed:03}{delay}{speed:7F}{keep:01}こんな田舎に転勤させられた{speed:03}{delay}{speed:7F}{nl}わしが１番よく{keep:01}知ってお{keep:01}る。{waitline}{keep:01}こんな不便な田舎{keep:01}に、{speed:03}{delay}{speed:7F}{nl}別荘を持ちたがる酔狂{keep:01}なん{keep:01}ぞ、{speed:03}{delay}{speed:7F}{nl}そうそういるはずがな{keep:01}いん{keep:02}じゃ。{waitline}……まさ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}逃げ{keep:01}たん{keep:01}じゃなかろう{keep:01}な？{waitline}想像していた場所{keep:01}と、{speed:03}{delay}{speed:7F}{nl}実際の環境があまりに違うか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}客が{speed:03}{delay}{speed:7F}{pair}「{indent}だまされ{keep:02}た！」{unindent}{speed:03}{delay}{speed:7F}と思うて{keep:01}も、{speed:03}{delay}{speed:7F}{nl}不思議はな{keep:01}い。{waitline}帰りの電車{keep:01}に、{speed:03}{delay}{speed:7F}再び乗り{keep:01}込ん{keep:01}で、{speed:03}{delay}{speed:7F}{nl}そのまま{keep:01}帰ってし{keep:01}まっ{keep:01}たん{keep:01}じゃ{keep:01}…{speed:03}{delay}{speed:7F}。{waitline}…う{keep:01}む、{speed:03}{delay}{speed:7F}あり{keep:01}えん話{keep:01}じゃあな{keep:01}い。{waitline}昨{keep:01}日、{speed:03}{delay}{speed:7F}夫婦２人掛かり{keep:01}で、{speed:03}{delay}{speed:7F}{nl}夜遅くまで{nl}別荘を掃除したというに{keep:01}…）{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(One flimsy scrap of paper like this, and everybody gets taken in. Same as I was...{waitline}After I got laid off and went lookin' for a new job, I heard they wanted a temporary owner for a villa at some summer resort,{waitline}and that's what I thought I was applyin' for. But all I turned out to be was a hired caretaker... And that's how I ended up livin' out here in the sticks.{waitline}Ever since then, I've reckoned you can't trust city folk.{waitline}...And I never did like this sales pitch of theirs.{waitline}'Leave behind the hustle and bustle of the city, and return to the embrace of Mother Nature'? My foot!{waitline}As if this was any such high-and-mighty place!{waitline}It's nothin' but a run-down backwater, losin' folks so fast it's this close to bein' an abandoned village.{waitline}...And who'd know that better than me, packed off to the sticks out of the blue like I was?{waitline}There can't be many folks crazy enough to want a villa in an out-of-the-way place like this.{waitline}...Don't tell me they ran off.{waitline}The real thing's so different from what they'd pictured, it'd be no wonder if the clients figured 'We've been had!'{waitline}Maybe they got right back on the train and went straight home...{waitline}...Yep, I wouldn't put it past 'em.{waitline}And here the wife and I spent all yesterday, till late at night, cleanin' that villa...){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -507,8 +507,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}………………{keep:02}はぁ」{unindent}{waitline}北村は深くため息をつきなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}また胸ポ{keep:01}ケットにチラシをし{keep:01}まっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "\"......Haah.\"{waitline}With a deep sigh, Kitamura put the flyer back in his breast pocket.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -522,8 +522,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（{indent}わしらの苦労{keep:01}は、{speed:03}{delay}{speed:7F}{nl}水の泡に{keep:01}なっ{keep:01}たん{keep:01}じゃな{keep:01}…。{waitline}…{speed:03}{delay}{speed:7F}それにしても…{speed:03}{delay}{speed:7F}電話の１本ぐらい{nl}よこすのが最低の礼儀{keep:01}じゃろう{keep:01}に）{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(So all our hard work's gone down the drain...{waitline}...Even so... you'd think they'd have the common decency to give a fella one phone call.){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -537,8 +537,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "腹立ち紛れ{keep:01}に、近くの木を軽く{nl}蹴りなが{keep:01}ら、北村はここに来てからの{nl}口癖をひとりごち{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Giving a nearby tree a light kick to vent his anger, Kitamura muttered to himself the words that had become his pet phrase since coming here.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -552,8 +552,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}これだか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}都会の人間は信用で{keep:01}きんの{keep:01}じゃ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"This is why you can't trust city folk...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -567,8 +567,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…{speed:03}{delay}{speed:7F}北村の待ち人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}その日の深夜に{keep:01}なって{keep:01}も、{speed:03}{delay}{speed:7F}{nl}ついに現れることはな{keep:01}かった{keep:01}…。{page}…{speed:03}{delay}{speed:7F}そし{keep:01}て、{speed:03}{delay}{speed:7F}その翌日の早{keep:01}朝。{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "...Late that night, the people Kitamura was waiting for still had not appeared...{page}...And then, early the next morning,{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -582,8 +582,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "都内にある不動産屋の電話{keep:01}が、{speed:03}{delay}{speed:7F}{nl}再び鳴り響いたの{keep:01}だっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "the telephone at a real estate agency in Tokyo rang out once again.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -597,8 +597,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}もしもし…{speed:03}{delay}{speed:7F}北村{keep:02}さん{interrobang}{speed:03}{delay}{speed:7F}{nl}私で{keep:01}す、{speed:03}{delay}{speed:7F}工藤で{keep:01}す！{waitline}どうです{keep:01}…？{speed:03}{delay}{speed:7F}{nl}何か進展はありました{keep:01}か？{waitline}{speed:03}…{delay}…{delay}…{delay}{speed:7F}そうです{keep:01}か。{speed:05}{delay}{speed:7F}{nl}こちらも電車の切符が{nl}取れまし{keep:01}た。{waitline}今日の午後一番{keep:01}で、{speed:03}{delay}{speed:7F}{nl}そちらに向かいますから{keep:01}…。{speed:05}{delay}{speed:7F}{nl}はい…お願いします…では{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Hello... Kitamura-san!? It's me, Kudo!{waitline}Well...? Has there been any progress?{waitline}{speed:03}......{speed:7F}I see. I've managed to get a train ticket.{waitline}I'll be heading out there first thing this afternoon... Yes... Thank you... Goodbye...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,8 +612,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…数時間{keep:01}後。{speed:05}{delay}{speed:7F}{nl}工藤{keep:01}は、{speed:03}{delay}{speed:7F}約束通りの時間{keep:01}に、{speed:03}{delay}{speed:7F}{nl}駅に姿を見せ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Several hours later, Kudo appeared at the station, right on time.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}…北村{keep:01}さんです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}お会いするのは初めてでした{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}はじめまし{keep:01}て。{waitline}別荘販売担当{keep:01}の、{speed:03}{delay}{speed:7F}工藤で{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"...Are you Kitamura-san? This is the first time we've met in person, isn't it? How do you do?{waitline}I'm Kudo, in charge of villa sales.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -642,8 +642,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}北村宗一郎です{keep:01}…。{waitline}…わしは警察に協力を仰いだほうが{nl}い{keep:01}いん{keep:01}じゃないかと思{keep:01}うんです{nl}がね{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Soichiro Kitamura...{waitline}...I reckon we'd best ask the police to lend us a hand...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -657,8 +657,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}そういうわけにはいきま{keep:02}せん{bang}{speed:03}{delay}{speed:7F}{nl}警察{keep:01}なんて…困{keep:01}るんで{keep:02}す！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"We can't do that!! The police... That would be a problem!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -672,8 +672,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "予想外の工藤の剣幕に北村は驚い{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo's unexpected vehemence took Kitamura aback.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -687,8 +687,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}そうは{keep:01}言って{keep:01}も、人が行方不明に{nl}{keep:01}なっと{keep:01}るんで{keep:01}しょう{keep:01}が？{waitline}警察のお世話になると{keep:01}いって{keep:01}も、{speed:03}{delay}{speed:7F}{nl}我々が犯罪人になるわけでもないで{nl}{keep:01}しょうに{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Be that as it may, there's people missin', ain't there?{waitline}Goin' to the police for help don't make criminals of us, now does it...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -702,8 +702,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}一条のご子息が行方不明{keep:01}なんて{nl}知れた{keep:01}ら、{speed:03}{delay}{speed:7F}私もあなたも即クビ{nl}です{keep:02}よ！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"If it gets out that the Ichijo heir has gone missing, you and I will both be fired on the spot!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -717,8 +717,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}…{keep:01}なん{keep:01}だってわしがクビに{nl}な{keep:01}るんです{keep:01}か{interrobang}{waitline}わしはた{keep:01}だ、{speed:03}{delay}{speed:7F}駅で{keep:01}待ってただけ{nl}です{keep:02}ぞ{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"...Now why in blazes would I get fired!?{waitline}All I did was wait at the station!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -732,8 +732,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}{keep:01}なんであろう{keep:01}と、{speed:03}{delay}{speed:7F}この事が知れたら{nl}関係者はただ{keep:01}じゃすみま{keep:01}せん{keep:01}よ！{waitline}…本社のお得意先の一条グ{keep:01}ループ{nl}相手ですから{keep:01}ね、{speed:03}{delay}{speed:7F}誰かが必ず責任を{nl}取らされま{keep:01}す。{speed:05}{delay}{speed:7F}あなた{keep:01}なんて格好の{nl}{keep:01}ター{keep:01}ゲットです{keep:01}よ！{waitline}…いいです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}私とあなたで手がかりだけでも{nl}見つけなければ確実にクビです{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Whatever the reason, if this gets out, no one involved is going to get off lightly!{waitline}...We're dealing with the Ichijo Group, one of the head office's best customers. Somebody is going to be made to take responsibility, and you'd make a perfect target!{waitline}...Do you understand? Unless you and I at least find some kind of clue, we're fired for certain.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -747,8 +747,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}……{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"......\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -762,8 +762,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}…それで{keep:01}は、本題に入りま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}…私は今{keep:01}日、{speed:03}{delay}{speed:7F}{nl}昨日の{pair}『{indent}別荘見学ツ{keep:02}アー』{unindent}{keep:01}と、{waitline}同じ{keep:01}ルートをた{keep:01}どっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}ここまで来たのですが{keep:01}…、{speed:03}{delay}{speed:7F}{nl}彼ら{keep:01}が、{speed:03}{delay}{speed:7F}この駅で下車したの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}どうやら間違いないようで{keep:01}す。{waitline}電車の乗客が覚えていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}普{keep:01}段、{speed:03}{delay}{speed:7F}人の乗り降りがない駅{keep:01}で、{speed:03}{delay}{speed:7F}{nl}７人もの人間{keep:01}が、{speed:03}{delay}{speed:7F}{nl}一度に下車し{keep:01}たんですから{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"...Now then, let's get down to business. ...To get here today, I followed the same route{waitline}as yesterday's 'Villa Viewing Tour'... and there seems to be no doubt that they got off at this station.{waitline}A passenger on the train remembered it. After all, nobody normally gets on or off here, and then seven people got off all at once.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}それ{keep:01}じゃあ…{speed:03}{delay}{speed:7F}ツ{keep:01}アー客{keep:01}は、{speed:03}{delay}{speed:7F}{nl}この駅を出{keep:01}て、{speed:03}{delay}{speed:7F}{nl}それから行方不明に{keep:01}なったと{keep:02}…？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"So you're sayin'... the tour party left this station, and that's when they went missin'...?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}え{keep:01}え{speed:03}{delay}{speed:7F}、その通りで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}それ{keep:01}で、{speed:03}{delay}{speed:7F}お客様がどこに{keep:01}行って{nl}し{keep:01}まったかということなのです{keep:01}が、{waitline}この辺りに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}確か森がありましたよ{keep:01}ね？{speed:03}{delay}{speed:7F}{nl}そこに迷い{keep:01}込んでし{keep:01}まった可能性は{speed:03}{delay}{speed:7F}{nl}考えられま{keep:01}せん{keep:02}か？」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Yes, exactly. The question, then, is where our clients went.{waitline}There was a forest around here, wasn't there? Couldn't they have wandered into it by mistake?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -807,8 +807,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}森{keep:01}…？{speed:03}{delay}{speed:7F}{nl}…そう{keep:01}か、{speed:03}{delay}{speed:7F}あの森{keep:01}か。{speed:05}{delay}{speed:7F}{nl}確かに別荘とは目と鼻の先です{keep:01}な。{waitline}うむ…{speed:03}{delay}{speed:7F}充分に考えられる{keep:01}ぞ。{speed:05}{delay}{speed:7F}{nl}あそこ{keep:01}は、{speed:03}{delay}{speed:7F}確か…{speed:03}{delay}{speed:7F}{keep:01}なんとかの森と{speed:03}{delay}{speed:7F}{nl}呼ばれ{keep:01}とったはず{keep:01}じゃ{keep:01}し」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Forest...? ...Oh, that forest. True enough, it's just a stone's throw from the villa.{waitline}Yep... that could well be it. I reckon folks around here had some name for that place... The Forest of somethin' or other.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -822,8 +822,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}探してみま{keep:01}しょ{keep:01}う」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Let's go and look.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -837,8 +837,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "森近くまで車で乗り付けた{nl}北村と工藤{keep:01}は{speed:03}{delay}{speed:7F}、森の入り口へ向{keep:01}かって{nl}歩いてい{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura and Kudo drove up close to the forest, then walked toward the edge of the trees.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -852,8 +852,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（{indent}……何{keep:01}じゃろ{keep:01}う？{speed:03}{delay}{speed:7F}{nl}なにかはわか{keep:01}らん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}嫌な予感がする…{keep:01}…）{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(...What is it? I can't put my finger on it, but I've got a bad feelin' about this...){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -867,8 +867,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（{indent}この森に{keep:01}入ってはい{keep:01}かん{keep:01}と、{waitline}地元の誰かから聞いた気も{nl}す{keep:01}るん{keep:01}じゃ{keep:01}が、{speed:03}{delay}{speed:7F}それが{nl}なぜ{keep:01}だったか…{speed:03}{delay}{speed:7F}思い出{keep:01}せん{keep:01}…）{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(Seems to me one of the locals once told me{waitline}never to set foot in this forest. But as to why... I can't recall...){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -882,8 +882,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}…不吉{keep:01}じゃ{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"...That's a bad omen.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -897,8 +897,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}なに{keep:01}言って{keep:01}るんです{keep:01}か。{speed:05}{delay}{speed:7F}{nl}ただのカラス{keep:01}じゃないです{keep:01}か。{waitline}あれくらいで驚いていた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}東京には住めま{keep:01}せん{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"What are you talking about? It's only a crow.{waitline}If something like that startles you, you'd never survive in Tokyo.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -912,8 +912,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}………………{keep:02}はぁ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"......Haah.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -927,8 +927,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}……{keep:02}さぁ、{speed:03}{delay}{speed:7F}{nl}{keep:01}もっと奥を探してみま{keep:01}しょ{keep:01}う」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"...Come on, let's search farther in.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -942,8 +942,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "しばらくの{keep:01}間、{speed:03}{delay}{speed:7F}{nl}北村と工藤{keep:01}は、{speed:03}{delay}{speed:7F}森の中を歩き続け{keep:01}た。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}人影はおろ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}動物の姿すら見あたらな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "For some time, Kitamura and Kudo went on walking through the forest. But they saw no sign of any animals, let alone people.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}…さすが{keep:01}に、{speed:03}{delay}{speed:7F}これだけ広いと{nl}今日中に手がかりを探すのは{nl}辛いです{keep:01}ね。{waitline}手分けして探しま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}私{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}こっちを探しますか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}北村{keep:01}さんは{keep:01}そっちをお願いしま{keep:01}す」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"...The place is so vast, it really will be hard to find any clues before the day is out.{waitline}Let's split up and search. I'll look over here, Kitamura-san, so please take that side.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -972,8 +972,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}言っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}工藤は森の奥へと姿を消し{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With that, Kudo disappeared into the depths of the forest.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -987,8 +987,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "それからしばらく{keep:01}は、{speed:03}{delay}{speed:7F}{nl}北村{keep:01}は、{speed:03}{delay}{speed:7F}１人で森の中を歩き{keep:01}回っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}だ{keep:01}が、{speed:03}{delay}{speed:7F}やはり人影は見えな{keep:01}い。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "For a while after that, Kitamura walked around the forest by himself. But still there was no one to be seen.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1002,8 +1002,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（{indent}…ここへ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}誰も来ていないので{keep:02}は？）{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(...Maybe nobody ever came here at all?){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1017,8 +1017,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…ふ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんな考えが北村の頭に浮か{keep:01}ぶ。{speed:05}{delay}{speed:7F}{nl}その時…{keep:01}…{speed:03}{delay}{speed:7F}！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...The thought suddenly crossed Kitamura's mind. And at that moment...!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1032,8 +1032,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村の前方にある茂みの陰{keep:01}で、{speed:03}{delay}{speed:7F}{nl}何かが{keep:01}光っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Something glinted in the shadow of the bushes ahead of Kitamura.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1047,8 +1047,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（…何{keep:02}じゃ、{speed:03}{delay}{speed:7F}あ{keep:03}りゃ？）{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(...What in blazes is that?){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（…これ{keep:01}は、{speed:03}{delay}{speed:7F}万年{keep:02}筆{speed:03}{delay}{speed:7F}？）{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(...Is this a fountain pen?){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1077,8 +1077,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{keep:01}は、{speed:03}{delay}{speed:7F}その光る物を手に取る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}丹念に調べ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura picked up the gleaming object and examined it carefully.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1092,8 +1092,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（{indent}やはり万年筆{keep:02}じゃ。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}も、{speed:03}{delay}{speed:7F}一目でわかる高級品の{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}ペン軸にイニ{keep:01}シャルが{keep:01}入ってい{keep:01}る。{waitline}{pair}『{indent}Ｓ・{keep:01}Ｉ』{unindent}{keep:01}…？{speed:05}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}Ｉ』{unindent}{keep:01}は、{speed:03}{delay}{speed:7F}一条の{pair}『{indent}{keep:01}Ｉ』{unindent}{keep:02}じゃ！{speed:03}{delay}{speed:7F}{nl}そう{keep:02}じゃ、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}一条グ{keep:01}ルー{keep:01}プ』{unindent}の御曹{keep:01}司。{waitline}確か彼の名前は{pair}『{indent}一条省吾』{keep:01}{unindent}！{speed:03}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}彼の物に相違な{keep:01}い{bang}{speed:03}{delay}{speed:7F}{waitline}…ということ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}ツ{keep:01}アー{keep:01}客』{unindent}の一行{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここを{keep:01}通ったのに違いないわ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}…{keep:01}じゃ{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}いったいどこへ…{keep:02}…？）{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(It's a fountain pen, sure enough. And a fancy one, you can tell at a glance... There's initials on the barrel.{waitline}'S.I.'...?{beat:057} The 'I' is for Ichijo! That's it, the son and heir of the 'Ichijo Group'.{waitline}His name was 'Shogo Ichijo', if I recall! This has gotta be his!!{waitline}...Which means the 'tour party' must've come through here. ...But where in the world did they go...?){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1107,8 +1107,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{keep:01}が、{speed:03}{delay}{speed:7F}そう{keep:01}思った瞬間{keep:01}…！{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The very moment that thought crossed Kitamura's mind...!{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "ふい{keep:01}に、{speed:03}{delay}{speed:7F}けたたましい悲鳴{keep:01}が、{speed:03}{delay}{speed:7F}{nl}森の中に響き{keep:01}渡っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Without warning, a piercing scream rang out through the forest.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1137,8 +1137,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（{indent}今の悲鳴は…{keep:01}…{interrobang}{speed:03}{delay}{speed:7F}{nl}まさか…{speed:03}{delay}{speed:7F}工藤{keep:03}さん{bang}）{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(That scream just now...!? Don't tell me... Kudo-san!!){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1152,8 +1152,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{keep:01}は、{speed:03}{delay}{speed:7F}弾かれたよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}声のした方へ{keep:01}走っ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura sprang into action and ran toward the sound of the scream.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1167,8 +1167,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そこ{keep:01}に、{speed:03}{delay}{speed:7F}工藤はい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}腰が抜けて立てないの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}地面の上にペタリと座り{keep:01}込んでい{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...And there was Kudo, sitting on the ground as if his legs had given out and he couldn't stand.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}その工藤の前には…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...And in front of Kudo...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1197,8 +1197,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}{keep:01}ミ、{speed:03}{delay}{speed:7F}{keep:01}ミ、{speed:03}{delay}{speed:7F}{keep:01}ミ、{speed:03}{delay}{speed:7F}ミ{keep:01}イ、{speed:03}{delay}{speed:7F}ミイラ{keep:01}だ！{speed:03}{delay}{speed:7F}{nl}ミイラが…{keep:02}…{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"M-M-M-Mu, Mummy! It's a mummy...!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1212,8 +1212,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "あごの震えが止まら{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}歯がガチガチと耳障りな音をた{keep:01}て、{speed:03}{delay}{speed:7F}{nl}自分の顔が恐怖で引き{keep:01}つっていくのが{nl}{keep:01}はっきりとわか{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "His jaw wouldn't stop trembling, and his teeth chattered with a grating noise. He could clearly feel his own face growing taut with fear.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1227,8 +1227,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}まさか……{wait}迷いの森が本当に…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}そんな…{speed:03}{delay}{speed:7F}バカな…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}ここは…人食いの森……{speed:03}{delay}{speed:7F}で…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"It can't be...{wait} The Forest of the Lost really is... No... That's absurd... This is... the Man-Eating Forest... and...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1242,8 +1242,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}言っ{keep:01}て、{speed:03}{delay}{speed:7F}工藤が振り{keep:01}返っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その顔{keep:01}も、{speed:03}{delay}{speed:7F}恐怖に引き{keep:01}つってい{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "With those words, Kudo turned around. His face, too, was twisted with fear.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1257,8 +1257,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}（…人食いの森…{keep:02}…？）{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}(...Man-Eating Forest...?){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1272,8 +1272,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}{keep:01}く、{speed:03}{delay}{speed:7F}工藤{keep:01}さん{keep:01}…！{speed:03}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}何と{keep:01}言ったかね{keep:01}…{interrobang}{waitline}人食いの{keep:01}森ってどういうことか{keep:01}ね{interrobang}{speed:03}{delay}{speed:7F}{nl}工藤{keep:01}さん{keep:01}…！{speed:03}{delay}{speed:7F}{nl}{keep:01}あんたは何を{keep:01}知っと{keep:01}るんです{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"K-Kudo-san...! What was that you said just now...!?{waitline}What's this about a Man-Eating Forest!? Kudo-san...! What is it you know!?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}迷いの森…{speed:05}{delay}{speed:7F}人食い……{speed:05}{delay}{speed:7F}の…{speed:05}{delay}{speed:7F}{keep:01}り。{speed:05}{delay}{speed:7F}{nl}帰ら……{speed:05}{delay}{speed:7F}ず……{speed:05}{delay}{speed:7F}も…{speed:05}{delay}{speed:7F}り……{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Forest of the Lost... Man-Eating... For...est. Forest... of... No... Re...turn...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}工藤{keep:01}さん…{speed:03}{delay}{speed:7F}工藤{keep:03}さん{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Kudo-san... Kudo-san!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1317,8 +1317,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "謎の女{nl}{pair}「{indent}迷いの森{keep:01}は、{speed:05}{delay}{speed:7F}人食いの{keep:01}森。{speed:06}{delay}{speed:7F}{nl}迷いの森{keep:01}は、{speed:05}{delay}{speed:7F}帰らずの{keep:01}森」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Mysterious Woman{nl}\"The Forest of the Lost is the Man-Eating Forest. The Forest of the Lost is the Forest of No Return.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1332,8 +1332,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "いつのまに現れたの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}北村と工藤の目の前{keep:01}に、{speed:03}{delay}{speed:7F}{nl}１人の女が{keep:01}立ってい{keep:01}た。{speed:03}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{speed:7F}　{nl}左腕に巻かれた包帯の白さ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}奇妙に目立{keep:01}つ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "A woman was standing right in front of Kitamura and Kudo. When she had appeared, they could not say.{beat:038} The whiteness of the bandage wrapped around her left arm stood out strangely.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "謎の女{nl}{pair}「{indent}迷いの森{keep:01}は、{speed:05}{delay}{speed:7F}人食いの{keep:01}森。{speed:06}{delay}{speed:7F}{nl}迷いの森{keep:01}は、{speed:05}{delay}{speed:7F}帰らずの{keep:01}森」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Mysterious Woman{nl}\"The Forest of the Lost is the Man-Eating Forest. The Forest of the Lost is the Forest of No Return.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1362,8 +1362,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女{keep:01}は、{speed:03}{delay}{speed:7F}か細い声で歌うように呟く{keep:01}と、{speed:03}{delay}{speed:7F}{nl}音も立てず{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}ゆっくりと歩み{keep:01}寄って来{keep:01}る。{speed:03}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{speed:7F}　{nl}……する{keep:01}と、{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Murmuring in a frail, singsong voice, the woman came slowly toward them without making a sound.{beat:038} ...And then,{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1377,8 +1377,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}{keep:01}ギ、{speed:03}{delay}{speed:7F}{keep:0C}ギャァァァァァァァァァッ！{speed:03}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Kudo{nl}\"Gy-Gyaaaaaaaaaaah!{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1392,8 +1392,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}く、{speed:03}{delay}{speed:7F}来る{keep:03}なぁ{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "S-Stay away from me!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1407,8 +1407,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう叫ぶやいな{keep:01}や、{speed:03}{delay}{speed:7F}工藤{keep:01}は、{speed:03}{delay}{speed:7F}{nl}一目散に走り{keep:01}去ってし{keep:01}まっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "No sooner had he screamed this than Kudo fled as fast as his legs would carry him.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1422,8 +1422,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}{keep:01}く、{speed:03}{delay}{speed:7F}工藤{keep:04}さんっ{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"K-Kudo-san!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1437,8 +1437,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{keep:01}も、{speed:03}{delay}{speed:7F}慌てて工藤を追おうとするが{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura, too, hurriedly tried to go after Kudo, but{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "張り出した木の根に足を取ら{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}その場に倒れ{keep:01}込んでし{keep:01}まっ{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "his foot caught on a jutting tree root, and he fell to the ground right there.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1467,8 +1467,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}あ…{speed:05}{delay}{speed:7F}ああ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Ah... Aah...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1482,8 +1482,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "倒れて身動きが取れない北村{keep:01}に、{speed:03}{delay}{speed:7F}{nl}不気味な女が１歩{speed:05}{delay}{speed:7F}１歩{speed:05}{delay}{speed:7F}近づいて来{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura lay where he had fallen, unable to move, as the eerie woman came closer, one step at a time.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1497,8 +1497,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "謎の女{nl}{pair}「{indent}うふふふふふふ…{speed:03}{delay}{speed:7F}見たわ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}…ここ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}私と直樹{keep:01}さんの秘密の場所なの{keep:01}よ。{waitline}私と直樹{keep:01}さん以外の人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここにいてはいけないのよ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}うふうふふふふふふ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Mysterious Woman{nl}\"Heeheeheeheeheehee... You saw, didn't you? ...This is a secret place that belongs to Naoki-san and me.{waitline}No one but Naoki-san and me is allowed to be here... Heehee, heeheeheeheehee...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1512,8 +1512,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "……見る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}女{keep:01}は、{speed:03}{delay}{speed:7F}その手に人の頭くらい{keep:01}の、{speed:03}{delay}{speed:7F}{nl}大きさの石を抱えてい{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...And then he saw it. The woman was holding a rock in her hands, about the size of a human head.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1527,8 +1527,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}{keep:01}な、{speed:03}{delay}{speed:7F}{keep:01}なん{keep:01}なん{keep:02}じゃ、{speed:03}{delay}{speed:7F}{nl}{keep:01}あんた{keep:03}はっ{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"Wh-What in blazes are you!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1542,8 +1542,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "謎の女{nl}{pair}「{indent}うふふふふふふ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}あなたは直樹{keep:01}さん{keep:01}じゃない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}だか{keep:01}ら、{speed:03}{delay}{speed:7F}ここにいてはいけない{keep:01}の。{waitline}あなたは私{keep:01}じゃない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}だか{keep:01}ら、{speed:03}{delay}{speed:7F}今すぐ消えて{keep:01}ちょうだ{keep:01}い。{waitline}私と直樹{keep:01}さん以外の人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここにいてはいけな{keep:01}いんだから{keep:01}…。{speed:05}{delay}{speed:7F}{nl}うふうふふふふふふ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Mysterious Woman{nl}\"Heeheeheeheeheehee... You're not Naoki-san. So you're not allowed to be here.{waitline}You're not me. So please disappear, right now.{waitline}Because no one but Naoki-san and me is allowed to be here... Heehee, heeheeheeheehee...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1557,8 +1557,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}た…{speed:03}{delay}{speed:7F}たすけ…{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"H... Help...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1572,8 +1572,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "女は北村の頭上{keep:01}に、{speed:03}{delay}{speed:7F}{nl}その石を振り下ろし{keep:01}た。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The woman brought the rock down on Kitamura's head.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1587,8 +1587,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "謎の女{nl}{pair}「{indent}うふふふふ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}ここ{keep:01}は、{speed:03}{delay}{speed:7F}私と直樹{keep:01}さんだけ{keep:01}の、{speed:03}{delay}{speed:7F}{nl}秘密の場所なのよ{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Mysterious Woman{nl}\"Heeheeheehee... This is a secret place, just for Naoki-san and me...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1602,8 +1602,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "謎の女{nl}{pair}「{indent}うふふふふ…{speed:03}{delay}{speed:7F}うふうふふふふふ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}邪魔する人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}みんな{keep:01}死ん{keep:01}じゃえばいいの{keep:01}よ」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Mysterious Woman{nl}\"Heeheeheehee... Heehee, heeheeheehee... Everyone who gets in our way can just die.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "謎の女{nl}{pair}「{indent}{keep:01}死ん{keep:01}じゃ{keep:01}え！{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Mysterious Woman{nl}\"Just die!{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,8 +1632,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}死ん{keep:01}じゃえ{keep:01}…！{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Just die...!{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1647,8 +1647,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}死ん{keep:01}じゃ{keep:01}え！{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Just die!{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1662,8 +1662,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}死ん{keep:01}じゃ{keep:04}えぇぇぇっ{keep:02}…！」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Just diiiiie...!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1677,8 +1677,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}…これ{speed:05}{delay}{speed:7F}…だから{speed:05}{delay}{speed:7F}…都会の…{speed:05}{delay}{speed:7F}人間は{keep:01}…」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Kitamura{nl}\"...This... is why... city... folk...\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1692,8 +1692,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1707,8 +1707,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

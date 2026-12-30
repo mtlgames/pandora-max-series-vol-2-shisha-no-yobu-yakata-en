@@ -10,8 +10,8 @@
    "box": "last_one",
    "max": 10,
    "jp": "残り{xy:2E00}枚",
-   "en": "",
-   "status": "todo",
+   "en": "Left{xy:2E00}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "last_one",
    "max": 2,
    "jp": "／",
-   "en": "",
-   "status": "todo",
+   "en": "/",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "last_one",
    "max": 4,
    "jp": "回戦",
-   "en": "",
-   "status": "todo",
+   "en": "Round",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "last_one",
    "max": 10,
    "jp": "ＲＯＵＮＤ",
-   "en": "",
-   "status": "todo",
+   "en": "ROUND",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "last_one",
    "max": 2,
    "jp": "Ｐ",
-   "en": "",
-   "status": "todo",
+   "en": "P",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "last_one",
    "max": 6,
    "jp": "Ｗｉｎ",
-   "en": "",
-   "status": "todo",
+   "en": "Win",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "last_one",
    "max": 60,
    "jp": "リタイアしますか？{xy:0010}△ボタン　リタイア{xy:0020}□ボタン　続ける",
-   "en": "",
-   "status": "todo",
+   "en": "Quit?{xy:0010}△: Quit{xy:0020}□: Go on",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "last_one",
    "max": 10,
    "jp": "Ｔａｋｅ２",
-   "en": "",
-   "status": "todo",
+   "en": "Take 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -114,8 +114,8 @@
    "box": "last_one",
    "max": 10,
    "jp": "Ｔａｋｅ３",
-   "en": "",
-   "status": "todo",
+   "en": "Take 3",
+   "status": "done",
    "notes": ""
   },
   {
@@ -127,8 +127,8 @@
    "box": "rules",
    "max": 1366,
    "jp": "『ラストワン』とは４人対戦の{nl}カードゲームです。{nl}時計回りに、前の人が出したカードと{nl}『同じマークのカード』か『同じ数のカード』を{nl}１枚ずつ出します。{page}そして、手持ちのカード全てを一番最初に{nl}処分した人が勝者となります。{nl}出せるカードがない人は罰として手持ちの{nl}カードが１枚追加され上がりが遠のきますし、{nl}カードが少なければ勝利への駆け引きが{nl}難しくなります。{page}{color:04}特殊カード{color:07}：{nl}『ラストワン』には、{nl}様々な特殊カードが存在します。{nl}これらをうまく利用してください。{nl}（特殊カードは相手も使ってくるので御用心）{page}{color:04}８{color:07}：{nl}特殊カードを除く全ての役割をはたす{nl}オールマイティ・カードです。{nl}{color:04}Ｑ{color:07}：{nl}順番を逆回りにするカードです。{nl}{color:04}Ｊ{color:07}：{nl}自分の次の人を１回休みにするカードです。{page}{color:04}２{color:07}：{nl}次の人の手持ちカードを２枚加えさせ、{nl}１回休みにするカードです。{nl}ただし、効果を受ける人が『２』のカードを{nl}持っていたら、{nl}効果は２＋２＝４枚に強化されて、そのさらに次の人へ回ります。{page}{color:04}３{color:07}：{nl}『２』と似たカードです。{nl}次の人の手持ちカードを３枚加えさせ、{nl}１回休みにします。{nl}ただし、効果を受ける人が『３』のカードを{nl}持っていたら、{nl}効果は３＋３＝６枚と強化されて、そのさらに次の人へ回ります。{page}{color:04}このゲームの勝利条件{color:07}：{nl}４回戦終了時のスコアが１番高い者が勝利。{nl}（各ステージ・４回戦）{page}{color:04}操作方法{color:07}：{nl}方向キー・上下…カードのページ切り換え{nl}方向キー・左右…カーソルの移動{nl}○ボタン…カードを出す{nl}×ボタン…カードを引く{nl}ＳＴＡＲＴボタン…リタイア{page}",
-   "en": "",
-   "status": "todo",
+   "en": "'Last One' is a card game for four players. Going clockwise, each player plays one card of the 'same suit' or the 'same number' as the card played before it.{page}The first player to get rid of every card in hand wins. Anyone who can't play takes one more card as a penalty and gets further from going out. And the fewer cards you hold, the harder it is to maneuver for the win.{page}{color:04}Special Cards{color:07}:{nl}'Last One' has a variety of special cards. Put them to good use. (Your opponents use them too, so be careful.){page}{color:04}8{color:07}:{nl}A wild card that can stand in for anything except the special cards.{nl}{color:04}Q{color:07}:{nl}Reverses the order of play.{nl}{color:04}J{color:07}:{nl}The player after you misses a turn.{page}{color:04}2{color:07}:{nl}The next player takes 2 more cards and misses a turn. But if that player is holding a '2,' the effect grows to 2 + 2 = 4 cards and passes to the player after them.{page}{color:04}3{color:07}:{nl}Similar to '2.' The next player takes 3 more cards and misses a turn. But if that player is holding a '3,' the effect grows to 3 + 3 = 6 cards and passes to the player after them.{page}{color:04}How to Win{color:07}:{nl}The player with the highest score after 4 rounds wins. (Each stage has 4 rounds.){page}{color:04}Controls{color:07}:{nl}Up/Down: change the card page{nl}Left/Right: move the cursor{nl}○: play a card{nl}×: draw a card{nl}START: quit{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -140,8 +140,8 @@
    "box": "rules",
    "max": 1270,
    "jp": "『ラストワン』とは４人対戦の{nl}カードゲームです。{nl}時計回りに、前の人が出したカードと{nl}『同じマークのカード』か『同じ数のカード』を{nl}１枚ずつ出します。{page}そして、手持ちのカード全てを一番最初に{nl}処分した人が勝者となります。{nl}出せるカードがない人は罰として手持ちの{nl}カードが１枚追加され上がりが遠のきますし、{nl}カードが少なければ勝利への駆け引きが{nl}難しくなります。{page}{color:04}特殊カード{color:07}：{nl}『ラストワン』には、{nl}様々な特殊カードが存在します。{nl}これらをうまく利用してください。{nl}（特殊カードは相手も使ってくるので御用心）{page}{color:04}８{color:07}：{nl}特殊カードを除く全ての役割をはたす{nl}オールマイティ・カードです。{nl}{color:04}Ｑ{color:07}：{nl}順番を逆回りにするカードです。{nl}{color:04}Ｊ{color:07}：{nl}自分の次の人を１回休みにするカードです。{page}{color:04}２{color:07}：{nl}次の人の手持ちカードを２枚加えさせ、{nl}１回休みにするカードです。{nl}ただし、効果を受ける人が『２』のカードを{nl}持っていたら、{nl}効果は２＋２＝４枚に強化されて、そのさらに次の人へ回ります。{page}{color:04}３{color:07}：{nl}『２』と似たカードです。{nl}次の人の手持ちカードを３枚加えさせ、{nl}１回休みにします。{nl}ただし、効果を受ける人が『３』のカードを{nl}持っていたら、{nl}効果は３＋３＝６枚と強化されて、そのさらに次の人へ回ります。{page}{color:04}操作方法{color:07}：{nl}方向キー・上下…カードのページ切り換え{nl}方向キー・左右…カーソルの移動{nl}○ボタン…カードを出す{nl}×ボタン…カードを引く{nl}ＳＴＡＲＴボタン…リタイア{page}",
-   "en": "",
-   "status": "todo",
+   "en": "'Last One' is a card game for four players. Going clockwise, each player plays one card of the 'same suit' or the 'same number' as the card played before it.{page}The first player to get rid of every card in hand wins. Anyone who can't play takes one more card as a penalty and gets further from going out. And the fewer cards you hold, the harder it is to maneuver for the win.{page}{color:04}Special Cards{color:07}:{nl}'Last One' has a variety of special cards. Put them to good use. (Your opponents use them too, so be careful.){page}{color:04}8{color:07}:{nl}A wild card that can stand in for anything except the special cards.{nl}{color:04}Q{color:07}:{nl}Reverses the order of play.{nl}{color:04}J{color:07}:{nl}The player after you misses a turn.{page}{color:04}2{color:07}:{nl}The next player takes 2 more cards and misses a turn. But if that player is holding a '2,' the effect grows to 2 + 2 = 4 cards and passes to the player after them.{page}{color:04}3{color:07}:{nl}Similar to '2.' The next player takes 3 more cards and misses a turn. But if that player is holding a '3,' the effect grows to 3 + 3 = 6 cards and passes to the player after them.{page}{color:04}Controls{color:07}:{nl}Up/Down: change the card page{nl}Left/Right: move the cursor{nl}○: play a card{nl}×: draw a card{nl}START: quit{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -153,8 +153,8 @@
    "box": "rules",
    "max": 352,
    "jp": "いいかぁ、よ～く聞けよ。{nl}今までお前さんは、１ステージ４ラウンド制という各ステージ終了までに得た点数{nl}が１番高い奴の勝ちってルールでやってきたわけだ。{nl}たが、今回から『先に３回上がった奴』が勝ちという内容に変更だ。{page}４人の内の誰かが先に３回上がればいいって訳よ。ただし、それまでは{nl}ラウンド無制限で続くから覚悟しとけよぉ。{nl}それじゃ、準備はいいかぁ？{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Awright, listen up good. So far, each stage was 4 rounds, and whoever had the most points at the end of it won. But starting this time, the rule's changed to 'first to go out 3 times' wins.{page}So one of you four just has to go out 3 times first, see? Only, the rounds keep comin' with no limit till then, so brace yourself. Well, you ready?{page}",
+   "status": "done",
    "notes": ""
   }
  ]

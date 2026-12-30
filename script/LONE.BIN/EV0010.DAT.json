@@ -10,8 +10,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『悪いのう、勝たせてもろうてぇ{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Sorry about that, me winning and all.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "event",
    "max": 511,
    "jp": "…あれ、あいつらは？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "...Huh? Where'd they go?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『あれ、いつの間にか{nl}いなくなってる…』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'Huh, they disappeared before I knew it...'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『あいつら一体なんやったんや？』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'What the heck was with those guys?'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -62,8 +62,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『さあ…{nl}でも葵さんってすごい美人だったなあ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'Who knows... But Aoi-san was incredibly beautiful.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『確かにの。{page}だけど舞子とかいうナイスバディな{nl}姉ちゃんも捨てがたいでぇ』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Can't argue there.{page}But that Maiko gal with the knockout body is hard to pass up, too.'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "box": "event",
    "max": 511,
    "jp": "ダイク：『でも、{nl}清楚な感じの葵さんの方が…』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Daiku: 'But Aoi-san has that pure, graceful air, so I'd rather...'{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -101,8 +101,8 @@
    "box": "event",
    "max": 511,
    "jp": "チコ：『はいはいわかったから、{nl}邪魔が入らんうちに早よう行こうや』{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Chico: 'Yeah, yeah, I get it. Let's get going before somebody else butts in.'{page}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "box": "name_entry",
    "max": 24,
    "jp": "{clear}{color:07}かな{color:01}　カナ　英数",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{color:07}ABC{color:01} abc 123",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "name_entry",
    "max": 27,
    "jp": "{clear}{color:01}かな{color:07}　カナ{color:01}　英数",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{color:01}ABC{color:07} abc{color:01} 123",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "name_entry",
    "max": 24,
    "jp": "{clear}{color:01}かな　カナ{color:07}　英数",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{color:01}ABC abc{color:07} 123",
+   "status": "done",
    "notes": ""
   },
   {
@@ -325,8 +325,8 @@
    "box": "name_entry",
    "max": 149,
    "jp": "{clear}{spacing:FF}{font:00}{color:04}○{color:07}：入力　{color:01}×{color:07}：後退　{color:02}△{color:07}：挿入　{color:05}□{color:07}：削除{nl}{font:FF}{spacing:FE}ＳＴＡＲＴ{font:00}{spacing:FC}：{spacing:FF}決定{font:FF}　{font:00}{L1}＆{R1}：{font:FF}カーソル　{font:00}{L2}＆{R2}：文字種",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{spacing:FF}{font:00}{color:04}○{color:07}:Add {color:01}×{color:07}:Back {color:02}△{color:07}:Insert {color:05}□{color:07}:Del{nl}{font:FF}{spacing:FE}START{font:00}{spacing:FC}:{spacing:FF}OK{font:FF} {font:00}{L1}&{R1}:{font:FF}Cursor {font:00}{L2}&{R2}:Set",
+   "status": "done",
    "notes": ""
   },
   {
@@ -338,8 +338,8 @@
    "box": "name_entry",
    "max": 85,
    "jp": "{clear}{spacing:FF}{color:04}○{color:07}：入力　{color:01}×{color:07}：後退　{color:02}△{color:07}：変換　{color:05}□{color:07}：無変換{nl}{L2}＆{R2}：文字種",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{spacing:FF}{color:04}○{color:07}:Add {color:01}×{color:07}:Back {color:02}△{color:07}:Convert {color:05}□{color:07}:Keep{nl}{L2}&{R2}: Letter set",
+   "status": "done",
    "notes": ""
   },
   {
@@ -351,8 +351,8 @@
    "box": "name_entry",
    "max": 71,
    "jp": "{clear}{spacing:FF}{color:04}○{color:07}：確定　{color:01}×{color:07}：取消　{color:02}△{color:07}：変換　{color:05}□{color:07}：無変換{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}{spacing:FF}{color:04}○{color:07}:OK {color:01}×{color:07}:Undo {color:02}△{color:07}:Convert {color:05}□{color:07}:Keep{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "box": "name_entry",
    "max": 34,
    "jp": "無効な名前です{nl}再入力してください",
-   "en": "",
-   "status": "todo",
+   "en": "Invalid name.{nl}Please re-enter it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -377,8 +377,8 @@
    "box": "name_entry",
    "max": 52,
    "jp": "よろしいですか？{nl}{color:04}○{color:07}：はい　　{color:01}×{color:07}：いいえ",
-   "en": "",
-   "status": "todo",
+   "en": "Is this all right?{nl}{color:04}○{color:07}: Yes  {color:01}×{color:07}: No",
+   "status": "done",
    "notes": ""
   }
  ]

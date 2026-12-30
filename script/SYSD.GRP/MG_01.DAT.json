@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{given:00}{nl}{pair}「{indent}いやあ…{nl}　私の勝ちです{keep:01}ね。{speed:05}{delay}{speed:7F}すいま{keep:02}せん」{unindent}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00}{nl}\"Well, well... It looks like I win. Sorry about that.\"{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{nl}{pair}「{indent}すごいです{keep:01}わ、{speed:03}{delay}{speed:7F}{family:00}{keep:02}さん」{unindent}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi{nl}\"That was wonderful, {family:00}-san.\"{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "省吾{nl}{pair}「{indent}{keep:03}チェッ！{speed:05}{delay}{speed:7F}{nl}　やられち{keep:01}まった{keep:02}か{bang}」{unindent}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo{nl}\"Tch! Ya got me!!\"{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "舞子{nl}{pair}「{indent}…あ～{keep:01}あ。{speed:05}{delay}{speed:7F}{nl}　あたしの予定だ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}こんなはず{keep:01}じゃ{nl}　な{keep:01}かっ{keep:01}たんだけど{keep:02}なぁ」{unindent}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko{nl}\"...Awww. This so wasn't how I had it planned.\"{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "省吾{nl}{pair}「{indent}{keep:01}よっ{keep:02}しゃ！{speed:05}{delay}{speed:7F}{nl}　俺の勝ちだ{keep:02}ぜ{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo{nl}\"Hell yeah! I win!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{nl}{pair}「{indent}すごいです{keep:01}わ、{speed:03}{delay}{speed:7F}一条{keep:02}さん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi{nl}\"That was wonderful, Ichijo-san.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "舞子{nl}{pair}「{indent}あたしの予定だ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}こんなはず{keep:01}じゃ{nl}　な{keep:01}かっ{keep:01}たんだけど{keep:02}なぁ。{speed:05}{delay}{speed:7F}{nl}　さす{keep:01}が、{speed:03}{delay}{speed:7F}{keep:02}ショーゴだ{keep:01}ね」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko{nl}\"This so wasn't how I had it planned. That's my Shogo for you.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{given:00}{nl}{pair}（あ～{keep:01}あ、{speed:03}{delay}{speed:7F}勝てな{keep:01}かったか{keep:01}…）{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00}{nl}(Oh, well. Couldn't pull off a win...){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "舞子{nl}{pair}「{indent}決ま{keep:01}り！{speed:05}{delay}{speed:7F}{nl}　あたしの勝ち{keep:02}よ{bang}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko{nl}\"That settles it! I win!!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{nl}{pair}「{indent}すごいです{keep:01}わ、{speed:03}{delay}{speed:7F}植田{keep:02}さん」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi{nl}\"That was wonderful, Ueda-san.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "省吾{nl}{pair}「{indent}{keep:03}チェッ！{speed:05}{delay}{speed:7F}{nl}　やられち{keep:01}まった{keep:01}か{bang}{nl}　さすがだ{keep:01}な、{speed:03}{delay}{speed:7F}マ{keep:01}イ！{speed:05}{delay}{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo{nl}\"Tch! Ya got me!! That's my Mai!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{given:00}{nl}{pair}（あ～{keep:01}あ、{speed:03}{delay}{speed:7F}勝てな{keep:01}かったか{keep:01}…）{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00}{nl}(Oh, well. Couldn't pull off a win...){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{nl}{pair}「{indent}…あ{keep:01}ら？{speed:05}{delay}{speed:7F}{nl}　私の勝ち…です{keep:01}か？{speed:05}{delay}{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi{nl}\"...Oh? Have I... won?\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "舞子{nl}{pair}「{indent}葵{keep:01}さんて{keep:01}ば、{speed:03}{delay}{speed:7F}強い{keep:03}じゃん！{speed:05}{delay}{speed:7F}」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Maiko{nl}\"Wow, Aoi-san, you're, like, really good!\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "省吾{nl}{pair}「{indent}{keep:01}すっか{keep:01}り、{speed:03}{delay}{speed:7F}やられち{keep:01}まった{keep:01}な」{unindent}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "Shogo{nl}\"Damn, you wiped the floor with us.\"{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{given:00}{nl}{pair}（あ～{keep:01}あ、{speed:03}{delay}{speed:7F}勝てな{keep:01}かったか{keep:01}…）{page}",
-   "en": "",
-   "status": "todo",
+   "en": "{given:00}{nl}(Oh, well. Couldn't pull off a win...){page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -252,8 +252,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

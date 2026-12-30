@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "マイケル　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Michael",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "貴様の様な下賎の輩に、負けるわけにはいかんな　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "I cannot lose to a lowborn wretch like you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "ほ、本気を出さなかっただけだ、いい気になるなよ一般庶民！　　",
-   "en": "",
-   "status": "todo",
+   "en": "I-I merely held back! Don't get cocky, commoner!",
+   "status": "done",
    "notes": ""
   }
  ]

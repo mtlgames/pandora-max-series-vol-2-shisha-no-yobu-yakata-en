@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "残業で{keep:01}すっかり遅く{keep:01}なってし{keep:01}まった私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}街灯もまばらな夜道を急いでいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}いつも通る十字路に差しか{keep:01}かったときで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}突然車がもの凄いス{keep:01}ピードで{nl}右折してきまし{keep:01}た。{speed:04}{delay}{speed:7F}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "I'd been working overtime until very late, and I was hurrying home along a dark road with only a few scattered streetlights. I had just come to the intersection I always pass through. Suddenly, a car came around the corner, turning right at a tremendous speed.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "私は慌てて道の端に飛び退{keep:01}き、{speed:03}{delay}{speed:7F}{nl}車が通り過ぎるのを{keep:02}ギュッと目を閉じて{nl}待ちまし{keep:01}た。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}車の通る気配も止まる気配も{nl}ありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}恐る恐る目を開ける{keep:01}と、{speed:03}{delay}{speed:7F}街灯が{keep:01}ぼんやりと{nl}辺りを照らしているだけ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}車は忽然と消えていまし{keep:01}た。{page}私の膝はガクガクと震えまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その場所では何年か{keep:01}前、{speed:03}{delay}{speed:7F}夜中にス{keep:01}ピードを{nl}出しすぎて右折し損{keep:01}なった車が{nl}壁に激突{keep:01}し、{speed:03}{delay}{speed:7F}運転手が亡くなるという事故が{nl}起きていたので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}この十字路では以前から{pair}「{indent}出{keep:01}る」{unindent}という噂が{nl}{keep:01}あったのです{keep:01}が、{speed:03}{delay}{speed:7F}まさか私までこのような{nl}体験をするとは思いも寄りま{keep:01}せんでし{keep:01}た。{page}それ以{keep:01}来、{speed:03}{delay}{speed:7F}{nl}私は別の道を通るようになりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}最近でも時{keep:01}々、{speed:03}{delay}{speed:7F}あの十字路の噂を{nl}耳にすることがありま{keep:01}す。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "I leaped to the side of the road in a panic, shut my eyes tight, and waited for the car to go by.{page}But I didn't hear it go by, and I didn't hear it stop, either. I timidly opened my eyes. There was only the hazy glow of the streetlight all around me. The car had vanished into thin air.{page}My knees shook uncontrollably. Some years ago, on that very spot, a car going too fast in the middle of the night had failed to make the right turn and smashed into the wall, and the driver had been killed. There had long been rumors that this intersection was haunted, but I never dreamed that I would go through something like this myself.{page}Ever since then, I've taken a different road. Even now, I still hear the rumors about that intersection from time to time.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

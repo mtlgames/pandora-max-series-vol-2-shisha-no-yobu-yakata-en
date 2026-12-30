@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "沖縄旅行{keep:01}中、{speed:03}{delay}{speed:7F}{nl}タク{keep:01}シーに{keep:01}乗ったときのこ{keep:01}と。{page}私が東京から来た{nl}{keep:01}ゲーム製作者だと告げる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}ドライ{keep:01}バーの{keep:01}おっ{keep:01}さん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}面白い話をしてくれ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}ウチの息子も{keep:01}ね、{speed:03}{delay}{speed:7F}{nl}い{keep:01}ろんな{keep:01}モンを見るです{keep:01}よ」{unindent}{nl}沖縄には土着の霊的文化が{nl}色濃く{keep:01}残ってい{keep:01}る。{page}今回の旅行がその取材を{nl}兼ねていたのは確かだが{keep:01}…。{page}{pair}「{indent}この{keep:01}前、{speed:03}{delay}{speed:7F}公園{keep:01}で、{speed:03}{delay}{speed:7F}{nl}トイレから出てくる{keep:01}真っ白な女に{nl}追いかけられ{keep:01}たっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}大騒ぎしとりまし{keep:01}た」{unindent}{page}{pair}「{indent}で…{keep:01}…、{speed:03}{delay}{speed:7F}どうし{keep:01}たんです{keep:02}か？」{unindent}{speed:07}{delay}{speed:7F}{nl}{pair}「{indent}次の{keep:01}日、{speed:03}{delay}{speed:7F}そのトイレで{nl}若い女の死体が見つ{keep:01}かったです{keep:01}よ」{unindent}{page}この話は正真正{keep:01}銘、{speed:03}{delay}{speed:7F}{nl}{keep:01}ノン{keep:01}フィク{keep:02}ションであ{keep:01}る。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "This happened when I took a taxi on a trip to Okinawa.{page}When I mentioned that I was a game developer from Tokyo, the old guy who was driving told me an interesting story.{nl}\"My son, y'know, he sees all kinds of things, too.\"{nl}Native spiritual culture is still very much alive in Okinawa.{page}It's true that my trip was partly to research exactly that, but...{page}\"The other day he was making a big fuss, saying a pure white woman came out of the toilets in the park and chased him.\"{page}\"So... what happened?\"{nl}\"Next day, they found a young woman's body in those toilets.\"{page}This story is genuine, honest-to-goodness nonfiction.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

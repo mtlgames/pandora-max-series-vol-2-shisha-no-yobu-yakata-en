@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "私の{keep:01}通っていた小学{keep:01}校。{speed:05}{delay}{speed:7F}{nl}小高い山の上にあ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}校庭の下は大きな墓{keep:01}場。{speed:05}{delay}{speed:7F}{nl}山には戦国時代の武将の首塚まであ{keep:01}る。{page}校庭と校舎の間は長い階{keep:01}段。{speed:05}{delay}{speed:7F}{nl}この階段の数は百八{keep:01}段。{speed:05}{delay}{speed:7F}{nl}実際には百二十段位だ{keep:01}が。{speed:05}{delay}{speed:7F}{nl}百八段になるのは夜中の二時だけなの{keep:01}だ。{page}月夜の{keep:01}晩。{speed:05}{delay}{speed:7F}{nl}百八段に{keep:01}なっている間に{nl}この階段を上りきると{speed:04}{delay}{speed:7F}{nl}開かな{keep:01}かったあの扉が開いてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}その扉はあの世への扉{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}少しでも開けてはいけな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}死の世界へ引きずり込まれるか{keep:01}ら。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The elementary school I went to. It stands on top of a small hill. Below the schoolyard is a big graveyard. On the hill there's even a mound where the head of a warlord from the Warring States period is buried.{page}Between the schoolyard and the school building is a long staircase. It has one hundred and eight steps. Well, really it has around a hundred and twenty. It only has one hundred and eight at two o'clock in the morning.{page}On a moonlit night, if you climb to the top of the staircase while it has one hundred and eight steps, the door that would never open will be standing open. That door leads to the next world. You must not open it any further, not even a little. You'll be dragged into the world of the dead.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

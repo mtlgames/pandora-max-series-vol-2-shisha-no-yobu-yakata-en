@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "たく{keep:01}さんの王国が共存するこの世{keep:01}界。{nl}人々はそれぞれの街や村に別{keep:01}れ、{nl}それぞれの暮らしを{keep:01}営んでいました",
-   "en": "",
-   "status": "todo",
+   "en": "This is a world where many kingdoms exist side by side. Its people lived in their own towns and villages, each going about their own lives.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "この物語{keep:01}は、{nl}点在する{keep:01}そんな小さな村の一つ{nl}{color:06}イフ{keep:01}レー村{color:7F}から始まりま{keep:01}す。",
-   "en": "",
-   "status": "todo",
+   "en": "This story begins in one of the small villages scattered across that world: {color:06}Ifrey Village{color:7F}.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "アルフ{keep:01}レッド{nl}{pair}「{indent}村{keep:01}長、{speed:03}オレ…勇者になるよ{speed:03}・・・・・・{speed:7F}{speed:05}{delay}{speed:7F}{keep:01}だっ{keep:01}て」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "Alfred{nl}\"Chief, {speed:03}I'm... gonna be a hero{speed:03}......{speed:7F}'cause, you know...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -57,8 +57,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}『{indent}モテるというだけで{nl}勇者になることを決意し{keep:02}た！』{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "'He decided to become a hero just because it'd make him popular with the girls!'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -72,8 +72,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "イ{keep:01}リー{keep:01}シャ{nl}{pair}「{indent}大丈夫ですか{keep:02}～？」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "Irisha{nl}\"Are you all riiight?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}イ{keep:01}リー{keep:01}シャ{nl}{pair}「{indent}アルが勇者になるのでした{keep:01}ら、わたくしもついていきます～",
-   "en": "",
-   "status": "todo",
+   "en": "{clear}Irisha{nl}\"If Al is going to become a hero, then I shall come along toooo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{fx3}{color:04}＠{color:7F}{endfx3}",
-   "en": "",
-   "status": "todo",
+   "en": "{fx3}{color:04}@{color:7F}{endfx3}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -117,8 +117,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}『{indent}可愛い顔して全てを{keep:01}ぶっ飛ば{keep:02}す！』{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "'With that cute little face, she blows everything away!'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -147,8 +147,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ターレス{nl}{pair}「{indent}アルフ{keep:01}レッ{keep:01}ド！　この世は{speed:05}{fx2}肉体美{endfx2}{speed:7F}{keep:05}じゃー！！」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "Thales{nl}\"Alfred! What this world needs is {speed:05}{fx2}a beautiful body{endfx2}{speed:7F}!!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -162,8 +162,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}『{indent}肉体美がご自{keep:02}慢！』{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "'Proud of his beautiful body!'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}フォル{keep:01}キュアス{nl}{pair}「{indent}アルフ{keep:01}レッ{keep:01}ド、{nl}お前より私の方が勇者にふさわし{keep:02}い！」{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "Forcius{nl}\"Alfred, I am far more worthy of being the hero than you!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}『{indent}勇者に{keep:01}とって不足な{keep:02}し！』{unindent}",
-   "en": "",
-   "status": "todo",
+   "en": "'A worthy opponent for any hero!'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "モテるとだまされ旅に出{keep:01}た、{nl}見習い勇者アルフ{keep:01}レッドを待つものは{nl}栄えある未{keep:01}来？",
-   "en": "",
-   "status": "todo",
+   "en": "Tricked into a journey by the promise of popularity, does a glorious future await the apprentice hero Alfred?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -222,8 +222,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -237,8 +237,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

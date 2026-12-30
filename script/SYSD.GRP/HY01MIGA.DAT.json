@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "私の地元にある{keep:01}トンネル{keep:01}は、{speed:03}{delay}{speed:7F}山の麓にあ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}途中で途切れて空が見える様に{keep:01}なってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}だ{keep:01}が、{speed:03}{delay}{speed:7F}その途切れて空が見える回数が{nl}いつも一定しないとい{keep:01}う。{speed:05}{delay}{speed:7F}{nl}その山は霊園に{keep:01}なってお{keep:01}り、{speed:03}{delay}{speed:7F}{nl}そこに眠る霊の仕業だと言う噂も…{keep:01}…。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "There's a tunnel in my hometown, at the foot of a mountain, with gaps along the way where it breaks off and you can see the sky. But they say that the number of times you see the sky through those gaps is never the same. The mountain is a cemetery, and there are rumors that it's the work of the spirits who sleep there...{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "小学生の時に祖父が亡くな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}火葬場で焼かれることと{keep:01}なっ{keep:01}た。{speed:06}{delay}{speed:7F}{nl}斎場の広間で大人達は食事を{keep:01}し、{speed:03}{delay}{speed:7F}{nl}わたしは一人で火葬扉の前に{keep:01}立ってい{keep:01}た。{speed:06}{delay}{speed:7F}{page}厳格で{keep:01}おっかな{keep:01}かったが{nl}頭がよく尊敬していた祖{keep:01}父。{speed:06}{delay}{speed:7F}{nl}…子ども心にもひと{keep:01}り、{speed:03}{delay}{speed:7F}{nl}世の諸行無常さをかみしめている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}係員のおじ{keep:01}さんが{keep:01}やってきて{nl}威勢良くこう{keep:01}言っ{keep:01}た。{page}{pair}「{indent}{keep:01}今、{speed:03}{delay}{speed:7F}膝のとこぐらいまで燃えてる{keep:02}よ！」{unindent}{speed:05}{delay}{speed:7F}{nl}　{speed:05}{delay}{speed:7F}…………{speed:05}{delay}{speed:7F}大人{keep:01}なんて嫌い{keep:01}だ。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "My grandfather died when I was in elementary school, and he was to be cremated. While the grown-ups were having their meal in the hall of the funeral home, I stood alone in front of the cremation furnace door.{page}My grandfather was strict and scary, but he was a smart man, and I'd looked up to him. ...Child though I was, I was standing there all alone, reflecting on the impermanence of all things, when one of the workers came over and told me, in a good, hearty voice:{page}\"He's burned up to about his knees now!\"{nl}...I hate grown-ups.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

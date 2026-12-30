@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "○○線{keep:01}は、{speed:03}{delay}{speed:7F}頻繁に人身事故で{nl}ス{keep:01}トップすることで知られていま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}路線のどこかに自殺の名所が{keep:01}あっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}皆そこで自殺を図るからだという{nl}{keep:01}もっぱらの噂で{keep:01}す。{page}私が聞いた話で{keep:01}は、{speed:03}{delay}{speed:7F}そこに立つ{keep:01}と、{speed:03}{delay}{speed:7F}飛び込むのを{keep:01}誘っているような{nl}無数の青白い手が伸びてき{keep:01}て、{speed:03}{delay}{speed:7F}{nl}それを見た人は本人の意思とは関係無{keep:01}く、{speed:03}{delay}{speed:7F}{nl}線路の中に引きずり込まれるのだそうで{keep:01}す。{page}それが本当であるかは知りま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}臆病な私は確認してないからで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}た{keep:01}だ、{speed:03}{delay}{speed:7F}それを確認しに{keep:01}行った私の友人は{nl}{keep:01}帰ってきま{keep:01}せんでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}青白い無数の手の中に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}私の友人の物もあるので{keep:01}しょう{keep:01}か。{page}",
-   "en": "",
-   "status": "todo",
+   "en": "The XX Line is known for constantly shutting down because of people being hit by trains. Rumor has it that there's a famous suicide spot somewhere along the line, and that's where everybody goes to do it.{page}The way I heard it, when you stand there, countless pale hands reach out as if they were inviting you to jump, and whoever sees them gets dragged down onto the tracks, whether they want to go or not.{page}I don't know if it's true. I'm a coward, so I haven't checked. But a friend of mine who went to check never came back. I wonder if my friend's hands are in there somewhere, too, among those countless pale hands.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

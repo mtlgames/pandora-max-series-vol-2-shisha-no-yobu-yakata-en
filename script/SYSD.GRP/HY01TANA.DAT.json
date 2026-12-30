@@ -12,8 +12,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "本当の本当に{keep:01}あった{keep:01}話。{speed:05}{delay}{speed:7F}{nl}この{keep:01}間、{speed:03}{delay}{speed:7F}ある有名神社に{keep:01}行ったと{keep:01}き、{speed:03}{delay}{speed:7F}{nl}{keep:02}ちょっと不思議な体験をした{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}私は神社やお寺がとても好きで{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}安らかという{keep:01}か、{speed:03}{delay}{speed:7F}あの聖域独特の{nl}澄み{keep:01}切った空気が気持ちい{keep:01}いん{keep:01}だ。{page}だけど{keep:01}そんな神社にも{nl}礼儀知らずはいる{keep:01}もん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}いくら観光地だか{keep:01}らって{nl}タク{keep:01}シーで参道を{keep:01}突っ切る{keep:01}奴。{speed:05}{delay}{speed:7F}{nl}立派な山門に落書きを書く{keep:01}奴。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:01}しっかたねえ{keep:03}なぁー」{unindent}とぼやきながら{nl}本殿に行{keep:01}く、{speed:03}{delay}{speed:7F}Ｓ級のばちあたり観光{keep:01}客。{page}開け放してある{keep:01}社、{speed:03}{delay}{speed:7F}{nl}ご神体の{keep:01}真ん前で記念撮影{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}しかも賽銭箱の前で陣取られて{keep:01}は、{speed:03}{delay}{speed:7F}{nl}邪魔な事この上な{keep:01}い。{speed:05}{delay}{speed:7F}{nl}いらいらしながら見ている{keep:01}と、{speed:03}{delay}{speed:05}{delay}{speed:7F}……{speed:05}{delay}{speed:7F}どうやら{nl}{keep:02}シャッ{keep:01}ターが押せないらし{keep:01}い。{page}うまく行かないので他の人にも{keep:01}頼んで{nl}いた{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}やっぱり{keep:02}シャッ{keep:01}ターは下りな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}原因も{keep:01}さっぱり分からすに{keep:01}焦っている{nl}彼らを後目{keep:01}に、{speed:03}{delay}{speed:7F}私らは{keep:01}さっさと{nl}賽銭を入れて参拝をすませ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}あのカメラは壊れてい{keep:01}たんだろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}あるいは{speed:07}{delay}{delay}{speed:7F}{nl}神{keep:01}様って本当にいるのかもしれな{keep:01}い。{speed:06}{delay}{speed:7F}{page}",
-   "en": "",
-   "status": "todo",
+   "en": "This is a true story. I mean really, truly true. The other day I went to a certain famous shrine, and I had a slightly mysterious experience there. I'm very fond of shrines and temples, you know. They're so peaceful, and that crystal-clear air you only get in a sacred place feels wonderful.{page}But even at a shrine like that, you get people with no manners. The ones who drive a taxi right up the path to the shrine, tourist spot or not. The ones who scrawl graffiti on a magnificent gate. \"Honestly, some people,\" I was grumbling on my way to the main hall, and there they were. S-class sacrilegious tourists.{page}The shrine doors were wide open, and they were taking a souvenir photo right smack in front of the sacred object. On top of that, they'd planted themselves in front of the offering box, and you couldn't have found a worse place to be in the way. I watched them, getting more and more annoyed, and {speed:03}...it seemed that the shutter wouldn't go off.{page}They couldn't get it to work, so they asked other people to try, but the shutter still wouldn't click. They had no idea what was wrong and were starting to panic. We left them to it, quickly tossed in our offering, and said our prayers. I wonder if that camera was broken. Or maybe...{beat:072}{nl}Maybe there really are gods after all.{page}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -27,8 +27,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "box": "dialogue",
    "max": null,
    "jp": "画像選択エ{keep:01}ラー{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Image selection error{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

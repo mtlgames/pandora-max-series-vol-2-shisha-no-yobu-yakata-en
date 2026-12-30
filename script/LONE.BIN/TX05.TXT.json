@@ -10,8 +10,8 @@
    "box": "opponent",
    "max": 20,
    "jp": "シグナス　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Cygnus",
+   "status": "done",
    "notes": ""
   },
   {
@@ -23,8 +23,8 @@
    "box": "challenge",
    "max": 60,
    "jp": "悪いがこの勝負、俺が頂くぜ！　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, but this match is mine!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "result",
    "max": 60,
    "jp": "かぁー、昨日の酒が残ってて調子がでねぇや！　　　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "Gah, last night's booze is throwing me off!",
+   "status": "done",
    "notes": ""
   }
  ]
