@@ -1,17 +1,15 @@
-# Glossary - <Game title>
+# Glossary - Pandora Max Series Vol. 2: Shisha no Yobu Yakata
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+- Honorifics: kept, hyphenated (Tanaka-san). Name order: Western (given name first).
+- Romanisation source: official English names where they exist, else an earlier fan patch, else Hepburn without macrons. No earlier English patch was found (web search, 2026-12-31).
+- Credits: English.
+- Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?
 
 ## Characters
 | JP | EN | max | notes | Avoid |
@@ -26,4 +24,3 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
