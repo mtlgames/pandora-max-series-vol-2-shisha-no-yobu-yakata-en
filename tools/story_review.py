@@ -28,6 +28,11 @@ def review(name):
     report = REPORTS / f"{name}.md"
     prompt = (f"Read docs/story-reviewer-brief.md and follow it for the chapter file work/qa/story/chapters/{name}.txt. "
               "Return only the report as your final message.")
+    if report.exists():
+        report.replace(report.with_suffix(".prev.md"))
+        prompt += (" This chapter was reviewed before and those findings were applied. Read every line again with the "
+                   "same standard for Critical and Important. List a Minor only for something wrong (a grammar error, "
+                   "a typo, a contradiction), not for a wording you would merely prefer.")
     run = tool("tools/skill.py", "review_agent.py", "codex", "--out", report, "--timeout", 3000, input=prompt)
     if run.returncode or not report.exists():
         return f"{name}: FAILED {run.stderr[-300:]}"
@@ -42,7 +47,7 @@ FINDING = re.compile(r"^- `?([A-Z0-9]+(?:_[0-9A-Z]+)+)`?\s+-\s+(.*?)\s*-?\s*sugg
 
 def fixes(names):
     """Write each report's suggested English to work/tl/fix_story_<chapter>.tsv, to be read and applied by hand."""
-    for name in names or [p.stem for p in sorted(REPORTS.glob("*.md"))]:
+    for name in names or [p.stem for p in sorted(REPORTS.glob("*.md")) if not p.stem.endswith(".prev")]:
         rows, rest, level = {}, [], ""
         for line in (REPORTS / f"{name}.md").read_text(encoding="utf-8").splitlines():
             if line.startswith("####"):
@@ -58,12 +63,29 @@ def fixes(names):
         print("\n".join(rest), end="\n" if rest else "")
 
 
+def tick(files):
+    """Tick docs/polish.md notes on lines the applied fix files changed: pass only files written after those notes."""
+    rows = {line.partition("\t")[0] for name in files
+            for line in (ROOT / name).read_text(encoding="utf-8").splitlines()}
+    path, done, out = ROOT / "docs/polish.md", 0, []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        hit = FINDING.match(line.replace("- [ ] ", "- ", 1)) if line.startswith("- [ ] ") else None
+        if hit and hit[1] in rows:
+            line, done = line.replace("- [ ]", "- [x]", 1), done + 1
+        out.append(line)
+    path.write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
+    print(f"{done} notes ticked, {sum(x.startswith('- [ ]') for x in out)} still open")
+
+
 def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("chapters", nargs="*")
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--fixes", action="store_true", help="no review: collect the reports' suggested lines")
+    ap.add_argument("--tick", nargs="+", metavar="FIXFILE", help="no review: tick the polish notes these applied files fix")
     args = ap.parse_args()
+    if args.tick:
+        return tick(args.tick)
     if args.fixes:
         return fixes(args.chapters)
     for step in (("tools/batches.py", "chapters"),

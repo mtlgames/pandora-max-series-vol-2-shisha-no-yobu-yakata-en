@@ -75,7 +75,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……もう……{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}もうすぐ…………から…………{keep:01}ね」{unindent}{page}",
-   "en": "???{nl}\"...now... It's...{nl}Soon... from... all right?\"{page}",
+   "en": "???{nl}\"...now...{nl}It won't be long... so... okay?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -645,7 +645,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…今す{keep:01}ぐ、{speed:03}{delay}{speed:7F}{nl}あなたひとりで逃げてくださ{keep:01}い」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...Please run away, alone, this very moment.\"{page}",
+   "en": "Aoi Sakura{nl}\"...Run, alone. Please, you must go now.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -675,7 +675,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}私に残された時間はあとわずか{keep:01}…。{speed:05}{delay}{speed:7F}{nl}今なら…あなたひとりだけな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}なんとか逃がすことができま{keep:01}す。{waitline}だから……{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"There is very little time left to me... If it is now... and if it is you alone, I can manage to let you escape.{waitline}And so...\"{page}",
+   "en": "Aoi Sakura{nl}\"There is very little time left to me... I can still help you escape... but only you.{waitline}And so...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1020,7 +1020,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "森へ{keep:01}入って{keep:01}も、{speed:03}{delay}{speed:7F}俺は走り続け{keep:01}た。{waitline}全て{keep:01}は、{speed:03}{delay}{speed:7F}この森に踏み{keep:01}込んでし{keep:01}まった{nl}時に始{keep:01}まったの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺達を迷わ{keep:01}せ、{speed:03}{delay}{speed:7F}{nl}あの館へと導いた迷いの森{keep:01}…。{waitline}俺は走り抜けたその先{keep:01}に、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんのいる館があることを{nl}一{keep:01}瞬、{speed:03}{delay}{speed:7F}期待してし{keep:01}まっ{keep:01}た。{page}",
-   "en": "Even after I entered the forest, I kept on running.{waitline}It had all begun when we set foot in this forest. The Forest of the Lost, which had led us astray and guided us to that mansion...{waitline}For an instant, I caught myself hoping that when I came out the other side, the mansion where Aoi-san was would be there.{page}",
+   "en": "Even after I entered the forest, I kept on running.{waitline}It had all begun when we set foot in this forest. The Forest of the Lost, which had led us astray and guided us to that mansion...{waitline}For an instant, I caught myself hoping I'd come out the other side right back at the mansion, where Aoi-san was...{page}",
    "status": "done",
    "notes": ""
   },

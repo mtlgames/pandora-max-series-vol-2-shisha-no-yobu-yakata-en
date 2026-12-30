@@ -1,0 +1,115 @@
+{
+ "defaults": {"font": "LiberationSerif-Bold.ttf", "fill": [255, 255, 255], "stroke": [0, [0, 0, 0]]},
+ "images": {
+  "DKGD.BIN/0007.TIM#0": {"jp": "竜を駆り、", "font": "KaushanScript-Regular.ttf", "fill": [255, 0, 0], "size": 16, "ops": [
+    {"clear": [0, 0, 104, 28]},
+    {"box": [0, 0, 104, 28], "text": "Riding dragons,"}]},
+  "DKGD.BIN/0008.TIM#0": {"jp": "男は初めて", "font": "KaushanScript-Regular.ttf", "fill": [255, 0, 0], "size": 16, "ops": [
+    {"clear": [0, 0, 124, 28]},
+    {"box": [0, 0, 124, 28], "text": "a man first"}]},
+  "DKGD.BIN/0009.TIM#0": {"jp": "己の中に漢を宿す", "font": "KaushanScript-Regular.ttf", "fill": [255, 0, 0], "size": 16, "ops": [
+    {"clear": [0, 0, 192, 28]},
+    {"box": [0, 0, 192, 28], "text": "finds the true man within"}]},
+  "DKGD.BIN/YFONT.TIM#0": {"jp": "あの全米を震撼させた「DKG」ついに日本上陸！", "size": 20, "ops": [
+    {"clear": [0, 0, 320, 240]},
+    {"box": [6, 88, 308, 24], "text": "The \"DKG\" that shook America"},
+    {"box": [6, 113, 308, 25], "text": "lands in Japan at last!"}]},
+  "DKGD.BIN/Y001.TIM#0": {"jp": "ゲーム業界屈指のシナリオライター飯島健男が『ブライ』『藤丸地獄変』に続き3年の歳月を費やし書き上げた最高傑作、ここに完成！ 60万文字を超える膨大なシナリオ・データでおくる空前のファンタジーロマン。その名は…", "size": 25, "xscale": 0.66, "align": "l", "ops": [
+    {"clear": [0, 0, 1024, 80], "with": [0, 0, 0]},
+    {"box": [4, 5, 1016, 34], "text": "After \"Burai\" and \"Fujimaru Jigokuhen,\" top game writer Takeo Iijima spent three years on his masterpiece. Now it is complete!"},
+    {"box": [4, 45, 1016, 34], "text": "An unprecedented fantasy romance in over 600,000 characters of script. Its name..."}]},
+  "DKGD.BIN/Y002.TIM#0": {"jp": "ドラゴンナイツグロリアス", "ops": [
+    {"clear": [136, 120, 72, 10], "with": "inpaint", "ink": [[255, 255, 255, 195]], "grow": 1}]},
+  "DKGD.BIN/Y003.TIM#0": {"jp": "大国カグランテスの最強部隊『ドラゴンナイツ』平和を守り、弱きを助け強きを挫く彼らは、住民の憧れのまとであり、希望そのものであった。", "size": 14, "xscale": 0.88, "ops": [
+    {"clear": [0, 0, 320, 240]},
+    {"box": [4, 48, 312, 20], "text": "The strongest force of the great land of Kagrantes:"},
+    {"box": [4, 87, 312, 28], "text": "the \"Dragon Knights\"", "size": 25, "xscale": 1.0, "fill": [231, 0, 0]},
+    {"box": [4, 139, 312, 58], "text": "Keepers of the peace, helping the weak and humbling\nthe strong, they were the people's idols,\nand hope itself.", "spacing": 1}]},
+  "DKGD.BIN/S009.TIM#0": {"jp": "父さん。僕はドラゴンナイツになりたい。そして本物の男になるんだ！", "size": 23, "xscale": 0.8, "fill": [148, 115, 239], "gradient": [[148, 115, 239], [99, 33, 165]], "stroke": [1, [33, 0, 66]], "ops": [
+    {"clear": [0, 0, 320, 80]},
+    {"box": [4, 9, 312, 32], "text": "Father, I want to be a Dragon Knight."},
+    {"box": [4, 43, 312, 32], "text": "I'm going to be a real man!"}]},
+  "DKGD.BIN/S010.TIM#0": {"jp": "ドラゴンナイツを目指し、首都カグランテスに集まってくる少年たち。", "font": "LiberationSerif-BoldItalic.ttf", "size": 23, "ops": [
+    {"clear": [0, 0, 320, 90], "with": [0, 0, 0]},
+    {"box": [8, 2, 304, 84], "text": "Boys who dream of the\nDragon Knights gather\nin Kagrantes, the capital.", "spacing": 1}]},
+  "DKGD.BIN/S099.TIM#0": {"jp": "監獄行きを逃れる理由に、ドラゴンナイツに潜り込もうとするスラムの暴れん坊 チコ・ナバント", "size": 18, "align": "l", "ops": [
+    {"clear": [8, 12, 224, 25], "with": [0, 0, 0]},
+    {"clear": [8, 37, 158, 68], "with": [0, 0, 0]},
+    {"clear": [8, 193, 190, 34], "with": "inpaint", "grow": 1, "ink": [[189, 0, 33, 36], [255, 206, 0, 36], [189, 156, 0, 36], [66, 49, 0, 36], [206, 49, 24, 36], [239, 156, 8, 36], [222, 99, 16, 36], [132, 99, 0, 36]]},
+    {"box": [13, 16, 162, 90], "text": "A slum hothead\nsneaking into the\nDragon Knights\nto stay out of jail", "spacing": 1},
+    {"box": [10, 193, 190, 34], "text": "Chico Navant", "font": "LiberationSerif-BoldItalic.ttf", "size": 26, "fill": [206, 24, 32], "stroke": [1, [239, 172, 0]]}]},
+  "DKGD.BIN/S100.TIM#0": {"jp": "すべてが謎に包まれた美少年 パット・デュケン", "size": 18, "ops": [
+    {"clear": [154, 20, 166, 60], "with": [0, 0, 0]},
+    {"clear": [112, 198, 208, 30], "with": "inpaint", "grow": 1, "ink": [[173, 33, 8, 36], [123, 24, 0, 36], [247, 49, 8, 36], [82, 16, 0, 36], [0, 41, 165, 36], [140, 173, 231, 36], [82, 123, 214, 36], [206, 107, 107, 36], [247, 132, 123, 36], [247, 99, 74, 36], [214, 173, 189, 36], [57, 49, 82, 36], [255, 255, 255, 36], [156, 82, 107, 36], [148, 57, 49, 36], [198, 206, 239, 36], [115, 99, 148, 36], [41, 90, 198, 36], [173, 148, 181, 36], [247, 222, 206, 36], [8, 49, 123, 36], [239, 181, 132, 36], [99, 57, 99, 36], [57, 74, 140, 36]]},
+    {"clear": [227, 196, 10, 8], "with": [0, 0, 0]},
+    {"box": [154, 24, 162, 48], "text": "A beautiful boy\nwrapped in mystery", "spacing": 3},
+    {"box": [118, 197, 196, 32], "text": "Pat Duken", "font": "LiberationSerif-BoldItalic.ttf", "size": 26, "align": "r", "fill": [140, 173, 231], "gradient": [[140, 173, 231], [0, 41, 165]], "stroke": [1, [247, 49, 8]]}]},
+  "DKGD.BIN/S101.TIM#0": {"jp": "長年の夢を捨て切れず漁師を止めてドラゴンナイツの難関に挑む海の男・36歳 ボーボ・ゲンタツ", "size": 17, "align": "l", "ops": [
+    {"clear": [8, 12, 196, 26], "with": [0, 0, 0]},
+    {"clear": [8, 38, 166, 52], "with": [0, 0, 0]},
+    {"clear": [8, 90, 128, 36], "with": [0, 0, 0]},
+    {"clear": [14, 198, 204, 32], "with": "inpaint", "grow": 1, "ink": [[181, 115, 66, 36], [8, 148, 41, 36], [16, 82, 24, 36], [115, 66, 41, 36], [8, 82, 74, 36], [57, 49, 24, 36], [99, 107, 148, 36]]},
+    {"box": [15, 20, 176, 96], "text": "A man of the sea,\n36, who quit fishing\nto chase an old dream:\nthe Dragon Knights", "spacing": 4},
+    {"box": [16, 198, 204, 32], "text": "Bobo Gentatsu", "font": "LiberationSerif-BoldItalic.ttf", "size": 26, "fill": [8, 148, 41], "gradient": [[8, 148, 41], [8, 82, 74]], "stroke": [1, [8, 49, 24]]}]},
+  "DKGD.BIN/S102.TIM#0": {"jp": "武闘大会最年少優勝の肩書きを引っさげドラゴンナイツの規律に挑戦する世界最強少女 リリス・ランバルディ", "size": 17, "align": "l", "ops": [
+    {"clear": [158, 12, 160, 134], "with": [0, 0, 0]},
+    {"clear": [110, 188, 204, 50], "with": "inpaint", "grow": 1, "ink": [[231, 0, 24, 36], [148, 0, 16, 36], [57, 0, 0, 36], [255, 255, 255, 36], [239, 49, 41, 36], [255, 222, 82, 36], [189, 0, 24, 36], [239, 107, 66, 36], [247, 189, 132, 36], [99, 0, 8, 36], [255, 231, 140, 36], [255, 247, 189, 36], [247, 181, 82, 36]]},
+    {"box": [168, 18, 148, 122], "text": "The world's\nstrongest girl:\nyoungest ever\ntournament champ,\nout to defy the\nKnights' rules", "spacing": 1},
+    {"box": [118, 197, 196, 34], "text": "Lilith Lambardi", "font": "LiberationSerif-BoldItalic.ttf", "size": 26, "align": "r", "fill": [255, 255, 255], "gradient": [[255, 255, 255], [255, 222, 82]], "stroke": [1, [189, 0, 24]]}]},
+  "DKGD.BIN/S103.TIM#0": {"jp": "空竜隊のエースマイケルを兄に持つ名門シュワンツ家出身のサラブレッド ビリー・シュワンツ", "size": 17, "align": "l", "ops": [
+    {"clear": [8, 12, 188, 44], "with": [0, 0, 0]},
+    {"clear": [8, 56, 172, 70], "with": [0, 0, 0]},
+    {"clear": [180, 78, 6, 26], "with": "inpaint", "ink": [[255, 255, 255, 150]], "grow": 1},
+    {"clear": [12, 184, 194, 40], "with": "inpaint", "grow": 1, "ink": [[66, 66, 66, 36], [115, 115, 115, 36], [189, 189, 189, 36], [231, 231, 231, 36]]},
+    {"clear": [32, 181, 8, 8], "with": [0, 0, 0]},
+    {"box": [15, 16, 166, 108], "text": "A thoroughbred of\nthe noble Schwantz\nfamily, brother to\nMichael, ace of the\nSky Dragon Corps", "spacing": 1},
+    {"box": [15, 190, 194, 32], "text": "Billy Schwantz", "font": "LiberationSerif-BoldItalic.ttf", "size": 26, "fill": [231, 231, 231], "gradient": [[231, 231, 231], [115, 115, 115]]}]},
+  "DKGD.BIN/S104.TIM#0": {"jp": "辺境の村ボーヘイムから、夢を抱いて旅立つ少年 ダイク・トンプソン", "size": 18, "align": "l", "ops": [
+    {"clear": [8, 18, 268, 34], "with": [0, 0, 0]},
+    {"clear": [8, 52, 150, 54], "with": [0, 0, 0]},
+    {"clear": [10, 184, 190, 50], "with": "inpaint", "grow": 1, "ink": [[255, 140, 0, 36], [132, 66, 0, 36], [132, 206, 255, 36], [49, 24, 0, 36], [206, 107, 0, 36], [0, 74, 231, 36], [181, 239, 255, 36], [156, 115, 41, 36], [49, 82, 181, 36], [99, 156, 247, 36], [82, 90, 140, 36], [49, 123, 247, 36], [247, 189, 49, 36], [115, 99, 99, 36], [239, 206, 90, 36], [222, 239, 239, 36], [132, 148, 173, 36], [222, 206, 132, 36], [165, 148, 107, 36], [206, 140, 41, 36], [214, 222, 198, 36], [173, 173, 173, 36]]},
+    {"box": [18, 30, 160, 76], "text": "A boy who leaves\nthe far village\nof Boheim with\na dream", "spacing": 0},
+    {"box": [12, 195, 192, 34], "text": "Daiku Thompson", "font": "LiberationSerif-BoldItalic.ttf", "size": 25, "fill": [132, 206, 255], "gradient": [[132, 206, 255], [0, 74, 231]], "stroke": [1, [255, 140, 0]]}]},
+  "DKGD.BIN/S106.TIM#0": {"jp": "今、少年たちが合格率0.3パーセントの狭き門、ドラゴンナイツに挑む!!", "font": "LiberationSerif-BoldItalic.ttf", "size": 23, "align": "l", "ops": [
+    {"clear": [0, 0, 276, 110], "with": [0, 0, 0]},
+    {"box": [4, 2, 270, 106], "text": "Now the boys take on\nthe narrow gate to the\nDragon Knights:\na 0.3% pass rate!!", "spacing": 2}]},
+  "DKGD.BIN/S107.TIM#0": {"jp": "私は、プリル。会えるよ。あんたが本物の男なら…絶対に会えるから", "size": 19, "fill": [0, 0, 0], "ops": [
+    {"clear": [0, 80, 320, 86], "with": [255, 255, 255]},
+    {"box": [0, 87, 320, 24], "text": "I'm Prill. We'll meet."},
+    {"box": [70, 112, 92, 24], "text": "If you're a ", "align": "l"},
+    {"box": [161, 112, 34, 24], "text": "real", "align": "l", "fill": [247, 0, 0]},
+    {"box": [193, 112, 60, 24], "text": " man...", "align": "l"},
+    {"box": [0, 137, 320, 24], "text": "I know we'll meet."}]},
+  "DKGD.BIN/S108.TIM#0": {"jp": "夢を抱いた少年たちが、未来を変えていく。そしてドラゴンナイツ誕生の秘密を知ったとき少年は本当の自分に気づく。", "size": 20, "xscale": 0.78, "fill": [255, 255, 255], "gradient": [[255, 255, 255], [132, 173, 148]], "stroke": [1, [0, 57, 24]], "ops": [
+    {"clear": [0, 0, 320, 105], "with": [0, 8, 0]},
+    {"box": [4, 3, 312, 30], "text": "Boys with a dream will change the future."},
+    {"box": [4, 38, 312, 30], "text": "And when he learns how the Dragon Knights"},
+    {"box": [4, 73, 312, 30], "text": "were born, a boy will find his true self."}]},
+  "DKGD.BIN/S109.TIM#0": {"jp": "少年よ、勇気をもって旅にでよ", "font": "LiberationSerif-BoldItalic.ttf", "size": 21, "fill": [247, 0, 0], "ops": [
+    {"clear": [0, 0, 320, 24], "with": [255, 255, 255]},
+    {"box": [4, 0, 312, 24], "text": "Boy, take courage and set out!"}]},
+  "DKGD.BIN/F000.TIM#0": {"jp": "パンドラボックスが総力を結集して描いたファンタジーロマン", "size": 40, "xscale": 0.65, "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [6, 38, 308, 48], "text": "A fantasy romance"},
+    {"box": [6, 96, 308, 48], "text": "from the combined might"},
+    {"box": [6, 144, 308, 48], "text": "of Pandora Box"}]},
+  "DKGD.BIN/F001.TIM#0": {"jp": "自社発売第一弾 堂々登場", "size": 40, "xscale": 0.78, "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [6, 56, 308, 48], "text": "Our first"},
+    {"box": [6, 104, 308, 48], "text": "self-published title"},
+    {"box": [6, 152, 308, 48], "text": "is here!"}]},
+  "DKGD.BIN/F002.TIM#0": {"jp": "11月18日発売!!", "size": 40, "ops": [
+    {"clear": [0, 0, 320, 240]},
+    {"box": [6, 72, 308, 46], "text": "On sale"},
+    {"box": [82, 124, 92, 46], "text": "Nov. ", "align": "l"},
+    {"box": [171, 124, 42, 46], "text": "18", "align": "l", "fill": [255, 0, 0]},
+    {"box": [211, 124, 30, 46], "text": "!!", "align": "l"}]},
+  "DKGD.BIN/F003.TIM#0": {"jp": "", "keep": "1980yen is already in Latin letters"},
+  "DKGD.BIN/F004.TIM#0": {"jp": "1999年11月18日発売 定価1,980yen 制作・著作 (株)パンドラボックス", "size": 27, "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 31, 304, 34], "text": "On sale November 18, 1999", "xscale": 0.92},
+    {"box": [8, 70, 304, 34], "text": "Price: 1,980 yen"},
+    {"box": [8, 130, 304, 34], "text": "Produced and © by"},
+    {"box": [8, 174, 304, 34], "text": "Pandora Box Co., Ltd."}]}
+ }
+}

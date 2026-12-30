@@ -29,7 +29,7 @@
    "max": null,
    "jp": "１日目・植田さんの占い",
    "dup": "SLPS_025_00328",
-   "en": "Day 1: Ueda-san's Omens",
+   "en": "Day 1: Ueda-san's Reading",
    "status": "done",
    "notes": ""
   },
@@ -332,7 +332,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………{waitline}まだ全部読み終{keep:01}わってないけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}そろそろ夕食の時間だろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}他の人を待たせてはいけな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ダイ{keep:01}ニング{keep:01}ルームへ{keep:01}行ってみよ{keep:01}う。{page}",
-   "en": ".........{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
+   "en": "...{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
    "status": "done",
    "notes": ""
   },
@@ -362,7 +362,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………{waitline}まだ全部読み終{keep:01}わってないけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}そろそろ夕食の時間だろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}他の人を待たせてはいけな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ダイ{keep:01}ニング{keep:01}ルームへ{keep:01}行ってみよ{keep:01}う。{page}",
-   "en": ".........{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
+   "en": "...{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
    "status": "done",
    "notes": ""
   },
@@ -392,7 +392,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………{waitline}まだ全部読み終{keep:01}わってないけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}そろそろ夕食の時間だろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}他の人を待たせてはいけな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ダイ{keep:01}ニング{keep:01}ルームへ{keep:01}行ってみよ{keep:01}う。{page}",
-   "en": ".........{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
+   "en": "...{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
    "status": "done",
    "notes": ""
   },
@@ -422,7 +422,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………{waitline}まだ全部読み終{keep:01}わってないけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}そろそろ夕食の時間だろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}他の人を待たせてはいけな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ダイ{keep:01}ニング{keep:01}ルームへ{keep:01}行ってみよ{keep:01}う。{page}",
-   "en": ".........{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
+   "en": "...{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
    "status": "done",
    "notes": ""
   },
@@ -452,7 +452,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………{waitline}まだ全部読み終{keep:01}わってないけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}そろそろ夕食の時間だろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}他の人を待たせてはいけな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ダイ{keep:01}ニング{keep:01}ルームへ{keep:01}行ってみよ{keep:01}う。{page}",
-   "en": ".........{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
+   "en": "...{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
    "status": "done",
    "notes": ""
   },
@@ -482,7 +482,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………{waitline}まだ全部読み終{keep:01}わってないけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}そろそろ夕食の時間だろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}他の人を待たせてはいけな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ダイ{keep:01}ニング{keep:01}ルームへ{keep:01}行ってみよ{keep:01}う。{page}",
-   "en": ".........{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
+   "en": "...{waitline}I hadn't finished the whole book yet, but it had to be almost time for dinner. I couldn't keep the others waiting. I decided to head for the dining room.{page}",
    "status": "done",
    "notes": ""
   },
@@ -632,7 +632,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………１人で森の中にいると{nl}{keep:01}いっそう不気味さが増{keep:01}す。{speed:05}{delay}{speed:7F}{nl}外に出るな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}誰かを誘うべき{keep:01}だったか{keep:01}も。{page}",
-   "en": ".........Being alone in the forest made it all the more eerie. If I was going to come outside, maybe I should have invited someone along.{page}",
+   "en": "...Being alone in the forest made it all the more eerie. If I was going to come outside, maybe I should have invited someone along.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1067,7 +1067,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}………………おりました{keep:01}…。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "???{nl}\".................. have been...{nl}",
+   "en": "???{nl}\"...have been...{nl}",
    "status": "done",
    "notes": ""
   },
@@ -1817,7 +1817,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…え{keep:01}え、{speed:03}{delay}{speed:7F}部屋に{keep:01}あったト{keep:01}ランプ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}直樹{keep:01}さんとの恋愛運を{nl}見ても{keep:01}らったのですけれ{keep:01}ど、{waitline}とてもよく当{keep:01}たっていて…{speed:03}{delay}{speed:7F}{nl}正{keep:01}直、{speed:03}{delay}{speed:7F}驚いてい{keep:01}たんで{keep:01}す」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"...Yes. There was a deck of cards in the room, so she was reading my fortune in love with Naoki-san.{waitline}It was all so very accurate... To be honest, I was quite surprised.\"{page}",
+   "en": "Misa Kanda{nl}\"...Yes. She used a deck of cards we found in the room to see what the future holds for Naoki-san and me.{waitline}It was all so very accurate... To be honest, I was quite surprised.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1937,7 +1937,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}舞子{keep:02}さん、{waitline}{family:00}{keep:01}さんに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{family:00}{keep:01}さんの事情というもの{keep:01}が、{speed:03}{delay}{speed:7F}{nl}ありますも{keep:01}の」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"Maiko-san,{waitline}{family:00}-san is {family:00}-san. I'm sure he has circumstances of his own.\"{page}",
+   "en": "Misa Kanda{nl}\"Maiko-san,{waitline}we don't know {family:00}-san's circumstances. I'm sure {family:00}-san has his reasons.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2042,7 +2042,7 @@
    "box": "choice",
    "max": null,
    "jp": "ト{keep:01}ランプをやめる",
-   "en": "Stop the card reading",
+   "en": "Stop playing cards",
    "status": "done",
    "notes": ""
   },
@@ -2087,7 +2087,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}舞子{keep:02}さん、{waitline}{family:00}{keep:01}さんに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{family:00}{keep:01}さんの事情というもの{keep:01}が、{speed:03}{delay}{speed:7F}{nl}ありますも{keep:01}の」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"Maiko-san,{waitline}{family:00}-san is {family:00}-san. I'm sure he has circumstances of his own.\"{page}",
+   "en": "Misa Kanda{nl}\"Maiko-san,{waitline}we don't know {family:00}-san's circumstances. I'm sure {family:00}-san has his reasons.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2207,7 +2207,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}もう最{keep:01}高！{waitline}これまでは冴えない人生{keep:01}だったかも{nl}しれないけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}これからはバラ色の世界{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}あんたを{keep:01}包んでくれ{keep:01}るっ{keep:01}て{bang}{waitline}よ{keep:01}かった{keep:04}じゃん！」{unindent}{page}",
-   "en": "Maiko Ueda{nl}\"This is the best!{waitline}Your life might've been a drag up till now, but it says from here on you'll be wrapped up in a rose-colored world!!{waitline}Good for you!\"{page}",
+   "en": "Maiko Ueda{nl}\"This is the best!{waitline}Your life might've been a drag up till now, but it says everything's coming up roses for you from here on out!!{waitline}Good for you!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2567,7 +2567,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…{keep:01}…」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"......\"{page}",
+   "en": "Misa Kanda{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2747,7 +2747,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…{keep:01}…」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"......\"{page}",
+   "en": "Misa Kanda{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3887,7 +3887,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "遠藤　直樹{nl}{pair}「{indent}彼女は極度の恐がり{keep:01}なんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}幽霊が出るかもしれない{keep:01}なんて{nl}聞かせた{keep:01}ら、{speed:03}{delay}{speed:7F}どうなるか{keep:01}…」{unindent}{page}",
-   "en": "Naoki Endo{nl}\"She's extremely easily frightened. If she were told that a ghost might appear, I don't know what would happen to her...\"{page}",
+   "en": "Naoki Endo{nl}\"She frightens very easily. If she heard there might be a ghost here, I don't know what would happen to her...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -4127,7 +4127,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "遠藤　直樹{nl}{pair}「{indent}…{keep:01}…」{unindent}{page}",
-   "en": "Naoki Endo{nl}\"......\"{page}",
+   "en": "Naoki Endo{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -4427,7 +4427,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "遠藤　直樹{nl}{pair}「{indent}…{keep:01}…」{unindent}{page}",
-   "en": "Naoki Endo{nl}\"......\"{page}",
+   "en": "Naoki Endo{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -4922,7 +4922,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一階へと降りて{keep:01}いっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}わざわざ知らせに来てくれたの{keep:01}か。{speed:05}{delay}{speed:7F}{nl}…それにして{keep:01}も、{speed:03}{delay}{speed:7F}{keep:01}いったい{nl}いつから側にいたのだろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}少しも気づかな{keep:01}かっ{keep:01}た。{page}一条{keep:01}さんに驚かされた直後だけ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:02}ショックは２倍{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}胸に手を当て軽く深呼吸をし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そして部屋に戻り簡単に用意を済ま{keep:01}せ、{speed:03}{delay}{speed:7F}{nl}ダイ{keep:01}ニング・{keep:01}ルームへ向{keep:01}かっ{keep:01}た。{page}",
-   "en": "went down to the first floor. So he had come all this way just to let me know. ...Still, how long had he been standing there beside me? I hadn't noticed him at all.{page}Coming right after the scare Ichijo-san had given me, it was twice the shock. I put a hand to my chest and took a light, deep breath. Then I went back to my room, quickly got myself ready, and headed for the dining room.{page}",
+   "en": "went down to the first floor. So he'd come all this way just to let me know. ...Still, how long had he been standing there beside me? I hadn't noticed him at all.{page}Coming right after the scare Ichijo-san had given me, it was twice the shock. I put a hand to my chest and took a slow, deep breath. Then I went back to my room, quickly got myself ready, and headed for the dining room.{page}",
    "status": "done",
    "notes": ""
   },
@@ -5222,7 +5222,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}さんは植田{keep:01}さんのことを{nl}どう{keep:01}思って{keep:01}るんだろ{keep:01}う？{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さんは{nl}{pair}「{indent}{keep:02}ショーゴの{keep:01}ガールフ{keep:01}レン{keep:01}ド」{keep:01}{unindent}{nl}って自分で{keep:01}言ってたけど{keep:01}…？{page}",
-   "en": "How does Ichijo-san feel about Ueda-san, I wondered. Ueda-san had called herself \"Shogo's girlfriend,\" but...?{page}",
+   "en": "I wondered how Ichijo-san felt about Ueda-san. Ueda-san had called herself \"Shogo's girlfriend,\" but...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -8327,7 +8327,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}…？{speed:05}{delay}{speed:7F}　どこかで{nl}俺を呼ぶ声が聞こえ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}{keep:01}なんだろう…すごく懐かしい声{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺はふらふらと{nl}声のする方へ歩き出し{keep:01}た。{page}",
-   "en": "...? From somewhere, I could hear a voice calling me. What was it...? It was such a nostalgic voice. I began to walk unsteadily toward it.{page}",
+   "en": "...? From somewhere, I could hear a voice calling me. What was it about that voice...? It sounded so familiar, like something from long ago. I began to walk unsteadily toward it.{page}",
    "status": "done",
    "notes": ""
   },
@@ -8342,7 +8342,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……さ…{nl}…は…ここ……{keep:01}…。{waitline}…あ…い…に…{nl}…き…て{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"......sa... ...am... here.........{waitline}...Come... ...to... ...me...\"{page}",
+   "en": "???{nl}\"...sa... ...am... here...{waitline}...Come... ...to... ...me...\"{page}",
    "status": "done",
    "notes": ""
   },

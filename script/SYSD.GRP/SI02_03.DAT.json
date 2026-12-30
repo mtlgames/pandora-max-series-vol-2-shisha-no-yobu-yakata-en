@@ -28,7 +28,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "悲鳴を上げると同時{keep:01}に、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんは失神してし{keep:01}まっ{keep:01}た。{page}俺と一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}意識を{keep:01}失った神田{keep:01}さんを連{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}途中で合流した植田{keep:01}さんと一緒に{nl}館へ{keep:01}戻っ{keep:01}た。{page}",
-   "en": "The moment she screamed, Kanda-san fainted.{page}Ichijo-san and I carried the unconscious Kanda-san, and together with Ueda-san, who joined us along the way, we returned to the mansion.{page}",
+   "en": "The moment she screamed, Kanda-san fainted.{page}Ichijo-san and I carried the unconscious Kanda-san back to the mansion. Ueda-san joined us along the way.{page}",
    "status": "done",
    "notes": ""
   },
@@ -283,7 +283,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}は{keep:01}い」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Yes?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Yes.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -508,7 +508,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……どれくらい歩いただろう{keep:01}か。{page}",
-   "en": "...How long had we been walking?{page}",
+   "en": "...How long had I been walking?{page}",
    "status": "done",
    "notes": ""
   },
@@ -1378,7 +1378,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……どれくらい歩いただろう{keep:01}か。{page}",
-   "en": "...How long had we been walking?{page}",
+   "en": "...How long had I been walking?{page}",
    "status": "done",
    "notes": ""
   },
@@ -1453,7 +1453,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……どれくらい歩いただろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}そろそろ出口に着いてもいいはず{keep:01}だ。{page}",
-   "en": "...How long had I been walking? I should have been reaching the way out by now.{page}",
+   "en": "...How long had I been walking? I should've reached the edge of the forest by now.{page}",
    "status": "done",
    "notes": ""
   },

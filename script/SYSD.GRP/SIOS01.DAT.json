@@ -162,7 +162,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}この短歌が詠まれた場所{keep:01}へ、{speed:03}{delay}{speed:7F}{nl}どうしても{keep:01}行ってみた{keep:01}いん{keep:01}だ。{speed:05}{delay}{delay}{speed:7F}{nl}{color:04}迷いの森{color:7F}と呼ばれ{keep:01}る、{speed:03}{delay}{speed:7F}{nl}此岸と彼岸の狭間の世界へ{keep:01}…」{unindent}{page}",
-   "en": "\"I simply have to see the place where this poem was composed.{beat:052} The world between this shore and the far one, the place they call the {color:04}Forest of the Lost{color:7F}...\"{page}",
+   "en": "\"I simply have to see the place where this poem was composed.{beat:052} The realm between this world and the next, the place they call the {color:04}Forest of the Lost{color:7F}...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1587,7 +1587,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}はは{keep:01}は、娘も元気にしている{keep:01}ぞ。{speed:03}{delay}{speed:7F}{nl}確か…式は６月{keep:01}だった{keep:01}な。{speed:03}{delay}{speed:7F}{nl}君も後期からは{speed:03}{delay}{speed:7F}{nl}我が校の助教授{keep:01}だ。{speed:03}{delay}{speed:7F}{waitline}娘ともど{keep:01}も、{speed:03}{delay}{speed:7F}{nl}１つよろしく頼む{keep:01}よ」{unindent}{page}",
-   "en": "\"Hahaha, my daughter's doing well, too. Let me see... the wedding was in June, wasn't it? And from the second semester, you'll be an associate professor here at our university.{waitline}I hope you'll take good care of us both, my daughter and me.\"{page}",
+   "en": "\"Hahaha, my daughter's doing well, too. Let me see... the wedding's in June, isn't it? And starting next semester, you'll be an associate professor here at our university.{waitline}I hope you'll take good care of us both, my daughter and me.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2007,7 +2007,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}そういえ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんなことを{keep:01}言ってた{keep:01}な。{speed:03}{delay}{speed:7F}{waitline}{keep:01}なんか…買収に応じない家{keep:01}が、{speed:03}{delay}{speed:7F}{nl}１件{keep:01}あって{keep:01}困って{keep:01}るって{keep:01}…」{unindent}{page}",
-   "en": "\"Now that you mention it, he did say something like that.{waitline}Something about... one house that won't sell, and what a headache it is...\"{page}",
+   "en": "\"Now that you mention it, he did say something like that.{waitline}Something about... one house whose owners refuse to sell, and what a headache it is...\"{page}",
    "status": "done",
    "notes": ""
   },

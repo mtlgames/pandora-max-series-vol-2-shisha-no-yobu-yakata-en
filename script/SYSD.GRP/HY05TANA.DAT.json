@@ -12,7 +12,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "ひとつひとだまあらわれて{speed:05}{delay}{speed:7F}{nl}ふたつふらりとふゆうれい{speed:05}{delay}{speed:7F}{nl}{keep:01}みっつみつめ{keep:01}りゃみつくびが{speed:05}{delay}{speed:7F}{nl}{keep:01}よっつよかぜによろめいて{speed:05}{delay}{speed:7F}{nl}いつついつまでいつくのか{page}{keep:01}むっつむかいはむじなのおやど{speed:05}{delay}{speed:7F}{nl}ななつななしのされこうべ{speed:05}{delay}{speed:7F}{nl}{keep:01}やっつやつれて{speed:05}{delay}{speed:7F}{nl}くでくびくくり{speed:05}{delay}{speed:7F}{nl}とうでとうとうなかまいり{page}",
-   "en": "One, a wandering soul aglow;{nl}Two, a stray ghost drifts to and fro;{nl}Three, if you stare, three heads in a row{nl}Four, reel as the night winds blow;{nl}Five, how long will they stay? Who can know?{page}Six, across the way, the badgers' inn;{nl}Seven, a nameless skull's bare grin;{nl}Eight, wasted away to bone and skin;{nl}Nine, the neck that the noose goes in;{nl}Ten, at long last, you join their kin.{page}",
+   "en": "One, a wandering soul aglow;{nl}Two, a stray ghost drifts to and fro;{nl}Three, if you stare, three heads in a row{nl}Four, reel as the night winds blow;{nl}Five, how long will they stay? Who can know?{page}Six, across the way, the badgers' inn;{nl}Seven, a nameless skull's bare grin;{nl}Eight, wasted away to bone and skin;{nl}Nine, a noose, and your head goes in;{nl}Ten, at long last, you join their kin.{page}",
    "status": "done",
    "notes": ""
   },

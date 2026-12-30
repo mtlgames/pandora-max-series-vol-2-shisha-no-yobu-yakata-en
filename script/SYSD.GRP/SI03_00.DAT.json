@@ -315,7 +315,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "男{nl}{pair}「{indent}何を言う…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}我らが背後に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}御門の軍勢が大挙して{keep:01}迫ってお{keep:01}る。{waitline}もは{keep:01}や、{speed:03}{delay}{speed:7F}戻る道はな{keep:01}し。{speed:05}{delay}{speed:7F}{nl}た{keep:01}だ、{speed:03}{delay}{speed:7F}前へ進むより他な{keep:01}し」{unindent}{page}",
-   "en": "Man{nl}\"What are you saying...! The Emperor's army is close behind us in all its numbers.{waitline}There is no longer any road back. We can only go forward.\"{page}",
+   "en": "Man{nl}\"What are you saying...! The Emperor's army is advancing on us in force.{waitline}There is no longer any road back. We can only go forward.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -735,7 +735,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{xy16:32005000}{spacing:04}{color:04}{fx2}逃がしませぬ{keep:02}ぞっ！{endfx2}{color:7F}{font:7F}{page}",
-   "en": "{xy16:32005000}{spacing:04}{color:04}{fx2}You shall not flee!{endfx2}{color:7F}{font:7F}{page}",
+   "en": "{xy16:32005000}{spacing:04}{color:04}{fx2}shall I let you go!{endfx2}{color:7F}{font:7F}{page}",
    "status": "done",
    "notes": ""
   },
@@ -1140,7 +1140,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{font:01}…………連れて行かれ{keep:01}ちゃう{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}みんな……{keep:01}みんな………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}連れて行かれ{keep:01}ちゃ{keep:01}うんだよ…{keep:01}…。{page}…………連れて行かれ{keep:01}ちゃう{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}あの人のように………{keep:01}…。{font:00}{page}",
-   "en": "{font:01}...They'll take you away. Everyone... everyone... They'll take you all away...{page}...They'll take you away. Just like that person...{font:00}{page}",
+   "en": "{font:01}...They'll take you away. Everyone... everyone... They'll take everyone away...{page}...They'll take you away. Just like that person...{font:00}{page}",
    "status": "done",
    "notes": ""
   },
@@ -2130,7 +2130,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{font:01}…………連れて行かれ{keep:01}ちゃう{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}みんな……{keep:01}みんな………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}連れて行かれ{keep:01}ちゃ{keep:01}うんだよ…{keep:01}…。{page}…………連れて行かれ{keep:01}ちゃう{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}あの人のように………{keep:01}…。{font:00}{page}",
-   "en": "{font:01}...They'll take you away. Everyone... everyone... They'll take you all away...{page}...They'll take you away. Just like that person...{font:00}{page}",
+   "en": "{font:01}...They'll take you away. Everyone... everyone... They'll take everyone away...{page}...They'll take you away. Just like that person...{font:00}{page}",
    "status": "done",
    "notes": ""
   },
@@ -2235,7 +2235,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}問題は………この死体をどうする{keep:01}か。{speed:05}{delay}{speed:7F}{nl}そうだ{keep:01}ろ、{speed:03}{delay}{speed:7F}{given:00}？」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"Problem is... what do we do with this stiff. Ain't that right, {given:00}?\"{page}",
+   "en": "Shogo Ichijo{nl}\"Problem is... what do we do with this stiff? Ain't that right, {given:00}?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2265,7 +2265,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}とりあえず佐倉老人の部屋へ{keep:01}運んで{nl}そこに安置しておきま{keep:01}しょ{keep:01}う」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"For now, let's carry him to Old Man Sakura's room and lay him to rest there.\"{page}",
+   "en": "{given:00} {family:00}{nl}\"For now, let's carry him to Old Man Sakura's room and lay him there.\"{page}",
    "status": "done",
    "notes": ""
   },

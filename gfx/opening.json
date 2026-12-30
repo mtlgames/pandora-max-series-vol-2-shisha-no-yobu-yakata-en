@@ -1,0 +1,49 @@
+{
+  "defaults": {"font": "LiberationSerif-Bold.ttf", "size": 13, "fill": [239, 239, 239], "stroke": [1, [8, 8, 8]], "gradient": [[239, 239, 239], [165, 165, 165]]},
+  "images": {
+    "DCHD.BIN/OPTIM.FUS#7": {"jp": "深い森の中をさまよう男女七人。", "ops": [
+      {"clear": [0, 0, 232, 16]},
+      {"box": [11, 0, 36, 16], "text": "Seven", "align": "l", "valign": "t", "fill": [173, 0, 90], "stroke": [1, [33, 0, 16]], "gradient": [[173, 0, 90], [107, 0, 57]]},
+      {"box": [44, 0, 180, 16], "text": " people wander deep in a forest.", "align": "l", "valign": "t"}]},
+    "DCHD.BIN/OPTIM.FUS#8": {"jp": "突っ切った方が早いだろう。", "ops": [
+      {"clear": [0, 0, 152, 16]},
+      {"box": [0, 0, 152, 16], "text": "Cutting straight through is faster.", "size": 12, "xscale": 0.85}]},
+    "DCHD.BIN/OPTIM.FUS#9": {"jp": "生者に恨みを持った悪霊が、あたし達を狙ってるわ。", "ops": [
+      {"clear": [0, 0, 152, 24]},
+      {"box": [0, 0, 152, 24], "text": "Evil spirits with a grudge\nagainst the living are after us.", "size": 11, "spacing": -1}]},
+    "DCHD.BIN/OPTIM.FUS#10": {"jp": "彼らのいるこの森は、一度入ると出られないと噂される『迷いの森』と呼ばれる場所だった。", "ops": [
+      {"clear": [0, 0, 256, 48]},
+      {"box": [0, 0, 256, 31], "text": "The forest they were in was the one\nthey say no one ever leaves:", "valign": "t"},
+      {"box": [60, 32, 23, 16], "text": "the ", "align": "l", "valign": "t"},
+      {"box": [80, 32, 118, 16], "text": "\"Forest of the Lost.\"", "align": "l", "valign": "t", "fill": [173, 0, 90], "stroke": [1, [33, 0, 16]], "gradient": [[173, 0, 90], [107, 0, 57]]}]},
+    "DCHD.BIN/OPTIM.FUS#11": {"jp": "大丈夫。そんなもの、いるわけないさ。", "ops": [
+      {"clear": [0, 0, 208, 16]},
+      {"box": [0, 0, 208, 16], "text": "It's all right. There's no such thing."}]},
+    "DCHD.BIN/OPTIM.FUS#12": {"jp": "見間違いなんかじゃないわっ!!確かに人の姿が…見えたんですっ!!", "ops": [
+      {"clear": [0, 0, 192, 24]},
+      {"box": [0, 0, 192, 24], "text": "I wasn't seeing things!!\nI know I saw... someone there!!", "size": 11, "spacing": -1}]},
+    "DCHD.BIN/OPTIM.FUS#13": {"jp": "一行は、『迷いの森』の中で、一軒の館を発見する。", "ops": [
+      {"clear": [0, 0, 216, 32]},
+      {"box": [32, 0, 38, 16], "text": "In the ", "align": "l", "valign": "t"},
+      {"box": [67, 0, 118, 16], "text": "\"Forest of the Lost,\"", "align": "l", "valign": "t", "fill": [173, 0, 90], "stroke": [1, [33, 0, 16]], "gradient": [[173, 0, 90], [107, 0, 57]]},
+      {"box": [0, 16, 216, 16], "text": "the party finds a lone mansion.", "valign": "t"}]},
+    "DCHD.BIN/OPTIM.FUS#14": {"jp": "どうしたんだ、可奈？…こんなお家は嫌いかい？", "ops": [
+      {"clear": [0, 0, 144, 24]},
+      {"box": [0, 0, 144, 24], "text": "What's wrong, Kana?\n...Don't you like this house?", "size": 11, "spacing": -1}]},
+    "DCHD.BIN/OPTIM.FUS#15": {"jp": "…………。", "keep": "only dots, no Japanese words"},
+    "DCHD.BIN/OPTIM.FUS#16": {"jp": "その住人らしき老人に促されるまま、館に立ち入った彼らが見たものは…", "ops": [
+      {"clear": [0, 0, 272, 32]},
+      {"box": [0, 0, 272, 16], "text": "Urged in by an old man who seems to live there,", "valign": "t"},
+      {"box": [22, 16, 175, 16], "text": "they step inside, and what they ", "align": "l", "valign": "t"},
+      {"box": [194, 16, 24, 16], "text": "saw", "align": "l", "valign": "t", "fill": [173, 0, 90], "stroke": [1, [33, 0, 16]], "gradient": [[173, 0, 90], [107, 0, 57]]},
+      {"box": [215, 16, 36, 16], "text": " was...", "align": "l", "valign": "t"}]},
+    "DCHD.BIN/OPTIM.FUS#17": {"jp": "どうぞ、ごゆっくり…", "ops": [
+      {"clear": [0, 0, 128, 16]},
+      {"box": [1, 0, 116, 16], "text": "Please, make yourselves at home", "size": 11, "xscale": 0.73, "align": "l"},
+      {"clear": [117, 9, 10, 4], "with": [8, 8, 8]},
+      {"clear": [118, 10, 2, 2], "with": [198, 198, 198]},
+      {"clear": [121, 10, 2, 2], "with": [198, 198, 198]},
+      {"clear": [124, 10, 2, 2], "with": [198, 198, 198]}]},
+    "DCHD.BIN/OP17.TIM#0": {"jp": "どうぞ、ごゆっくり…", "like": "DCHD.BIN/OPTIM.FUS#17"}
+  }
+}

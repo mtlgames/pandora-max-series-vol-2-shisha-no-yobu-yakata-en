@@ -101,7 +101,7 @@
    "box": "answer",
    "max": 229,
    "jp": "キャラクターとの相性度は見られませんが、会話内容が微妙に変化している場合は相性度の数値が動いていると思ってください。",
-   "en": "You can't view your affinity with characters, but if their dialogue has changed slightly, assume that the affinity value is moving.",
+   "en": "You can't see your affinity with other characters, but if their dialogue changes slightly, assume your affinity has changed too.",
    "status": "done",
    "notes": ""
   },
@@ -257,7 +257,7 @@
    "box": "answer",
    "max": 229,
    "jp": "４週目の実地訓練場所である、『タッタリア遺跡』はモンスターがお金や経験値を沢山くれるので絶好の場所と言えます。５週目の『キロックリフの森』でも稼げますが、制限時間があるので余裕のある方だけどうぞ。",
-   "en": "The week 4 field training site, 'Tattaria Ruins,' is ideal: its monsters give lots of money and EXP. Week 5's 'Kirokliff Forest' pays too, but it's timed, so only go if you can spare it.",
+   "en": "The week 4 field training site, 'Tattaria Ruins,' is ideal: its monsters give lots of money and EXP. Week 5's 'Kirokliff Forest' pays too, but it's timed, so only go if you have time to spare.",
    "status": "done",
    "notes": ""
   },
@@ -491,7 +491,7 @@
    "box": "answer",
    "max": 229,
    "jp": "あらゆる地区（例・『デュポン大公園』『アルル商店街』など）を５ヶ所回ると、デートイベントは終了します。",
-   "en": "The date event ends once you've visited five places in any of the districts (such as 'Dupont Grand Park' or 'Arles Shopping Street').",
+   "en": "The date ends once you've visited any five districts, such as 'Dupont Grand Park' and 'Arles Shopping Street.'",
    "status": "done",
    "notes": ""
   },

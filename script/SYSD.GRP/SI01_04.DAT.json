@@ -1053,7 +1053,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は{keep:01}そっと彼女の肩に手を置{keep:01}き、{speed:03}{delay}{speed:7F}{nl}静かに揺{keep:01}すってみ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}身体の揺れにあわせ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}髪の毛がかすかに揺れ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}その姿はたまらなく可憐{keep:01}で、{speed:03}{delay}{speed:7F}{nl}俺は抱きしめたくなる欲望と{nl}戦わなければならな{keep:01}かっ{keep:01}た。{page}欲望…と{keep:01}いっても{nl}{keep:01}もっと純粋{keep:01}な、{speed:03}{delay}{speed:7F}{nl}ただ抱きしめるだけでいいとい{keep:01}う、{speed:03}{delay}{speed:7F}{nl}そういう気持{keep:01}ち。{speed:05}{delay}{speed:7F}{nl}彼女は存在自体{keep:01}が、{speed:03}{delay}{speed:7F}{nl}汚してはいけない雰囲気を{nl}ま{keep:01}とっているの{keep:01}だ。{page}",
-   "en": "I laid a hand softly on her shoulder and gave her a quiet shake. Her hair swayed faintly with the motion of her body. She was so unbearably lovely that I had to fight the desire to take her in my arms.{page}I say desire, but it was something purer than that. Just holding her would have been enough. That kind of feeling.{nl}Her very existence had an air about it that must not be defiled.{page}",
+   "en": "I laid a hand softly on her shoulder and gave her a gentle shake. Her hair swayed faintly with the motion of her body. She was so unbearably lovely that I had to fight the desire to take her in my arms.{page}I say desire, but it was something purer than that. Just holding her would have been enough. That kind of feeling.{nl}There was something so pure about her that I felt I mustn't do anything to tarnish it.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1863,7 +1863,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{keep:01}ヤッ{keep:01}ダ！{speed:05}{delay}{speed:7F}　そ{keep:01}れっ{keep:01}て、{speed:03}{delay}{speed:7F}いわゆる{color:06}ノロケ{color:7F}だよ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}ゴチソウサ{keep:02}マ！」{unindent}{page}",
-   "en": "Maiko Ueda{nl}\"No waaay! So that's what they call {color:06}gushing about your wife{color:7F}, huh? Well, thanks for sharing!\"{page}",
+   "en": "Maiko Ueda{nl}\"No waaay! So that's what they call {color:06}gushing about your wife{color:7F}, huh? That's so sweet, I can skip dessert!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1968,7 +1968,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…よ{keep:01}お、{speed:03}{delay}{speed:7F}このまま部屋に{keep:01}帰って{keep:01}も、{speed:03}{delay}{speed:7F}{nl}つまらねえな{keep:01}あ、{speed:03}{delay}{speed:7F}マ{keep:01}イ」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"...Hey, Mai. It'd be pretty damn boring to just head back to our room now, huh?\"{page}",
+   "en": "Shogo Ichijo{nl}\"...Hey, Mai. It'd be pretty damn boring to just head back to our rooms now, huh?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2103,7 +2103,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "遠藤　直樹{nl}{pair}「{indent}そうだ{keep:01}ね、{speed:03}{delay}{speed:7F}それがい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}慣れない遠出{keep:01}で、{speed:03}{delay}{speed:7F}{nl}君は疲れてい{keep:01}るんだから{keep:01}…。{waitline}僕も部屋へ戻るか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}一緒に行こ{keep:01}う、{speed:03}{delay}{speed:7F}美{keep:01}沙」{unindent}{page}",
-   "en": "Naoki Endo{nl}\"Yes, that would be best. You're not used to traveling this far, so you must be tired...{waitline}I'll go back to the room too. Let's go together, Misa.\"{page}",
+   "en": "Naoki Endo{nl}\"Yes, that would be best. You're not used to traveling this far, so you must be tired...{waitline}I'll go back to my room too. Let's go together, Misa.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2673,7 +2673,7 @@
    "box": "choice",
    "max": null,
    "jp": "ト{keep:01}ランプをやめる",
-   "en": "Stop the card reading",
+   "en": "Stop playing cards",
    "status": "done",
    "notes": ""
   },
@@ -2853,7 +2853,7 @@
    "box": "choice",
    "max": null,
    "jp": "ト{keep:01}ランプをやめる",
-   "en": "Stop the card reading",
+   "en": "Stop playing cards",
    "status": "done",
    "notes": ""
   },
@@ -3093,7 +3093,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………{wait}少しすると{nl}うまい具合{keep:01}に、{speed:03}{delay}{speed:7F}睡魔が{keep:01}襲ってき{keep:01}た。{speed:05}{delay}{speed:7F}{nl}この調子なら…{speed:03}{keep:01}ぐっすり…眠れ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}今日…は……疲れる１日{keep:01}だった…{keep:01}…。{page}",
-   "en": "............{wait}After a little while, drowsiness conveniently crept over me. At this rate...{speed:03} I'd sleep... like a log......{nl}Today... had been...... an exhausting day......{page}",
+   "en": "............{wait}After a little while, I finally began to feel sleepy. At this rate...{speed:03} I'd sleep... like a log......{nl}Today... had been...... an exhausting day......{page}",
    "status": "done",
    "notes": ""
   },
@@ -3273,7 +3273,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………{wait}{keep:01}なんとか{nl}うまい具合{keep:01}に、{speed:03}{delay}{speed:7F}睡魔が{keep:01}襲ってき{keep:01}た。{speed:05}{delay}{speed:7F}{nl}この調子なら…{speed:03}{keep:01}ぐっすり…眠れ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}今日…は……疲れる１日{keep:01}だった…{keep:01}…。{page}",
-   "en": "............{wait}Somehow or other, drowsiness conveniently crept over me. At this rate...{speed:03} I'd sleep... like a log......{nl}Today... had been...... an exhausting day......{page}",
+   "en": "............{wait}At last, I could feel myself getting sleepy. At this rate...{speed:03} I'd sleep... like a log......{nl}Today... had been...... an exhausting day......{page}",
    "status": "done",
    "notes": ""
   },
@@ -3468,7 +3468,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…音の正体は気になる{keep:01}が、{speed:03}{delay}{speed:7F}{nl}とにか{keep:01}く、{speed:03}{delay}{speed:7F}今は眠い{keep:01}…。{page}俺{keep:01}は、{speed:03}{delay}{speed:7F}睡魔の誘惑に負{keep:01}け、{speed:03}{delay}{speed:7F}{nl}{keep:01}ベッドに身を預けるままにし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}心地よい弾力{keep:01}が、{speed:03}{delay}{speed:7F}{nl}俺の身体を{keep:01}包んでくれ{keep:01}る、{waitline}………はず{keep:01}だっ{keep:01}た。{page}",
-   "en": "...I was curious about the noise, but right now I was just too sleepy...{page}I gave in to the temptation of sleep and let the bed take my weight. Its pleasant springiness would wrap itself around my body...{waitline}or so it should have.{page}",
+   "en": "...I was curious about the noise, but right now I was just too sleepy...{page}I gave in to sleep and let myself sink back into bed. The mattress should have cushioned me gently...{waitline}or so I thought.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3873,7 +3873,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{fx2}！{speed:05}{delay}{delay}{delay}{speed:7F}{endfx2}{nl}音は突然{nl}俺の部屋の前で止{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}それ以上大きくも{nl}小さくもならな{keep:01}い。{page}",
-   "en": "{fx2}!{beat:053}{endfx2}{nl}All of a sudden, the noise came to a stop right outside my room. It grew no louder and no quieter.{page}",
+   "en": "{fx2}!{beat:053}{endfx2}{nl}Suddenly, the sound stopped getting closer. It was right outside my room, growing neither louder nor quieter.{page}",
    "status": "done",
    "notes": ""
   },

@@ -162,7 +162,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:04}{delay}{speed:7F}すでにあ{keep:01}るっ{keep:01}て？{page}",
-   "en": "you're saying they already have that?{page}",
+   "en": " you're saying they already have that?{page}",
    "status": "done",
    "notes": ""
   },
@@ -1647,7 +1647,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}大丈夫{keep:01}よ。{speed:05}{delay}{speed:7F}海のタコは食べて{keep:01}も、{speed:04}{delay}{speed:7F}{nl}空の凧は食べない{keep:01}わ。{waitline}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}あげるわ{keep:01}よ、{speed:04}{delay}{speed:7F}い{keep:01}い。{page}",
-   "en": "Chiru:{nl}Don't worry. I might eat a skate from the sea, but I'd never eat a kite from the sky.{waitline}All right, up you go. Ready?{page}",
+   "en": "Chiru:{nl}Don't worry. I fry octopus, but I fly kites.{waitline}All right, up you go. Ready?{page}",
    "status": "done",
    "notes": ""
   },
@@ -3237,7 +3237,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "お願いする{keep:01}わ。{page}",
-   "en": "Please do.{page}",
+   "en": " Please do.{page}",
    "status": "done",
    "notes": ""
   },

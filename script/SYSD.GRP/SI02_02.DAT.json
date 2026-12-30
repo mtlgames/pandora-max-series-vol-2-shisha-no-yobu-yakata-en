@@ -552,7 +552,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "悲鳴を上げると同時{keep:01}に、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんは失神してし{keep:01}まっ{keep:01}た。{page}俺と一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}意識を{keep:01}失った神田{keep:01}さんを連{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}途中で合流した植田{keep:01}さんと一緒に{nl}館へ{keep:01}戻っ{keep:01}た。{page}",
-   "en": "The moment she screamed, Kanda-san fainted.{page}Ichijo-san and I carried the unconscious Kanda-san, and together with Ueda-san, who joined us along the way, we returned to the mansion.{page}",
+   "en": "The moment she screamed, Kanda-san fainted.{page}Ichijo-san and I carried the unconscious Kanda-san back to the mansion. Ueda-san joined us along the way.{page}",
    "status": "done",
    "notes": ""
   },
@@ -777,7 +777,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条{keep:01}さんが落ち着きなく{nl}俺に声をかけ{keep:01}る。{page}",
-   "en": "Ichijo-san called to me restlessly.{page}",
+   "en": "Ichijo-san sounded uneasy as he spoke to me.{page}",
    "status": "done",
    "notes": ""
   },
@@ -852,7 +852,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "これが遠藤{keep:01}さん{keep:01}…。{speed:05}{delay}{speed:7F}{keep:01}そんなはずは…{nl}で{keep:01}も、{speed:03}{delay}{speed:7F}確かにその可能性は{nl}ゼロでは…な{keep:01}い。{speed:05}{delay}{speed:7F}{nl}確認をしてみなくては{keep:01}…。{page}",
-   "en": "This, Endo-san...? It couldn't be... But the possibility certainly... wasn't zero. I had to make sure...{page}",
+   "en": "Was this Endo-san...? It couldn't be... But I couldn't quite... rule it out. I had to make sure...{page}",
    "status": "done",
    "notes": ""
   },
@@ -927,7 +927,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}植田{keep:02}さん！{speed:05}{delay}{speed:7F}{nl}{keep:01}戻ってらし{keep:01}たんです{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Ueda-san! You were already back!?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Ueda-san! You're back already!?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1557,7 +1557,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "悲鳴を上げると同時{keep:01}に、{speed:03}{delay}{speed:7F}{nl}俺と一条{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}意識を{keep:01}失った神田{keep:01}さんを連{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}途中で合流した植田{keep:01}さんと一緒に{nl}館へ{keep:01}戻っ{keep:01}た。{page}",
-   "en": "The moment she screamed, Ichijo-san and I took the unconscious Kanda-san, and together with Ueda-san, who joined us along the way, we returned to the mansion.{page}",
+   "en": "Kanda-san screamed and passed out. Ichijo-san and I carried her back to the mansion. Ueda-san joined us along the way.{page}",
    "status": "done",
    "notes": ""
   },

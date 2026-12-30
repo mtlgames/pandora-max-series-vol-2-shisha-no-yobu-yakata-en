@@ -507,7 +507,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}さんの瞳か{keep:01}ら、{speed:03}{delay}{speed:7F}涙が一筋零れ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}震えの止まらない唇か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}絞り出される言{keep:01}葉。{waitline}一条の涙{keep:01}に、{speed:03}{delay}{speed:7F}{nl}言葉{keep:01}に、{speed:03}{delay}{speed:7F}{nl}合わせるように{keep:01}…。{page}",
-   "en": "A single tear spilled from Aoi-san's eye. From lips that wouldn't stop trembling, words were wrung out.{waitline}As if to join with Ichijo's tears, and with his words...{page}",
+   "en": "A single tear spilled from Aoi-san's eye. Her lips wouldn't stop trembling as she forced the words out.{waitline}As if her tears and her words were answering Ichijo's...{page}",
    "status": "done",
    "notes": ""
   },
@@ -942,7 +942,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{color:04}{pair}「{indent}……かわいそう{keep:01}…」{unindent}{color:7F}{waitline}白濁してゆく意識の{keep:01}中、{speed:03}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}葵{keep:01}さんが呟く声を耳にし{keep:01}た。{page}",
-   "en": "{color:04}\"...You poor thing...\"{color:7F}{waitline}As my mind clouded over with white, I heard Aoi-san's murmuring voice.{page}",
+   "en": "{color:04}\"...You poor thing...\"{color:7F}{waitline}As everything faded to white, I heard Aoi-san murmur.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1002,7 +1002,7 @@
    "box": "choice",
    "max": null,
    "jp": "突き飛ばす",
-   "en": "Shove her away",
+   "en": "Shove him away",
    "status": "done",
    "notes": ""
   },
@@ -1107,7 +1107,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}こんなヤワイ攻{keep:01}撃、{speed:03}{delay}{speed:7F}{nl}くらう{keep:01}かっ{keep:01}てん{keep:02}だ！」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"Like a wimpy move like that's ever gonna hit me!\"{page}",
+   "en": "Shogo Ichijo{nl}\"Ya think you're gonna hit me with a wimpy move like that!?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1662,7 +1662,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}いけま{keep:01}せん{keep:01}…！{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}巫{keep:01}女』{unindent}は延々と供物を呼び続{keep:01}け、{waitline}{pair}『{indent}{keep:01}夫』{unindent}{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}巫{keep:01}女』{unindent}の世話をしなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}生気を吸われてしま{keep:01}うんです{keep:01}よ！{waitline}あなた…それでい{keep:01}いんです{keep:01}か？{speed:05}{delay}{speed:7F}{nl}それ{keep:01}で、{speed:03}{delay}{speed:7F}幸せ{keep:01}なんです{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"You must not...! The 'shrine maiden' must go on calling offerings without end,{waitline}and the 'husband' has his life force drained away as he looks after the 'shrine maiden'!{waitline}Are you... truly content with that? Would that make you happy!?\"{page}",
+   "en": "Aoi Sakura{nl}\"You must not...! The 'shrine maiden' must forever summon new offerings,{waitline}and the 'husband' has his life force drained away as he looks after the 'shrine maiden'!{waitline}Are you... truly content with that? Would that make you happy!?\"{page}",
    "status": "done",
    "notes": ""
   },

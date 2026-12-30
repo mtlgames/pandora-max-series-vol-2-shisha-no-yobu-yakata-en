@@ -72,7 +72,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "男は憑かれた様にドアを{nl}開けることを試み{keep:01}た。{speed:05}{delay}{speed:7F}{nl}背後に迫る違和感が{nl}更に巨大になり男を襲{keep:01}う。{page}男は己の最期を覚悟し{keep:01}た。{speed:06}{delay}{speed:7F}{nl}そして声にもならない悲鳴を上{keep:01}げ、{speed:03}{delay}{speed:7F}{nl}一度軽く痙攣すると{nl}力無くその場に崩れ{keep:01}去っ{keep:01}た。{page}",
-   "en": "Like a man possessed, he kept trying to open the door. The unnatural feeling closing in from behind swelled larger still and bore down on him.{page}The man knew that this was the end. He let out a scream that never became a voice, gave one slight convulsion, and crumpled weakly to the ground.{page}",
+   "en": "Like a man possessed, he kept trying to open the door. The unnatural feeling closing in from behind swelled larger still and bore down on him.{page}The man knew that this was the end. He let out a silent scream, gave one slight convulsion, and crumpled weakly to the ground.{page}",
    "status": "done",
    "notes": ""
   },
@@ -87,7 +87,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "顔には既に生気は無{keep:01}く、{speed:03}{delay}{speed:7F}{nl}両眼は空を泳いでい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}やが{keep:01}て、{speed:03}{delay}{speed:7F}男は力なく一言呟い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{speed:04}{delay}{speed:7F}{font:01}漏れた……{keep:01}…{speed:04}{delay}{speed:7F}{font:00}」{unindent}{page}",
-   "en": "There was no life left in his face, and his eyes swam in empty space. At last, feebly, the man muttered a few words.{nl}\"{font:01}It leaked out...{font:00}\"{page}",
+   "en": "There was no life left in his face, and his eyes stared vacantly into space. At last, the man muttered weakly.{nl}\"{font:01}I messed my pants...{font:00}\"{page}",
    "status": "done",
    "notes": ""
   },

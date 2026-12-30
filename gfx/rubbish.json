@@ -1,0 +1,123 @@
+{
+ "defaults": {"font": "LiberationSans-Bold.ttf", "fill": [255, 255, 255], "stroke": [0, [0, 0, 0]]},
+ "images": {
+  "RUGRAPHY.GRP/IC_20_0.DIV#0": {"jp": "堂", "font": "BarlowCondensed-Bold.ttf", "ops": [
+    {"clear": [0, 0, 64, 64]},
+    {"box": [0, 0, 64, 64], "text": "IT", "size": 52, "fill": [57, 66, 41], "stroke": [4, [57, 66, 41]]},
+    {"box": [0, 0, 64, 64], "text": "IT", "size": 52, "stroke": [3, [239, 206, 24]]},
+    {"box": [0, 0, 64, 64], "text": "IT", "size": 52, "gradient": [[123, 165, 189], [24, 66, 99]], "stroke": [1, [16, 49, 74]]}]},
+  "RUGRAPHY.GRP/IC_20_1.DIV#0": {"jp": "々", "font": "BarlowCondensed-Bold.ttf", "ops": [
+    {"clear": [0, 0, 64, 64]},
+    {"box": [0, 0, 64, 64], "text": "AR", "size": 52, "fill": [57, 66, 41], "stroke": [4, [57, 66, 41]]},
+    {"box": [0, 0, 64, 64], "text": "AR", "size": 52, "stroke": [3, [239, 206, 24]]},
+    {"box": [0, 0, 64, 64], "text": "AR", "size": 52, "gradient": [[123, 165, 189], [24, 66, 99]], "stroke": [1, [16, 49, 74]]}]},
+  "RUGRAPHY.GRP/IC_20_2.DIV#0": {"jp": "登", "font": "BarlowCondensed-Bold.ttf", "ops": [
+    {"clear": [0, 0, 64, 64]},
+    {"box": [0, 0, 64, 64], "text": "RI", "size": 52, "fill": [57, 66, 41], "stroke": [4, [57, 66, 41]]},
+    {"box": [0, 0, 64, 64], "text": "RI", "size": 52, "stroke": [3, [239, 206, 24]]},
+    {"box": [0, 0, 64, 64], "text": "RI", "size": 52, "gradient": [[123, 165, 189], [24, 66, 99]], "stroke": [1, [16, 49, 74]]}]},
+  "RUGRAPHY.GRP/IC_20_3.DIV#0": {"jp": "場", "font": "BarlowCondensed-Bold.ttf", "ops": [
+    {"clear": [0, 0, 64, 64]},
+    {"box": [0, 0, 64, 64], "text": "VES", "size": 52, "xscale": 0.8, "fill": [57, 66, 41], "stroke": [4, [57, 66, 41]]},
+    {"box": [0, 0, 64, 64], "text": "VES", "size": 52, "xscale": 0.8, "stroke": [3, [239, 206, 24]]},
+    {"box": [0, 0, 64, 64], "text": "VES", "size": 52, "xscale": 0.8, "gradient": [[123, 165, 189], [24, 66, 99]], "stroke": [1, [16, 49, 74]]}]},
+  "RUGRAPHY.GRP/IC_20_4.DIV#0": {"jp": "!!", "keep": "punctuation only, no Japanese"},
+  "RUGRAPHY.GRP/IC_23.DIV#0": {"jp": "「勇者」とは？", "font": "LiberationSans-Regular.ttf", "fill": [41, 173, 165], "shadow": [2, 2, [8, 49, 49]], "ops": [
+    {"clear": [0, 0, 240, 40]},
+    {"box": [2, 2, 236, 36], "text": "What is a \"hero\"?", "max": 34, "stroke": [1, [41, 173, 165]]}]},
+  "RUGRAPHY.GRP/IC_24.DIV#0": {"jp": "ここカーレイル王国において「勇者」は職業のうちの一つ。", "fill": [49, 148, 148], "stroke": [1, [16, 49, 49]], "ops": [
+    {"clear": [0, 0, 300, 50]},
+    {"box": [8, 0, 290, 23], "text": "Here in the Kingdom of Carleil,", "size": 18, "align": "l"},
+    {"box": [2, 25, 290, 23], "text": "\"hero\" is just another job.", "size": 18, "align": "r"}]},
+  "RUGRAPHY.GRP/IC_25.DIV#0": {"jp": "この職業に就いた者は富も名声も思いのまま？", "fill": [115, 99, 189], "stroke": [1, [41, 24, 82]], "ops": [
+    {"clear": [0, 0, 300, 80]},
+    {"box": [6, 1, 280, 24], "text": "Take up this calling,", "size": 18, "align": "l"},
+    {"box": [40, 28, 250, 24], "text": "and wealth and fame", "size": 18, "align": "l"},
+    {"box": [4, 55, 290, 24], "text": "are yours for the asking?", "size": 18, "align": "r"}]},
+  "RUGRAPHY.GRP/IC_26.DIV#0": {"jp": "本編ヒーロー アルフレッド・カタルーシ", "font": "MPLUSRounded1c-ExtraBold.ttf", "gradient": [[247, 231, 123], [247, 181, 82]], "stroke": [2, [99, 33, 57]], "align": "l", "ops": [
+    {"clear": [0, 0, 300, 55]},
+    {"box": [14, 1, 260, 25], "text": "Our Hero", "size": 17},
+    {"box": [28, 26, 270, 29], "text": "Alfred Catalusi", "size": 23}]},
+  "RUGRAPHY.GRP/IC_27.DIV#0": {"jp": "本編ヒロイン イリーシャ・ミルスター", "font": "MPLUSRounded1c-ExtraBold.ttf", "gradient": [[247, 189, 156], [247, 123, 115]], "stroke": [2, [41, 49, 57]], "align": "l", "ops": [
+    {"clear": [0, 0, 300, 55]},
+    {"box": [14, 1, 260, 25], "text": "Our Heroine", "size": 17},
+    {"box": [28, 26, 270, 29], "text": "Irisha Milstar", "size": 23}]},
+  "RUGRAPHY.GRP/IC_28.DIV#0": {"jp": "イフレー村 村長 ターレス・ミルスター", "font": "MPLUSRounded1c-ExtraBold.ttf", "gradient": [[198, 231, 148], [148, 189, 90]], "stroke": [2, [33, 57, 99]], "align": "l", "ops": [
+    {"clear": [0, 0, 300, 55]},
+    {"box": [8, 1, 280, 25], "text": "Chief of Ifrey Village", "size": 17},
+    {"box": [24, 26, 270, 29], "text": "Thales Milstar", "size": 23}]},
+  "RUGRAPHY.GRP/IC_29.DIV#0": {"jp": "顔以外は完全無欠 フォルキュアス・デ・モルロー", "font": "MPLUSRounded1c-ExtraBold.ttf", "gradient": [[165, 239, 222], [99, 198, 222]], "stroke": [2, [99, 24, 33]], "align": "l", "ops": [
+    {"clear": [0, 0, 320, 55]},
+    {"box": [6, 1, 306, 25], "text": "Flawless, except for his face", "size": 17},
+    {"box": [24, 26, 290, 29], "text": "Forcius de Morlo", "size": 23}]},
+  "RUGRAPHY.GRP/IC_30.DIV#0": {"jp": "そして・・・", "font": "LiberationSans-Regular.ttf", "fill": [140, 231, 165], "shadow": [2, 2, [16, 33, 24]], "ops": [
+    {"clear": [0, 0, 216, 40]},
+    {"box": [2, 2, 212, 36], "text": "And then...", "max": 36, "stroke": [1, [140, 231, 165]]}]},
+  "RUGRAPHY.GRP/IC_31.DIV#0": {"jp": "パンドラボックスが総力を結集した本格派RPG。パンドラMAXシリーズ第三弾", "fill": [239, 156, 57], "stroke": [2, [24, 16, 0]], "ops": [
+    {"clear": [0, 0, 288, 90]},
+    {"box": [2, 1, 284, 30], "text": "A full-scale RPG from", "size": 22},
+    {"box": [2, 33, 284, 24], "text": "the combined might of Pandora Box.", "size": 16, "fill": [255, 239, 99]},
+    {"box": [2, 58, 284, 30], "text": "Pandora Max Series Vol. 3", "size": 21}]},
+  "RUGRAPHY.GRP/IC_32.DIV#0": {"jp": "それとも・・・？", "font": "LiberationSans-Regular.ttf", "fill": [132, 222, 206], "shadow": [2, 2, [16, 24, 24]], "ops": [
+    {"clear": [0, 0, 272, 46]},
+    {"box": [4, 4, 264, 38], "text": "Or perhaps...?", "max": 36, "stroke": [1, [132, 222, 206]]}]},
+  "RUGRAPHY.GRP/LC_13.DIV#0": {"jp": "予価 1,980円", "font": "LiberationSerif-Bold.ttf", "stroke": [2, [8, 8, 8]], "ops": [
+    {"clear": [0, 30, 320, 76]},
+    {"box": [4, 32, 312, 72], "text": "1,980 yen", "max": 66}]},
+  "RUGRAPHY.GRP/LC_14.DIV#0": {"jp": "ラビッシュブレイズン", "font": "RacingSansOne-Regular.ttf", "ops": [
+    {"clear": [56, 113, 210, 29], "with": [255, 206, 0]},
+    {"box": [57, 114, 204, 26], "text": "Rubbish Blazon", "max": 30, "fill": [255, 231, 189], "stroke": [1, [255, 231, 189]]},
+    {"box": [59, 116, 204, 26], "text": "Rubbish Blazon", "max": 30, "fill": [156, 115, 41], "stroke": [1, [156, 115, 41]]},
+    {"box": [58, 115, 204, 26], "text": "Rubbish Blazon", "max": 30, "fill": [0, 90, 107], "stroke": [1, [0, 90, 107]]}]},
+  "RUGRAPHY.GRP/LC_15.DIV#0": {"jp": "ラビッシュ", "font": "RacingSansOne-Regular.ttf", "align": "r", "ops": [
+    {"clear": [34, 86, 286, 76], "with": [255, 206, 0]},
+    {"box": [36, 90, 273, 66], "text": "Rubbish", "size": 70, "xscale": 1.0, "fill": [255, 231, 189], "stroke": [2, [255, 231, 189]]},
+    {"box": [41, 95, 273, 66], "text": "Rubbish", "size": 70, "xscale": 1.0, "fill": [156, 115, 41], "stroke": [2, [156, 115, 41]]},
+    {"box": [39, 93, 273, 66], "text": "Rubbish", "size": 70, "xscale": 1.0, "fill": [0, 90, 107], "stroke": [2, [0, 90, 107]]}]},
+  "RUGRAPHY.GRP/LC_15.DIV#1": {"jp": "ブレイズン", "font": "RacingSansOne-Regular.ttf", "align": "l", "ops": [
+    {"clear": [0, 86, 298, 76], "with": [255, 206, 0]},
+    {"box": [7, 90, 273, 66], "text": "Blazon", "size": 70, "xscale": 1.15, "fill": [255, 231, 189], "stroke": [2, [255, 231, 189]]},
+    {"box": [12, 95, 273, 66], "text": "Blazon", "size": 70, "xscale": 1.15, "fill": [156, 115, 41], "stroke": [2, [156, 115, 41]]},
+    {"box": [10, 93, 273, 66], "text": "Blazon", "size": 70, "xscale": 1.15, "fill": [0, 90, 107], "stroke": [2, [0, 90, 107]]}]},
+  "RUGRAPHY.GRP/LC_16.DIV#0": {"jp": "2000年3月16日発売予定", "stroke": [2, [66, 66, 66]], "ops": [
+    {"clear": [0, 0, 300, 26]},
+    {"box": [2, 0, 296, 26], "text": "On sale March 16, 2000", "size": 21}]},
+  "RUGRAPHY.GRP/LC_18.DIV#0": {"jp": "モテモテだもんね～ッ", "font": "MPLUSRounded1c-ExtraBold.ttf", "fill": [16, 107, 99], "stroke": [1, [16, 82, 74]], "ops": [
+    {"clear": [0, 0, 320, 128], "with": "inpaint", "grow": 1, "ink": [[16, 95, 88, 45]]},
+    {"box": [2, 34, 72, 52], "text": "The", "size": 29, "rotate": -16, "inner": [62, 34]},
+    {"box": [64, 64, 96, 48], "text": "ladies", "size": 28, "rotate": -8, "inner": [90, 34]},
+    {"box": [160, 70, 74, 40], "text": "love", "size": 29, "rotate": 8, "inner": [68, 34]},
+    {"box": [232, 48, 86, 44], "text": "me~!", "size": 29, "rotate": 14, "inner": [80, 34]}]},
+  "RUGRAPHY.GRP/LC_19.DIV#0": {"jp": "肉体美じゃぁ！", "font": "PermanentMarker-Regular.ttf", "aa": false, "ops": [
+    {"clear": [0, 0, 256, 128]},
+    {"box": [2, 10, 252, 112], "text": "Behold\nthis body!", "max": 54, "rotate": 5, "inner": [240, 90]}]},
+  "RUGRAPHY.GRP/LC_22.DIV#0": {"jp": "キャラクターデザイン 珠梨やすゆき", "fill": [0, 140, 239], "stroke": [2, [255, 255, 0]], "ops": [
+    {"clear": [24, 0, 202, 36]},
+    {"clear": [0, 36, 256, 44]},
+    {"box": [26, 6, 198, 30], "text": "Character Design", "size": 21, "fill": [49, 41, 0], "stroke": [3, [49, 41, 0]]},
+    {"box": [26, 6, 198, 30], "text": "Character Design", "size": 21},
+    {"box": [20, 39, 216, 36], "text": "Yasuyuki Shuri", "size": 29, "fill": [49, 41, 0], "stroke": [3, [49, 41, 0]]},
+    {"box": [20, 39, 216, 36], "text": "Yasuyuki Shuri", "size": 29}]},
+  "RUGRAPHY.GRP/LC_23.DIV#0": {"jp": "村長ー！", "font": "PermanentMarker-Regular.ttf", "aa": false, "ops": [
+    {"clear": [0, 0, 256, 128]},
+    {"box": [4, 14, 248, 108], "text": "Chief!", "max": 100, "rotate": 5, "inner": [236, 90]}]},
+  "RUGRAPHY.GRP/LC_24.DIV#0": {"jp": "アルー！", "font": "PermanentMarker-Regular.ttf", "aa": false, "ops": [
+    {"clear": [0, 0, 256, 128]},
+    {"box": [4, 8, 248, 112], "text": "Al!", "max": 104, "rotate": 5, "inner": [236, 98]}]},
+  "RUGRAPHY.GRP/IC_20_0.TIM#0": {"jp": "堂", "like": "RUGRAPHY.GRP/IC_20_0.DIV#0"},
+  "RUGRAPHY.GRP/IC_20_1.TIM#0": {"jp": "々", "like": "RUGRAPHY.GRP/IC_20_1.DIV#0"},
+  "RUGRAPHY.GRP/IC_20_2.TIM#0": {"jp": "登", "like": "RUGRAPHY.GRP/IC_20_2.DIV#0"},
+  "RUGRAPHY.GRP/IC_20_3.TIM#0": {"jp": "場", "like": "RUGRAPHY.GRP/IC_20_3.DIV#0"},
+  "RUGRAPHY.GRP/IC_20_4.TIM#0": {"jp": "!!", "keep": "punctuation only, no Japanese"},
+  "RUGRAPHY.GRP/IC_23.TIM#0": {"jp": "「勇者」とは？", "like": "RUGRAPHY.GRP/IC_23.DIV#0"},
+  "RUGRAPHY.GRP/IC_24.TIM#0": {"jp": "ここカーレイル王国において…", "like": "RUGRAPHY.GRP/IC_24.DIV#0"},
+  "RUGRAPHY.GRP/IC_25.TIM#0": {"jp": "この職業に就いた者は…", "like": "RUGRAPHY.GRP/IC_25.DIV#0"},
+  "RUGRAPHY.GRP/IC_26.TIM#0": {"jp": "本編ヒーロー…", "like": "RUGRAPHY.GRP/IC_26.DIV#0"},
+  "RUGRAPHY.GRP/IC_27.TIM#0": {"jp": "本編ヒロイン…", "like": "RUGRAPHY.GRP/IC_27.DIV#0"},
+  "RUGRAPHY.GRP/IC_28.TIM#0": {"jp": "イフレー村 村長…", "like": "RUGRAPHY.GRP/IC_28.DIV#0"},
+  "RUGRAPHY.GRP/IC_29.TIM#0": {"jp": "顔以外は完全無欠…", "like": "RUGRAPHY.GRP/IC_29.DIV#0"},
+  "RUGRAPHY.GRP/IC_30.TIM#0": {"jp": "そして・・・", "like": "RUGRAPHY.GRP/IC_30.DIV#0"},
+  "RUGRAPHY.GRP/IC_31.TIM#0": {"jp": "パンドラボックスが…", "like": "RUGRAPHY.GRP/IC_31.DIV#0"},
+  "RUGRAPHY.GRP/IC_32.TIM#0": {"jp": "それとも・・・？", "like": "RUGRAPHY.GRP/IC_32.DIV#0"}
+ }
+}

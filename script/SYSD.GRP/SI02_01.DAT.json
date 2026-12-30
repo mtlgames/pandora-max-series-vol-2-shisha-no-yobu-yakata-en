@@ -615,7 +615,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "人形が…{keep:01}しゃ{keep:01}べってい{keep:01}る{interrobang}{speed:05}{delay}{speed:7F}{nl}…違{keep:01}う。{speed:05}{delay}{speed:7F}{nl}{keep:01}しゃ{keep:01}べっているの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}口をきかないはずの…可奈{keep:02}ちゃん{keep:01}だ！{waitline}しか{keep:01}し、{speed:03}{delay}{speed:7F}なぜ可奈{keep:02}ちゃんが{keep:01}こんな{nl}ことを{keep:01}…？{page}",
-   "en": "The doll was... talking!? ...No. The one talking was Kana-chan... who was never supposed to say a word!{waitline}But why would Kana-chan say something like this...?{page}",
+   "en": "The doll was... talking!? ...No. It was Kana-chan talking... Kana-chan, who never said a word!{waitline}But why would Kana-chan say something like this...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -630,7 +630,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "可奈{keep:02}ちゃん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}みどりと名{keep:01}乗った人形を抱いたま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}けたたましい笑い声を響かせ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}森の中をグルグル駆け回り始め{keep:01}た。{speed:05}{delay}{speed:7F}{nl}今の可奈{keep:02}ちゃんは普通{keep:01}じゃない{keep:01}…。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}何とかして{nl}館へ連れ戻さなくては{keep:01}…！{page}",
-   "en": "Still clutching the doll she had called Midori, Kana-chan began to run round and round through the forest, her shrill laughter ringing out. She wasn't herself right now... But somehow I had to get her back to the mansion...!{page}",
+   "en": "Still clutching the doll that had called itself Midori, Kana-chan began to run round and round through the forest, her shrill laughter ringing out. She wasn't herself right now... But somehow I had to get her back to the mansion...!{page}",
    "status": "done",
    "notes": ""
   },
@@ -675,7 +675,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "再{keep:01}び、{speed:03}{delay}{speed:7F}可奈{keep:02}ちゃん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}みどりと名{keep:01}乗った人形を抱いたま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}けたたましい笑い声を響かせ{keep:01}た。{page}",
-   "en": "Once again, still clutching the doll she had called Midori, Kana-chan let out a peal of shrill laughter.{page}",
+   "en": "Once again, still clutching the doll that had called itself Midori, Kana-chan let out a peal of shrill laughter.{page}",
    "status": "done",
    "notes": ""
   },
@@ -825,7 +825,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}て、{speed:03}{delay}{speed:7F}{keep:01}テ、{speed:03}{delay}{speed:7F}手……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}手{keep:07}だっっっ！！！！{waitline}{speed:03}土の中か{keep:01}ら、{speed:03}{delay}{speed:7F}{speed:7F}{nl}干乾びたミイラのような手が{wait}……{nl}……生えてい{keep:01}る。{page}ミイラ…{keep:01}…？{waitline}しわだらけ{keep:01}で、{speed:03}{delay}{speed:7F}乾燥してい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}骨と皮だけしか{keep:01}残っていな{keep:01}い、{speed:03}{delay}{speed:7F}ミイラのような手{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そのイ{keep:01}メージとある人物が{nl}俺の中で重{keep:01}なっ{keep:01}た。{page}……{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}…まさ{keep:02}かっ{bang}{nl}まさ{keep:01}か、{speed:03}{delay}{speed:7F}この手は…{keep:01}…。{page}",
-   "en": "A h-- a ha-- a hand...{nl}It was a hand!!!!{waitline}{speed:03}Out of the soil,{speed:7F} a hand, withered like a mummy's{wait}...{nl}...was growing.{page}A mummy...?{waitline}Covered in wrinkles, dried out, nothing left but skin and bone. A hand like a mummy's... In my mind, that image overlapped with a certain person.{page}...!? ...It couldn't be!! Could this hand be...{page}",
+   "en": "A h-- a ha-- a hand...{nl}It was a hand!!!!{waitline}{speed:03}Out of the soil,{speed:7F} a hand, withered like a mummy's{wait}...{nl}...was growing.{page}A mummy...?{waitline}Covered in wrinkles, dried out, nothing left but skin and bone. A hand like a mummy's... Suddenly, it reminded me of someone.{page}...!? ...It couldn't be!! Could this hand be...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1560,7 +1560,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "まさ{keep:01}か、{speed:03}{delay}{speed:7F}この手は…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}佐倉老人の…{keep:01}…{interrobang}{waitline}この館に今いる人の中{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}こんなに年老いた手をしているの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}佐倉老人しかいな{keep:01}い。{page}…そういえ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}今日{keep:01}は、{speed:03}{delay}{speed:7F}まだ姿を見ていな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{speed:03}もしかする{keep:01}と、{speed:03}{delay}{speed:7F}{speed:7F}これ{keep:01}は、{speed:03}{delay}{speed:7F}{speed:03}{keep:01}やっぱ{keep:01}り、{speed:03}{delay}{speed:7F}{speed:7F}{nl}佐倉老人の…{keep:01}…。{page}",
-   "en": "Could this hand be... Old Man Sakura's...!?{waitline}Of all the people in this mansion now, only Old Man Sakura had a hand this aged.{page}...Come to think of it, I hadn't seen him yet today. {speed:03}Maybe{speed:7F} this really was... {speed:03}after all...{speed:7F} Old Man Sakura's...{page}",
+   "en": "Could this hand be... Old Man Sakura's...!?{waitline}Of everyone staying at the mansion, only Old Man Sakura had hands that looked this old.{page}...Come to think of it, I hadn't seen him yet today. {speed:03}Maybe{speed:7F} it really was... {speed:03}Old Man Sakura's{speed:7F} after all...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1710,7 +1710,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\".........\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },

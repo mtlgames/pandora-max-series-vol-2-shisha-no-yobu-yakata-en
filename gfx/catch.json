@@ -1,0 +1,78 @@
+{
+ "defaults": {"font": "LiberationSansNarrow-Bold.ttf", "fill": [255, 255, 255], "stroke": [1, [8, 8, 8]]},
+ "images": {
+  "DKGD.BIN/CYOKOKU0.TIM#0": {"jp": "", "keep": "English logo \"Catch!\""},
+  "DKGD.BIN/CYOKOKU1.TIM#0": {"jp": "近・日・発・売", "font": "MPLUSRounded1c-ExtraBold.ttf", "size": 11, "stroke": [2, [123, 123, 123]], "ops": [
+    {"clear": [0, 0, 95, 24]},
+    {"box": [0, 1, 93, 22], "text": "COMING SOON"}]},
+  "DKGD.BIN/CYOKOKUX.TIM#0": {"jp": "", "keep": "English logo \"Catch!\""},
+  "DKGD.BIN/CYOKOKUA.TIM#0": {"jp": "ラ…ラッキ～～～～!!", "size": 52, "xscale": 0.85, "ops": [
+    {"clear": [0, 0, 320, 120]},
+    {"box": [8, 26, 304, 66], "text": "L-Luckyyyyyy!!"}]},
+  "DKGD.BIN/CYOKOKUB.TIM#0": {"jp": "と、思ったのもつかの間…", "size": 31, "xscale": 0.66, "ops": [
+    {"clear": [0, 0, 320, 120]},
+    {"box": [8, 34, 304, 52], "text": "...Or so I thought, for a moment..."}]},
+  "DKGD.BIN/CYOKOKUC.TIM#0": {"jp": "なんなんだこの学校は？あゆりちゃんとのバラ色の学園生活どうなっちゃうんだ～!?", "size": 33, "xscale": 0.85, "ops": [
+    {"clear": [0, 0, 320, 240]},
+    {"box": [10, 28, 300, 42], "text": "What is WITH this school?", "align": "l"},
+    {"box": [10, 80, 300, 42], "text": "What about my rosy"},
+    {"box": [10, 128, 300, 42], "text": "school life with"},
+    {"box": [116, 176, 150, 42], "text": "Ayuri-chan", "align": "l", "fill": [255, 0, 0], "xscale": 1.0},
+    {"box": [265, 176, 45, 42], "text": "~!?", "align": "l", "xscale": 1.0}]},
+  "DKGD.BIN/CYOKOKUD.TIM#0": {"jp": "女の子に追っかけられるのはいいけどなんで勝負しなくちゃいけないわけ!?", "size": 33, "xscale": 0.68, "ops": [
+    {"clear": [0, 0, 320, 120]},
+    {"box": [8, 9, 304, 44], "text": "Girls chasing me is fine,"},
+    {"box": [8, 66, 304, 44], "text": "but why do I have to fight them!?"}]},
+  "DKGD.BIN/CYOKOKUE.TIM#0": {"jp": "……オレ、女難の気があるのかも……", "size": 28, "xscale": 0.65, "ops": [
+    {"clear": [0, 0, 320, 120]},
+    {"box": [6, 34, 308, 52], "text": "......Maybe I'm just cursed with women......"}]},
+  "DKGD.BIN/CYOKOKUF.TIM#0": {"jp": "キャラクターデザインに、あの人気漫画家『瀬口たかひろ』を迎えて送る、シリーズ最強のラブコメディ、満を持して登場！", "size": 31, "xscale": 0.68, "ops": [
+    {"clear": [0, 0, 320, 240]},
+    {"box": [8, 21, 304, 40], "text": "With characters by popular"},
+    {"box": [8, 72, 304, 40], "text": "manga artist \"Takahiro Seguchi,\""},
+    {"box": [8, 123, 304, 40], "text": "the series' mightiest love comedy"},
+    {"box": [8, 177, 304, 40], "text": "is ready to make its entrance!"}]},
+  "DKGD.BIN/CYOKOKUG.TIM#0": {"jp": "ギクッ!!", "size": 46, "ops": [
+    {"clear": [0, 0, 320, 60]},
+    {"box": [40, 1, 240, 58], "text": "Gulp!!"}]},
+  "DKGD.BIN/CYOKOKUH.TIM#0": {"jp": "近・日・発・売 (3)", "font": "MPLUSRounded1c-ExtraBold.ttf", "size": 11, "stroke": [2, [123, 123, 123]], "ops": [
+    {"clear": [0, 0, 95, 72]},
+    {"box": [0, 1, 93, 22], "text": "COMING SOON"},
+    {"box": [0, 25, 93, 22], "text": "COMING SOON"},
+    {"box": [0, 48, 93, 22], "text": "COMING SOON"}]},
+  "DKGD.BIN/CATCH.TIM#0": {"jp": "～気持ちセンセーション～", "font": "MPLUSRounded1c-ExtraBold.ttf", "fill": [99, 255, 255], "size": 19, "stroke": [1, [99, 189, 255]], "ops": [
+    {"clear": [24, 54, 204, 32], "with": "inpaint", "ink": [[99, 230, 255, 150]], "grow": 0},
+    {"box": [28, 59, 204, 27], "text": "~Heart Sensation~"}]},
+  "DKGD.BIN/LO000.TIM#0": {"jp": "聖明院学園入学試験合格者", "size": 12, "fill": [16, 16, 16], "stroke": [0, [0, 0, 0]], "ops": [
+    {"clear": [30, 38, 4, 15], "with": [181, 181, 181]},
+    {"clear": [34, 37, 4, 15], "with": [181, 181, 181]},
+    {"clear": [38, 36, 4, 15], "with": [189, 189, 189]},
+    {"clear": [42, 34, 4, 16], "with": [189, 189, 189]},
+    {"clear": [46, 33, 4, 16], "with": [189, 189, 189]},
+    {"clear": [50, 32, 4, 16], "with": [189, 189, 189]},
+    {"clear": [54, 31, 4, 16], "with": [189, 189, 189]},
+    {"clear": [58, 30, 4, 17], "with": [198, 189, 189]},
+    {"clear": [62, 29, 4, 17], "with": [189, 189, 189]},
+    {"clear": [66, 28, 4, 17], "with": [198, 198, 189]},
+    {"clear": [70, 27, 4, 17], "with": [198, 198, 198]},
+    {"clear": [74, 26, 4, 17], "with": [214, 206, 206]},
+    {"clear": [78, 25, 4, 17], "with": [214, 206, 206]},
+    {"clear": [82, 24, 4, 17], "with": [206, 206, 206]},
+    {"clear": [86, 23, 4, 17], "with": [198, 198, 198]},
+    {"clear": [90, 22, 4, 18], "with": [198, 198, 198]},
+    {"clear": [94, 20, 4, 19], "with": [198, 198, 198]},
+    {"clear": [98, 19, 4, 19], "with": [198, 198, 198]},
+    {"clear": [102, 18, 4, 19], "with": [206, 206, 206]},
+    {"clear": [106, 17, 4, 19], "with": [214, 214, 214]},
+    {"clear": [110, 16, 4, 19], "with": [222, 222, 222]},
+    {"clear": [114, 15, 4, 19], "with": [222, 222, 222]},
+    {"clear": [118, 14, 4, 19], "with": [231, 231, 231]},
+    {"clear": [122, 13, 4, 20], "with": [231, 231, 231]},
+    {"clear": [126, 12, 4, 20], "with": [231, 231, 231]},
+    {"clear": [130, 11, 4, 20], "with": [231, 231, 231]},
+    {"clear": [134, 10, 4, 20], "with": [239, 231, 231]},
+    {"clear": [138, 9, 4, 20], "with": [231, 231, 231]},
+    {"clear": [142, 7, 4, 21], "with": [222, 222, 222]},
+    {"box": [28, 11, 118, 40], "text": "Shimeiin Academy: Passed", "rotate": 12, "inner": [116, 14], "xscale": 0.9}]}
+ }
+}

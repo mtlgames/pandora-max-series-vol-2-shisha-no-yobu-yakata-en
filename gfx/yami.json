@@ -1,0 +1,74 @@
+{
+ "defaults": {"font": "LiberationSerif-Bold.ttf", "fill": [255, 255, 255]},
+ "images": {
+  "DKGD.BIN/Y0000.TIM#0": {"jp": "闇 (four sizes)", "font": "LiberationSansNarrow-Bold.ttf", "valign": "t", "ops": [
+   {"clear": [0, 0, 256, 256], "with": "bg"},
+   {"box": [8, 5, 102, 164], "text": "DARK", "size": 175, "xscale": 0.245},
+   {"box": [170, 46, 40, 60], "text": "DARK", "size": 64, "xscale": 0.25},
+   {"box": [20, 155, 76, 115], "text": "DARK", "size": 123, "xscale": 0.25},
+   {"box": [179, 188, 26, 35], "text": "DARK", "size": 36, "xscale": 0.29, "aa": false}
+  ]},
+  "DKGD.BIN/Y0001.TIM#0": {"jp": "私は、誰だ…", "valign": "t", "size": 86, "ops": [
+   {"clear": [0, 0, 320, 240], "with": "bg"},
+   {"box": [8, 50, 304, 80], "text": "Who...", "fill": [247, 0, 0], "xscale": 0.85},
+   {"box": [8, 135, 304, 80], "text": "am I...?", "xscale": 0.85}
+  ]},
+  "DKGD.BIN/Y0002.TIM#0": {"jp": "ここは、どこだ…", "valign": "t", "ops": [
+   {"clear": [0, 0, 320, 240], "with": "bg"},
+   {"box": [6, 84, 308, 114], "text": "Where am I...?", "size": 128, "xscale": 0.37}
+  ]},
+  "DKGD.BIN/Y0003.TIM#0": {"jp": "闇", "valign": "t", "ops": [
+   {"clear": [0, 0, 320, 240], "with": "bg"},
+   {"box": [8, 14, 304, 274], "text": "DARK", "size": 308, "xscale": 0.33}
+  ]},
+  "DKGD.BIN/Y0004.TIM#0": {"jp": "闇 (tiled)", "valign": "t", "align": "l", "ops": [
+   {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+   {"box": [6, 10, 320, 297], "text": "DARK DARK DARK DARK\nDARK DARK DARK DARK\nDARK DARK DARK DARK", "size": 132, "xscale": 0.19, "spacing": -27}
+  ]},
+  "DKGD.BIN/Y0005.TIM#0": {"jp": "闇 (tiled small)", "valign": "t", "align": "l", "ops": [
+   {"clear": [0, 0, 320, 240], "with": "bg"},
+   {"box": [3, 4, 317, 282], "text": "DARK  DARK  DARK  DARK  DARK  DARK  DARK\nDARK  DARK  DARK  DARK  DARK  DARK  DARK\nDARK  DARK  DARK  DARK  DARK  DARK  DARK\nDARK  DARK  DARK  DARK  DARK  DARK  DARK\nDARK  DARK  DARK  DARK  DARK  DARK  DARK\nDARK  DARK  DARK  DARK  DARK  DARK  DARK", "size": 62, "xscale": 0.196, "tracking": 3.6, "spacing": -11}
+  ]},
+  "DKGD.BIN/Y0008.TIM#0": {"jp": "五感を直撃する圧倒的恐怖 / 恐怖", "valign": "t", "stroke": [1, [16, 16, 16]], "ops": [
+   {"clear": [0, 0, 320, 240]},
+   {"box": [6, 88, 308, 70], "text": "Overwhelming terror\nfor all five senses", "size": 41, "xscale": 0.8, "spacing": -7},
+   {"box": [4, 171, 104, 72], "text": "Terror", "size": 77, "xscale": 0.43, "align": "l"}
+  ]},
+  "DKGD.BIN/Y0009.TIM#0": {"jp": "ダク", "valign": "t", "stroke": [1, [16, 16, 16]], "ops": [
+   {"clear": [0, 0, 320, 240]},
+   {"box": [5, 5, 310, 302], "text": "DARK", "size": 338, "xscale": 0.305}
+  ]},
+  "DKGD.BIN/Y0010.TIM#0": {"jp": "闇にすべてを委ねるのだ。そうすれば…とても楽になる。", "valign": "t", "fill": [239, 0, 0], "ops": [
+   {"clear": [0, 0, 320, 48], "with": "bg"},
+   {"box": [8, 3, 304, 48], "text": "Give yourself up to the dark.\nThen... it all gets so easy.", "size": 27, "xscale": 0.9, "spacing": -4}
+  ]},
+  "DKGD.BIN/Y0011.TIM#0": {"jp": "精神をゆっくりと浸食していく闇の恐怖。…絶望する。", "font": "LiberationSansNarrow-Bold.ttf", "ops": [
+   {"clear": [0, 0, 116, 220], "with": "bg"},
+   {"box": [1, 1, 114, 218], "text": "The terror of a dark\nthat slowly eats\nyour mind.\nCan you undo the\ntricks strung all\naround you...?\nA terror and a truth\nthat keep turning.\nThe more you see\nof the truth, the\nmore you will\nregret, and despair.", "size": 14, "spacing": 4}
+  ]},
+  "DKGD.BIN/Y0012.TIM#0": {"jp": "2000年、春、あなたの元にとっておきの恐怖を…", "valign": "t", "ops": [
+   {"clear": [0, 0, 320, 60], "with": "bg"},
+   {"box": [8, 9, 304, 52], "text": "Spring 2000: a very special terror,\njust for you...", "size": 30, "xscale": 0.68, "spacing": -3}
+  ]},
+  "DKGD.BIN/TIT.TIM#0": {"jp": "闇の蛹 (やみのさなぎ)", "valign": "t", "ops": [
+   {"clear": [0, 0, 320, 240], "with": "bg"},
+   {"box": [16, 60, 288, 142], "text": "Chrysalis\nof Darkness", "size": 80, "xscale": 0.69, "spacing": -5}
+  ]},
+  "DKGD.BIN/MS.FUS#3": {"jp": "完全な密室に閉じこめられた記憶のないあなた…", "valign": "t", "ops": [
+   {"clear": [0, 0, 320, 240], "with": "bg"},
+   {"box": [8, 66, 304, 124], "text": "Shut in a perfectly sealed room,\nyou have no memory...", "size": 52, "xscale": 0.43, "spacing": 27}
+  ]},
+  "DKGD.BIN/MS.FUS#2": {"jp": "完全な密室に閉じこめられた記憶のないあなた…", "of": "DKGD.BIN/MS.FUS#3", "key": [0, 0, 0], "swirl": 60},
+  "DKGD.BIN/MS.FUS#1": {"jp": "完全な密室に閉じこめられた記憶のないあなた…", "of": "DKGD.BIN/MS.FUS#3", "key": [0, 0, 0], "swirl": 150},
+  "DKGD.BIN/MS.FUS#0": {"jp": "完全な密室に閉じこめられた記憶のないあなた…", "of": "DKGD.BIN/MS.FUS#3", "key": [0, 0, 0], "swirl": 330},
+  "DKGD.BIN/YAM.FUS#5": {"jp": "闇が…すべてを包み込む。", "valign": "t", "ops": [
+   {"clear": [0, 0, 320, 100], "with": "bg"},
+   {"box": [8, 9, 304, 94], "text": "The dark...\nswallows everything.", "size": 55, "xscale": 0.62, "spacing": -6}
+  ]},
+  "DKGD.BIN/YAM.FUS#4": {"jp": "闇が…すべてを包み込む。", "of": "DKGD.BIN/YAM.FUS#5", "key": [0, 0, 0], "fade": 0.1},
+  "DKGD.BIN/YAM.FUS#3": {"jp": "闇が…すべてを包み込む。", "of": "DKGD.BIN/YAM.FUS#5", "key": [0, 0, 0], "fade": 0.3},
+  "DKGD.BIN/YAM.FUS#2": {"jp": "闇が…すべてを包み込む。", "of": "DKGD.BIN/YAM.FUS#5", "key": [0, 0, 0], "fade": 0.5},
+  "DKGD.BIN/YAM.FUS#1": {"jp": "闇が…すべてを包み込む。", "of": "DKGD.BIN/YAM.FUS#5", "key": [0, 0, 0], "fade": 0.65},
+  "DKGD.BIN/YAM.FUS#0": {"jp": "闇が…すべてを包み込む。", "of": "DKGD.BIN/YAM.FUS#5", "key": [0, 0, 0], "fade": 0.8}
+ }
+}

@@ -42,7 +42,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{family:00}　{given:00}{nl}{pair}「{indent}覚悟は…ま{keep:01}だ、{speed:03}{delay}{speed:7F}できてな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}それで{keep:01}も、{speed:03}{delay}{speed:7F}俺は知りた{keep:01}いん{keep:01}だ。{waitline}館の秘密…というよ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}あなたのことを{keep:01}…」{unindent}{page}",
-   "en": "{clear}{given:00} {family:00}{nl}\"I'm not... ready for it yet. But I still want to know.{waitline}Not so much the secret of the mansion... as about you...\"{page}",
+   "en": "{clear}{given:00} {family:00}{nl}\"I'm not... ready for it yet. But I still want to know.{waitline}It's not so much the mansion's secret... It's you I want to know about...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -897,7 +897,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}{keep:01}こんなことになるのな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}長生き{keep:01}なんてしなければ良{keep:01}かっ{keep:01}た。{waitline}あてのない約束などせ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}あの{keep:01}時、{speed:03}{delay}{speed:7F}{keep:01}死んでし{keep:01}まっていたら{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……私…もう疲れまし{keep:01}た」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"If it was going to come to this, I should never have lived so long.{waitline}If only I had made no promise without hope, and had simply died that day... ...I am... so tired now.\"{page}",
+   "en": "Aoi Sakura{nl}\"If it was going to come to this, I should never have lived so long.{waitline}If only I had died that day instead of making a promise I had so little hope of keeping... ...I am... so tired now.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1077,7 +1077,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}{keep:01}そんな…{nl}お２人はそれでい{keep:01}いんです{keep:01}か？{waitline}{pair}『{indent}巫{keep:01}女』{unindent}は延々と供物を呼び続{keep:01}け、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}夫』{unindent}{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}巫{keep:01}女』{unindent}の世話をしなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}生気を吸われてしま{keep:01}うんです{keep:01}よ！{waitline}それで…幸せ{keep:01}なんです{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"No... Are the two of you truly content with that?{waitline}The 'shrine maiden' must go on calling offerings without end, and the 'husband' has his life force drained away as he looks after the 'shrine maiden'!{waitline}Would that... make you happy!?\"{page}",
+   "en": "Aoi Sakura{nl}\"No... Are the two of you truly content with that?{waitline}The 'shrine maiden' must endlessly summon people as offerings, and the 'husband' has his life force drained away as he looks after the 'shrine maiden'!{waitline}Would that... make you happy!?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1662,7 +1662,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}あ{keep:01}あ、{speed:03}{delay}{speed:7F}燃え尽きた{keep:01}…。{speed:05}{delay}{speed:7F}{nl}これからは…館に怯え{keep:01}て、{speed:03}{delay}{speed:7F}{nl}暮らさなくてもい{keep:01}いんだ{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Yeah, it's burned to the ground... From now on... you don't have to live in fear of the mansion anymore...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Yeah, it's burned out... From now on... you don't have to live in fear of the mansion anymore...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1827,7 +1827,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "夜が明けた時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}館は{keep:01}すっかり燃え尽きてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}赤々と燃え上{keep:01}がっていた炎は身を隠し{nl}今{keep:01}は、{speed:03}{delay}{speed:7F}所々で白煙がくす{keep:01}ぶってい{keep:01}る。{page}…結{keep:01}局、{speed:03}{delay}{speed:7F}{nl}あの炎の中から無事に脱出できたのは{nl}俺だけ{keep:01}だったのだ…{keep:01}…。{page}",
-   "en": "By the time dawn broke, the mansion had burned completely to the ground. The flames that had blazed so red were gone, and now only white smoke smoldered here and there.{page}...In the end, I was the only one who had made it out of that fire alive......{page}",
+   "en": "By the time dawn broke, the mansion had burned completely to the ground. The flames that had blazed so red were gone, and now only wisps of white smoke rose here and there.{page}...In the end, I was the only one who survived that fire......{page}",
    "status": "done",
    "notes": ""
   },
@@ -2082,7 +2082,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ホールに出る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこは火の海と化してい{keep:01}た。{page}幸い……玄関の扉まで{keep:01}は、{speed:03}{delay}{speed:7F}{nl}そう遠い距離{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}走り抜けれ{keep:01}ば、{speed:03}{delay}{speed:7F}助か{keep:01}る！{page}……そう{keep:01}思った瞬{keep:01}間！{page}",
-   "en": "When I came out into the hall, it had already become a sea of fire.{page}Luckily... it wasn't all that far to the front door. If I ran straight through, I'd be safe!{page}......And in the instant I thought so!{page}",
+   "en": "When I came out into the hall, it had already become a sea of fire.{page}Luckily... it wasn't all that far to the front door. If I ran straight through, I'd be safe!{page}......But just as I thought that...!{page}",
    "status": "done",
    "notes": ""
   },
@@ -2142,7 +2142,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "夜が明けた時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}館は{keep:01}すっかり燃え尽きてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}赤々と燃え上{keep:01}がっていた炎は身を隠し{nl}今{keep:01}は、{speed:03}{delay}{speed:7F}所々で白煙がくす{keep:01}ぶってい{keep:01}る。{page}…結{keep:01}局、{speed:03}{delay}{speed:7F}{nl}あの炎の中から無事に脱出できたのは{nl}俺だけ{keep:01}だった…{keep:01}…。{page}",
-   "en": "By the time dawn broke, the mansion had burned completely to the ground. The flames that had blazed so red were gone, and now only white smoke smoldered here and there.{page}...In the end, I was the only one who had made it out of that fire alive...{page}",
+   "en": "By the time dawn broke, the mansion had burned completely to the ground. The flames that had blazed so red were gone, and now only wisps of white smoke rose here and there.{page}...In the end, I was the only one who survived that fire...{page}",
    "status": "done",
    "notes": ""
   },

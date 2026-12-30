@@ -72,7 +72,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}一条にうながされ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{color:04}開かずの間{color:7F}の前に{keep:01}立っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…やるしかな{keep:01}い。{waitline}ドアノブを握{keep:01}り、{speed:03}{delay}{speed:7F}力を込め{keep:01}る。{speed:05}{delay}{speed:7F}{nl}……だ{keep:01}が、{page}",
-   "en": "Urged on by Ichijo, I stood before the {color:04}Sealed Room{color:7F}. ...I had no choice but to do it.{waitline}I gripped the doorknob and put my strength into it. ...But,{page}",
+   "en": "Urged on by Ichijo, I stood before the {color:04}Sealed Room{color:7F}. ...I had no choice but to do it.{waitline}I gripped the doorknob and put my strength into it. But...{page}",
    "status": "done",
    "notes": ""
   },
@@ -237,7 +237,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}は{keep:01}い」{unindent}…と答えるよ{keep:01}う、{speed:03}{delay}{speed:7F}{nl}目で合図を{keep:01}送っ{keep:01}た。{waitline}……する{keep:01}と、{page}",
-   "en": "With my eyes, I signaled her to answer \"Yes.\"{waitline}...And then,{page}",
+   "en": "I signaled with my eyes for her to say \"Yes.\"{waitline}And then...{page}",
    "status": "done",
    "notes": ""
   },
@@ -372,7 +372,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}いい{keep:01}え」{unindent}…と答えるよ{keep:01}う、{speed:03}{delay}{speed:7F}{nl}目で合図を{keep:01}送っ{keep:01}た。{waitline}……する{keep:01}と、{page}",
-   "en": "With my eyes, I signaled her to answer \"No.\"{waitline}...And then,{page}",
+   "en": "I signaled with my eyes for her to say \"No.\"{waitline}And then...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1092,7 +1092,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}私{keep:01}は、{speed:03}{delay}{speed:7F}本当なら…{keep:01}ずっと昔{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}死んでし{keep:01}まってい{keep:01}た、{speed:03}{delay}{speed:7F}{nl}…人間なのです…{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"By rights, I am a person who... should have died... long, long ago...\"{page}",
+   "en": "Aoi Sakura{nl}\"By rights... I should have died... long, long ago...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1527,7 +1527,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼女の死に{keep:01}よっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}何かのタガがはずれたの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}おそらく{keep:01}は、{speed:03}{delay}{speed:7F}この森全てのタガが{keep:01}…。{page}",
-   "en": "With her death, something that had been held in check had come loose. Perhaps everything that held this whole forest in check...{page}",
+   "en": "With her death, something holding the forest in check had given way. Perhaps everything holding it in check...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1677,7 +1677,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…{family:00}{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}やは{keep:01}り、{speed:03}{delay}{speed:7F}あなた１人で{nl}お逃げに{keep:01}なってください{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...{family:00}-san, please, do flee by yourself after all...\"{page}",
+   "en": "Aoi Sakura{nl}\"...{family:00}-san, I still believe you should go. Please... run, alone...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1692,7 +1692,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}で{keep:01}も、{speed:03}{delay}{speed:7F}急に{pair}『{indent}{keep:01}火』{unindent}と言われて{keep:01}も、{speed:03}{delay}{speed:7F}{nl}ここには………{wait}{keep:03}あっ！」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"But if you ask me for 'fire' all of a sudden, I don't have any...{wait} Oh!\"{page}",
+   "en": "{given:00} {family:00}{nl}\"But where am I supposed to find something to start a fire in here...{wait} Oh!\"{page}",
    "status": "done",
    "notes": ""
   },

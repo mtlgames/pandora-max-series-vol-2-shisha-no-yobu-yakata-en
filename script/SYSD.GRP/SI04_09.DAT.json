@@ -148,7 +148,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は次第に不安に{keep:01}なってき{keep:01}た。{speed:05}{delay}{speed:7F}{nl}相変わら{keep:01}ず、{speed:03}{delay}{speed:7F}気分は優れな{keep:01}い。{waitline}これは本当{keep:01}に、{speed:03}{delay}{speed:7F}{nl}俺の体調のせいなのだろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}それ{keep:01}に、{speed:03}{delay}{speed:7F}この森は{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}{nl}いつまで続くのだろう{keep:01}か。{waitline}俺達{keep:01}は、{speed:03}{delay}{speed:7F}本当にこの森を{nl}抜けられるのだろう{keep:01}か？{page}",
-   "en": "Little by little, I was growing uneasy. I still didn't feel well.{waitline}Was that really just my own health? And how long did this forest go on, anyway?{waitline}Were we really going to make it out of here?{page}",
+   "en": "Little by little, I was growing uneasy. I still didn't feel well.{waitline}Was I really just coming down with something? And how long did this forest go on, anyway?{waitline}Were we really going to make it out of here?{page}",
    "status": "done",
    "notes": ""
   },
@@ -853,7 +853,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "聞くだけ無駄{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}彼らもまた{nl}道に{keep:01}迷ってし{keep:01}まったの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}辺りの地理に詳しいはずがな{keep:01}い。{waitline}…しか{keep:01}し、{speed:03}{delay}{speed:7F}彼らは何のためにこの森に{nl}{keep:01}入ったのだろう{keep:01}か。{speed:05}{delay}{speed:7F}それ{keep:01}に、{speed:03}{delay}{speed:7F}{keep:01}まったく{nl}{keep:01}焦っているようには見えないのだ{keep:01}が。{page}どうし{keep:01}て、{speed:03}{delay}{speed:7F}こうも落ち着いて{nl}いられるのだろ{keep:01}う。{waitline}それにして{keep:01}も、{speed:03}{delay}{speed:7F}{keep:01}こんな状況で{nl}人と出会えることは心強{keep:01}い。{speed:05}{delay}{speed:7F}{nl}こういう時{keep:01}は、{speed:03}{delay}{speed:7F}１人でも多い方{keep:01}が、{speed:03}{delay}{speed:7F}{nl}安心できるもの{keep:01}だ。{page}",
-   "en": "There had been no point in asking. They were lost, too. They could hardly be familiar with the area.{waitline}...But what had they come into this forest for? And they didn't look the least bit worried.{page}How could they stay so calm?{waitline}Still, it was reassuring to run into somebody in a situation like this. At times like these, the more people there are, even by one, the safer you feel.{page}",
+   "en": "There had been no point in asking. They were lost, too. They could hardly be familiar with the area.{waitline}...But what had they come into this forest for? And they didn't look the least bit worried.{page}How could they stay so calm?{waitline}Still, it was reassuring to run into somebody in a situation like this. At times like these, even one more person makes you feel safer.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3238,7 +3238,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}何という美しい部屋だろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}まさにお姫様の部屋と呼ぶに{nl}ふさわしい気品があ{keep:01}る。{page}",
-   "en": "...! What a beautiful room. It had an elegance truly worthy of being called a princess's chamber.{page}",
+   "en": "...! What a beautiful room. It was elegant enough to be a princess's chamber.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3868,7 +3868,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}まった{keep:01}く、{speed:03}{delay}{speed:7F}{keep:01}なんて失態{keep:01}だ。{speed:05}{delay}{speed:7F}{waitline}何だ{keep:01}か、{speed:03}{delay}{speed:7F}気まずい時間が流れ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺は{keep:01}黙っ{keep:01}て、{speed:03}{delay}{speed:7F}彼女がいれてくれた{nl}{keep:01}アップル{keep:01}ティを{keep:01}飲ん{keep:01}だ。{waitline}そし{keep:01}て、{speed:03}{delay}{speed:7F}しばらくするとおもむろに{nl}彼女が口を開い{keep:01}た。{page}",
-   "en": "Honestly, what a blunder.{waitline}Some awkward time went by. I silently drank the apple tea she'd made for me.{waitline}Then, after a while, she slowly opened her mouth to speak.{page}",
+   "en": "Honestly, what a blunder.{waitline}An awkward silence fell between us. I quietly drank the apple tea she'd made for me.{waitline}Then, after a while, she slowly began to speak.{page}",
    "status": "done",
    "notes": ""
   },
@@ -4063,7 +4063,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}太股をこすり付け極端な内股で{nl}よちよちと歩きながらトイレを{nl}目指し{keep:01}た。{page}",
-   "en": "With my thighs clamped together and my knees knocking, I waddled off in search of the bathroom.{page}",
+   "en": "With my thighs rubbing together and my toes turned way in, I waddled off in search of the bathroom.{page}",
    "status": "done",
    "notes": ""
   },
@@ -4408,7 +4408,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}カップルの痴話{keep:01}げんか{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}{nl}興味な{keep:01}い。{speed:05}{delay}{speed:7F}聞かな{keep:01}い、{speed:03}{delay}{speed:7F}聞かな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}さ、{speed:03}{delay}{speed:7F}昼寝を続けよ{keep:01}う。{waitline}…………………{keep:02}…ん？{speed:05}{delay}{speed:7F}{nl}あの{keep:01}カップルはいなく{keep:01}なって{nl}いるようだけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}どれくらい寝たのか{keep:01}な？{page}",
-   "en": "I had no interest in some couple's lovers' quarrel. Not listening, not listening. Right, back to my nap.{waitline}............Hm? The couple seemed to be gone. How long had I been asleep?{page}",
+   "en": "I had no interest in listening to some couple squabble. Not listening, not listening. Right, back to my nap.{waitline}............Hm? The couple seemed to be gone. How long had I been asleep?{page}",
    "status": "done",
    "notes": ""
   },

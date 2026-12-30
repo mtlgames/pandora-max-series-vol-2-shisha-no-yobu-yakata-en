@@ -183,7 +183,7 @@ Trailer for the love comedy "Catch!".
 - `CYOKOKUE` ……オレ、女難の気があるのかも…… **......Maybe I'm just cursed with women......**
 - `CYOKOKUF` キャラクターデザインに、あの人気漫画家『瀬口たかひろ』を迎えて送る、シリーズ最強のラブコメディ、満を持して登場！ **With characters by popular / manga artist "Takahiro Seguchi," / the series' mightiest love comedy / is ready to make its entrance!**
 - `CYOKOKUG` ギクッ!! **Gulp!!** | `CATCH.TIM` "Catch!" stays, 〜気持ちセンセーション〜 **~Heart Sensation~** same light blue
-- `LO000.TIM` 320x240 photo-like art of a pass-list board; its header 聖明院学園入学試験合格者 **Seimeiin Academy: Passed** in the same perspective and grey, or a plain small line there
+- `LO000.TIM` 320x240 photo-like art of a pass-list board; its header 紫明院学園入学試験合格者 **Shimeiin Academy: Passed** in the same perspective and grey, or a plain small line there
 
 ## risutora
 Trailer for 「リストラの朝」, a comedy about a laid-off salaryman. White heavy gothic with a thin black edge on see-through, stretched tall:

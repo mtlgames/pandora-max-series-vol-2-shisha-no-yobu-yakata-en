@@ -42,7 +42,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……だめ{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺の声{keep:01}は、{speed:03}{delay}{speed:7F}{nl}一条の耳には届いていな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}どうすれ{keep:01}ば、{speed:03}{delay}{speed:7F}彼を助けられ{keep:01}るん{keep:01}だ{interrobang}{page}",
-   "en": "...It was no use. My voice wasn't reaching Ichijo's ears. How could I save him!?{page}",
+   "en": "...It was no use. I couldn't get through to Ichijo. How could I save him!?{page}",
    "status": "done",
    "notes": ""
   },
@@ -207,7 +207,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}うふふふふふ……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}さぁ……燃え{keep:01}て、{speed:03}{delay}{speed:7F}{nl}燃え{keep:01}て、{speed:03}{delay}{speed:7F}燃え尽きるの{keep:01}よ。{waitline}もう…私に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}な{keep:01}～んにも{keep:01}残ってな{keep:01}いんですも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}夢{keep:01}も、{speed:03}{delay}{speed:7F}希望{keep:01}も、{speed:03}{delay}{speed:7F}喜びも……{keep:01}…。{waitline}{keep:01}そんなも{keep:01}の、{speed:03}{delay}{speed:7F}{nl}生まれた時から{keep:01}持ってない{keep:01}の。{waitline}でもね……{keep:01}私、{speed:03}{delay}{speed:7F}{keep:01}知ってる{keep:01}の。{speed:05}{delay}{speed:7F}{nl}こういう時{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}マッチを擦れば願いが叶{keep:01}うっ{keep:01}て」{unindent}{page}",
-   "en": "???{nl}\"Heeheeheeheehee...... Come now... burn, burn, burn yourself all away.{waitline}After all, I... haven't a single thing left anymore. No dreams, no hope, no joy......{waitline}I've never had such things, not since the day I was born.{waitline}But you see... I know something. At times like this, if you strike a match, your wish will come true.\"{page}",
+   "en": "???{nl}\"Heeheeheeheehee...... Come now... burn, burn, burn to ashes.{waitline}After all, I... haven't a single thing left anymore. No dreams, no hope, no joy......{waitline}I've never had such things, not since the day I was born.{waitline}But you see... I know something. At times like this, if you strike a match, your wish will come true.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -357,7 +357,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}ほ{keep:01}ら、{speed:03}{delay}{speed:7F}{keep:01}とってもキレイ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}火の粉が{keep:01}ダンスを{keep:01}踊っている{keep:01}の。{speed:05}{delay}{speed:7F}{nl}私の髪{keep:01}や、{speed:03}{delay}{speed:7F}服の上で{keep:01}ダンスして{keep:01}る。{waitline}{keep:01}こんなに楽しそうな{keep:01}ダン{keep:01}ス、{speed:03}{delay}{speed:7F}{nl}見たことない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}私も仲間に入れてもらいま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}仲間に入れてもらえるわよ{keep:01}ね？{waitline}……{keep:01}だっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:02}ちゃんと{keep:01}マッチを{keep:01}擦ったも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}{keep:01}いっぱ{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}いっぱい………{keep:01}…」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"Look, it's so very pretty. The sparks are dancing a dance. They're dancing in my hair, and on my clothes.{waitline}I've never seen such a merry dance. I'll ask them to let me join in, too. They will let me join in, won't they?{waitline}...After all, I did strike the matches, just as I should. So many, so many of them......\"{page}",
+   "en": "Misa Kanda{nl}\"Look, it's so very pretty. The sparks are dancing. They're dancing in my hair and on my clothes.{waitline}I've never seen such a merry dance. I'll ask them to let me join in, too. They will let me join in, won't they?{waitline}...After all, I did strike the matches, just as I should. So many, so many of them......\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -552,7 +552,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}うふふふふふ……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}さぁ……燃え{keep:01}て、{speed:03}{delay}{speed:7F}{nl}燃え{keep:01}て、{speed:03}{delay}{speed:7F}燃え尽きるの{keep:01}よ。{waitline}もう…私に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}な{keep:01}～んにも{keep:01}残ってな{keep:01}いんですも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}夢{keep:01}も、{speed:03}{delay}{speed:7F}希望{keep:01}も、{speed:03}{delay}{speed:7F}喜びも……{keep:01}…。{waitline}{keep:01}そんなも{keep:01}の、{speed:03}{delay}{speed:7F}{nl}生まれた時から{keep:01}持ってない{keep:01}の。{speed:05}{delay}{speed:7F}{nl}でもね……{keep:01}私、{speed:03}{delay}{speed:7F}{keep:01}知ってる{keep:01}の。{waitline}こういう時{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}マッチを擦れば願いが叶{keep:01}うっ{keep:01}て」{unindent}{page}",
-   "en": "???{nl}\"Heeheeheeheehee...... Come now... burn, burn, burn yourself all away.{waitline}After all, I... haven't a single thing left anymore. No dreams, no hope, no joy......{waitline}I've never had such things, not since the day I was born. But you see... I know something.{waitline}At times like this, if you strike a match, your wish will come true.\"{page}",
+   "en": "???{nl}\"Heeheeheeheehee...... Come now... burn, burn, burn to ashes.{waitline}After all, I... haven't a single thing left anymore. No dreams, no hope, no joy......{waitline}I've never had such things, not since the day I was born. But you see... I know something.{waitline}At times like this, if you strike a match, your wish will come true.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -702,7 +702,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}ほ{keep:01}ら、{speed:03}{delay}{speed:7F}{keep:01}とってもキレイ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}火の粉が{keep:01}ダンスを{keep:01}踊っている{keep:01}の。{speed:05}{delay}{speed:7F}{nl}私の髪{keep:01}や、{speed:03}{delay}{speed:7F}服の上で{keep:01}ダンスして{keep:01}る。{waitline}{keep:01}こんなに楽しそうな{keep:01}ダン{keep:01}ス、{speed:03}{delay}{speed:7F}{nl}見たことない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}私も仲間に入れてもらいま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}仲間に入れてもらえるわよ{keep:01}ね？{waitline}……{keep:01}だっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:02}ちゃんと{keep:01}マッチを{keep:01}擦ったも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}{keep:01}いっぱ{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}いっぱい………{keep:01}…」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"Look, it's so very pretty. The sparks are dancing a dance. They're dancing in my hair, and on my clothes.{waitline}I've never seen such a merry dance. I'll ask them to let me join in, too. They will let me join in, won't they?{waitline}...After all, I did strike the matches, just as I should. So many, so many of them......\"{page}",
+   "en": "Misa Kanda{nl}\"Look, it's so very pretty. The sparks are dancing. They're dancing in my hair and on my clothes.{waitline}I've never seen such a merry dance. I'll ask them to let me join in, too. They will let me join in, won't they?{waitline}...After all, I did strike the matches, just as I should. So many, so many of them......\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1002,7 +1002,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ホールに出る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこはもう火の海と化してい{keep:01}た。{waitline}だが……玄関の扉まで{keep:01}は、{speed:03}{delay}{speed:7F}{nl}そう遠い距離{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}走り抜けれ{keep:01}ば、{speed:03}{delay}{speed:7F}助か{keep:01}る！{page}……そう{keep:01}思った瞬{keep:01}間！{page}",
-   "en": "When I came out into the hall, it had already become a sea of fire.{waitline}But... it wasn't all that far to the front door. If I ran straight through, I'd be safe!{page}......And in the instant I thought so!{page}",
+   "en": "When I came out into the hall, it had already become a sea of fire.{waitline}But... it wasn't all that far to the front door. If I ran straight through, I'd be safe!{page}...And just as I thought that...!{page}",
    "status": "done",
    "notes": ""
   },
@@ -1647,7 +1647,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "人形{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}攻撃の意志を{keep:01}持っているの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}みどり{keep:02}ちゃん{keep:01}じゃな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}あの人形{keep:01}だっ{keep:01}たっていうの{keep:01}か{interrobang}{page}",
-   "en": "The doll...!? Was he saying that the one with the will to attack us wasn't Midori-chan, but that doll!?{page}",
+   "en": "The doll...!? Was he saying it was the doll that wanted to attack us, not Midori-chan!?{page}",
    "status": "done",
    "notes": ""
   },
@@ -1932,7 +1932,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}炎の中で微動だに動こうとしない{nl}緒方{keep:01}さんに向{keep:01}かって{keep:01}叫ん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}…だ{keep:01}が、{speed:03}{delay}{speed:7F}返事はな{keep:01}い。{page}",
-   "en": "I shouted to Ogata-san, who stood in the flames without moving a muscle. ...But there was no reply.{page}",
+   "en": "I shouted to Ogata-san, who lay motionless amid the flames. ...But there was no reply.{page}",
    "status": "done",
    "notes": ""
   },
@@ -2307,7 +2307,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "夜が明けた時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}館は{keep:01}すっかり燃え尽きてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}赤々と燃え上{keep:01}がっていた炎は身を隠し{nl}今{keep:01}は、{speed:03}{delay}{speed:7F}所々で白煙がくす{keep:01}ぶってい{keep:01}る。{page}…結{keep:01}局、{speed:03}{delay}{speed:7F}{nl}あの炎の中から無事に脱出できたのは{nl}俺とみどり{keep:02}ちゃんだけ{keep:01}だった…{keep:01}…。{page}",
-   "en": "By the time dawn broke, the mansion had burned to the ground. The flames that had blazed so red were gone from sight, and now only white smoke smoldered here and there.{page}...In the end, the only ones who made it out of that fire alive were Midori-chan and me...{page}",
+   "en": "By the time dawn broke, the mansion had burned to the ground. The flames that had blazed so red were gone, and now only wisps of white smoke rose here and there.{page}...In the end, the only ones who made it out of that fire alive were Midori-chan and me...{page}",
    "status": "done",
    "notes": ""
   },
@@ -2622,7 +2622,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}人形から小さな芽が生えている{nl}のに気づい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}確かに…この人形は木が使われてい{keep:01}る。{waitline}古い人形か{keep:01}ら、{speed:03}{delay}{speed:7F}芽が出てくる{keep:01}なんて…{nl}見たことも聞いたこともな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}いったい何の芽だろう{keep:01}…？{page}その時…俺{keep:01}は、{speed:03}{delay}{speed:7F}人形に注目するあま{keep:01}り、{speed:03}{delay}{speed:7F}{nl}それを抱くみどり{keep:02}ちゃん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}凍りつくような冷たい笑み{keep:01}を、{speed:03}{delay}{speed:7F}{nl}浮かべたことに気がつかな{keep:01}かっ{keep:01}た。{page}{speed:03}…惨劇の芽はもう成長し始めていたのだ…{speed:7F}{page}",
-   "en": "I noticed a tiny sprout growing out of the doll. It was true... this doll was made of wood.{waitline}But a sprout coming out of an old doll... I had never seen or heard of such a thing. What on earth was it a sprout of...?{page}At that moment... I was so intent on the doll that I failed to notice the smile, so cold it could freeze you, on the face of Midori-chan as she held it.{page}{speed:03}...The sprout of tragedy had already begun to grow...{speed:7F}{page}",
+   "en": "I noticed a tiny sprout growing out of the doll. It was true... this doll was made of wood.{waitline}But a sprout growing out of an old doll... I'd never seen or heard of such a thing. What on earth would it grow into...?{page}At that moment... I was so intent on the doll that I missed the icy smile that crossed Midori-chan's face as she held it.{page}{speed:03}...The seeds of tragedy had already begun to sprout...{speed:7F}{page}",
    "status": "done",
    "notes": ""
   },

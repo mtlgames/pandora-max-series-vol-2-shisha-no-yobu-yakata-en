@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-WORKERS = 4  # the machine is shared
+WORKERS = 5  # one per module today; the machine is shared, so keep it well under its 16 threads
 
 
 def run(args):

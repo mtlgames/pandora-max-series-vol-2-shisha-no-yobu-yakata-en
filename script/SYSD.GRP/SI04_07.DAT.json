@@ -282,7 +282,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "たとえ輪廻の輪から外れよう{keep:01}と、{speed:03}{delay}{speed:7F}{nl}あなたにお会いした{keep:01}かった{keep:01}…。{waitline}それはもう…長い長い時でした{keep:01}が、{speed:03}{delay}{speed:7F}{nl}聡{keep:01}さん{keep:01}や、{speed:03}{delay}{speed:7F}{family:00}{keep:01}さん{keep:01}に、{speed:03}{delay}{speed:7F}{nl}大事にされて………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}私、{speed:03}{delay}{speed:7F}もう行か……な…{keep:01}きゃ…{keep:01}…」{unindent}{page}",
-   "en": "Even if it meant falling from the cycle of rebirth, I wanted to see you again...{waitline}It has been such a long, long time, but Satoshi-san, and you, {family:00}-san, have treated me so dearly... I have to... go... now...\"{page}",
+   "en": "Even if it meant falling from the cycle of rebirth, I wanted to see you again...{waitline}It has been such a long, long time, but Satoshi-san and you, {family:00}-san, have both been so kind to me... I have to... go... now...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -687,7 +687,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵{keep:01}さん……俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}あなたと{keep:01}もっと一緒にいた{keep:01}い。{waitline}あなたを…{keep:01}もっと広い世界{keep:01}へ、{speed:03}{delay}{speed:7F}{nl}連れ出してやりた{keep:01}いんだ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}それが…前世で果たせな{keep:01}かっ{keep:01}た、{speed:03}{delay}{speed:7F}{nl}俺の夢だから…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Aoi-san... I want to be with you longer.{waitline}I want to take you out of here... out into the wider world. That was my dream... the one I couldn't fulfill in our past life...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Aoi-san... I want to be with you longer.{waitline}I want to take you out of here... out into the wider world. That was my dream... the one I couldn't fulfill in my past life...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -972,7 +972,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "よく見る{keep:01}と、{speed:03}{delay}{speed:7F}一条{keep:01}は、{speed:03}{delay}{speed:7F}{nl}気を{keep:01}失った植田{keep:01}さんを背{keep:01}負ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}２人とも無事{keep:01}だっ{keep:01}たん{keep:01}だ。{page}",
-   "en": "Looking closer, I saw that Ichijo was carrying Ueda-san on his back, unconscious. They were both all right.{page}",
+   "en": "Looking closer, I saw that Ichijo was carrying an unconscious Ueda-san on his back. They were both all right.{page}",
    "status": "done",
    "notes": ""
   },
@@ -2127,7 +2127,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}みどり…{keep:04}ちゃん？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Midori...chan?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Midori...-chan?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2397,7 +2397,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}それが…前世で果たせな{keep:01}かっ{keep:01}た、{speed:03}{delay}{speed:7F}{nl}あなたの夢…でしたわ{keep:01}ね」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"That was... your dream, was it not? The one you could not fulfill in our past life.\"{page}",
+   "en": "Aoi Sakura{nl}\"That was... your dream, was it not? The one you could not fulfill in your past life.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3312,7 +3312,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}私が一緒にいられるの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここまで………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}あと{keep:01}は、{speed:03}{delay}{speed:7F}あなたひとりで行く{keep:01}の」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"This is as far... as I can be with you... From here, you must go on alone.\"{page}",
+   "en": "Aoi Sakura{nl}\"This is as far... as I can go with you... From here, you must go on alone.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3477,7 +3477,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "気がついた時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}すっかり夜が明けてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}館は燃え尽{keep:01}き、{speed:03}{delay}{speed:7F}{nl}赤々と燃え上{keep:01}がっていた炎は身を隠し{nl}今{keep:01}は、{speed:03}{delay}{speed:7F}所々で白煙がくす{keep:01}ぶってい{keep:01}る。{page}その焼け跡を前{keep:01}に、{speed:03}{delay}{speed:7F}{nl}俺は呆然と座り{keep:01}込んでい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}腕に{keep:01}しっかりと葵を抱いて…{keep:01}…。{page}葵の目{keep:01}は、{speed:03}{delay}{speed:7F}固く閉じられたまま{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}…だ{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}死んでいるわけではな{keep:01}い。{page}",
-   "en": "By the time I came to, the night had completely given way to morning. The mansion had burned to the ground. The flames that had blazed so red were gone, and now only white smoke smoldered here and there.{page}I sat there in a daze before the ruins, with Aoi held tight in my arms...{page}Aoi's eyes were still firmly closed. ...But she wasn't dead.{page}",
+   "en": "By the time I came to, the night had completely given way to morning. The mansion had burned to the ground. The flames that had blazed so red were gone, and now only wisps of white smoke rose here and there.{page}I sat there in a daze before the ruins, with Aoi held tight in my arms...{page}Aoi's eyes were still firmly closed. ...But she wasn't dead.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3552,7 +3552,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}は、{speed:03}{delay}{speed:7F}まだ{keep:01}眠ってい{keep:01}る。{speed:05}{delay}{speed:7F}目が覚めた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{pair}「{indent}俺と一緒に暮らそ{keep:01}う」{unindent}{nl}…と{keep:01}言ってみようと思{keep:01}う。{page}俺は…葵と{keep:01}もっと一緒にいた{keep:01}い。{speed:05}{delay}{speed:7F}{nl}彼女{keep:01}と、{speed:03}{delay}{speed:7F}い{keep:01}ろんな場所へ{keep:01}行っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}い{keep:01}ろんなものを見{keep:01}て、{speed:03}{delay}{speed:7F}{nl}い{keep:01}ろんな体験をして{keep:01}…。{waitline}この広い世界{keep:01}を、{speed:03}{delay}{speed:7F}{nl}葵に見せてあげた{keep:01}い。{page}…だか{keep:01}ら、{speed:03}{delay}{speed:7F}早く起きておい{keep:01}で。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}前世で果たせな{keep:01}かった夢{keep:01}を、{speed:03}{delay}{speed:7F}{nl}２人で叶えよう…{keep:01}…。{page}",
-   "en": "Aoi is still asleep. When she wakes up, I think I'll try saying to her, \"Come and live with me.\"{page}I... want to be with Aoi longer. I want to go to all sorts of places with her, see all sorts of things, experience all sorts of things...{waitline}I want to show Aoi this wide world.{page}...So hurry and wake up. And let's make the dream we couldn't fulfill in our past life come true, together...{page}",
+   "en": "Aoi is still asleep. When she wakes up, I think I'll try saying to her, \"Come and live with me.\"{page}I... want to be with Aoi longer. I want to go to all sorts of places with her, see all sorts of things, experience all sorts of things...{waitline}I want to show Aoi this wide world.{page}...So hurry and wake up. And together, let's make the dream I couldn't fulfill in my past life come true...{page}",
    "status": "done",
    "notes": ""
   },

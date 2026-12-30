@@ -105,7 +105,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう言いながら現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}だ。{page}",
-   "en": "The one who appeared with those words was Ueda-san.{page}",
+   "en": "It was Ueda-san. She came in as she spoke.{page}",
    "status": "done",
    "notes": ""
   },
@@ -255,7 +255,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}{pair}『{indent}植田…{keep:03}さん？』{unindent}{speed:05}{delay}{speed:7F}{keep:01}じゃないわ{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}もう{keep:02}ちょっとで顔をぶつけるところ{nl}{keep:01}だっ{keep:01}たんだから{keep:03}ね！！」{unindent}{page}",
-   "en": "Maiko Ueda{nl}\"Don't you 'Ueda... san?' me! You almost hit me right in the face, you know!!\"{page}",
+   "en": "Maiko Ueda{nl}\"Don't you 'Ueda...-san?' me! You almost hit me right in the face, you know!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -390,7 +390,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……扉が開{keep:01}き、{speed:03}{delay}{speed:7F}{nl}足音の主が部屋に{keep:01}入ってき{keep:01}た。{waitline}どうやら１人のよう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺の位置から{keep:01}は、{speed:03}{delay}{speed:7F}{nl}残念ながら靴しか見えな{keep:01}い。{page}………………女性の足だ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}あの{keep:01}サンダルには見覚えがあ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}確か…植田{keep:01}さんが履いていたもの{keep:01}だ。{waitline}……彼女{keep:01}だったの{keep:01}か。{page}",
-   "en": "...The door opened, and the owner of the footsteps came into the room.{waitline}Whoever it was seemed to be alone. From where I lay, unfortunately, all I could see were shoes.{page}...Those were a woman's feet. And I recognized the sandals. If I remembered right... they were the ones Ueda-san had been wearing.{waitline}...So it was her.{page}",
+   "en": "...The door opened, and whoever I'd heard coming down the hall stepped inside.{waitline}They seemed to be alone. From where I lay, unfortunately, all I could see were shoes.{page}...Those were a woman's feet. And I recognized the sandals. If I remembered right... they were the ones Ueda-san had been wearing.{waitline}...So it was her.{page}",
    "status": "done",
    "notes": ""
   },
@@ -465,7 +465,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう言いながら現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}だ。{page}",
-   "en": "The one who appeared with those words was Ueda-san.{page}",
+   "en": "It was Ueda-san. She came in as she spoke.{page}",
    "status": "done",
    "notes": ""
   },
@@ -525,7 +525,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう言いながら現れたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}だ。{page}",
-   "en": "The one who appeared with those words was Ueda-san.{page}",
+   "en": "It was Ueda-san. She came in as she spoke.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1095,7 +1095,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…間違いな{keep:01}い、{speed:03}{delay}{speed:7F}誰かがい{keep:01}る！{speed:05}{delay}{speed:7F}{nl}どうやら足音の主{keep:01}は、{speed:03}{delay}{speed:7F}{nl}どこかの部屋へ{keep:01}入ったよう{keep:01}だ。{waitline}静かに出ていけ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}気づかれずに接近できそう{keep:01}だ。{page}俺{keep:01}は、{speed:03}{delay}{speed:7F}おそるおそる足を踏み出し{keep:01}た。{page}",
-   "en": "...There was no mistake, somebody was there! It seemed the owner of the footsteps had gone into one of the rooms.{waitline}If I moved quietly, I could probably get close without being noticed.{page}Nervously, I took a step forward.{page}",
+   "en": "...There was no mistake. Somebody was there! Whoever I'd heard seemed to have gone into one of the rooms.{waitline}If I moved quietly, I could probably get close without being noticed.{page}Nervously, I took a step forward.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1110,7 +1110,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺が廊下に差しか{keep:01}かった時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}もう…誰の姿も見えな{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}やはり足音の主{keep:01}は、{speed:03}{delay}{speed:7F}部屋に{keep:01}入ったの{keep:01}だ。{waitline}だが…どこの部屋{keep:01}に？{speed:05}{delay}{speed:7F}{nl}俺は辺りを見渡し{keep:01}た。{page}神田{keep:01}さんの部屋の扉が…開いてい{keep:01}る{interrobang}{speed:05}{delay}{speed:7F}{nl}人影{keep:01}は、{speed:03}{delay}{speed:7F}あの部屋に{keep:01}入ったのか{keep:01}…。{page}",
-   "en": "By the time I reached the hallway, there was already... nobody in sight. So the owner of the footsteps really had gone into a room.{waitline}But... which one? I looked around.{page}The door to Kanda-san's room... was open!? Was that where the figure had gone...?{page}",
+   "en": "By the time I reached the hallway, there was already... nobody in sight. So whoever I'd heard really had gone into a room.{waitline}But... which one? I looked around.{page}The door to Kanda-san's room... was open!? Was that where the figure had gone...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -1395,7 +1395,7 @@
    "box": "choice",
    "max": null,
    "jp": "突き飛ばす",
-   "en": "Shove her away",
+   "en": "Shove him away",
    "status": "done",
    "notes": ""
   },
@@ -1560,7 +1560,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の首にまわされた神田{keep:01}さんの腕{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ぐぐ{keep:01}ぐっ…{keep:01}と、{speed:03}{delay}{speed:7F}力が込められ{keep:01}る。{waitline}…{keep:01}な、{speed:03}{delay}{speed:7F}これが…神田{keep:01}さんの……力…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}………嘘…だ…{keep:01}…。{waitline}神田{keep:01}さんはそのま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}ぐいぐいと俺の首を絞め上げ{keep:01}る。{waitline}…ダ……メ…だ……………………{nl}……意識が………遠…く………{keep:01}…。{page}",
-   "en": "Kanda-san's hands tightened around my neck, harder and harder.{waitline}...Wh-What... This was... Kanda-san's... strength...? ...It couldn't... be...{waitline}Kanda-san went on squeezing my neck, tighter and tighter.{waitline}...It's... no... use...{nl}...Everything's... fading... away...{page}",
+   "en": "Kanda-san's arms tightened around my neck, harder and harder.{waitline}...Wh-What... This was... Kanda-san's... strength...? ...It couldn't... be...{waitline}Kanda-san went on squeezing my neck, tighter and tighter.{waitline}...It's... no... use...{nl}...Everything's... fading... away...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1845,7 +1845,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "矢{keep:01}は、{speed:03}{delay}{speed:7F}俺の脇をかすめて奥の柱{keep:01}に、{speed:03}{delay}{speed:7F}{nl}突き刺{keep:01}さった…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……危な{keep:01}かった{keep:01}…。{page}",
-   "en": "The arrow grazed past my side and stuck in the pillar behind me... ...That was close...{page}",
+   "en": "The arrow flew past my side by a hair and stuck in the pillar behind me... ...That was close...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1890,7 +1890,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "矢{keep:01}は、{speed:03}{delay}{speed:7F}俺の頭上をかすめて奥の柱{keep:01}に、{speed:03}{delay}{speed:7F}{nl}突き刺{keep:01}さった…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……危な{keep:01}かった{keep:01}…。{page}",
-   "en": "The arrow grazed past just over my head and stuck in the pillar behind me... ...That was close...{page}",
+   "en": "The arrow skimmed just over my head and stuck in the pillar behind me... ...That was close...{page}",
    "status": "done",
    "notes": ""
   },

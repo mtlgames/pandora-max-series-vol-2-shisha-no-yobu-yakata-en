@@ -1980,7 +1980,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}え、{speed:03}{delay}{speed:7F}ええ…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"N-No...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Y-Yes...\"{page}",
    "status": "done",
    "notes": ""
   },

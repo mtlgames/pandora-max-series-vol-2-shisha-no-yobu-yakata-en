@@ -927,7 +927,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…例の音{keep:01}は、{speed:03}{delay}{speed:7F}{nl}確かにここから聞こえてきてい{keep:01}る。{page}…{keep:01}ホールの一{keep:01}角、{speed:03}{delay}{speed:7F}{nl}{keep:01}ちょうど階段の陰になる空間{keep:01}を、{speed:03}{delay}{speed:7F}{nl}覗き{keep:01}込んだ俺の目{keep:01}に、{speed:03}{delay}{speed:7F}{nl}焼き付いたものは…{keep:01}…！{page}",
-   "en": "...The sound was definitely coming from here.{page}...I peered into a corner of the hall, the space that lay in the shadow of the stairs, and what burned itself into my eyes was......!{page}",
+   "en": "...The sound was definitely coming from here.{page}...I peered into a corner of the hall, into the shadows beneath the stairs. I'll never forget what I saw there...!{page}",
    "status": "done",
    "notes": ""
   },
@@ -1557,7 +1557,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}おや{keep:01}…？{speed:05}{delay}{speed:7F}{nl}{family:00}{keep:01}さんま{keep:01}で。{waitline}お２人そ{keep:01}ろって{nl}どうかなさいました{keep:01}か？{speed:05}{delay}{speed:7F}{nl}{keep:01}こんな夜更けに{keep:01}…」{unindent}{page}",
-   "en": "Old Man Sakura{nl}\"Dear me...? You as well, {family:00}-san?{waitline}Is something the matter, the two of you together? And so late at night...\"{page}",
+   "en": "Old Man Sakura{nl}\"Dear me...? You as well, {family:00}-san?{waitline}What brings you both here at this late hour? Is something the matter?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1797,7 +1797,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}は{keep:01}い」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Yes?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Yes.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1887,7 +1887,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…{keep:01}さん{keep:01}ざん怖い目に{keep:01}あっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}結果が佐倉老人が{nl}床を磨く音{keep:01}だった{keep:01}なん{keep:01}て。{speed:05}{delay}{speed:7F}{nl}でもま{keep:01}あ、{speed:03}{delay}{speed:7F}一条{keep:01}さんも無事{keep:01}だった{keep:01}し、{speed:03}{delay}{speed:7F}{nl}音の正体もわ{keep:01}かったわけだ{keep:01}し、{speed:03}{delay}{speed:7F}{nl}結果的にはよ{keep:01}かったわけ{keep:01}だ。{page}その{keep:01}後、{speed:03}{delay}{speed:7F}俺達は{nl}それぞれの部屋に戻{keep:01}り、{speed:03}{delay}{speed:7F}{nl}今度は{keep:01}ぐっすり眠りについ{keep:01}た。{page}",
-   "en": "...After all the scares I'd been through, it turned out to be the sound of Old Man Sakura polishing the floor. But, well, Ichijo-san was safe, and we knew what the sound was, so all's well that ends well.{page}After that, we went back to our own rooms, and this time I slept soundly.{page}",
+   "en": "...After all the scares I'd been through, it turned out to be the sound of Old Man Sakura polishing the floor. But, well, Ichijo-san was safe, and we knew what the sound was, so all's well that ends well.{page}After that, we went back to our own rooms, and this time we both slept soundly.{page}",
    "status": "done",
    "notes": ""
   },
@@ -2247,7 +2247,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\".........\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },

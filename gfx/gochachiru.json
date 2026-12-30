@@ -1,0 +1,204 @@
+{
+  "defaults": {"font": "MPLUSRounded1c-ExtraBold.ttf"},
+  "images": {
+    "TGRAPH.GRP/LO031.DIV#0": {"jp": "ごちゃちる", "font": "LilitaOne-Regular.ttf", "size": 54, "ops": [
+      {"clear": [30, 14, 98, 50], "with": [115, 198, 231]},
+      {"box": [16, 52, 290, 70], "text": "Gochachiru", "fill": [255,156,173], "stroke": [8, [255,156,173]]},
+      {"box": [16, 52, 290, 70], "text": "Gochachiru", "fill": [255,255,231], "stroke": [6, [255,255,231]]},
+      {"box": [16, 52, 290, 70], "text": "Gochachiru", "fill": [255,123,0], "stroke": [2, [198,0,0]]}]},
+    "TGRAPH.GRP/LO031.DIV#1": {"jp": "ごちゃちる", "font": "LilitaOne-Regular.ttf", "size": 54, "ops": [
+      {"clear": [0, 14, 128, 20], "with": [115, 198, 231]},
+      {"clear": [0, 34, 10, 19], "with": [115, 198, 231]},
+      {"clear": [39, 34, 89, 19], "with": [115, 198, 231]},
+      {"clear": [0, 53, 128, 11], "with": [115, 198, 231]},
+      {"clear": [10, 34, 29, 19], "with": "inpaint", "grow": 1, "ink": [[255,123,0,4],[255,255,231,4],[255,156,173,6],[198,0,0,8],[206,8,0,8],[255,214,206,6],[255,247,214,4],[255,231,214,4]]},
+      {"copy": [16, 39, 18, 12], "to": [16, 39]},
+      {"clear": [10, 34, 12, 3], "with": [115, 198, 231]},
+      {"clear": [30, 34, 9, 3], "with": [115, 198, 231]},
+      {"clear": [10, 47, 4, 6], "with": [115, 198, 231]},
+      {"clear": [36, 47, 3, 6], "with": [115, 198, 231]},
+      {"clear": [14, 50, 3, 3], "with": [115, 198, 231]},
+      {"clear": [33, 50, 3, 3], "with": [115, 198, 231]},
+      {"box": [-112, 52, 290, 70], "text": "Gochachiru", "fill": [255,156,173], "stroke": [8, [255,156,173]]},
+      {"box": [-112, 52, 290, 70], "text": "Gochachiru", "fill": [255,255,231], "stroke": [6, [255,255,231]]},
+      {"box": [-112, 52, 290, 70], "text": "Gochachiru", "fill": [255,123,0], "stroke": [2, [198,0,0]]}]},
+    "TGRAPH.GRP/LO031.DIV#2": {"jp": "ごちゃちる", "font": "LilitaOne-Regular.ttf", "size": 54, "ops": [
+      {"clear": [0, 27, 40, 37], "with": [115, 198, 231]},
+      {"box": [-240, 52, 290, 70], "text": "Gochachiru", "fill": [255,156,173], "stroke": [8, [255,156,173]]},
+      {"box": [-240, 52, 290, 70], "text": "Gochachiru", "fill": [255,255,231], "stroke": [6, [255,255,231]]},
+      {"box": [-240, 52, 290, 70], "text": "Gochachiru", "fill": [255,123,0], "stroke": [2, [198,0,0]]}]},
+    "TGRAPH.GRP/LO031.DIV#3": {"jp": "ごちゃちる", "font": "LilitaOne-Regular.ttf", "size": 54, "ops": [
+      {"clear": [30, 0, 98, 54], "with": "inpaint", "grow": 2, "ink": [[255,123,0,6],[255,255,231,12],[255,156,173,14],[198,0,0,10],[206,8,0,8],[214,33,0,6],[247,115,0,8],[239,99,0,8],[239,74,0,8],[255,214,206,14],[255,247,214,10],[123,24,0,12]]},
+      {"box": [16, -12, 290, 70], "text": "Gochachiru", "fill": [255,156,173], "stroke": [8, [255,156,173]]},
+      {"box": [16, -12, 290, 70], "text": "Gochachiru", "fill": [255,255,231], "stroke": [6, [255,255,231]]},
+      {"box": [16, -12, 290, 70], "text": "Gochachiru", "fill": [255,123,0], "stroke": [2, [198,0,0]]}]},
+    "TGRAPH.GRP/LO031.DIV#4": {"jp": "ごちゃちる", "font": "LilitaOne-Regular.ttf", "size": 54, "ops": [
+      {"clear": [0, 0, 128, 54], "with": "inpaint", "grow": 2, "ink": [[255,123,0,6],[255,255,231,12],[255,156,173,14],[198,0,0,10],[206,8,0,8],[214,33,0,6],[247,115,0,8],[239,99,0,8],[239,74,0,8],[255,214,206,14],[255,247,214,10],[123,24,0,12]]},
+      {"box": [-112, -12, 290, 70], "text": "Gochachiru", "fill": [255,156,173], "stroke": [8, [255,156,173]]},
+      {"box": [-112, -12, 290, 70], "text": "Gochachiru", "fill": [255,255,231], "stroke": [6, [255,255,231]]},
+      {"box": [-112, -12, 290, 70], "text": "Gochachiru", "fill": [255,123,0], "stroke": [2, [198,0,0]]}]},
+    "TGRAPH.GRP/LO031.DIV#5": {"jp": "ごちゃちる", "font": "LilitaOne-Regular.ttf", "size": 54, "ops": [
+      {"clear": [0, 0, 40, 54], "with": "inpaint", "grow": 2, "ink": [[255,123,0,6],[255,255,231,12],[255,156,173,14],[198,0,0,10],[206,8,0,8],[214,33,0,6],[247,115,0,8],[239,99,0,8],[239,74,0,8],[255,214,206,14],[255,247,214,10],[123,24,0,12]]},
+      {"box": [-240, -12, 290, 70], "text": "Gochachiru", "fill": [255,156,173], "stroke": [8, [255,156,173]]},
+      {"box": [-240, -12, 290, 70], "text": "Gochachiru", "fill": [255,255,231], "stroke": [6, [255,255,231]]},
+      {"box": [-240, -12, 290, 70], "text": "Gochachiru", "fill": [255,123,0], "stroke": [2, [198,0,0]]}]},
+    "TGRAPH.GRP/LO031.DIV#6": {"jp": "", "keep": "no text in this piece"},
+    "TGRAPH.GRP/LO031.DIV#7": {"jp": "", "keep": "no text in this piece"},
+    "TGRAPH.GRP/LO031.DIV#8": {"jp": "", "keep": "no text in this piece"},
+
+    "TGRAPH.GRP/LO004_0.ANI#0": {"jp": "ディスコ", "ops": [
+      {"clear": [121, 23, 88, 29], "with": [255, 255, 0]},
+      {"box": [121, 23, 88, 29], "text": "DISCO", "size": 24, "tracking": 1, "fill": [189, 189, 57], "shadow": [1, 2, [132, 132, 99]]}]},
+    "TGRAPH.GRP/LO004_0.ANI#1": {"jp": "ディスコ", "ops": [
+      {"clear": [121, 23, 88, 29], "with": [255, 255, 0]},
+      {"box": [121, 23, 88, 29], "text": "DISCO", "size": 24, "tracking": 1, "fill": [189, 189, 57], "shadow": [1, 2, [132, 132, 99]]}]},
+
+    "TGRAPH.GRP/KT001_0.ANI#0": {"jp": "ざっ", "size": 33, "fill": [181, 0, 140], "stroke": [3, [57, 255, 0]], "align": "l", "ops": [
+      {"clear": [0, 0, 160, 60]},
+      {"box": [3, 6, 155, 48], "text": "Spl"}]},
+    "TGRAPH.GRP/KT001_0.ANI#1": {"jp": "ざっぽ", "size": 33, "fill": [181, 0, 140], "stroke": [3, [57, 255, 0]], "align": "l", "ops": [
+      {"clear": [0, 0, 80, 60]},
+      {"clear": [80, 0, 80, 50]},
+      {"box": [3, 6, 155, 48], "text": "Splash"}]},
+    "TGRAPH.GRP/KT001_0.ANI#2": {"jp": "ざっぽ…", "size": 33, "fill": [181, 0, 140], "stroke": [3, [57, 255, 0]], "align": "l", "ops": [
+      {"clear": [0, 0, 80, 60]},
+      {"clear": [80, 0, 80, 66]},
+      {"box": [3, 6, 155, 48], "text": "Splash..."}]},
+
+    "TGRAPH.GRP/M001_0.DIV#0": {"jp": "チル", "size": 14, "xscale": 0.9, "align": "r", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 42, 24]},
+      {"box": [0, 1, 42, 22], "text": "Chiru", "stroke": [3, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M002_0.DIV#0": {"jp": "ちゃん、", "size": 14, "xscale": 0.9, "align": "l", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 70, 24]},
+      {"box": [0, 1, 70, 22], "text": "-chan", "stroke": [3, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M003_0.DIV#0": {"jp": "釣りに", "size": 14, "xscale": 0.9, "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 62, 23]},
+      {"box": [0, 1, 62, 22], "text": "Goes", "stroke": [3, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M004_0.DIV#0": {"jp": "行く", "size": 14, "xscale": 0.9, "align": "r", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 42, 24]},
+      {"box": [0, 1, 42, 22], "text": "Fish", "stroke": [3, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M005_0.DIV#0": {"jp": "の巻", "size": 14, "xscale": 0.9, "align": "l", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 44, 24]},
+      {"box": [0, 1, 44, 22], "text": "ing", "stroke": [3, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M016_0.DIV#0": {"jp": "チル", "size": 14, "xscale": 0.9, "align": "r", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 42, 22]},
+      {"box": [0, 0, 42, 22], "text": "Chiru", "stroke": [3, [33, 57, 181]]}]},
+    "TGRAPH.GRP/M017_0.DIV#0": {"jp": "ちゃん、", "size": 14, "xscale": 0.9, "align": "l", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 66, 22]},
+      {"box": [0, 0, 66, 22], "text": "-chan", "stroke": [3, [33, 57, 181]]}]},
+    "TGRAPH.GRP/M018_0.DIV#0": {"jp": "凧あげを", "size": 14, "xscale": 0.9, "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 80, 23]},
+      {"box": [0, 0, 80, 22], "text": "Flies", "stroke": [3, [33, 57, 181]]}]},
+    "TGRAPH.GRP/M019_0.DIV#0": {"jp": "する", "size": 14, "xscale": 0.9, "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 40, 22]},
+      {"box": [0, 0, 40, 22], "text": "a", "stroke": [3, [33, 57, 181]]}]},
+    "TGRAPH.GRP/M020_0.DIV#0": {"jp": "の巻", "size": 14, "xscale": 0.9, "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 42, 22]},
+      {"box": [0, 0, 42, 22], "text": "Kite", "stroke": [3, [33, 57, 181]]}]},
+
+    "TGRAPH.GRP/N004_0.ANI#0": {"jp": "が…ぶ", "font": "Bangers-Regular.ttf", "size": 52, "fill": [255, 255, 255], "stroke": [4, [8, 8, 90]], "ops": [
+      {"copy": [24, 26, 90, 76], "to": [24, 26], "from": "TGRAPH.GRP/N004_0.ANI#1"},
+      {"copy": [228, 158, 86, 74], "to": [228, 158], "from": "TGRAPH.GRP/N004_0.ANI#1"},
+      {"box": [16, 28, 112, 70], "text": "CHO"},
+      {"box": [218, 160, 100, 70], "text": "MP!"}]},
+    "TGRAPH.GRP/N005_0.ANI#0": {"jp": "が…ぶ", "font": "Bangers-Regular.ttf", "size": 52, "fill": [255, 255, 255], "stroke": [4, [8, 8, 90]], "ops": [
+      {"copy": [24, 26, 90, 76], "to": [24, 26], "from": "TGRAPH.GRP/N005_0.ANI#1"},
+      {"copy": [228, 158, 86, 74], "to": [228, 158], "from": "TGRAPH.GRP/N005_0.ANI#1"},
+      {"box": [16, 28, 112, 70], "text": "CHO"},
+      {"box": [218, 160, 100, 70], "text": "MP!"}]},
+    "TGRAPH.GRP/N006_0.ANI#0": {"jp": "が…ぶ", "font": "Bangers-Regular.ttf", "size": 52, "fill": [255, 255, 255], "stroke": [4, [8, 8, 90]], "ops": [
+      {"copy": [24, 26, 90, 76], "to": [24, 26], "from": "TGRAPH.GRP/N006_0.ANI#1"},
+      {"copy": [228, 158, 86, 74], "to": [228, 158], "from": "TGRAPH.GRP/N006_0.ANI#1"},
+      {"box": [16, 28, 112, 70], "text": "CHO"},
+      {"box": [218, 160, 100, 70], "text": "MP!"}]},
+
+    "TGRAPH.GRP/N007_0.ANI#0": {"jp": "どかっ", "ops": [
+      {"clear": [27, 32, 94, 76], "with": "inpaint", "grow": 3, "ink": [[0,123,74,50],[255,255,255,50]]},
+      {"clear": [90, 148, 74, 66], "with": "inpaint", "grow": 3, "ink": [[0,123,74,50],[255,255,255,50]]},
+      {"clear": [260, 178, 54, 52], "with": "inpaint", "grow": 3, "ink": [[0,123,74,50],[255,255,255,50]]},
+      {"box": [25, 34, 104, 72], "text": "WH", "size": 44, "rotate": -10, "inner": [100, 56], "fill": [239,156,0], "stroke": [5, [239,156,0]]},
+      {"box": [25, 34, 104, 72], "text": "WH", "size": 44, "rotate": -10, "inner": [100, 56], "fill": [0,123,74], "stroke": [2, [255,255,255]]},
+      {"box": [94, 150, 66, 62], "text": "A", "size": 46, "rotate": 10, "inner": [56, 56], "fill": [239,156,0], "stroke": [5, [239,156,0]]},
+      {"box": [94, 150, 66, 62], "text": "A", "size": 46, "rotate": 10, "inner": [56, 56], "fill": [0,123,74], "stroke": [2, [255,255,255]]},
+      {"box": [254, 174, 66, 58], "text": "M", "size": 38, "rotate": -20, "inner": [52, 50], "fill": [239,156,0], "stroke": [5, [239,156,0]]},
+      {"box": [254, 174, 66, 58], "text": "M", "size": 38, "rotate": -20, "inner": [52, 50], "fill": [0,123,74], "stroke": [2, [255,255,255]]}]},
+    "TGRAPH.GRP/N008_0.ANI#0": {"jp": "どかっ", "ops": [
+      {"clear": [30, 38, 94, 76], "with": "inpaint", "grow": 3, "ink": [[0,123,74,50],[255,255,255,50]]},
+      {"clear": [93, 154, 74, 66], "with": "inpaint", "grow": 3, "ink": [[0,123,74,50],[255,255,255,50]]},
+      {"clear": [263, 184, 54, 52], "with": "inpaint", "grow": 3, "ink": [[0,123,74,50],[255,255,255,50]]},
+      {"box": [28, 40, 104, 72], "text": "WH", "size": 44, "rotate": -10, "inner": [100, 56], "fill": [239,156,0], "stroke": [5, [239,156,0]]},
+      {"box": [28, 40, 104, 72], "text": "WH", "size": 44, "rotate": -10, "inner": [100, 56], "fill": [0,123,74], "stroke": [2, [255,255,255]]},
+      {"box": [97, 156, 66, 62], "text": "A", "size": 46, "rotate": 10, "inner": [56, 56], "fill": [239,156,0], "stroke": [5, [239,156,0]]},
+      {"box": [97, 156, 66, 62], "text": "A", "size": 46, "rotate": 10, "inner": [56, 56], "fill": [0,123,74], "stroke": [2, [255,255,255]]},
+      {"box": [257, 180, 66, 58], "text": "M", "size": 38, "rotate": -20, "inner": [52, 50], "fill": [239,156,0], "stroke": [5, [239,156,0]]},
+      {"box": [257, 180, 66, 58], "text": "M", "size": 38, "rotate": -20, "inner": [52, 50], "fill": [0,123,74], "stroke": [2, [255,255,255]]}]},
+
+    "TGRAPH.GRP/N009_0.ANI#0": {"jp": "がっ", "font": "Bangers-Regular.ttf", "ops": [
+      {"clear": [50, 20, 146, 118], "with": "inpaint", "grow": 3, "ink": [[247,148,8,48],[255,173,0,34],[99,33,140,44],[173,57,16,50]]},
+      {"box": [50, 22, 164, 92], "text": "THUNK ", "size": 50, "rotate": -14, "inner": [158, 58], "fill": [255,255,255], "stroke": [6, [255,255,255]]},
+      {"box": [50, 22, 164, 92], "text": "THUNK ", "size": 50, "rotate": -14, "inner": [158, 58], "fill": [247,148,8], "stroke": [3, [57,0,115]]}]},
+
+    "TGRAPH.GRP/N010_0.ANI#0": {"jp": "ぎゅう〜", "font": "Bangers-Regular.ttf", "size": 46, "ops": [
+      {"copy": [112, 100, 208, 88], "to": [112, 100], "from": "TGRAPH.GRP/N010_0.ANI#1"},
+      {"box": [108, 118, 212, 70], "text": "SQUEEEZE", "rotate": -5, "inner": [206, 52], "fill": [115,231,247], "stroke": [5, [115,231,247]]},
+      {"box": [108, 118, 212, 70], "text": "SQUEEEZE", "rotate": -5, "inner": [206, 52], "fill": [57,41,123], "stroke": [2, [255,255,255]]}]},
+    "TGRAPH.GRP/N028_0.ANI#0": {"jp": "ぎゅう〜", "font": "Bangers-Regular.ttf", "size": 46, "ops": [
+      {"copy": [112, 100, 208, 88], "to": [112, 100], "from": "TGRAPH.GRP/N028_0.ANI#1"},
+      {"box": [108, 118, 212, 70], "text": "SQUEEEZE", "rotate": -5, "inner": [206, 52], "fill": [115,231,247], "stroke": [5, [115,231,247]]},
+      {"box": [108, 118, 212, 70], "text": "SQUEEEZE", "rotate": -5, "inner": [206, 52], "fill": [57,41,123], "stroke": [2, [255,255,255]]}]},
+    "TGRAPH.GRP/N029_0.ANI#0": {"jp": "ぎゅう〜", "font": "Bangers-Regular.ttf", "size": 46, "ops": [
+      {"copy": [112, 100, 208, 88], "to": [112, 100], "from": "TGRAPH.GRP/N029_0.ANI#1"},
+      {"box": [108, 118, 212, 70], "text": "SQUEEEZE", "rotate": -5, "inner": [206, 52], "fill": [115,231,247], "stroke": [5, [115,231,247]]},
+      {"box": [108, 118, 212, 70], "text": "SQUEEEZE", "rotate": -5, "inner": [206, 52], "fill": [57,41,123], "stroke": [2, [255,255,255]]}]},
+
+    "TGRAPH.GRP/N027_0.ANI#0": {"jp": "ドカ", "font": "Bangers-Regular.ttf", "fill": [33, 33, 33], "stroke": [4, [255, 255, 255]], "ops": [
+      {"clear": [60, 42, 72, 70], "with": "inpaint", "grow": 7, "ink": [[255,255,255,60]]},
+      {"clear": [228, 144, 62, 72], "with": "inpaint", "grow": 7, "ink": [[255,255,255,60]]},
+      {"box": [50, 38, 108, 78], "text": "WH ", "size": 58, "rotate": 8, "inner": [104, 62]},
+      {"box": [218, 144, 108, 78], "text": "AM ", "size": 58, "rotate": -8, "inner": [104, 62]}]},
+    "TGRAPH.GRP/N027_0.ANI#1": {"jp": "ドカ", "font": "Bangers-Regular.ttf", "fill": [33, 33, 33], "stroke": [5, [255, 255, 255]], "ops": [
+      {"clear": [38, 14, 130, 126], "with": "inpaint", "grow": 12, "ink": [[255,255,255,60]]},
+      {"clear": [206, 114, 100, 132], "with": "inpaint", "grow": 12, "ink": [[255,255,255,60]]},
+      {"copy": [20, 114, 76, 34], "to": [20, 114], "from": "TGRAPH.GRP/N027_0.ANI#0"},
+      {"copy": [204, 102, 72, 42], "to": [204, 102], "from": "TGRAPH.GRP/N027_0.ANI#0"},
+      {"box": [30, 16, 176, 120], "text": "WH ", "size": 100, "rotate": 8, "inner": [168, 102]},
+      {"box": [178, 120, 162, 126], "text": "AM ", "size": 96, "rotate": -8, "inner": [156, 100]}]},
+
+    "TGRAPH.GRP/N029_0.DIV#0": {"jp": "", "keep": "no text in this piece"},
+    "TGRAPH.GRP/N029_0.DIV#1": {"jp": "ざく", "font": "Bangers-Regular.ttf", "size": 48, "spacing": -8, "fill": [57,66,99], "stroke": [4, [255,255,255]], "ops": [
+      {"clear": [94, 4, 34, 60], "with": "inpaint", "grow": 3, "ink": [[57,66,99,30],[255,255,255,60]]},
+      {"clear": [102, 0, 26, 16], "with": [74, 33, 41]},
+      {"clear": [104, 0, 1, 24], "with": [255, 255, 255]},
+      {"clear": [111, 0, 2, 16], "with": [255, 255, 255]},
+      {"clear": [122, 0, 1, 30], "with": [255, 255, 255]},
+      {"box": [104, 6, 76, 184], "text": "S\nT\nA\nB"}]},
+    "TGRAPH.GRP/N029_0.DIV#2": {"jp": "ざく", "font": "Bangers-Regular.ttf", "size": 48, "spacing": -8, "fill": [57,66,99], "stroke": [4, [255,255,255]], "ops": [
+      {"clear": [6, 0, 46, 64], "with": [74, 33, 41]},
+      {"clear": [0, 4, 8, 60], "with": "inpaint", "grow": 3, "ink": [[57,66,99,30],[255,255,255,60]]},
+      {"clear": [8, 0, 1, 34], "with": [255, 255, 255]},
+      {"clear": [14, 0, 2, 16], "with": [255, 255, 255]},
+      {"clear": [40, 0, 1, 26], "with": [255, 255, 255]},
+      {"clear": [47, 0, 2, 40], "with": [255, 255, 255]},
+      {"box": [-24, 6, 76, 184], "text": "S\nT\nA\nB"}]},
+    "TGRAPH.GRP/N029_0.DIV#3": {"jp": "", "keep": "no text in this piece"},
+    "TGRAPH.GRP/N029_0.DIV#4": {"jp": "ざく", "font": "Bangers-Regular.ttf", "size": 48, "spacing": -8, "fill": [57,66,99], "stroke": [4, [255,255,255]], "ops": [
+      {"clear": [94, 0, 34, 48], "with": "inpaint", "grow": 3, "ink": [[57,66,99,30],[255,255,255,60]]},
+      {"clear": [114, 44, 14, 20], "with": "inpaint", "grow": 3, "ink": [[57,66,99,30],[255,255,255,60]]},
+      {"box": [104, -58, 76, 184], "text": "S\nT\nA\nB"}]},
+    "TGRAPH.GRP/N029_0.DIV#5": {"jp": "ざく", "font": "Bangers-Regular.ttf", "size": 48, "spacing": -8, "fill": [57,66,99], "stroke": [4, [255,255,255]], "ops": [
+      {"clear": [6, 0, 46, 64], "with": [74, 33, 41]},
+      {"clear": [0, 0, 8, 64], "with": "inpaint", "grow": 3, "ink": [[57,66,99,30],[255,255,255,60]]},
+      {"box": [-24, -58, 76, 184], "text": "S\nT\nA\nB"}]},
+    "TGRAPH.GRP/N029_0.DIV#6": {"jp": "", "keep": "no text in this piece"},
+    "TGRAPH.GRP/N029_0.DIV#7": {"jp": "ざく", "font": "Bangers-Regular.ttf", "size": 48, "spacing": -8, "fill": [57,66,99], "stroke": [4, [255,255,255]], "ops": [
+      {"clear": [114, 0, 14, 64], "with": "inpaint", "grow": 3, "ink": [[57,66,99,30],[255,255,255,60]]},
+      {"box": [104, -122, 76, 184], "text": "S\nT\nA\nB"}]},
+    "TGRAPH.GRP/N029_0.DIV#8": {"jp": "ざく", "font": "Bangers-Regular.ttf", "size": 48, "spacing": -8, "fill": [57,66,99], "stroke": [4, [255,255,255]], "ops": [
+      {"clear": [6, 0, 46, 42], "with": [74, 33, 41]},
+      {"clear": [0, 0, 52, 64], "with": "inpaint", "grow": 3, "ink": [[57,66,99,30],[255,255,255,60]]},
+      {"box": [-24, -122, 76, 184], "text": "S\nT\nA\nB"}]},
+    "TGRAPH.GRP/N029_0.DIV#9": {"jp": "", "keep": "no text in this piece"},
+    "TGRAPH.GRP/N029_0.DIV#10": {"jp": "", "keep": "no text in this piece"},
+    "TGRAPH.GRP/N029_0.DIV#11": {"jp": "", "keep": "no text in this piece"}
+  }
+}

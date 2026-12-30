@@ -72,7 +72,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{spacing:01}{leading:02}　シナリオ{nl}　　　　大池　叙子{nl}　　{nl}　{keep:01}キャラク{keep:01}ターデザ{keep:01}イン{nl}　　Ｋ２商会{pair}（佐藤　圭{keep:01}子）　{nl}　イ{keep:01}ベント{keep:01}データ{nl}　　榊田　真一{nl}　　高木　　真{nl}　　石山　博貴{nl}　　西沢　　暁{nl}　　武藤　雅幸{nl}　{nl}　デ{keep:01}バッ{keep:01}ガー{nl}",
-   "en": "{spacing:01}{leading:02} Scenario{nl}  Nobuko Oike{nl} {nl} Character Design{nl}  K2 Shokai (Keiko Sato){nl} Event Data{nl}  Shinichi Sakakida{nl}  Makoto Takagi{nl}  Hirotaka Ishiyama{nl}  Akira Nishizawa{nl}  Masayuki Muto{nl} {nl} Debuggers",
+   "en": "{spacing:01}{leading:02} Scenario{nl}  Nobuko Oike{nl} {nl} Character Design{nl}  K2 Shokai (Keiko Sato){nl} Event Data{nl}  Shinichi Sakakida{nl}  Makoto Takagi{nl}  Hiroki Ishiyama{nl}  Akira Nishizawa{nl}  Masayuki Muto{nl} {nl} Debuggers",
    "status": "done",
    "notes": ""
   },

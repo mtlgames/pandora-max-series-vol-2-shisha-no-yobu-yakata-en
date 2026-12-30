@@ -762,7 +762,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……探した{keep:01}ぜ、{speed:03}{delay}{speed:7F}マ{keep:01}イ。{speed:05}{delay}{speed:7F}{nl}地獄にお前の姿が{keep:02}ねぇんだ{keep:01}もん{keep:01}な。{waitline}お前のことだか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{given:00}と葵{keep:01}さん{keep:01}を、{speed:03}{delay}{speed:7F}{nl}道連れにするつもりだと{keep:01}思った{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}…{keep:01}そんなこと{keep:01}は、{speed:03}{delay}{speed:7F}させ{keep:02}ねぇ。{waitline}２人には…{nl}うまく{keep:01}いってもらわな{keep:02}きゃ、{speed:03}{delay}{speed:7F}{nl}俺の立{keep:01}場って{keep:01}もんが{keep:02}ねぇんだ{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}{keep:02}さぁ、{speed:03}{delay}{speed:7F}一緒に地獄へ{keep:03}…！！」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"...I've been lookin' for ya, Mai. I get to hell, and you ain't even there.{waitline}Knowin' you, I figured you were gonna take {given:00} and Aoi-san down with ya. ...Well, I ain't lettin' ya.{waitline}Those two... they gotta make it work, or how am I supposed to look!? C'mon, you're comin' to hell with me...!!\"{page}",
+   "en": "Shogo Ichijo{nl}\"...I've been lookin' for ya, Mai. I get to hell, and you ain't even there.{waitline}Knowin' you, I figured you were gonna take {given:00} and Aoi-san down with ya. ...Well, I ain't lettin' ya.{waitline}Those two... they gotta make it work, or where the hell does that leave me!? C'mon, you're comin' to hell with me...!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -792,7 +792,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ホールに出る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこはもう火の海と化してい{keep:01}た。{waitline}だが……玄関の扉まで{keep:01}は、{speed:03}{delay}{speed:7F}{nl}そう遠い距離{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}走り抜けれ{keep:01}ば、{speed:03}{delay}{speed:7F}助か{keep:01}る！{page}……そう{keep:01}思った瞬{keep:01}間！{page}",
-   "en": "When I came out into the hall, it had already become a sea of fire.{waitline}But... it wasn't all that far to the front door. If I ran straight through, I'd be safe!{page}......And in the instant I thought so!{page}",
+   "en": "When I came out into the hall, it had already become a sea of fire.{waitline}But... it wasn't all that far to the front door. If I ran straight through, I'd be safe!{page}...And just as I thought that--{page}",
    "status": "done",
    "notes": ""
   },
@@ -1062,7 +1062,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}私が一緒にいられるの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここまで………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}あと{keep:01}は、{speed:03}{delay}{speed:7F}あなたひとりで行く{keep:01}の」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"This is as far... as I can be with you... From here, you must go on alone.\"{page}",
+   "en": "Aoi Sakura{nl}\"This is as far... as I can go with you... From here, you must go on alone.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2532,7 +2532,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}みどり…{keep:04}ちゃん？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Midori...chan?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Midori...-chan?\"{page}",
    "status": "done",
    "notes": ""
   },

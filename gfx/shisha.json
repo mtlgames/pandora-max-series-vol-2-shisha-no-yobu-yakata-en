@@ -1,0 +1,91 @@
+{
+  "defaults": {"font": "LiberationSerif-BoldItalic.ttf", "max": 90},
+  "images": {
+    "SIGRAPH.GRP/YMOJI00.DIV#0": {"jp": "『迷いの森』", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 88, 23]},
+      {"box": [0, 0, 86, 23], "text": "\"Forest of\nthe Lost\"", "spacing": -2, "aa": false}]},
+    "SIGRAPH.GRP/YMOJI01.DIV#0": {"jp": "それとも…", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 76, 19]},
+      {"box": [0, 0, 74, 19], "text": "Or is it...", "xscale": 0.95}]},
+    "SIGRAPH.GRP/YMOJI02.DIV#0": {"jp": "霊の存在", "fill": [222, 231, 255], "shadow": [2, 1, [57, 57, 66]], "ops": [
+      {"clear": [0, 0, 104, 194]},
+      {"box": [0, 8, 80, 46], "text": "The", "size": 38, "align": "l"},
+      {"box": [0, 56, 102, 46], "text": "presence", "xscale": 0.8},
+      {"box": [40, 100, 60, 40], "text": "of", "size": 34, "align": "r"},
+      {"box": [0, 140, 102, 50], "text": "spirits", "xscale": 0.95}]},
+    "SIGRAPH.GRP/YMOJI03.DIV#0": {"jp": "老人", "fill": [189, 255, 198], "ops": [
+      {"clear": [0, 0, 64, 27]},
+      {"box": [0, 0, 62, 27], "text": "Old man", "xscale": 0.75}]},
+    "SIGRAPH.GRP/YMOJI04.DIV#0": {"jp": "恐怖", "fill": [189, 255, 198], "ops": [
+      {"clear": [0, 0, 66, 28]},
+      {"box": [0, 0, 64, 28], "text": "Terror", "xscale": 0.9}]},
+    "SIGRAPH.GRP/YMOJI05.DIV#0": {"jp": "ようこそお客様", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 280, 47]},
+      {"box": [0, 8, 106, 36], "text": "Welcome,", "size": 24, "align": "l"},
+      {"box": [110, 0, 168, 47], "text": "dear guests", "align": "r"}]},
+    "SIGRAPH.GRP/YMOJI06.DIV#0": {"jp": "苦痛", "fill": [74, 123, 74], "ops": [
+      {"clear": [0, 0, 64, 29]},
+      {"box": [0, 0, 62, 29], "text": "Agony", "xscale": 0.9}]},
+    "SIGRAPH.GRP/YMOJI07.DIV#0": {"jp": "迷いの森", "fill": [74, 123, 74], "ops": [
+      {"clear": [0, 0, 80, 29]},
+      {"box": [0, 0, 78, 29], "text": "Forest of\nthe Lost", "spacing": -2}]},
+    "SIGRAPH.GRP/YMOJI08.DIV#0": {"jp": "人喰い屋敷", "font": "PermanentMarker-Regular.ttf", "fill": [255, 0, 0], "ops": [
+      {"clear": [0, 0, 266, 65]},
+      {"box": [0, 0, 266, 65], "text": "Man-eating  \n       mansion", "size": 36, "spacing": -5, "rotate": 0.01, "inner": [266, 100]}]},
+    "SIGRAPH.GRP/YMOJI09.DIV#0": {"jp": "悲鳴", "fill": [189, 255, 198], "ops": [
+      {"clear": [0, 0, 60, 30]},
+      {"box": [0, 0, 58, 30], "text": "Screams", "xscale": 0.72}]},
+    "SIGRAPH.GRP/YMOJI10.DIV#0": {"jp": "死体", "font": "PermanentMarker-Regular.ttf", "fill": [222, 231, 255], "shadow": [2, 2, [41, 41, 49]], "ops": [
+      {"clear": [0, 0, 184, 90]},
+      {"box": [0, 0, 180, 88], "text": "Corpses", "xscale": 0.75}]},
+    "SIGRAPH.GRP/YMOJI11.DIV#0": {"jp": "あの年老いた男を殺して", "fill": [165, 206, 156], "ops": [
+      {"clear": [0, 0, 208, 29]},
+      {"box": [0, 0, 206, 29], "text": "Kill that old man"}]},
+    "SIGRAPH.GRP/YMOJI12.DIV#0": {"jp": "シチュー", "fill": [255, 255, 222], "ops": [
+      {"clear": [0, 0, 80, 23]},
+      {"box": [0, 0, 78, 23], "text": "Stew"}]},
+    "SIGRAPH.GRP/YMOJI13.DIV#0": {"jp": "ミイラのような", "fill": [222, 231, 255], "ops": [
+      {"clear": [0, 0, 98, 33]},
+      {"box": [0, 0, 96, 33], "text": "Like a mummy", "xscale": 0.75}]},
+    "SIGRAPH.GRP/YMOJI14.DIV#0": {"jp": "私が誰だか知る必要はありません", "font": "PermanentMarker-Regular.ttf", "fill": [255, 0, 0], "size": 25, "ops": [
+      {"clear": [0, 0, 88, 206]},
+      {"box": [28, 0, 60, 35], "text": "You", "align": "r"},
+      {"box": [0, 34, 88, 35], "text": "have no", "align": "r", "xscale": 0.85},
+      {"box": [0, 68, 84, 35], "text": "need to", "xscale": 0.85},
+      {"box": [0, 102, 80, 35], "text": "know"},
+      {"box": [0, 136, 76, 35], "text": "who", "align": "l"},
+      {"box": [0, 170, 68, 35], "text": "I am", "align": "l"}]},
+    "SIGRAPH.GRP/YMOJI15.DIV#0": {"jp": "なぜならあなたはここで死ぬのですから", "fill": [255, 255, 222], "size": 25, "ops": [
+      {"clear": [0, 0, 204, 52]},
+      {"box": [0, 0, 202, 27], "text": "Because you are", "align": "l"},
+      {"box": [0, 25, 202, 27], "text": "going to die here", "align": "r"}]},
+    "SIGRAPH.GRP/YMOJI16.DIV#0": {"jp": "少女の唇", "fill": [222, 231, 255], "ops": [
+      {"clear": [0, 0, 66, 67]},
+      {"box": [0, 2, 64, 31], "text": "A girl's"},
+      {"box": [0, 34, 64, 33], "text": "lips"}]},
+    "SIGRAPH.GRP/YMOJI17.DIV#0": {"jp": "勘の鋭い方ですね", "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 164, 18]},
+      {"box": [0, 0, 162, 18], "text": "You're very perceptive"}]},
+    "SIGRAPH.GRP/YMOJI18.DIV#0": {"jp": "まだ意識があるのですか", "fill": [198, 198, 198], "ops": [
+      {"clear": [0, 0, 226, 19]},
+      {"box": [0, 0, 224, 19], "text": "Are you still conscious?"}]},
+    "SIGRAPH.GRP/YMOJI19.DIV#0": {"jp": "恐ロシイ女ダヨ", "font": "PermanentMarker-Regular.ttf", "fill": [255, 0, 0], "ops": [
+      {"clear": [0, 0, 218, 50]},
+      {"box": [0, 0, 216, 50], "text": "A FRIGHTFUL WOMAN", "xscale": 0.6}]},
+    "SIGRAPH.GRP/YMOJI20.DIV#0": {"jp": "みどり", "font": "PermanentMarker-Regular.ttf", "fill": [0, 255, 0], "ops": [
+      {"clear": [0, 0, 110, 222]},
+      {"box": [0, 0, 110, 222], "text": "MIDORI", "rotate": -90, "inner": [222, 130], "xscale": 0.42, "max": 140}]},
+    "SIGRAPH.GRP/YMOJI21.DIV#0": {"jp": "現世", "font": "Tiny5-Regular.ttf", "size": 8, "fill": [255, 255, 255], "stroke": [1, [8, 8, 8]], "aa": false, "ops": [
+      {"clear": [0, 0, 26, 20]},
+      {"box": [0, 0, 26, 20], "text": "This\nWorld", "spacing": -1}]},
+    "SIGRAPH.GRP/YMOJI22.DIV#0": {"jp": "常世", "font": "Tiny5-Regular.ttf", "size": 8, "fill": [255, 255, 255], "stroke": [1, [24, 24, 24]], "aa": false, "ops": [
+      {"clear": [0, 0, 28, 23]},
+      {"box": [0, 0, 28, 23], "text": "Next\nWorld"}]},
+    "SIGRAPH.GRP/YMOJI23.DIV#0": {"jp": "2000年1月20日発売予定", "fill": [255, 255, 255], "shadow": [2, 1, [66, 66, 66]], "ops": [
+      {"clear": [0, 0, 288, 32]},
+      {"box": [0, 0, 284, 32], "text": "On sale January 20, 2000"}]},
+    "SIGRAPH.GRP/YMOJI24.DIV#0": {"jp": "予価1,980円", "fill": [255, 255, 255], "shadow": [2, 1, [66, 66, 66]], "ops": [
+      {"clear": [0, 0, 134, 29]},
+      {"box": [0, 0, 130, 29], "text": "1,980 yen"}]}
+  }
+}

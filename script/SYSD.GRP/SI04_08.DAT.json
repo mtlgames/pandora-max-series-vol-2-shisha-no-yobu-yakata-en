@@ -1020,7 +1020,7 @@
    "box": "choice",
    "max": null,
    "jp": "中古屋に売られること",
-   "en": "Being sold to a used shop",
+   "en": "Sold to a secondhand store",
    "status": "done",
    "notes": ""
   },
@@ -1800,7 +1800,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "えもいわれぬ香り{keep:01}と、{speed:03}{delay}{speed:7F}{nl}心地よい温もり{keep:01}が、{speed:03}{delay}{speed:7F}{nl}背中から伝{keep:01}わってく{keep:01}る。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}その感触{keep:01}を、{speed:03}{delay}{speed:7F}{nl}もうしばらく味わおうとし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…………する{keep:01}と、{page}",
-   "en": "She smelled heavenly, and I could feel her pleasant warmth against my back.{waitline}I thought I'd savor the feeling a little longer.{nl}...And then,{page}",
+   "en": "I caught an indescribable fragrance and felt a pleasant warmth against my back.{waitline}I thought I'd savor the feeling a little longer.{nl}...And then,{page}",
    "status": "done",
    "notes": ""
   },
@@ -2025,7 +2025,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}一条…{keep:01}…っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}あの一条グ{keep:01}ループ{keep:01}の{interrobang}{speed:05}{delay}{speed:7F}{nl}大事な取引先の人{keep:01}間っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}あなたのこと{keep:01}だっ{keep:01}たんです{keep:02}ね！」{unindent}{page}",
-   "en": "\"Ichijo... As in the Ichijo Group!? When they said an important business partner was coming along, they meant you!\"{page}",
+   "en": "\"Ichijo... You mean, of the Ichijo Group!? So you're the one from that important firm we do business with!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3210,7 +3210,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺の話も聞か{keep:01}ず、{speed:03}{delay}{speed:7F}２人は勝手に{nl}森の中に{keep:01}入って{keep:01}いってし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}どう{keep:01}せ、{speed:03}{delay}{speed:7F}俺の話を聞く２人ではな{keep:01}い。{waitline}…やはり立場{keep:01}上、{speed:03}{delay}{speed:7F}彼らの後を{nl}追いかけるべき{keep:01}なんだろ{keep:01}う。{speed:05}{delay}{speed:7F}しか{keep:01}し、{speed:03}{delay}{speed:7F}{nl}この森はヤバイ臭いが立ち込めてい{keep:01}る。{waitline}入ろうかと考える意識を{nl}俺の身体は激しく{keep:01}拒んでい{keep:01}る。{page}…気が付く{keep:01}と、{speed:03}{delay}{speed:7F}{nl}彼らの姿は見えなく{keep:01}なってい{keep:01}た。{page}",
-   "en": "Without listening to a word I said, the two of them went off into the forest on their own. They weren't the type to listen to me anyway.{waitline}...In my position, I really ought to go after them. But this forest reeked of danger.{waitline}My mind was thinking about going in, but my body violently refused.{page}...Before I knew it, they were out of sight.{page}",
+   "en": "Without listening to a word I said, the two of them went off into the forest on their own. They weren't the type to listen to me anyway.{waitline}...In my position, I really ought to go after them. But this forest reeked of danger.{waitline}The very thought of going in made every fiber of my body rebel.{page}...Before I knew it, they were out of sight.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3510,7 +3510,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…平安時代に若い２人が命を{nl}落としたという伝説がありまして{keep:01}の。{waitline}いつのころから{keep:01}か、{speed:03}{delay}{speed:7F}あの森{keep:01}は、{speed:03}{delay}{speed:7F}{nl}愛し合いながらも結ばれぬ{nl}運命の２人{keep:01}が、{speed:03}{delay}{speed:7F}心中をする名所に{nl}{keep:01}なってし{keep:01}まったとで{keep:01}す。{waitline}",
-   "en": "...There's a legend, see, about a young couple who lost their lives in there, back in the Heian days.{waitline}And somewhere along the line, that forest got to be a famous spot for lovers who weren't fated to be together. They'd go in there and die, the two of 'em.{waitline}",
+   "en": "...There's a legend, see, about a young couple who lost their lives in there, back in the Heian days.{waitline}And somewhere along the line, that forest got to be a famous spot for lovers who weren't fated to be together. They'd go in there and take their own lives, the two of 'em.{waitline}",
    "status": "done",
    "notes": ""
   },

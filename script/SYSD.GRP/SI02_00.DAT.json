@@ -1201,7 +1201,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\".........\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2371,7 +2371,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:03}土の中か{keep:01}ら、{speed:03}{delay}{speed:7F}{speed:7F}{nl}干乾びたミイラのような手が{wait}……{nl}……生えてい{keep:01}る。{page}ミイラ…{keep:01}…？{waitline}しわだらけ{keep:01}で、{speed:03}{delay}{speed:7F}乾燥してい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}骨と皮だけしか{keep:01}残っていな{keep:01}い、{speed:03}{delay}{speed:7F}ミイラのような手{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そのイ{keep:01}メージとある人物が{nl}俺の中で重{keep:01}なっ{keep:01}た。{page}……{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}…まさ{keep:02}かっ{bang}{nl}まさ{keep:01}か、{speed:03}{delay}{speed:7F}この手は…{keep:01}…。{page}",
-   "en": "{speed:03}From out of the soil,{speed:7F} a hand, withered like a mummy's{wait}...{nl}...was growing.{page}A mummy...?{waitline}A wrinkled, dried-up hand, like a mummy's, with nothing left but skin and bone... In my mind, that image overlapped with a certain person.{page}...!?{nl}...It couldn't be!! Surely this hand wasn't...{page}",
+   "en": "{speed:03}From out of the soil,{speed:7F} a hand, withered like a mummy's{wait}...{nl}...was growing.{page}A mummy...?{waitline}A wrinkled, dried-up hand, like a mummy's, with nothing left but skin and bone... Suddenly, it reminded me of someone.{page}...!?{nl}...It couldn't be!! Surely this hand wasn't...{page}",
    "status": "done",
    "notes": ""
   },
@@ -3571,7 +3571,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{color:06}みどり{color:7F}",
-   "en": "{color:06}MIDORI{color:7F}",
+   "en": "{color:06} MIDORI{color:7F}",
    "status": "done",
    "notes": ""
   },
@@ -3631,7 +3631,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は可奈{keep:02}ちゃんと緒方{keep:01}さんの二人に{nl}そう言いかけ{keep:01}た。{page}…{pair}『{indent}みどり』{keep:01}{unindent}？{speed:05}{delay}{speed:7F}{nl}みど{keep:01}りって確か{keep:01}…。{speed:05}{delay}{speed:7F}{nl}俺はトイレで{keep:01}拾った{nl}{keep:01}ハンカチを取り出し{keep:01}た。{page}…{keep:01}やっぱ{keep:01}り、{speed:03}{delay}{speed:7F}そう{keep:01}だ！{speed:05}{delay}{speed:7F}{nl}{keep:01}ハンカチに{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}はっきりと{nl}{pair}『{indent}みど{keep:01}り』{unindent}と書いてあ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}…どういうこと{keep:01}なん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}この{keep:01}ハンカチ{keep:01}は、{speed:03}{delay}{speed:7F}あの人形の{keep:01}…？{page}",
-   "en": "I started to say to the two of them, Kana-chan and Ogata-san.{page}...'Midori'? Wait, wasn't Midori...? I took out the handkerchief I'd picked up in the bathroom.{page}...I knew it! 'Midori' was written on the handkerchief, clear as day. ...What did this mean? Did this handkerchief belong to that doll...?{page}",
+   "en": "I'd barely gotten the words out to Kana-chan and Ogata-san when something struck me.{page}...'Midori'? Wait, wasn't Midori...? I took out the handkerchief I'd picked up in the bathroom.{page}...I knew it! 'Midori' was written on the handkerchief, clear as day. ...What did this mean? Did this handkerchief belong to that doll...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -3931,7 +3931,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{speed:03}土の中か{keep:01}ら、{speed:03}{delay}{speed:7F}{speed:7F}{nl}干乾びたミイラのような手が{wait}……{nl}……生えてい{keep:01}る。{page}ミイラ…{keep:01}…？{waitline}しわだらけ{keep:01}で、{speed:03}{delay}{speed:7F}乾燥してい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}骨と皮だけしか{keep:01}残っていな{keep:01}い、{speed:03}{delay}{speed:7F}{nl}ミイラのような手{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そのイ{keep:01}メージとある人物が{nl}俺の中で重{keep:01}なっ{keep:01}た。{page}……{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}…まさ{keep:02}かっ{bang}{nl}まさ{keep:01}か、{speed:03}{delay}{speed:7F}この手は…{keep:01}…。{page}",
-   "en": "{speed:03}From out of the soil,{speed:7F} a hand, withered like a mummy's{wait}...{nl}...was growing.{page}A mummy...?{waitline}A wrinkled, dried-up hand, like a mummy's, with nothing left but skin and bone... In my mind, that image overlapped with a certain person.{page}...!?{nl}...It couldn't be!! Surely this hand wasn't...{page}",
+   "en": "{speed:03}From out of the soil,{speed:7F} a hand, withered like a mummy's{wait}...{nl}...was growing.{page}A mummy...?{waitline}A wrinkled, dried-up hand, like a mummy's, with nothing left but skin and bone... Suddenly, it reminded me of someone.{page}...!?{nl}...It couldn't be!! Surely this hand wasn't...{page}",
    "status": "done",
    "notes": ""
   },
@@ -4486,7 +4486,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}早く行かない{keep:01}と、{speed:03}{delay}{speed:7F}{nl}神田{keep:01}さんを探しているかも{nl}しれま{keep:01}せん{keep:01}よ。{waitline}行きま{keep:01}しょ{keep:02}う！」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"If we don't hurry, he may be out there looking for you, Kanda-san.{waitline}Let's go!\"{page}",
+   "en": "{given:00} {family:00}{nl}\"We have to hurry! He may be out there looking for you, Kanda-san.{waitline}Let's go!\"{page}",
    "status": "done",
    "notes": ""
   },

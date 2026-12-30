@@ -359,7 +359,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "確かに俺の考え過ぎかもしれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}お客様に気を使うあま{keep:01}り、{speed:03}{delay}{speed:7F}{nl}いつもよりも精神的に{nl}疲れているのは事実{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}ここは老人の言うとお{keep:01}り、{speed:03}{delay}{speed:7F}{nl}{keep:01}休んだ方がいいかもしれな{keep:01}い。{page}",
-   "en": "Maybe I really was overthinking it. I'd been so busy looking after my clients that I was more worn out mentally than usual, that much was true. Maybe I should do as the old man said and get some rest.{page}",
+   "en": "Maybe I really was overthinking it. One thing was certain. Looking after my clients had left me more mentally exhausted than usual. Maybe I should do as the old man said and get some rest.{page}",
    "status": "done",
    "notes": ""
   },
@@ -854,7 +854,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}え、{speed:03}{delay}{speed:7F}ええ…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Y-Yes, it does...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Y-Yes...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1784,7 +1784,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}ちっ…{keep:01}そんな目で{keep:01}見んな{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}…わ{keep:01}かっ{keep:01}た、{speed:03}{delay}{speed:7F}やめる{keep:01}よ」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"Tch... Don't look at me like that. ...Fine, I'll quit.\"{page}",
+   "en": "Shogo Ichijo{nl}\"Tch... Don't look at me like that. ...Fine, I won't light up.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2429,7 +2429,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}あの開けてはならないと{nl}言われた扉{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}きっとその奥{keep:01}さんの{nl}部屋{keep:01}なんだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}佐倉老人の奥{keep:01}さんなら高齢だろう{keep:01}し、{speed:03}{delay}{speed:7F}{nl}身体が弱いな{keep:01}ら、{speed:03}{delay}{speed:7F}俺達に干渉されたく{nl}ないのも無理はな{keep:01}い。{page}",
-   "en": "So that was it. The door we'd been told not to open must be his wife's room. Any wife of Old Man Sakura's would be elderly too, and if she was frail, it was only natural he wouldn't want us bothering her.{page}",
+   "en": "So that was it. The door we'd been told not to open must lead to his wife's room. Old Man Sakura's wife was probably elderly too, and if she was frail, it was only natural he wouldn't want us bothering her.{page}",
    "status": "done",
    "notes": ""
   },
@@ -2459,7 +2459,7 @@
    "box": "choice",
    "max": null,
    "jp": "お体を壊さないよう{leading:01}{nl}にしてください",
-   "en": "Please be careful not to ruin your health",
+   "en": "Please take care of yourself, too",
    "status": "done",
    "notes": ""
   },

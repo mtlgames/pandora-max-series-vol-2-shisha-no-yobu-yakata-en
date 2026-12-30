@@ -479,7 +479,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…それとも私はあなたに{keep:01}とって{nl}{keep:01}そんなに信用がない人間なの{nl}で{keep:01}しょう{keep:02}か{interrobang}」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...Or am I a person you can place so little trust in!?\"{page}",
+   "en": "Aoi Sakura{nl}\"...Or do you trust me so little!?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -929,7 +929,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…どうしたのです{keep:01}か？{speed:05}{delay}{speed:7F}{nl}その…亡く{keep:01}なった方が{nl}どうかされたのです{keep:02}か？」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...What is the matter? Did something happen... to the one who passed away?\"{page}",
+   "en": "Aoi Sakura{nl}\"...What is the matter? What about... the person who passed away?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2129,7 +2129,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}だか{keep:01}ら、{speed:03}{delay}{speed:7F}とりあえず今日{keep:01}は、{speed:03}{delay}{speed:7F}{nl}またここに{nl}泊まらせてもらいま{keep:01}しょ{keep:01}う。{waitline}佐倉{keep:01}さん{keep:01}も、{speed:03}{delay}{speed:7F}それでい{keep:01}いって{nl}{keep:01}言ってくれたか{keep:01}ら」{unindent}{page}",
-   "en": "Maiko Ueda{nl}\"So anyway, let's just get them to put us up here again for today.{waitline}Sakura-san already said it's okay with him.\"{page}",
+   "en": "Maiko Ueda{nl}\"So anyway, let's just stay here again tonight.{waitline}Sakura-san already said it's okay with him.\"{page}",
    "status": "done",
    "notes": ""
   },

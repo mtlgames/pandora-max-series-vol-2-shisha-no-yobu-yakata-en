@@ -1783,7 +1783,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "ああ…直樹{keep:02}さん、{speed:03}{delay}{speed:7F}{keep:01}待っていて{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}もうすぐだから{keep:01}…。{speed:05}{delay}{speed:7F}{nl}ふふ{keep:01}ふっ…１人は寂しいで{keep:01}しょ{keep:01}う？{waitline}私…よくわかる{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}大丈夫…すぐよ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}もう…すぐなのよ{keep:01}…。{waitline}そのためにはね…{family:00}{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}あなたに{keep:01}も、{speed:03}{delay}{speed:7F}{nl}{keep:01}死んでもらわなければならない{keep:01}の。{waitline}私…{family:00}{keep:01}さんのこ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}嫌い{keep:01}じゃない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}{keep:01}こんな私に優しくしてくだ{keep:01}さっ{keep:01}た、{speed:03}{delay}{speed:7F}{nl}数少ないお友達ですもの…{keep:01}…。{waitline}",
-   "en": "Ah... Naoki-san, wait for me. It's almost time... Heeheehee... You must be lonely by yourself.{waitline}I... know just how you feel. It's all right... Soon now... It will be... very soon...{waitline}And for that, you see... {family:00}-san, I need you to die as well.{waitline}I... don't dislike you, {family:00}-san. You're one of the few friends I have who was ever kind to someone like me...{waitline}",
+   "en": "Ah... Naoki-san, wait for me. It's almost time... Heeheehee... You must be lonely by yourself.{waitline}I... know just how you feel. It's all right... Soon now... It will be... very soon...{waitline}And for that, you see... {family:00}-san, I need you to die as well.{waitline}I... don't dislike you, {family:00}-san. You're one of the few friends who've ever been kind to someone like me...{waitline}",
    "status": "done",
    "notes": ""
   },
@@ -1828,7 +1828,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田{keep:01}さんの足取りに合わせ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}辺り一帯を{keep:01}覆っていた根{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}しゅる{keep:01}しゅると音を立{keep:01}て、{speed:03}{delay}{speed:7F}{nl}触手のように動き始め{keep:01}た。{page}自在にうねる根{keep:01}は、{speed:03}{delay}{speed:7F}{nl}次第に数を増や{keep:01}し、{speed:03}{delay}{speed:7F}{nl}俺の周囲に集{keep:01}まってく{keep:01}る。{page}",
-   "en": "In time with Kanda-san's steps, the roots that covered everything around us began to slither and move like tentacles.{page}Writhing at will, the roots gradually grew in number and gathered around me.{page}",
+   "en": "In time with Kanda-san's steps, the roots that covered everything around us began to move like tentacles, making a soft, slithering sound.{page}Writhing at will, the roots gradually grew in number and gathered around me.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1858,7 +1858,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}私…この館と約束した{keep:01}の。{waitline}あなたを捧げれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}もう一度…直樹{keep:01}さん{keep:01}と、{speed:03}{delay}{speed:7F}{nl}一緒にさせてくれ{keep:01}るって…{keep:01}…。{waitline}葵{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}もう…いらな{keep:01}いんで{keep:01}すって{keep:01}…。{waitline}私…この館{keep:01}の、{speed:03}{delay}{speed:7F}{nl}新しい{pair}『{indent}巫{keep:01}女』{unindent}に{keep:01}なっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}夫』{unindent}の直樹{keep:01}さんと一緒{keep:01}に、{speed:03}{delay}{speed:7F}{nl}永遠の時を生きるの…{keep:01}…。{waitline}いつまで{keep:01}も、{speed:03}{delay}{speed:7F}いつまでも……{nl}２人きりで……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……あ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}{keep:01}なんて…夢のような日々………{keep:01}…。{waitline}{speed:03}……だか{keep:01}ら、{speed:03}{delay}{speed:7F}{speed:7F}お願{keep:01}い！{speed:05}{delay}{speed:7F}{nl}あなたの生命{keep:01}を、{speed:03}{delay}{speed:7F}私に頂{keep:01}戴！{speed:05}{delay}{speed:7F}{nl}供物とし{keep:01}て、{speed:03}{delay}{speed:7F}館に捧げられて{keep:03}…！！」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"I... made a promise with this mansion.{waitline}If I offer you up, it will let me be together... with Naoki-san once again...{waitline}It says it doesn't need Aoi-san... anymore...{waitline}I'm going to become this mansion's new 'shrine maiden' and live for all eternity with Naoki-san as my 'husband'...{waitline}Forever and ever... just the two of us... Ah, those days will be... just like a dream......{waitline}{speed:03}...So {speed:7F}please! Give me your life! Be offered up to the mansion as an offering...!!\"{page}",
+   "en": "Misa Kanda{nl}\"I... made a promise with this mansion.{waitline}If I offer you up, it will let me be together... with Naoki-san once again...{waitline}It says it doesn't need Aoi-san... anymore...{waitline}I'm going to become this mansion's new 'shrine maiden' and live for all eternity with Naoki-san as my 'husband'...{waitline}Forever and ever... just the two of us... Ah, those days will be... just like a dream...{waitline}{speed:03}...So {speed:7F}please! Give me your life! Let me give you to the mansion as an offering...!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2713,7 +2713,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}黙って小さくうなずい{keep:01}た。{page}俺{keep:01}は、{speed:03}{delay}{speed:7F}葵{keep:01}さんを連れて行{keep:01}くん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}{keep:01}こんなところで一生を終えるの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}彼女のためにならな{keep:01}い！{page}",
-   "en": "Aoi-san gave a small, silent nod.{page}I was going to take her with me. Ending her life in a place like this would do her no good!{page}",
+   "en": "Aoi-san gave a small, silent nod.{page}I was going to take her with me. I couldn't let her spend the rest of her life in a place like this!{page}",
    "status": "done",
    "notes": ""
   },
@@ -2818,7 +2818,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "夜が明けた時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}館は{keep:01}すっかり燃え尽きてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}赤々と燃え上{keep:01}がっていた炎は身を隠し{nl}今{keep:01}は、{speed:03}{delay}{speed:7F}所々で白煙がくす{keep:01}ぶってい{keep:01}る。{page}",
-   "en": "By the time dawn broke, the mansion had burned to the ground. The flames that had blazed so red were gone from sight, and now only white smoke smoldered here and there.{page}",
+   "en": "By the time dawn broke, the mansion had burned to the ground. The flames that had blazed so red were gone, and wisps of white smoke rose here and there from the smoldering ruins.{page}",
    "status": "done",
    "notes": ""
   },
@@ -2998,7 +2998,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}さんの身体{keep:01}は、{speed:03}{delay}{speed:7F}{nl}みるみるうちにやせ{keep:01}細ってい{keep:01}く。{speed:05}{delay}{speed:7F}{nl}皮膚はかさかさにな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}髪がしおれ……………{wait}{keep:01}こ、{speed:03}{delay}{speed:7F}これ{keep:01}は！{speed:05}{delay}{speed:7F}{nl}まるで…あの地下室に閉じ込められて{nl}いたミイラのよう{keep:01}じゃないか…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さんが{keep:01}…！{speed:05}{delay}{speed:7F}　葵{keep:01}さんが{keep:01}…！{speed:05}{delay}{speed:7F}{nl}まさ{keep:01}かっ……{keep:02}…！！{page}",
-   "en": "Before my eyes, Aoi-san's body was wasting away. Her skin turned dry and rough, her hair withered......{wait} Th-This was! It was just like... the mummies that had been trapped in that underground room... Aoi-san was...! Aoi-san was...! It couldn't be......!!{page}",
+   "en": "Before my eyes, Aoi-san's body was wasting away. Her skin turned dry and rough, and her hair withered...{wait} Th-This...! She looked just like... the mummies that had been trapped in that underground room... Aoi-san was...! Aoi-san was...! It couldn't be...!!{page}",
    "status": "done",
    "notes": ""
   },
@@ -3028,7 +3028,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}私は…本当なら{keep:01}…、{speed:03}{delay}{speed:7F}{nl}{keep:01}ずっと昔に…{keep:01}死んでし{keep:01}まってい{keep:01}た、{speed:03}{delay}{speed:7F}{nl}…人間{keep:01}なんで{keep:01}す」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"By rights... I am a person who... should have died... long, long ago.\"{page}",
+   "en": "Aoi Sakura{nl}\"By rights... I should have died... long, long ago.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3193,7 +3193,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は静かに{keep:01}言っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}どんな姿に{keep:01}なっ{keep:01}たっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}葵{keep:01}さん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺は…葵{keep:01}さんが好き{keep:01}なん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}その気持ちに嘘はな{keep:01}い。{page}",
-   "en": "I said it quietly. Whatever form she took, Aoi-san was Aoi-san. And I... I loved her. There was no lie in that feeling.{page}",
+   "en": "I said it quietly. Whatever form she took, Aoi-san was Aoi-san. And I... I loved her. I meant every word.{page}",
    "status": "done",
    "notes": ""
   },

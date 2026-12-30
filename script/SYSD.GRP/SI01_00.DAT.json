@@ -2941,7 +2941,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "えもいわれぬ香り{keep:01}と、{speed:03}{delay}{speed:7F}{nl}心地よい温もり{keep:01}が、{speed:03}{delay}{speed:7F}{nl}背中から伝{keep:01}わってく{keep:01}る。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}その感触{keep:01}を、{speed:03}{delay}{speed:7F}{nl}もうしばらく味わおうとし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…………する{keep:01}と、{page}",
-   "en": "She smelled heavenly, and I could feel her pleasant warmth against my back.{waitline}I thought I'd savor the feeling a little longer.{nl}...And then,{page}",
+   "en": "I caught an indescribable fragrance and felt a pleasant warmth against my back.{waitline}I thought I'd savor the feeling a little longer.{nl}...And then,{page}",
    "status": "done",
    "notes": ""
   },
@@ -3166,7 +3166,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}一条…{keep:01}…っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}あの一条グ{keep:01}ループ{keep:01}の{interrobang}{speed:05}{delay}{speed:7F}{nl}大事な取引先の人{keep:01}間っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}あなたのこと{keep:01}だっ{keep:01}たんです{keep:02}ね！」{unindent}{page}",
-   "en": "\"Ichijo... As in the Ichijo Group!? When they said an important business partner was coming along, they meant you!\"{page}",
+   "en": "\"Ichijo... You mean, of the Ichijo Group!? So you're the one from that important firm we do business with!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3571,7 +3571,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}一条…{keep:01}…っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}あの一条グ{keep:01}ループ{keep:01}の{interrobang}{speed:05}{delay}{speed:7F}{nl}大事な取引先の人{keep:01}間っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}あなたのこと{keep:01}だっ{keep:01}たんです{keep:02}ね！」{unindent}{page}",
-   "en": "\"Ichijo... As in the Ichijo Group!? When they said an important business partner was coming along, they meant you!\"{page}",
+   "en": "\"Ichijo... You mean, of the Ichijo Group!? So you're the one from that important firm we do business with!\"{page}",
    "status": "done",
    "notes": ""
   },

@@ -18,3 +18,15 @@ build of phase 5 did, phase 7 has to provide it. Nothing here is built yet.
 | `{nl}`-hidden kinsoku and pause codes | regenerated from English punctuation | `textform.compact()` hides them; the encoder adds pauses after `. , ! ? ...` like the Japanese |
 | Leading and trailing spaces | kept exactly | Several ids join on one line (`HY04TAKA_02904`, `SI02_00_124F1`, `SI04_09_0942D`, `SI01_03_1A73D`): never strip |
 | Pictures | `gfx/out/<group>/*.png` | `gfx.redraws()` gives every changed member; replace all copies of a member name in an archive (`SISHALG.DIV` occurs twice) |
+
+## Pictures to look at in the game
+
+The redraws pass `tools/gfx.py check`, but nobody has seen them on screen. Each of these could be cut or look wrong:
+
+- Wider than the Japanese, so the game may cut them if it copies by x range: `MINIG0` Concentration and King's Marriage
+  (x 45-210, was 56-200), `EFECT` Miss and Left (to x 40, was 35), `Y0008` "Terror" (x 4-104, was 4-52).
+- Split pictures: `LC_15` "Rubbish" and "Blazon" sit on two halves; `LO031` (the Gochachiru logo) on six tiles.
+- Very small letters: `AP_1` MONO/STEREO and the `STB` skip line (5 px), `KMICON` 1 CARD/2 CARDS (7 px), the `YOKOKUP`
+  thumbnails, the smallest DARK in `Y0000`.
+- Rebuilt backgrounds: `DR04_0` rays by the giraffe, `N027_0`/`N007_0`/`N008_0` behind WHAM, `CATCH` pink specks,
+  `S100` cloak, `S101` sash, `YAM.FUS#5` low "y".

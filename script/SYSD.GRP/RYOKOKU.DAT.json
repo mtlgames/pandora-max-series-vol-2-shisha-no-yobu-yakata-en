@@ -42,7 +42,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "アルフ{keep:01}レッド{nl}{pair}「{indent}村{keep:01}長、{speed:03}オレ…勇者になるよ{speed:03}・・・・・・{speed:7F}{speed:05}{delay}{speed:7F}{keep:01}だっ{keep:01}て」{unindent}",
-   "en": "Alfred{nl}\"Chief, {speed:03}I'm... gonna be a hero{speed:03}......{speed:7F}'cause, you know...\"",
+   "en": "Alfred{nl}\"Chief, {speed:03}I'm... gonna be a hero{speed:03}...{speed:7F} 'cause, you know...\"",
    "status": "done",
    "notes": ""
   },
@@ -207,7 +207,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "モテるとだまされ旅に出{keep:01}た、{nl}見習い勇者アルフ{keep:01}レッドを待つものは{nl}栄えある未{keep:01}来？",
-   "en": "Tricked into a journey by the promise of popularity, does a glorious future await the apprentice hero Alfred?",
+   "en": "Alfred, an apprentice hero, set out on the false promise that girls would adore him. Does a glorious future await him?",
    "status": "done",
    "notes": ""
   },

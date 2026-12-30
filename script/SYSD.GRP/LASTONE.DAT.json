@@ -27,7 +27,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "ダイク：{nl}何かこ{keep:01}こっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}凄まじいぐらい現実離れしてない{keep:02}か！？{page}",
-   "en": "Daiku:{nl}Isn't this place kind of insanely far removed from reality!?{page}",
+   "en": "Daiku:{nl}Is it just me, or is this place completely surreal!?{page}",
    "status": "done",
    "notes": ""
   },

@@ -691,7 +691,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "だが…俺の目の前に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}無情に{keep:01}も、{speed:03}{delay}{speed:7F}あの館がそびえ{keep:01}立ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}…やは{keep:01}り、{speed:03}{delay}{speed:7F}{color:04}迷いの森{color:7F}からは{nl}逃れられないのか……{keep:01}…？{page}",
-   "en": "But... there before my eyes, without mercy, towered that mansion. ...So there really was no escape... from the {color:04}Forest of the Lost{color:7F}...?{page}",
+   "en": "But... there it was again. That mansion loomed over me, as if to mock me. ...So there really was no escape... from the {color:04}Forest of the Lost{color:7F}...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -826,7 +826,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "だが…俺の目の前に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}無情に{keep:01}も、{speed:03}{delay}{speed:7F}あの館がそびえ{keep:01}立ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}…やは{keep:01}り、{speed:03}{delay}{speed:7F}{color:04}迷いの森{color:7F}からは{nl}逃れられないのか……{keep:01}…？{page}",
-   "en": "But... there before my eyes, without mercy, towered that mansion. ...So there really was no escape... from the {color:04}Forest of the Lost{color:7F}...?{page}",
+   "en": "But... there it was again. That mansion loomed over me, as if to mock me. ...So there really was no escape... from the {color:04}Forest of the Lost{color:7F}...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -916,7 +916,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………見上げた空{keep:01}に、{speed:03}{delay}{speed:7F}{nl}星が輝いているのが見え{keep:01}た。{waitline}木々の合間{keep:01}の、{speed:03}{delay}{speed:7F}{nl}{keep:01}ほんのわずかなス{keep:01}ペースから{nl}その星は見え{keep:01}た。{waitline}…あれは…カシオペア座{keep:01}だったか{keep:01}な？{speed:05}{delay}{speed:7F}{nl}小学校の頃…初めて覚えた星座{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}家の窓からも見えた{keep:01}もんだ{keep:01}…。{page}同じ日本にいるというの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}何{keep:01}故、{speed:03}{delay}{speed:7F}帰れないのだろう{keep:01}…。{speed:05}{delay}{speed:7F}{nl}俺はこの森か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}一生出られな{keep:01}いんだろう{keep:01}か。{waitline}…それで{keep:01}も、{speed:03}{delay}{speed:7F}あの館に戻るよりはい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{speed:03}あの館に戻るよりは…{keep:01}…。{page}",
-   "en": "...When I looked up, I saw a star shining in the sky.{waitline}I could see it through a tiny gap between the trees.{waitline}...Was that... Cassiopeia? It was the first constellation I ever learned... back in elementary school. I used to be able to see it from my window at home...{page}I was still in Japan, so why couldn't I go home...? Would I never get out of this forest for as long as I lived?{waitline}...Even so, it was better than going back to that mansion. {speed:03}Better than going back to that mansion...{page}",
+   "en": "...When I looked up, I saw stars shining in the sky.{waitline}I could see them through a tiny gap between the trees.{waitline}...Was that... Cassiopeia? It was the first constellation I ever learned... back in elementary school. I used to be able to see it from my window at home...{page}I was still in Japan, so why couldn't I go home...? Would I never get out of this forest for as long as I lived?{waitline}...Even so, it was better than going back to that mansion. {speed:03}Better than going back to that mansion...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1681,7 +1681,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}私は…館の玄関{keep:01}で、{speed:03}{delay}{speed:7F}{nl}怪しい人影を見まして……{waitline}それで…その人影を追いかけて{nl}いるうち{keep:01}に、{speed:03}{delay}{speed:7F}ここに……{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"I... saw a suspicious figure at the front door of the mansion...{waitline}And... while I was chasing after it, I ended up here...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"I... was at the front door of the mansion when I spotted a suspicious figure...{waitline}And... while I was chasing after it, I ended up here...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2071,7 +2071,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…良くできた人形{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}大事にされた人形には魂がこもる…と{nl}いう話を聞いたことがある{keep:01}が、{wait}おそらく{nl}こういう雰囲気の人形のことを指すの{nl}ではないだろうか{keep:01}…。{waitline}可奈{keep:02}ちゃん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}この人形をとても大事にしてい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}いつ{keep:01}も、{speed:03}{delay}{speed:7F}いつ{keep:01}も、{speed:03}{delay}{speed:7F}持ち歩いて…{keep:01}…。{page}",
-   "en": "...What a well-made doll. I'd heard it said that a doll that is treasured comes to have a soul, {wait}and it was probably dolls with an air like this one's that people had in mind...{waitline}Kana-chan treasured this doll dearly. She carried it around with her always, everywhere...{page}",
+   "en": "...What a well-made doll. I'd heard that if you treasured a doll long enough, it would develop a soul... {wait}Maybe this was the kind of doll they meant...{waitline}Kana-chan treasured this doll dearly. She carried it around with her always, everywhere...{page}",
    "status": "done",
    "notes": ""
   },

@@ -1,0 +1,58 @@
+{
+ "defaults": {"font": "LiberationSans-Bold.ttf", "fill": [24, 16, 8], "shadow": [0, 1, [255, 247, 222]]},
+ "images": {
+  "DCHO.BIN/IN000.TIM#0": {"jp": "死者の呼ぶ館 インフォメーション", "size": 16, "ops": [
+    {"copy": [20, 4, 280, 4], "to": [20, 8]},
+    {"copy": [21, 25, 280, 3], "to": [20, 12]},
+    {"copy": [18, 4, 280, 4], "to": [20, 15]},
+    {"copy": [23, 25, 280, 3], "to": [20, 19]},
+    {"copy": [22, 4, 280, 4], "to": [20, 22]},
+    {"box": [12, 5, 296, 22], "text": "Shisha no Yobu Yakata Information"}]},
+  "DCHO.BIN/IN001.TIM#0": {"jp": "募集告知", "size": 17, "ops": [
+    {"copy": [164, 6, 28, 21], "to": [90, 6]},
+    {"copy": [166, 6, 28, 21], "to": [118, 6]},
+    {"copy": [165, 6, 24, 21], "to": [146, 6]},
+    {"box": [10, 5, 236, 23], "text": "Call for Entries"}]},
+  "DCHO.BIN/IN002.TIM#0": {"jp": "ドラゴンナイツ ヒントコーナー", "size": 17, "ops": [
+    {"copy": [8, 6, 81, 21], "to": [8, 6], "from": "DCHO.BIN/IN001.TIM#0"},
+    {"copy": [169, 6, 79, 21], "to": [169, 6], "from": "DCHO.BIN/IN001.TIM#0"},
+    {"copy": [164, 6, 28, 21], "to": [89, 6], "from": "DCHO.BIN/IN001.TIM#0"},
+    {"copy": [166, 6, 28, 21], "to": [117, 6], "from": "DCHO.BIN/IN001.TIM#0"},
+    {"copy": [165, 6, 24, 21], "to": [145, 6], "from": "DCHO.BIN/IN001.TIM#0"},
+    {"box": [10, 5, 236, 23], "text": "Dragon Knights Hint Corner"}]},
+  "DCHO.BIN/IN003.TIM#0": {"jp": "応募の決まり", "size": 17, "ops": [
+    {"copy": [68, 6, 22, 21], "to": [73, 6], "from": "DCHO.BIN/IN001.TIM#0"},
+    {"copy": [164, 6, 28, 21], "to": [95, 6], "from": "DCHO.BIN/IN001.TIM#0"},
+    {"copy": [166, 6, 28, 21], "to": [123, 6], "from": "DCHO.BIN/IN001.TIM#0"},
+    {"copy": [165, 6, 28, 21], "to": [151, 6], "from": "DCHO.BIN/IN001.TIM#0"},
+    {"box": [10, 5, 236, 23], "text": "How to Enter"}]},
+  "DCHO.BIN/IN004.TIM#0": {"jp": "イラストギャラリー", "font": "LiberationSansNarrow-Bold.ttf", "size": 14, "fill": [66, 33, 0], "shadow": [1, -1, [255, 255, 231]], "ops": [
+    {"clear": [10, 12, 61, 56], "with": "rows"},
+    {"box": [9, 11, 62, 58], "text": "Art\nGallery"}]},
+  "DCHO.BIN/IN005.TIM#0": {"jp": "あなたのまわりの変わりモノ", "font": "LiberationSansNarrow-Bold.ttf", "size": 14, "fill": [24, 49, 8], "shadow": [1, -1, [247, 247, 239]], "ops": [
+    {"clear": [10, 12, 61, 56], "with": "rows"},
+    {"box": [9, 11, 62, 58], "text": "Oddballs\nAround\nYou"}]},
+  "DCHO.BIN/IN006.TIM#0": {"jp": "パンドラ編集部への伝言板", "font": "LiberationSansNarrow-Bold.ttf", "size": 13, "xscale": 0.92, "fill": [8, 49, 33], "shadow": [1, -1, [239, 255, 255]], "ops": [
+    {"clear": [10, 12, 61, 56], "with": "rows"},
+    {"box": [9, 11, 62, 58], "text": "Notes to\nthe Pandora\nEditors"}]},
+  "DCHO.BIN/IN007.TIM#0": {"jp": "なんでも自慢！", "font": "LiberationSansNarrow-Bold.ttf", "size": 14, "fill": [8, 33, 49], "shadow": [1, -1, [239, 239, 255]], "ops": [
+    {"clear": [10, 12, 61, 56], "with": "rows"},
+    {"box": [9, 11, 62, 58], "text": "Brag About\nAnything!"}]},
+  "DCHO.BIN/IN008.TIM#0": {"jp": "こんなコーナー希望！", "font": "LiberationSansNarrow-Bold.ttf", "size": 14, "fill": [57, 41, 8], "shadow": [1, -1, [247, 247, 239]], "ops": [
+    {"clear": [10, 12, 61, 56], "with": "rows"},
+    {"box": [9, 11, 62, 58], "text": "Corners\nWe Want!"}]},
+  "DCHO.BIN/IN009.TIM#0": {"jp": "マイちゃんを探せ！", "font": "LiberationSansNarrow-Bold.ttf", "size": 14, "fill": [49, 16, 33], "shadow": [1, -1, [255, 247, 247]], "ops": [
+    {"clear": [10, 12, 61, 56], "with": "rows"},
+    {"box": [9, 11, 62, 58], "text": "Find\nMai-chan!"}]},
+  "DCHO.BIN/INFOICON.SFS#0": {"jp": "死者の呼ぶ館 インフォメーション", "like": "DCHO.BIN/IN000.TIM#0"},
+  "DCHO.BIN/INFOICON.SFS#1": {"jp": "募集告知", "like": "DCHO.BIN/IN001.TIM#0"},
+  "DCHO.BIN/INFOICON.SFS#2": {"jp": "ドラゴンナイツ ヒントコーナー", "like": "DCHO.BIN/IN002.TIM#0"},
+  "DCHO.BIN/INFOICON.SFS#3": {"jp": "応募の決まり", "like": "DCHO.BIN/IN003.TIM#0"},
+  "DCHO.BIN/INFOICON.SFS#4": {"jp": "イラストギャラリー", "like": "DCHO.BIN/IN004.TIM#0"},
+  "DCHO.BIN/INFOICON.SFS#5": {"jp": "あなたのまわりの変わりモノ", "like": "DCHO.BIN/IN005.TIM#0"},
+  "DCHO.BIN/INFOICON.SFS#6": {"jp": "パンドラ編集部への伝言板", "like": "DCHO.BIN/IN006.TIM#0"},
+  "DCHO.BIN/INFOICON.SFS#7": {"jp": "なんでも自慢！", "like": "DCHO.BIN/IN007.TIM#0"},
+  "DCHO.BIN/INFOICON.SFS#8": {"jp": "こんなコーナー希望！", "like": "DCHO.BIN/IN008.TIM#0"},
+  "DCHO.BIN/INFOICON.SFS#9": {"jp": "マイちゃんを探せ！", "like": "DCHO.BIN/IN009.TIM#0"}
+ }
+}

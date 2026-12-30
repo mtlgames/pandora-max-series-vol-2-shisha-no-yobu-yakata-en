@@ -57,7 +57,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "あのハイ{keep:01}ヒールの音が飛び{keep:01}込んできまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "the sound of those high heels leapt into my ears.{nl}",
+   "en": "I suddenly heard those high heels again.{nl}",
    "status": "done",
    "notes": ""
   },

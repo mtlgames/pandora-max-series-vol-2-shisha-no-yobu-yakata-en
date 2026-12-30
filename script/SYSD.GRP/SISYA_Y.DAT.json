@@ -57,7 +57,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "彼らのいるこの森{keep:01}は、",
-   "en": "This forest they are in,",
+   "en": "No one who enters this forest",
    "status": "done",
    "notes": ""
   },
@@ -72,7 +72,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一度入ると出られないと噂される",
-   "en": "said to let no one out once they enter,",
+   "en": "ever leaves, or so they say.",
    "status": "done",
    "notes": ""
   },
@@ -267,7 +267,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　　舞台{keep:01}が、{keep:01}今、幕を開ける…{keep:01}…。",
-   "en": "  a stage of terror and fantasy opens...",
+   "en": "  the curtain rises on terror and fantasy...",
    "status": "done",
    "notes": ""
   },

@@ -76,7 +76,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…それで{keep:01}は、{waitline}葵{keep:01}さんにこのことを知らせるの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}佐倉{keep:01}さんの遺体を部屋へ安置してから{nl}にしま{keep:01}しょ{keep:01}う。{waitline}できるだ{keep:01}け、{speed:03}{delay}{speed:7F}{keep:02}ショックを与えないよう{nl}に知らせてあげた{keep:01}いんです{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"...In that case,{waitline}let's tell Aoi-san about this after we've laid Sakura-san's body to rest in his room.{waitline}I'd like to break it to her with as little shock as possible...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...In that case,{waitline}let's tell Aoi-san about this after we've laid out Sakura-san's body in his room.{waitline}I'd like to break it to her with as little shock as possible...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -91,7 +91,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "身体の弱い葵{keep:01}さんに{keep:01}とっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}佐倉老人が{keep:01}死んだという事実だけでも{nl}そうとう{keep:02}ショックを受けるはず{keep:01}だ。{waitline}せめて…彼女が落ち着い{keep:01}て、{speed:03}{delay}{speed:7F}{nl}佐倉老人の遺体と対面できるような{nl}状態にしてあげた{keep:01}い。{page}それに…亡く{keep:01}なった佐倉老人{keep:01}だっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}最愛の妻{keep:01}に、{speed:03}{delay}{speed:7F}自分の血まみれの姿{keep:01}を、{speed:03}{delay}{speed:7F}{nl}見せたくはないだろ{keep:01}う。{page}",
-   "en": "Aoi-san was frail. The mere fact that Old Man Sakura was dead was bound to be a terrible shock to her.{waitline}At the very least... I wanted things to be in a state where she could face his body calmly.{page}Besides... Old Man Sakura himself surely wouldn't want his beloved wife to see him covered in blood.{page}",
+   "en": "Aoi-san was frail. The mere fact that Old Man Sakura was dead was bound to be a terrible shock to her.{waitline}At the very least... I wanted to give her a chance to compose herself before she saw his body.{page}Besides... Old Man Sakura himself surely wouldn't want his beloved wife to see him covered in blood.{page}",
    "status": "done",
    "notes": ""
   },
@@ -601,7 +601,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}…そ{keep:01}う。{speed:05}{delay}{speed:7F}あたしたちは森に{keep:01}迷って{nl}偶{keep:01}然、{speed:03}{delay}{speed:7F}この館に来たわけ{keep:01}じゃな{keep:01}い。{waitline}ほら…ここに来た{keep:01}時、{speed:03}{delay}{speed:7F}{nl}佐倉のおじい{keep:01}さんが{keep:01}言ってたで{keep:02}しょ？{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}あなた{keep:01}方、{speed:03}{delay}{speed:7F}森に惑わされました{keep:01}ね』{unindent}{nl}……{keep:01}…っ{keep:01}て。{waitline}誰か{keep:01}が、{speed:03}{delay}{speed:7F}あたしたちを呼ぶため{keep:01}に、{speed:03}{delay}{speed:7F}{nl}森で迷うよう仕向けたの{keep:01}よ」{unindent}{page}",
-   "en": "Maiko Ueda{nl}\"...That's right. We didn't just get lost in the forest and happen to come to this mansion by chance.{waitline}Remember... what old Sakura said when we got here? 'The forest has led you astray, hasn't it?' ...He said that.{waitline}Somebody made us get lost in the forest, so they could call us here.\"{page}",
+   "en": "Maiko Ueda{nl}\"...That's right. We didn't just get lost in the forest and end up at this mansion by chance.{waitline}Remember what old Sakura said when we got here...? 'The forest has led you astray, I see.'{waitline}Somebody made us get lost in the forest so they could call us here.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1741,7 +1741,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……遺体{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ご主人の部屋に安置してありま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}最後に…{wait}お会いになります{keep:02}か？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"...We've laid his body to rest in his room. Would you like...{wait} to see him one last time?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...We've laid out his body in his room. Would you like...{wait} to see him one last time?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2836,7 +2836,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……{keep:01}と、{speed:03}{delay}{speed:7F}その瞬{keep:01}間、{speed:03}{delay}{speed:7F}{nl}床面に{keep:01}映っていた俺の顔{keep:01}が、{speed:03}{delay}{speed:7F}{nl}不気味に{keep:01}歪ん{keep:01}だ。{waitline}恐怖に見開かれた目…{nl}やせ{keep:01}て、{speed:03}{delay}{speed:7F}骨の浮き出た皮膚…{nl}{keep:01}こ、{speed:03}{delay}{speed:7F}この顔は{keep:05}…！！！！！{page}",
-   "en": "...At that instant, my face, reflected in the floor, warped eerily.{waitline}Eyes wide with terror... Wasted skin with the bones showing through... Th-This face was...!!!!!{page}",
+   "en": "...At that instant, my reflection in the floor twisted grotesquely.{waitline}Eyes wide with terror... Skin stretched tight over jutting bones... Th-That face...!!!!!{page}",
    "status": "done",
    "notes": ""
   },
@@ -3091,7 +3091,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}え、{speed:03}{delay}{speed:7F}ええ…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Y-Yes, it does...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Y-Yes...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3106,7 +3106,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…遺体が消え{keep:01}た？{speed:05}{delay}{speed:7F}{nl}{keep:01}そんなバカな……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}だ{keep:01}が、{speed:03}{delay}{speed:7F}一条{keep:01}さんが嘘をついているよう{nl}には思えな{keep:01}い。{waitline}在るべきはずの{pair}『{indent}{keep:01}物』{unindent}が消{keep:01}え、{speed:03}{delay}{speed:7F}{nl}存在していたはずの{pair}『{indent}{keep:01}人』{unindent}が消える{keep:01}…。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}複雑な思いを抱きなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}佐倉老人の部屋へと向{keep:01}かっ{keep:01}た。{page}",
-   "en": "...The body had disappeared? That was ridiculous... But Ichijo-san didn't seem to be lying.{waitline}A \"thing\" that should have been there was gone, and a \"person\" who had been there was gone, too...{waitline}With mixed feelings, I headed for Old Man Sakura's room.{page}",
+   "en": "...The body had disappeared? That was ridiculous... But Ichijo-san didn't seem to be lying.{waitline}A 'thing' that should have been there was gone, and a 'person' who had been there was gone, too...{waitline}With mixed feelings, I headed for Old Man Sakura's room.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3226,7 +3226,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}え、{speed:03}{delay}{speed:7F}ええ…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"N-No...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Y-Yes...\"{page}",
    "status": "done",
    "notes": ""
   },

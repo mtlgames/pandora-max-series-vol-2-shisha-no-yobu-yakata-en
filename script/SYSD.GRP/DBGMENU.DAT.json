@@ -957,7 +957,7 @@
    "box": "choice",
    "max": null,
    "jp": "小さな鍵入手",
-   "en": "Get small key",
+   "en": "Get tiny key",
    "status": "done",
    "notes": ""
   },
@@ -1752,7 +1752,7 @@
    "box": "choice",
    "max": null,
    "jp": "小さな鍵",
-   "en": "Small Key",
+   "en": "Tiny Key",
    "status": "done",
    "notes": ""
   },
