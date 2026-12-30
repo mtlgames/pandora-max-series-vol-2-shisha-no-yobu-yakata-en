@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03ITOU.DAT",
+ "entries": [
+  {
+   "id": "HY03ITOU_02280",
+   "offset": 8832,
+   "size": 1073,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "中学に{keep:01}入ったばかりの女の子が{nl}交通事故で亡くなりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}居眠り運転をしていた車にはねられて{nl}即死{keep:01}だったそうで{keep:01}す。{page}そして２年{keep:01}後、{speed:03}{delay}{speed:7F}その女の子の{nl}同期の子達は中学３{keep:01}年。{speed:05}{delay}{speed:7F}{nl}修学旅行に行きまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}確{keep:01}か、{speed:03}{delay}{speed:7F}３日めの事{keep:01}だったと思いま{keep:01}す。{page}見学が終わ{keep:01}り、{speed:03}{delay}{speed:7F}ホテルに{nl}向かおうとした時で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}アナ{keep:01}ウンスが流れまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}どうやら１人はぐれてし{keep:01}まったようで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}急いで先生が迎えに{keep:01}行ったのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}そこには案内の人しかいま{keep:01}せんでし{keep:01}た。{page}{pair}「{indent}あの{keep:01}う、{speed:03}{delay}{speed:7F}○○中学の者ですけれど{keep:01}も、{speed:03}{delay}{speed:7F}{nl}先ほどアナ{keep:01}ウンスが{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}は{keep:01}い、{speed:03}{delay}{speed:7F}○○中学の方です{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}こちらの…あ{keep:03}らっ？」{unindent}{speed:05}{delay}{speed:7F}{nl}その人が言うに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}さっきまで確かにここに居たそうで{keep:01}す。{page}{pair}「{indent}たしか××××という名前の子でした{keep:01}よ」{unindent}{speed:05}{delay}{speed:7F}{nl}それを聞いた先生は驚きまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}だってその子は２年前に{nl}亡く{keep:01}なっているのですか{keep:01}ら。{speed:05}{delay}{speed:7F}{nl}{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}もっと皆と一緒に{nl}いた{keep:01}かっ{keep:01}たんだろう{keep:01}ね。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03ITOU_02731",
+   "offset": 10033,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03ITOU_02748",
+   "offset": 10056,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

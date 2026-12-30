@@ -1,0 +1,455 @@
+{
+ "source": "SYSD.GRP/SISYA_Y.DAT",
+ "entries": [
+  {
+   "id": "SISYA_Y_060AF",
+   "offset": 24751,
+   "size": 44,
+   "ptr": [
+    381
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "それ{keep:01}は、現実と悪夢が交錯する所{keep:01}だった…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_060E9",
+   "offset": 24809,
+   "size": 44,
+   "ptr": [
+    403
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "それ{keep:01}は、覆いかぶさる闇そのもの{keep:01}だった…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_0613D",
+   "offset": 24893,
+   "size": 33,
+   "ptr": [
+    738
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "深い森の中をさまよう男女７{keep:01}人。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_0617A",
+   "offset": 24954,
+   "size": 23,
+   "ptr": [
+    782
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "彼らのいるこの森{keep:01}は、",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_061AD",
+   "offset": 25005,
+   "size": 30,
+   "ptr": [
+    826
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一度入ると出られないと噂される",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_061E7",
+   "offset": 25063,
+   "size": 38,
+   "ptr": [
+    870
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "　　　　　と呼ばれる場所{keep:01}だっ{keep:01}た。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_06240",
+   "offset": 25152,
+   "size": 22,
+   "ptr": [
+    1419
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "しか{keep:01}し、一行{keep:01}は、",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_06272",
+   "offset": 25202,
+   "size": 36,
+   "ptr": [
+    1463
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "の中{keep:01}で、一軒の屋敷を発見す{keep:01}る。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_062B2",
+   "offset": 25266,
+   "size": 37,
+   "ptr": [
+    1507
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "その住人らしき老人に促されるま{keep:01}ま、",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_062F3",
+   "offset": 25331,
+   "size": 37,
+   "ptr": [
+    1551
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "屋敷に立ち{keep:01}入った彼らが見たものは…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_0633A",
+   "offset": 25402,
+   "size": 23,
+   "ptr": [
+    2218
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一行を襲う恐怖の{keep:01}影！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_0636D",
+   "offset": 25453,
+   "size": 39,
+   "ptr": [
+    2262
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "同行者を次々と手にかけるこの影と{keep:01}は？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_063B0",
+   "offset": 25520,
+   "size": 29,
+   "ptr": [
+    2306
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "　　　異常な殺人鬼なの{keep:01}か？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_063E9",
+   "offset": 25577,
+   "size": 39,
+   "ptr": [
+    2350
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "　　　　　　　森に潜む魔性の存在{keep:01}か{interrobang}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_06432",
+   "offset": 25650,
+   "size": 25,
+   "ptr": [
+    2925
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "館からの脱出は可能{keep:01}か？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_06467",
+   "offset": 25703,
+   "size": 31,
+   "ptr": [
+    2969
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "　　　死を待つしかないの{keep:01}か。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_064A2",
+   "offset": 25762,
+   "size": 39,
+   "ptr": [
+    3013
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "　太古の怨念渦巻く森{keep:01}に、恐怖と幻想の",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_064E5",
+   "offset": 25829,
+   "size": 45,
+   "ptr": [
+    3057
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "　　　　舞台{keep:01}が、{keep:01}今、幕を開ける…{keep:01}…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_0654E",
+   "offset": 25934,
+   "size": 51,
+   "ptr": [
+    8767
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "妖しい洋館を舞台{keep:01}に、惨劇の宴が始{keep:01}まっ{keep:01}た。果",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_06585",
+   "offset": 25989,
+   "size": 40,
+   "ptr": [
+    8778
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "たして迫りくる魔の手を振り払い生き残るの",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_065B1",
+   "offset": 26033,
+   "size": 65,
+   "ptr": [
+    8789
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "は誰{keep:01}だ。{pair}『{indent}学校で{keep:01}あった怖い{keep:01}話』{unindent}のス{keep:01}タッフ{keep:01}が、",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_065F6",
+   "offset": 26102,
+   "size": 43,
+   "ptr": [
+    8800
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "正統派ホ{keep:01}ラーの面白さを余すことなく追求し",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_06625",
+   "offset": 26149,
+   "size": 41,
+   "ptr": [
+    8811
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}た、プレイス{keep:01}テー{keep:02}ション用ソフト…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_0667A",
+   "offset": 26234,
+   "size": 2,
+   "ptr": [
+    10039
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "－",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_0668A",
+   "offset": 26250,
+   "size": 14,
+   "ptr": [
+    10061
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{font:FF}ウツシヨ{font:7F}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_066A6",
+   "offset": 26278,
+   "size": 2,
+   "ptr": [
+    10083
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "と",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_066B6",
+   "offset": 26294,
+   "size": 12,
+   "ptr": [
+    10105
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{font:FF}トコヨ{font:7F}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_066D0",
+   "offset": 26320,
+   "size": 23,
+   "ptr": [
+    10127
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "の狭間にようこそ{keep:01}…－",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_06773",
+   "offset": 26483,
+   "size": 19,
+   "ptr": [
+    17344
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SISYA_Y_0678A",
+   "offset": 26506,
+   "size": 19,
+   "ptr": [
+    17600
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03KOBA.DAT",
+ "entries": [
+  {
+   "id": "HY03KOBA_02280",
+   "offset": 8832,
+   "size": 1806,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{color:06}神隠{color:07}：子供が急に行方不明になるこ{keep:01}と。{speed:06}{delay}{speed:7F}{nl}このような話は至るところで{nl}耳にすることができま{keep:01}す。{speed:06}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}とある住宅街でのお話で{keep:01}す。{page}そこ{keep:01}は、{speed:03}{delay}{speed:7F}その事件が起こるまでは{nl}何の変哲も無い普通の住宅街でし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}それが一件の失踪事件から{nl}様相を一変しま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}五歳くらいの男の子が行方不明にな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}捜索願いが出されまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}方々手を尽くしたもの{keep:01}の、{speed:03}{delay}{speed:7F}{nl}結局その子は見つかりま{keep:01}せんでし{keep:01}た。{page}その子の家庭は母子家庭{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}たった一人の家族を{keep:01}失った母親{keep:01}は、{speed:03}{delay}{speed:7F}{nl}それ以{keep:01}来、{speed:03}{delay}{speed:7F}家にこ{keep:01}もったまま表に出ることは{nl}無く{keep:01}なったと聞いていま{keep:01}す。{page}住宅街の人々がこの事件のことを{nl}忘れかけていた時{keep:01}に、{speed:03}{delay}{speed:7F}{nl}次の事件が起きまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}また五歳くらいの子供が{nl}行方不明に{keep:01}なったので{keep:01}す。{speed:06}{delay}{speed:7F}{nl}それからは次々{keep:01}に、{speed:03}{delay}{speed:7F}{nl}五歳くらいの子供が行方不明になる{nl}事件が発生しまし{keep:01}た。{page}どの事件も身代金目的の{nl}誘拐というわけではな{keep:01}く、{speed:03}{delay}{speed:06}{delay}{speed:7F}{nl}全く手がかりはありま{keep:01}せんでし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}遺体も発見されてはいないの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}密かに神隠と噂されるようになりまし{keep:01}た。{page}神隠事件が発生してからしばらくし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}血まみれの母子の幽霊が出るという{nl}噂が流れてきまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}全身血まみれの五歳くらいの子供と{nl}それを抱きかかえている母親の幽霊で{keep:01}す。{speed:06}{delay}{speed:7F}{nl}その幽霊騒ぎがおきてからまもな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}とあるア{keep:01}パートで異臭騒ぎが起{keep:01}き、{speed:03}{delay}{speed:7F}{nl}大家立会いのもとで警察が立ち入りまし{keep:01}た。{page}そこに{keep:01}は、{speed:03}{delay}{speed:7F}最初の事件の母親の遺体{keep:01}と、{speed:03}{delay}{speed:7F}{nl}バラバラに{keep:01}なった子供の遺体が{nl}{keep:01}あったそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}押入れの中に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}今まで行方不明に{keep:01}なった{nl}子供たちの遺体がありまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}子供たちの遺体{keep:01}は、{speed:03}{delay}{speed:7F}どれも体のどこか一部が{nl}欠落した状態{keep:01}だったそうで{keep:01}す。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03KOBA_02A0E",
+   "offset": 10766,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03KOBA_02A25",
+   "offset": 10789,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY15AITA.DAT",
+ "entries": [
+  {
+   "id": "HY15AITA_02280",
+   "offset": 8832,
+   "size": 1260,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "沖縄旅行{keep:01}中、{speed:03}{delay}{speed:7F}{nl}タク{keep:01}シーに{keep:01}乗ったときのこ{keep:01}と。{waitline}私は東京から来た{nl}{keep:01}ゲーム製作者だと告{keep:01}げ、{speed:03}{delay}{speed:7F}{nl}なにか面白い場所はないか訊ね{keep:01}た。{page}{pair}「{indent}{keep:01}どんな場所がいいです{keep:02}か？」{unindent}{waitline}{pair}「{indent}この{keep:01}へんの文化を感じられる{nl}ところにお願いしま{keep:01}す。{waitline}ウタキと{keep:01}か、{speed:03}{delay}{speed:7F}ご存知ないです{keep:02}か？」{unindent}{page}ウタキと{keep:01}は、{speed:03}{delay}{speed:7F}一種の聖域であ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}観光地化しているところもある{keep:01}が、{speed:03}{delay}{speed:7F}{nl}未だ禁域に{keep:01}なっている場所も少なくな{keep:01}い。{waitline}今までの会話か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}彼がそう{keep:01}いった穴場を{nl}{keep:01}知っている気がしたの{keep:01}だ。{page}{pair}「{indent}いま後ろに通りすぎたところです{keep:01}よ」{unindent}{waitline}し{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}もう少し早く言えばよ{keep:01}かっ{keep:01}た。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}運転手はこう続け{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}い{keep:01}や、{speed:03}{delay}{speed:7F}{keep:01}昔、{speed:03}{delay}{speed:7F}同じように取材に来た{nl}二人組を乗せ{keep:01}たんですが{keep:01}ね、{speed:03}{delay}{speed:7F}{nl}そういうところにも{nl}{keep:01}ズン{keep:01}ズン{keep:01}入ってい{keep:01}くんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}もう二度とご{keep:01}めんです{keep:01}ね」{unindent}{page}その{keep:01}後、{speed:03}{delay}{speed:7F}私と運転手は{nl}大戦中の防空壕を訪れた{keep:01}が、{speed:03}{delay}{speed:7F}{nl}草で{keep:01}作った身代わり人形を持たさ{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}出た後には互いに清めの塩を振り合う{nl}念の入れよう{keep:01}だっ{keep:01}た。{page}人形や塩{keep:01}が、{speed:03}{delay}{speed:7F}どれだけの効果が{nl}{keep:01}あったかはわからな{keep:01}い。{waitline}だ{keep:01}が、{speed:03}{delay}{speed:7F}少なくと{keep:01}も、{speed:03}{delay}{speed:7F}あの暗闇から{nl}一人で抜け出せたとは思えな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY15AITA_027EC",
+   "offset": 10220,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY15AITA_02803",
+   "offset": 10243,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/ATTACK.DAT",
+ "entries": [
+  {
+   "id": "ATTACK_02560",
+   "offset": 9568,
+   "size": 19,
+   "ptr": [
+    3859
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ATTACK_02577",
+   "offset": 9591,
+   "size": 19,
+   "ptr": [
+    4115
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

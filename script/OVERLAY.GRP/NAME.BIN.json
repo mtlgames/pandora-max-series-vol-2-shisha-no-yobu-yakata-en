@@ -1,0 +1,385 @@
+{
+ "source": "OVERLAY.GRP/NAME.BIN",
+ "entries": [
+  {
+   "id": "NAME_01715",
+   "offset": 5909,
+   "size": 24,
+   "ptr": [
+    5824
+   ],
+   "codec": "engine",
+   "box": "name_entry",
+   "max": 24,
+   "jp": "{clear}{color:07}かな{color:01}　カナ　英数",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_0172E",
+   "offset": 5934,
+   "size": 27,
+   "ptr": [
+    5828
+   ],
+   "codec": "engine",
+   "box": "name_entry",
+   "max": 27,
+   "jp": "{clear}{color:01}かな{color:07}　カナ{color:01}　英数",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_0174A",
+   "offset": 5962,
+   "size": 24,
+   "ptr": [
+    5832
+   ],
+   "codec": "engine",
+   "box": "name_entry",
+   "max": 24,
+   "jp": "{clear}{color:01}かな　カナ{color:07}　英数",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_01766",
+   "offset": 5990,
+   "size": 34,
+   "ptr": [
+    5692
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "あいうえお　まみむめも　がぎぐげご",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_0178A",
+   "offset": 6026,
+   "size": 34,
+   "ptr": [
+    5696
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "かきくけこ　やゆよ　　　ざじずぜぞ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_017AE",
+   "offset": 6062,
+   "size": 34,
+   "ptr": [
+    5700
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "さしすせそ　らりるれろ　だぢづでど",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_017D2",
+   "offset": 6098,
+   "size": 34,
+   "ptr": [
+    5704
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "たちつてと　わをん　　　ばびぶべぼ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_017F6",
+   "offset": 6134,
+   "size": 34,
+   "ptr": [
+    5708
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "なにぬねの　ぁぃぅぇぉ　ぱぴぷぺぽ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_0181A",
+   "offset": 6170,
+   "size": 34,
+   "ptr": [
+    5712
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "はひふへほ　ゃゅょっー　！？{interrobang}・　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_01842",
+   "offset": 6210,
+   "size": 34,
+   "ptr": [
+    5716
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "アイウエオ　マミムメモ　ガギグゲゴ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_01866",
+   "offset": 6246,
+   "size": 34,
+   "ptr": [
+    5720
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "カキクケコ　ヤユヨ　　　ザジズゼゾ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_0188A",
+   "offset": 6282,
+   "size": 34,
+   "ptr": [
+    5724
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "サシスセソ　ラリルレロ　ダヂヅデド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_018AE",
+   "offset": 6318,
+   "size": 34,
+   "ptr": [
+    5728
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "タチツテト　ワヲン　　　バビブベボ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_018D2",
+   "offset": 6354,
+   "size": 34,
+   "ptr": [
+    5732
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "ナニヌネノ　ァィゥェォ　パピプペポ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_018F6",
+   "offset": 6390,
+   "size": 34,
+   "ptr": [
+    5736
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "ハヒフヘホ　ャュョッー　ヵヶヴ・　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_0191E",
+   "offset": 6430,
+   "size": 34,
+   "ptr": [
+    5740
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "ＡＢＣＤＥ　ａｂｃｄｅ　０１２３４",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_01942",
+   "offset": 6466,
+   "size": 34,
+   "ptr": [
+    5744
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "ＦＧＨＩＪ　ｆｇｈｉｊ　５６７８９",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_01966",
+   "offset": 6502,
+   "size": 34,
+   "ptr": [
+    5748
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "ＫＬＭＮＯ　ｋｌｍｎｏ　☆★○●◎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_0198A",
+   "offset": 6538,
+   "size": 34,
+   "ptr": [
+    5752
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "ＰＱＲＳＴ　ｐｑｒｓｔ　※〒♯♭♪",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_019AE",
+   "offset": 6574,
+   "size": 34,
+   "ptr": [
+    5756
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "ＵＶＷＸＹ　ｕｖｗｘｙ　＠◇；＿｜",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_019D2",
+   "offset": 6610,
+   "size": 34,
+   "ptr": [
+    5760
+   ],
+   "codec": "engine",
+   "box": "keyboard",
+   "max": 34,
+   "jp": "Ｚ　　　　　ｚ　　　　　▽～…＆　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_019F8",
+   "offset": 6648,
+   "size": 149,
+   "ptr": [],
+   "codec": "engine",
+   "box": "name_entry",
+   "max": 149,
+   "jp": "{clear}{spacing:FF}{font:00}{color:04}○{color:07}：入力　{color:01}×{color:07}：後退　{color:02}△{color:07}：挿入　{color:05}□{color:07}：削除{nl}{font:FF}{spacing:FE}ＳＴＡＲＴ{font:00}{spacing:FC}：{spacing:FF}決定{font:FF}　{font:00}{L1}＆{R1}：{font:FF}カーソル　{font:00}{L2}＆{R2}：文字種",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_01A8E",
+   "offset": 6798,
+   "size": 85,
+   "ptr": [],
+   "codec": "engine",
+   "box": "name_entry",
+   "max": 85,
+   "jp": "{clear}{spacing:FF}{color:04}○{color:07}：入力　{color:01}×{color:07}：後退　{color:02}△{color:07}：変換　{color:05}□{color:07}：無変換{nl}{L2}＆{R2}：文字種",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_01AE4",
+   "offset": 6884,
+   "size": 71,
+   "ptr": [],
+   "codec": "engine",
+   "box": "name_entry",
+   "max": 71,
+   "jp": "{clear}{spacing:FF}{color:04}○{color:07}：確定　{color:01}×{color:07}：取消　{color:02}△{color:07}：変換　{color:05}□{color:07}：無変換{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_01B2C",
+   "offset": 6956,
+   "size": 34,
+   "ptr": [],
+   "codec": "engine",
+   "box": "name_entry",
+   "max": 34,
+   "jp": "無効な名前です{nl}再入力してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NAME_01B4F",
+   "offset": 6991,
+   "size": 52,
+   "ptr": [],
+   "codec": "engine",
+   "box": "name_entry",
+   "max": 52,
+   "jp": "よろしいですか？{nl}{color:04}○{color:07}：はい　　{color:01}×{color:07}：いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

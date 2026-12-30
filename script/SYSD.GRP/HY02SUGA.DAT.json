@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02SUGA.DAT",
+ "entries": [
+  {
+   "id": "HY02SUGA_02280",
+   "offset": 8832,
+   "size": 327,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "知人が占い師に運勢判断をしても{keep:01}らった{keep:01}時、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あなたは一年程後に大事故に遭うか{nl}死ぬか生きるかの大病をする{nl}可能性がありま{keep:01}す。{speed:05}{delay}{speed:7F}　気をつけなさ{keep:01}い」{unindent}{speed:05}{delay}{speed:7F}{nl}と言われ{keep:01}たんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しかも一度や二度ではな{keep:01}いんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}最{keep:01}近、{speed:03}{delay}{speed:7F}彼女と連絡がとれま{keep:02}せん。{speed:06}{delay}{speed:7F}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02SUGA_02447",
+   "offset": 9287,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02SUGA_0245E",
+   "offset": 9310,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

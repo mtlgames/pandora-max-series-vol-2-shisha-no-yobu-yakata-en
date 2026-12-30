@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY01UCHI.DAT",
+ "entries": [
+  {
+   "id": "HY01UCHI_02280",
+   "offset": 8832,
+   "size": 424,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "東京都の某市にある某{keep:01}トンネ{keep:01}ル。{speed:05}{delay}{speed:7F}{nl}真昼に見て{keep:01}も、{speed:03}{delay}{speed:7F}ものすごく薄気味{nl}悪いところで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}なぜか夜に{keep:01}なっても{nl}誰も{pair}「{indent}見{keep:01}た」{unindent}者がいないので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}友人間では{pair}「{indent}ここは絶対何かい{keep:01}る」{unindent}と{nl}いわれておりますが{speed:05}{delay}{speed:7F}{nl}一度も{pair}「{indent}出{keep:01}た」{unindent}ことはありま{keep:02}せん。{page}気味が悪いというだけで{nl}出るとは限りま{keep:01}せんから{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}偏見はよくないです{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01UCHI_024A8",
+   "offset": 9384,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01UCHI_024BF",
+   "offset": 9407,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

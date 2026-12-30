@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02OHCH.DAT",
+ "entries": [
+  {
+   "id": "HY02OHCH_02280",
+   "offset": 8832,
+   "size": 1673,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "私の母方の実家の裏山に神社があ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}そこには首無し地蔵と呼ばれる{nl}お地蔵{keep:01}さんが{keep:01}奉ってありま{keep:01}す。{speed:06}{delay}{speed:7F}{nl}今は{keep:02}ちゃんと頭のある{nl}普通のお地蔵{keep:01}さんです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}こんな言い伝えが{keep:01}残っていま{keep:01}す。{page}{font:01}昔{keep:01}々、{speed:03}{delay}{speed:7F}このお地蔵{keep:01}さんの頭が盗賊に盗ま{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}夜な夜なお地蔵{keep:01}さんが頭を求めて{nl}村を歩き回るという事件が起き{keep:01}た。{speed:06}{delay}{speed:7F}{nl}そこで村の人が{nl}京都の偉いお坊{keep:01}さんに相談{keep:01}し、{speed:03}{delay}{speed:7F}{nl}そのお地蔵{keep:01}さんの頭を{keep:01}作っても{keep:01}らって{nl}取り付けたとこ{keep:01}ろ、{speed:03}{delay}{speed:7F}{nl}そのお地蔵{keep:01}さんが歩き回ることはなく{keep:01}なっ{keep:01}た。{font:00}{page}昨年の{keep:01}夏、{speed:03}{delay}{speed:7F}その神社で事件が起きまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}夏休みのある日の{keep:01}夜、{speed:03}{delay}{speed:7F}地元の子供達が{nl}その神社で肝試しをしたそうで{keep:01}す。{page}その内容は{nl}{pair}《首無し地蔵の頭を{keep:01}持ってく{keep:01}る》{speed:05}{delay}{speed:7F}{nl}ほ{keep:01}とんどの子供達が嫌がる{keep:01}中、{speed:03}{delay}{speed:7F}{nl}{keep:01}リー{keep:01}ダー格の子が{nl}頭を{keep:01}持ってくることに成功しまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そこでその肝試しは終了{keep:01}し、{speed:03}{delay}{speed:7F}{nl}地蔵の頭はクジで負けた子が{nl}明日返してく{keep:01}る、{speed:03}{delay}{speed:7F}ということになりまし{keep:01}た。{page}次の日の{keep:01}朝、{speed:03}{delay}{speed:7F}クジで負けた子が{nl}そのお地蔵{keep:01}さんの頭を返そうと{nl}神社まで{keep:01}やってきまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}お地蔵{keep:01}さんにはもうすでに{nl}頭がついていまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}よく見るとその頭は{font:01}頭を持ち出した子の{nl}生首{keep:01}だったので{keep:01}す。{font:00}{page}{speed:06}{delay}{speed:7F}実は昨{keep:01}日、{speed:03}{delay}{speed:7F}肝試しの解散{keep:01}後、{speed:03}{delay}{speed:7F}その子は{nl}ト{keep:01}ラックにはねられ{keep:01}死んでいたので{keep:01}す。{speed:06}{delay}{speed:7F}{nl}死体がバラバラになるほどの大惨事{keep:01}で、{speed:03}{delay}{speed:7F}{nl}警察が拾い集めたのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}なぜか頭だけが見つからな{keep:01}かったそうで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}どうしてその頭がわざわざ首無し地蔵の{nl}頭の代わりに置かれていたのか…{keep:01}…？{speed:06}{delay}{speed:7F}{nl}未だにその事件は解決していま{keep:02}せん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02OHCH_02989",
+   "offset": 10633,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02OHCH_029A0",
+   "offset": 10656,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

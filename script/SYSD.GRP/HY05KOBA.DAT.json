@@ -1,0 +1,125 @@
+{
+ "source": "SYSD.GRP/HY05KOBA.DAT",
+ "entries": [
+  {
+   "id": "HY05KOBA_02488",
+   "offset": 9352,
+   "size": 981,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "とある深夜の出来{keep:01}事。{speed:05}{delay}{speed:7F}{nl}その男は寝静{keep:01}まった街の中{keep:01}を、{speed:03}{delay}{speed:7F}{nl}帰るべき場所へ向{keep:01}かって歩いてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}男が背筋に凍るような感覚を覚えたの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}細い路地を曲がり街灯の光も届かない{nl}暗闇に差し掛{keep:01}かった時であ{keep:01}る。{page}それでも男は平然を装い一人歩き続け{keep:01}た。{speed:05}{delay}{speed:7F}{nl}全身を{keep:01}襲った感覚は消えはした{keep:01}が、{speed:03}{delay}{speed:7F}{nl}それでも自分の中に新たに芽生えた疑念を{nl}拭い切ることはできな{keep:01}かっ{keep:01}た。{page}……再び男が全身を身震いさせたのは{nl}五分後の事であ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}男の全身から大量の汗が分泌され{keep:01}る。{speed:05}{delay}{speed:7F}{nl}走ろうと努力するものの全身の感覚を{nl}別の何かに支配さ{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}脚が思うように前に出な{keep:01}い。{speed:05}{delay}{speed:7F}{nl}背後から迫る物に怯えながら{keep:01}も、{speed:03}{delay}{speed:7F}{nl}男には必死で歩くしか成すすべがな{keep:01}かっ{keep:01}た。{page}既に表情は苦悶に{keep:01}歪んでい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}やが{keep:01}て、{speed:03}{delay}{speed:7F}男は前方に灯りのついた{nl}小さな建物を見つける{keep:01}と、{speed:03}{delay}{speed:7F}{nl}助{keep:01}かったとばかりに{nl}残る全ての力を振り絞り駆け出し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ドアの前に辿り着くと{nl}安堵の表情を浮かべ{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05KOBA_02861",
+   "offset": 10337,
+   "size": 121,
+   "ptr": [
+    128
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "男はドアを{keep:01}ノックし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}扉を叩く音が暗闇に{nl}空しくこだましただけ{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05KOBA_028DE",
+   "offset": 10462,
+   "size": 137,
+   "ptr": [
+    205
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "二度三度{keep:01}ノックを繰り返{keep:01}す。{speed:05}{delay}{speed:7F}{nl}やはり扉を叩く音が建物の中から{nl}反響しただけ{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}再び男の顔が青ざめ{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05KOBA_0296B",
+   "offset": 10603,
+   "size": 103,
+   "ptr": [
+    266
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ドアノブを掴み激しく前後に動かすもの{keep:01}の、{speed:03}{delay}{speed:7F}{nl}それでもドアが開くことは無{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05KOBA_029D6",
+   "offset": 10710,
+   "size": 242,
+   "ptr": [
+    327
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "男は憑かれた様にドアを{nl}開けることを試み{keep:01}た。{speed:05}{delay}{speed:7F}{nl}背後に迫る違和感が{nl}更に巨大になり男を襲{keep:01}う。{page}男は己の最期を覚悟し{keep:01}た。{speed:06}{delay}{speed:7F}{nl}そして声にもならない悲鳴を上{keep:01}げ、{speed:03}{delay}{speed:7F}{nl}一度軽く痙攣すると{nl}力無くその場に崩れ{keep:01}去っ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05KOBA_02ACC",
+   "offset": 10956,
+   "size": 173,
+   "ptr": [
+    438
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "顔には既に生気は無{keep:01}く、{speed:03}{delay}{speed:7F}{nl}両眼は空を泳いでい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}やが{keep:01}て、{speed:03}{delay}{speed:7F}男は力なく一言呟い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{speed:04}{delay}{speed:7F}{font:01}漏れた……{keep:01}…{speed:04}{delay}{speed:7F}{font:00}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05KOBA_02BF9",
+   "offset": 11257,
+   "size": 19,
+   "ptr": [
+    3685
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05KOBA_02C10",
+   "offset": 11280,
+   "size": 19,
+   "ptr": [
+    3941
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

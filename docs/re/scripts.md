@@ -14,8 +14,8 @@ Every `.DAT` file in `SYSD.GRP` has three contiguous sections:
 | `w0 .. EOF` | **Label / symbol table** — `N` × 32-byte records + 4-byte `0x00000000` terminator (`(file_size - w0) % 32 == 4` holds for 157/157 files) |
 
 ### Label table record (32 bytes)
-- `0x00 .. 0x17`: NUL-terminated ASCII or Shift-JIS label name (remaining bytes hold uninitialized compiler memory)
-- `0x18 .. 0x1B`: `02 00 01` (flags/type) + 1 byte
+- `0x00 .. 0x18` holds a NUL-terminated ASCII or Shift-JIS name of up to 24 bytes plus terminator and compiler residue.
+- `0x19 .. 0x1B` holds `02 00 01`.
 - `0x1C .. 0x1F`: `u32 bytecode_off` (file offset into Section 1)
 
 ## VM instruction & pointer format
@@ -36,11 +36,19 @@ Every `.DAT` file in `SYSD.GRP` has three contiguous sections:
 ## Repointing strategy (for Phase 4 / Phase 5 / Phase 7)
 - Keep Section 1 (**bytecode**, `0x10 .. str_pool_start`) at its **exact original offsets** — then **zero** bytecode jump/call offsets or label-table offsets need to move!
 - Rebuild only Section 2 (**string pool**, `str_pool_start .. new_w0`), append Section 3 (**label table**) unchanged at `new_w0`, update `u32 w0` at offset `0x0000`, and update every `03 <u32>` pointer in Section 1 whose original target lay in `[str_pool_start .. old_w0)`.
-- **Verification**: in our control-code-aware scan of all 157 `.DAT` files, 17,347 of 17,392 string-pool entries were matched directly by `03 <u32>` pointers in Section 1 (the remaining 45 are 1–3 byte alignment padding at pool ends and 2 inline cases to inspect in Phase 4 when writing the exact bytecode walker).
+
+### Exact pool boundaries (verified by `tests/test_extract.py` on Rev 1)
+
+All 157 entries end their common code with `11 01 08 00 00 09 01 07`. In `HY02MAYU.DAT` another 23 bytes follow, including a final message pointer at 0x2262. Round the end of code up to 4 bytes. From there to the symbol table every byte belongs to two successive pools and their alignment. In each pool the references appear in increasing code order. The single reversal in reference order separates them.
+
+1. 8,622 C strings with **one NUL** each. Translate the title operand of `01 5C` and the first (display) operand of `27 01`. Preserve paths, empty arguments and jump keys, even Japanese ones identical to the display text. Align to 4 bytes, retaining any original filler in an identity build.
+2. 9,615 text-engine strings with **four NULs** after the last whole token, then align the pool to 4 bytes. Walk controls by their length byte. The extractor validates the instruction and expression suffix for every text reference (`12 02`, `12 0B`, `13 03/05/09/0A`). Formatting-only calls remain in the data inventory.
+
+The test independently enumerates every unaligned `03 <u32>` targeting the pools, checks all 18,237 starts, consumes 1,141,548 pool bytes including padding and verifies 12,460 symbols. No interior targets remain. The 12 unused header bytes and alignment bytes can contain fragments of compiler input. No three-character Shift-JIS runs were found inside code proper. Both copies of `JIKKEN.DAT` have identical bytes and use the same translation IDs. Patch both physical directory entries.
 
 ## Phase 2 debug-tool lead (`DBGMENU.DAT` & `MAIN.DAT`)
 - **`SYSD.GRP/DBGMENU.DAT`** is a complete developer debug menu shipped on the retail disc! Its labels include `デバッグメニュー` (`0x001F`), `序章` (`0x00F0`), `１章` (`0x0140`), effect tests (`花びら`, `血しぶきＡ/Ｂ`, `攻撃`, `フラッシュＢ`, `みどり`, `死体Ａ/Ｂ`, `断末魔１..３`), etc.
 - **`SYSD.GRP/MAIN.DAT`** contains:
   - Label `0x00C7` (`メインメニュー`) referencing `\SYSD.GRP\DBGMENU.DAT` at bytecode offset `0x013F`.
-  - Label `0x031A` (`色々ラベルジャンプ`) with chapter/label warp entries (`０００１～`, `１００１～`, `１Ｘ０２～`, `２００１～`, `３００１～`, etc.) matching `TITLE.TXT` / `LABEL.TXT` (all 53 scene checkpoints!).
+  - Label `0x031A` (`色々ラベルジャンプ`) has chapter and label warp entries. The executable table at 0x80060498 matches all 52 title lines before EOF.
 - In Phase 2, triggering `DBGMENU.DAT` or patching the script loader/VM state (`*(u32*)0x8007598C`) from Lua gives instant cold-boot warps to every scene, ending, minigame, and Omake screen!

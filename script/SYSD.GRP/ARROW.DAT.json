@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/ARROW.DAT",
+ "entries": [
+  {
+   "id": "ARROW_02A44",
+   "offset": 10820,
+   "size": 19,
+   "ptr": [
+    5034
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ARROW_02A5B",
+   "offset": 10843,
+   "size": 19,
+   "ptr": [
+    5290
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

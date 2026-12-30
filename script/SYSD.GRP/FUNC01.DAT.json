@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/FUNC01.DAT",
+ "entries": [
+  {
+   "id": "FUNC01_022E0",
+   "offset": 8928,
+   "size": 19,
+   "ptr": [
+    3335
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "FUNC01_022F7",
+   "offset": 8951,
+   "size": 19,
+   "ptr": [
+    3591
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

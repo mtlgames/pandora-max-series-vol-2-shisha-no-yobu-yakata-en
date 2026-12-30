@@ -1,0 +1,44 @@
+{
+ "source": "LONE.BIN/TX36.TXT",
+ "entries": [
+  {
+   "id": "TX36_00000",
+   "offset": 0,
+   "size": 20,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "opponent",
+   "max": 20,
+   "jp": "佐倉老人　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX36_00014",
+   "offset": 20,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "challenge",
+   "max": 60,
+   "jp": "老人だと思って、甘く見ないことですなあ。　　　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX36_00050",
+   "offset": 80,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "result",
+   "max": 60,
+   "jp": "皆さんとゲームを嗜むのもたまにはいいものです。　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

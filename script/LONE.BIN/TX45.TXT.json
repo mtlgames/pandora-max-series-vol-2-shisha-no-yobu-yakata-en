@@ -1,0 +1,44 @@
+{
+ "source": "LONE.BIN/TX45.TXT",
+ "entries": [
+  {
+   "id": "TX45_00000",
+   "offset": 0,
+   "size": 20,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "opponent",
+   "max": 20,
+   "jp": "マリアン　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX45_00014",
+   "offset": 20,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "challenge",
+   "max": 60,
+   "jp": "あたし、結構強いからね！　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX45_00050",
+   "offset": 80,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "result",
+   "max": 60,
+   "jp": "あんた強いね。くやしいけどあたしの負けだよ。　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -39,7 +39,7 @@ Format: `<len> <op> [args...]` where total byte size = `len + 1`.
 | Op | Typical form | Effect | Count in `SYSD.GRP` |
 |---|---|---|---|
 | `0x00` | `01 00` | Suppress next kinsoku check (`0x43($s0)=1`) | 0 |
-| `0x01` | `02 01 <N>` | Kinsoku lookahead `N+1` chars; wrap before drawing if they exceed box width | 39,029 |
+| `0x01` | `02 01 <N>` | Kinsoku lookahead `N+1` chars, wrapping if needed | 39,031 |
 | `0x02` | `01 02` | Kinsoku lookahead 2 chars | 3,652 |
 | `0x03` | `01 03` | Push current X as left indent margin (`0x40($s0)`) | 3,572 |
 | `0x04` | `01 04` | Pop left indent margin | 3,572 |
@@ -63,11 +63,11 @@ Format: `<len> <op> [args...]` where total byte size = `len + 1`.
 | `0x19` | `03 19 <x> <y>` | Set cursor `(x, y)` (u8, u8) | 0 |
 | `0x1a` | `05 1a <x16> <y16>` | Set cursor `(x, y)` (u16, u16) | 33 |
 | `0x1b`/`0x1c` | `02 1b <id>` / `01 1c` | Insert character **given name** (`name_tbl[id*2]` at `0x800603F0`) | 1,017 |
-| `0x1d`/`0x1e` | `02 1d <id>` / `01 1e` | Insert character **family name** (`name_tbl[id*2+1]` at `0x800603F0`) | 1,086 |
+| `0x1d`/`0x1e` | `02 1d <id>` / `01 1e` | Insert family name | 1,087 |
 | `0x1f` | `01 1f` | Insert string pointer from arg list `0x18($s0)` | 0 |
 | `0x20` | `02 20 <dx>` | Advance cursor X by signed `dx` px | 0 |
 | `0x21` | `02 21 <dy>` | Scroll window vertically by signed `dy` px | 0 |
-| `0x22` | `01 22` | Print auto-width decimal integer from arg list | 11 |
+| `0x22` | `02 22 22` on disc | Print auto-width decimal integer from arg list | 11 |
 | `0x23` | `02 23 <d>` | Print `d`-digit hex integer from arg list (`0x8005EA2C` `０..Ｆ`) | 0 |
 | `0x24` | `03 24 <a> <b>` | Insert dynamic string via `0x80018DF0(a, b, 0)` | 0 |
 
@@ -115,29 +115,39 @@ All 19 font `.BIN` files share one exact binary format:
 | `DKGD.BIN` | `FONT.BIN`, `DKGFONT.BIN` | 208K/124K | `b9d9`/`1ef8` | Omake trailers font copies |
 
 ## Complete text source inventory (**verified**)
-1. **`SYSD.GRP` (157 `.DAT` scripts, 1,141 KB of string pools, ~8,340 JP strings)**:
+1. **`SYSD.GRP`** has 157 physical `.DAT` entries and 156 distinct scripts with 6,750 translation rows. See [pool boundaries](scripts.md).
    - Main story: 26 files (`SI01_00..05`, `SI02_00..04`, `SI03_00..04`, `SI04_00..09`)
    - Gaiden / extra scenarios: 2 files (`SIOS01.DAT`, `SIOS02.DAT`)
    - *Hyakumonogatari* (100 ghost stories): 100 files (`HY01*.DAT` .. `HY99AITA.DAT`) + `HKBASE.DAT`
    - *Gochachiru* bonus scenario: `TI04_00.DAT` (+ `LASTONE.DAT`)
    - System / endings / trailers / menus: `MAIN.DAT`, `ENDING.DAT` (credits!), `MG_01.DAT`, `SISYA_Y.DAT`, `RYOKOKU.DAT`, `DBGMENU.DAT`, `JIKKEN.DAT`, plus 19 effect/helper scripts (`WOOD`, `FLOWER`, `BLOOD`, etc.)
-   - Plain text tables: `TITLE.TXT` (53 scene titles; duplicated in `DATA.GRP/TABLE.PCK` and `SLPS_025.51`!), `LABEL.TXT`, `FILELIST.TXT`
-2. **Main EXE (`SLPS_025.51` unpacked at `0x80010000`, ~181 SJIS strings)**:
-   - Chapter/scene titles (`0x800102C4..0x80010570`), item names (`0x800102A4..`), character name table (`0x800758B4..0x80075948`), Data Convert UI (`0x8003A659..0x8003A821`), Disc check UI (`0x8006014E..0x800601C2`), PS1 Memory Card save title (`0x80060714`), Memory Card save/load/settings UI (`0x80069EC9..0x8006A388`).
+   - `TITLE.TXT` has 52 lines matching `DATA.GRP/TABLE.PCK` and the EXE pointer table. `LABEL.TXT` and `FILELIST.TXT` hold lookup data.
+2. **Main EXE** has 133 translation rows in the image unpacked at `0x80010000`.
+   - File offsets include `0x2A4` for items, `0x2C4` for scene titles, `0x2A340` for Data Convert, `0x50144` for disc prompts, `0x50714` for the PS1 save title, `0x59EA0` for card menus, `0x658B4` for character names and `0x65948` for more items. Preserve the 18-byte clock at `0x50742` and the separate save identifiers.
 3. **`OVERLAY.GRP` (10 active overlays loaded at `0x801CD8E0`)**:
-   - `ADVMAIN.BIN`: item names (`0x0008..`, 64-byte stride? verify in Phase 4)
+   - `ADVMAIN.BIN` has 11 item names at `0x8 + 64*i`, then the inventory label at `0x2C8`.
    - `NAME.BIN`: name entry UI labels (`かな / カナ / 英数`, confirmation prompts)
-   - `SNDTEST.BIN`: sound test track names & UI
+   - `SNDTEST.BIN` uses LZSS-packed TIMs at `0x136C`, `0x9668`, `0x97E8`, `0xA4CC`. The `sound_test.png` proof shows English artwork and a number. No SJIS track-name list was found.
    - `YCRD.BIN`: Concentration minigame UI & ranks (`初段`, `２段`, ...)
-   - `LONE_0.BIN`: *Last One* rules, prompts, UI (~114 strings)
-   - `KNGM_0.BIN`: King's Marriage & 15-Puzzle rules & UI (~61 strings)
-   - `DCHO_0.BIN`: Omake Information / fan-letter corners & UI (~214 strings)
-   - `DKGD_0.BIN`: Omake *DKG* / *Catch!* preview dialogue (~90 strings)
+   - `LONE_0.BIN` has 12 Last One rules and UI strings.
+   - `KNGM_0.BIN` has 7 King’s Marriage and 15-Puzzle rules and UI strings.
+   - `DCHO_0.BIN` has 123 Omake Information, fan-letter and Q&A UI strings.
+   - `DKGD_0.BIN` has 16 preview dialogue strings.
    - `DCHT_0.BIN`, `DCHD_0.BIN`: digits `０１２３４５６７８９`
 4. **`DCHO.BIN` Q&A database**:
    - `QDAT.DAT`: 50 fixed 50-byte Shift-JIS questions (2,500 B)
    - `ADAT.DAT`: 50 fixed 230-byte Shift-JIS answers with `^m` line breaks (11,500 B)
 5. **`LONE.BIN` *Last One* minigame scripts**:
-   - `EV0000.DAT`..`EV0011.DAT`: 12 files, `u8 count` followed by `count` × 532-byte records (136 total records, Shift-JIS with `^m` / `^L`)
-   - `TX02.TXT`..`TX47.TXT`: 24 files, exactly 143 bytes each, fixed-width space-padded character name + pre-match + post-match lines
-6. **`SYSDATA.GRP/NAMEDIC.TXT`** (293 KB, 39,127 lines): Japanese kana-to-kanji conversion dictionary for `NAME.BIN` (will be bypassed or adapted if English name entry uses Latin letters directly — decide in Phase 5).
+   - `EV0000.DAT` through `EV0011.DAT` hold 136 records. A byte count N precedes N image paths of 18 bytes **followed by** N records of 514 bytes (two flag bytes, then a 512-byte NUL-padded field with `^m` and `^L`).
+   - The 24 `TX*.TXT` files store fields of 20, 60 and 60 bytes padded with fullwidth spaces, followed by `0D 0A 1A`.
+6. **`SYSDATA.GRP/NAMEDIC.TXT`** is the kana-to-kanji input dictionary. The extractor checks its tab-separated fields as data. The Latin input design belongs in Phase 5.
+
+## Extraction and insertion notes
+
+Run `python -X utf8 tools/extract.py --audit work/re/data.jsonl` to fill missing JSON files and inventory non-translatable records. Only `--force` overwrites translation files. The audit includes labels, paths, controls without display text, numeric lookup tables, image paths, and developer lists such as `SISOUND.GRP/告BGM.TXT` and `YSELIST.TXT`. It excludes the dictionary. `tools/disc.py` reads physical archive entries and decompresses the EXE. The phase test always uses a fresh disc extraction.
+
+The 204 translation files contain 7,503 entries covering 956,784 bytes. IDs use the original member stem and hexadecimal byte offset, with a PCK prefix for the nested title copy. `dup` points to the canonical EXE title by ID. `ptr` lists byte offsets of the 32-bit pointer words within that member. Script pointers are relative. EXE and overlay pointers are absolute, with only aligned literal pointers listed. MIPS address construction and indexed access still require inspection before moving any compiled string. `max` is a conservative original byte budget excluding terminators, or null for a rebuildable pool. Measure pixel widths separately. Keep fullwidth padding. The three codecs in `tools/extract.py` use `tools/tbl.py`, CP932 and the control extensions in `tbl/jp.tbl`. Token arguments are hexadecimal bytes in disc order.
+
+`NAME.BIN` has three 220-byte keyboard grids at 0x1764, 0x1840 and 0x191C. The display reads each grid continuously, while input uses 18 pointers at 0x163C to the rows after clear/newline controls. Each row contains 17 two-byte cells. Update both paths for Latin input. No aligned literal pointer into the middle of an extracted string remains.
+
+The coverage tests verify byte ranges and references on this revision. Graphics and generated glyphs still require visual checks. Compressed pixel data can resemble kana. A separate sweep unpacked 374 frames across the 281 type-2 assets. The graphics survey tracks visible captions.

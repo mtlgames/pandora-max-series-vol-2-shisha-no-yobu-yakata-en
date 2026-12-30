@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03SISI.DAT",
+ "entries": [
+  {
+   "id": "HY03SISI_02280",
+   "offset": 8832,
+   "size": 916,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "私が幼い頃{keep:01}住んでいたＫという地域に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{pair}「{indent}動かずの{keep:01}岩」{unindent}という伝説がありまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}それ{keep:01}は、{speed:03}{delay}{speed:7F}その岩を決して動かしてはなら{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}もし動かしてし{keep:01}まったら祟りで３人の人間が{nl}{keep:01}死んでしま{keep:01}う、{speed:03}{delay}{speed:7F}というものでし{keep:01}た。{page}伝説を{keep:01}知ってまもな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}私は両親の仕事の関係で別の地域に{nl}{keep:01}引っ越してし{keep:01}まったので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}後{keep:01}に、{speed:03}{delay}{speed:7F}親し{keep:01}かった友人から{nl}{pair}「{indent}動かずの{keep:01}岩」{unindent}を{nl}工事のために動かしてしま{keep:01}い、{speed:03}{delay}{speed:7F}{nl}３人の工事関係者の方が亡く{keep:01}なったという{nl}話を聞かされまし{keep:01}た。{page}結局その工事は中断されたそうで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}岩はそのまま残さ{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}き{keep:01}ちんとお払いだけはしたとのことでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}それからは何の事件も起きていない{nl}ようです{keep:01}が、{speed:03}{delay}{speed:7F}周囲には“しめ縄”が張られて{nl}誰も近寄る者はおら{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}その辺りだけが奇妙に時代に取り残された{nl}空間に{keep:01}なっていると友人は{keep:01}言っていまし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03SISI_02694",
+   "offset": 9876,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03SISI_026AB",
+   "offset": 9899,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02OKUT.DAT",
+ "entries": [
+  {
+   "id": "HY02OKUT_02280",
+   "offset": 8832,
+   "size": 1450,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "その日はとても寒{keep:01}かったわ{speed:05}{delay}{speed:7F}{nl}……とてもとても……{speed:05}{delay}{speed:7F}{nl}私がそこで彼に首を絞められたのは{nl}一体いつ{keep:01}だったかし{keep:01}ら？{speed:05}{delay}{speed:7F}{nl}私の眼球に油{keep:01}ぎった銀蝿がとまり{nl}小さな卵を沢山産み落としたのは{nl}一体いつ{keep:01}だっ{keep:01}たんで{keep:01}しょう{keep:01}ね？{page}皮膚と肉の間の脂を食べ進む沢山の蛆にも{nl}私は何もすることが出来ない……{page}でも{keep:01}そんな私にもお友達が出来た{keep:01}の。{speed:05}{delay}{speed:7F}{nl}うれし{keep:01}かった{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}放し飼いで散歩をしている一匹の柴犬な{keep:01}の。{speed:05}{delay}{speed:7F}{nl}その犬は飼い主からご飯をもらえない{nl}らしくて私の所に来ては{nl}私の体にかぶりつくの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}その度に私の皮膚はビ{keep:01}ニールのように裂け{nl}丸々とした蛆が地面にころころと転がる{keep:01}の。{page}でももうじきそのお友達ともお別れね…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}だって私にはその犬をお腹一杯にさせる{nl}だけのお肉がな{keep:01}いんですも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}さみしい……さみしい……{nl}{keep:01}せっかくお友達が出来たの{keep:01}に！{page}でもその日新しい出会いが{keep:01}あったの……{speed:06}{delay}{speed:7F}{nl}それとも正確には再会と{keep:01}言った方が{nl}いいのかし{keep:01}ら？{speed:05}{delay}{speed:7F}{nl}その{keep:01}日、{speed:03}{delay}{speed:7F}厚い霜の絨毯で寝ていた私の隣に{nl}私の首を絞めた彼が潜り{keep:01}込んで来た{keep:01}の！{page}{keep:02}あっ！{speed:05}{delay}{speed:7F}{nl}彼を連れてきた女の{keep:01}人、{speed:03}{delay}{speed:7F}見たことあ{keep:01}る！{speed:05}{delay}{speed:7F}{nl}は{keep:03}はーん、{speed:03}{delay}{speed:7F}あの時私を殺して{nl}彼女の元に逃げたの{keep:01}か！{speed:06}{delay}{speed:7F}{nl}{keep:01}彼ったら{keep:01}やっぱり浮気していたの{keep:01}ね！{page}……でも許してあ・げ・{keep:01}る！{speed:06}{delay}{speed:7F}{nl}{keep:01}だってもう彼を誘惑する悪い女は{nl}いないで{keep:01}しょうか{keep:01}ら。{speed:05}{delay}{speed:7F}{nl}うふふ……{nl}{keep:01}私ってスタイルは{keep:01}パッとしないけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}昔から面倒見はいいの{keep:01}よ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02OKUT_028AA",
+   "offset": 10410,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02OKUT_028C1",
+   "offset": 10433,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

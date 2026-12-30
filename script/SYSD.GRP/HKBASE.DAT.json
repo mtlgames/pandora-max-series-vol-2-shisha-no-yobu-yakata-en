@@ -1,0 +1,170 @@
+{
+ "source": "SYSD.GRP/HKBASE.DAT",
+ "entries": [
+  {
+   "id": "HKBASE_05B54",
+   "offset": 23380,
+   "size": 10,
+   "ptr": [
+    268
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "次の物語へ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05B62",
+   "offset": 23394,
+   "size": 17,
+   "ptr": [
+    284
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}セーブして終了",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05B77",
+   "offset": 23415,
+   "size": 17,
+   "ptr": [
+    300
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}セーブせず終了",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05B8C",
+   "offset": 23436,
+   "size": 290,
+   "ptr": [
+    1833
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{font:01}{color:04}百物語制覇お疲れ様でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}この{keep:01}データを{keep:01}セーブしておく{keep:01}と、{speed:03}{delay}{speed:7F}{nl}ＭＡＸシ{keep:01}リーズの次回作{speed:03}{delay}{speed:7F}{nl}{pair}《ラ{keep:01}ビッ{keep:01}シュ・ブレイ{keep:02}ズン》にて{speed:03}{delay}{speed:7F}{nl}さらなる恐怖を体験できることで{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}それで{keep:01}は、その日まで{speed:04}{delay}さようなら{keep:01}…。{speed:7F}{page}{font:00}{color:07}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05CBF",
+   "offset": 23743,
+   "size": 27,
+   "ptr": [
+    9739
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "－百物語　番号を選{keep:01}択－{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05CDE",
+   "offset": 23774,
+   "size": 38,
+   "ptr": [
+    9750
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{color:06}上下{color:07}：±１　　　{color:04}○{color:07}：決定{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05D08",
+   "offset": 23816,
+   "size": 42,
+   "ptr": [
+    9761
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{color:06}左右{color:07}：±１０{spacing:05}　　{color:01}×{color:07}{spacing:01}：終了",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05D40",
+   "offset": 23872,
+   "size": 16,
+   "ptr": [
+    9833
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{speed:00}物語Ｎ{keep:01}ｏ．",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05D5E",
+   "offset": 23902,
+   "size": 8,
+   "ptr": [
+    9944
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}{decimal:03}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05DE6",
+   "offset": 24038,
+   "size": 19,
+   "ptr": [
+    14530
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HKBASE_05DFD",
+   "offset": 24061,
+   "size": 19,
+   "ptr": [
+    14786
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "source": "LONE.BIN/TX34.TXT",
+ "entries": [
+  {
+   "id": "TX34_00000",
+   "offset": 0,
+   "size": 20,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "opponent",
+   "max": 20,
+   "jp": "葵　　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX34_00014",
+   "offset": 20,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "challenge",
+   "max": 60,
+   "jp": "皆さん、どうかお手柔らかに…。　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX34_00050",
+   "offset": 80,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "result",
+   "max": 60,
+   "jp": "面白かったです。　また、お手合わせ願いたいですわ。　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

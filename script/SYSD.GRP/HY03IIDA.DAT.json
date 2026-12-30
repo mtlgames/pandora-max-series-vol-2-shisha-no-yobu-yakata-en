@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03IIDA.DAT",
+ "entries": [
+  {
+   "id": "HY03IIDA_02280",
+   "offset": 8832,
+   "size": 1017,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "友達の彼氏が体験した話{keep:01}なんだけど{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}その{keep:01}人、{speed:03}{delay}{speed:7F}バイクが好き{keep:01}で、{speed:03}{delay}{speed:7F}{nl}夜中に一人でよく{keep:01}走って{keep:01}たん{keep:01}だっ{keep:01}て。{speed:05}{delay}{speed:7F}{nl}ある夜に{keep:01}ね、{speed:03}{delay}{speed:7F}暗い{keep:01}トンネルに{keep:01}入った{keep:01}時、{speed:03}{delay}{speed:7F}{nl}先の方に赤いス{keep:01}ポーツ{keep:01}カーが見え{keep:01}て、{speed:03}{delay}{speed:7F}{nl}どうやらア{keep:01}ベックが{keep:01}乗ってるらし{keep:01}かっ{keep:01}たん{keep:01}だ。{page}{keep:01}彼、{speed:03}{delay}{speed:7F}から{keep:01}かってやろうと{keep:01}思ったのか{keep:01}な、{speed:03}{delay}{speed:7F}{nl}そのス{keep:01}ポーツ{keep:01}カーをものすごい勢いで{nl}追いかけたらしいの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}そしたらス{keep:01}ポーツ{keep:01}カーの方も{nl}ス{keep:01}ピード上げて逃げ{keep:01}てっ{keep:02}ちゃっ{keep:01}て。{page}彼もさらにス{keep:01}ピード上げて{nl}追いかけようとし{keep:01}たんだけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}その日は白いＴ{keep:01}シャツ一枚{keep:01}だった{keep:01}し、{speed:03}{delay}{speed:7F}{nl}事{keep:01}故って大怪我したらまずい{keep:01}な、{speed:03}{delay}{speed:7F}と{keep:01}思っ{keep:01}て、{nl}{speed:03}{delay}{speed:7F}ア{keep:01}ベック追いかけるのやめ{keep:01}たん{keep:01}だっ{keep:01}て。{page}それから{keep:01}なんだよ{keep:02}ねー、{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あの{keep:01}トンネルにはア{keep:01}ベックの{keep:01}乗った車を{nl}猛ス{keep:01}ピードで追いかけてくる{nl}白い幽霊が出{keep:01}る」{keep:01}{unindent}{speed:05}{delay}{delay}{speed:7F}って噂が広{keep:01}まった{keep:01}の。{speed:06}{delay}{delay}{speed:7F}{nl}{keep:01}ホントだ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03IIDA_026F9",
+   "offset": 9977,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03IIDA_02710",
+   "offset": 10000,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

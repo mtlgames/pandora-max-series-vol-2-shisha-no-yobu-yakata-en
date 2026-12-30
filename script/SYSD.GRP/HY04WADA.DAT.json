@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY04WADA.DAT",
+ "entries": [
+  {
+   "id": "HY04WADA_02280",
+   "offset": 8832,
+   "size": 630,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ある日の休{keep:01}日、{speed:03}{delay}{speed:7F}私は昼寝をしてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:01}ピン{keep:03}ポーン」{unindent}{speed:05}{delay}{speed:7F}{nl}ドアの{keep:01}チャイムが{keep:01}鳴っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}私は部屋から出{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そこで私が見たものは{speed:05}{delay}{speed:7F}………{speed:05}{delay}{speed:7F}{page}ドアの横にある小さな窓から覗{keep:01}く、{speed:03}{delay}{speed:7F}{nl}{keep:01}ギョロリとした大きな目２つ{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その目は私の姿を認めるなり{keep:01}あっという{nl}間に消えてし{keep:01}まった{keep:01}が、{speed:03}{delay}{speed:7F}私に{keep:01}とって{nl}これはまさに非日常的出来事{keep:01}だっ{keep:01}た。{page}何故かその後{nl}私は{keep:01}ずっと{keep:02}ボーッとしてしま{keep:01}い、{speed:03}{delay}{speed:7F}{nl}警察を呼ぶまでに思考が復活したのは{nl}それから１０分後のことで{keep:01}あっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}だから私は一人暮らしをしたくな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04WADA_02576",
+   "offset": 9590,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04WADA_0258D",
+   "offset": 9613,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

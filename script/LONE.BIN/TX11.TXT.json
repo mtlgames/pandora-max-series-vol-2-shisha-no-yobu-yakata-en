@@ -1,0 +1,44 @@
+{
+ "source": "LONE.BIN/TX11.TXT",
+ "entries": [
+  {
+   "id": "TX11_00000",
+   "offset": 0,
+   "size": 20,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "opponent",
+   "max": 20,
+   "jp": "ギルティ　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX11_00014",
+   "offset": 20,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "challenge",
+   "max": 60,
+   "jp": "……来い。　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX11_00050",
+   "offset": 80,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "result",
+   "max": 60,
+   "jp": "……負けた。　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

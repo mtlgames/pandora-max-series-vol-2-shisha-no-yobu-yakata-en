@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY01SHAC.DAT",
+ "entries": [
+  {
+   "id": "HY01SHAC_02280",
+   "offset": 8832,
+   "size": 2839,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "Ｎ県にＮ湖という避暑地がありま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}そこ{keep:01}は、{speed:03}{delay}{speed:7F}夏休みになると学生たちで賑わ{keep:01}う、{speed:03}{delay}{speed:7F}{nl}かなり規模の大きな{keep:02}キャンプ場で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}私が中学生のときに{nl}その{keep:02}キャンプ場で体験したお話で{keep:01}す。{page}その{keep:02}キャンプ場に{keep:01}は、{speed:03}{delay}{speed:7F}水道も電気も{nl}もち{keep:01}ろん{keep:01}通っていまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}ですか{keep:01}ら、{speed:03}{delay}{speed:7F}夜トイレに行くことに{keep:01}なって{keep:01}も、{speed:03}{delay}{speed:7F}{nl}明るい{keep:01}ランプの{keep:01}下、{speed:03}{delay}{speed:7F}それほど恐いという{nl}気持ちもありま{keep:02}せん。{page}それで{keep:01}も、{speed:03}{delay}{speed:7F}やはり静まり{keep:01}返った薄暗い森の中を{nl}独りで歩くのはあまり気持ちのいいものでは{nl}ありま{keep:02}せん。{speed:06}{delay}{speed:7F}{nl}しか{keep:01}も、{speed:03}{delay}{speed:7F}私がトイレに{keep:01}行ったとき運の悪い{nl}ことに洗面場の蛍光燈の調子が悪{keep:01}く、{speed:03}{delay}{speed:7F}{nl}点いたり消えた{keep:01}り、{speed:03}{delay}{speed:7F}とても頼りな{keep:01}かったので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}私{keep:01}は、{speed:03}{delay}{speed:7F}早く用を済ま{keep:01}せ、{speed:03}{delay}{speed:7F}手を洗いまし{keep:01}た。{page}そのときで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}私の手に何やら黒いものが{nl}絡み付いたので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}蛇口から水に混{keep:01}じって黒いものが{nl}吐き出さ{keep:01}れ、{speed:03}{delay}{speed:7F}それが私の手に{nl}絡み付くので{keep:01}す。{page}水とは違うその感触は{keep:01}はっきりと分か{keep:01}り、{speed:03}{delay}{speed:7F}{nl}私は思わず飛びのきまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}頼りない明かりの{keep:01}下、{speed:03}{delay}{speed:7F}{nl}私は自分の手を翳してみて一層驚きまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}私の手に絡み付いた黒いものは{nl}髪の毛{keep:01}だったので{keep:01}す。{page}まさ{keep:01}か、{speed:03}{delay}{speed:7F}人間の髪の{keep:01}毛？{speed:06}{delay}{speed:7F}{nl}私は手を洗うのが恐くな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}ズ{keep:01}ボンにその髪の毛を擦り付けると{nl}その場を逃げ出しまし{keep:01}た。{page}{keep:01}みんなにその話をしても笑われるばかりで{nl}信じてもらえま{keep:01}せんでし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}それでも私は自分の手に{nl}まだ絡み付いて{nl}いた何本かの髪の毛を見せまし{keep:01}た。{page}改めて見る{keep:01}と、{speed:03}{delay}{speed:7F}それはとても長い女性の{nl}髪の毛のようでし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}それで{keep:01}も、{speed:03}{delay}{speed:7F}水道の蛇口から{nl}髪の毛は出てこないと相手にして{nl}もらえま{keep:01}せんでし{keep:01}た。{page}次の{keep:01}日、{speed:03}{delay}{speed:7F}私は管理人に{nl}その話をしてみまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}する{keep:01}と、{speed:03}{delay}{speed:7F}彼はこう答えてくれまし{keep:01}た。{page}{pair}「{indent}あ{keep:01}あ、{speed:03}{delay}{speed:7F}Ｎ{keep:01}湖っていうのはね{nl}自殺者が多{keep:01}いんだよ{keep:01}ね。{speed:06}{delay}{speed:7F}{nl}湖の底には藻がたく{keep:01}さん生えているか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}仏{keep:01}さんの死体は藻に絡{keep:01}まっ{keep:02}ちゃっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}なかなか上がらな{keep:01}いんだ{keep:01}よ。{speed:06}{delay}{speed:7F}{nl}それで{keep:01}ね、{speed:03}{delay}{speed:7F}死体は腐{keep:01}るんだけれど{nl}髪の{keep:01}毛って腐らないだ{keep:01}ろ。{speed:05}{delay}{speed:7F}{nl}その髪の毛が{keep:01}さ、{speed:03}{delay}{speed:7F}流れてく{keep:01}るんだ{keep:01}よ、{speed:03}{delay}{speed:7F}ここ{keep:02}に。」{unindent}{page}{pair}「{indent}…この{keep:02}キャンプ場の水{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すべてＮ湖から汲み上げているから{keep:01}ね。{speed:06}{delay}{speed:7F}{nl}髪の毛は細いか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}紛れ{keep:01}込んでき{keep:01}ちゃ{keep:01}うんだ{keep:01}よ」{unindent}{page}彼は別に当たり前のことを話すように{nl}{keep:01}笑っていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}私{keep:01}は、{speed:03}{delay}{speed:7F}髪の毛が水道の蛇口から出てきた{nl}ことより{keep:01}も、{speed:03}{delay}{speed:7F}今まで自殺者の遺体が{nl}{keep:01}沈んでいる湖の水を{keep:01}飲んでいた{nl}ことの方が{keep:02}ショックでし{keep:01}た。{page}もち{keep:02}ろん、{speed:03}{delay}{speed:7F}これは何十年も前の話で{keep:01}す。{speed:06}{delay}{speed:7F}{nl}今はその{keep:02}キャンプ場もＮ湖の水を使わず{nl}{keep:02}ちゃんと貯水池の水を引いているので{nl}ご心配な{keep:01}く。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01SHAC_02E17",
+   "offset": 11799,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01SHAC_02E2E",
+   "offset": 11822,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

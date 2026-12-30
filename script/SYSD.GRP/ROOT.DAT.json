@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/ROOT.DAT",
+ "entries": [
+  {
+   "id": "ROOT_038EC",
+   "offset": 14572,
+   "size": 19,
+   "ptr": [
+    7879
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ROOT_03903",
+   "offset": 14595,
+   "size": 19,
+   "ptr": [
+    8135
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

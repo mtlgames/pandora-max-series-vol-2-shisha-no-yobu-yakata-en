@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY16AITA.DAT",
+ "entries": [
+  {
+   "id": "HY16AITA_02280",
+   "offset": 8832,
+   "size": 2682,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{color:04}{pair}『{indent}殺人を撮影したビデオ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}地下で売買されてい{keep:01}る』{unindent}{color:07}{speed:06}{delay}{speed:7F}{nl}と聞いた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}皆{keep:01}さんは信じるで{keep:01}しょう{keep:01}か。{page}普{keep:01}通、{speed:03}{delay}{speed:7F}こう{keep:01}いったビデオは{nl}１００％ニセモノで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}なぜ{keep:01}か？{page}決{keep:01}まっていま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}それが物的証拠になるからで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}表{keep:01}立って販売などしようものなら{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}誰が手に入れるかわ{keep:01}かったものでは{nl}ありま{keep:02}せん。{page}少なくと{keep:01}も、{speed:03}{delay}{speed:7F}{nl}まともに法律が機能している状況で{keep:01}は、{speed:03}{delay}{speed:7F}{nl}殺人ビデオの製造販売は{nl}割に合う商売にはなりえま{keep:02}せん。{page}では逆{keep:01}に、{speed:03}{delay}{speed:7F}治安の悪い場所ではどう{keep:01}か？{nl}例えば内戦などの理由{keep:01}で、{speed:03}{delay}{speed:7F}{nl}死体が道端に転{keep:01}がっているような国で{keep:01}は？{page}ここでも殺人ビデオは望み薄で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{keep:01}なんのことはな{keep:01}い、{speed:03}{delay}{speed:7F}珍しくないものに{nl}金を払う客はいないからで{keep:01}す。{page}視点を変えま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}殺人ビデオというものが仮に存在{nl}するとし{keep:01}て、{speed:03}{delay}{speed:7F}最大の市場はどこ{keep:01}か？{speed:05}{delay}{speed:7F}{nl}今まで挙げた条件に沿う{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}アン{keep:01}ダーグラ{keep:01}ウンドが発達してい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}なおかつ{pair}《{keep:01}死》が身近にない{keep:01}国、{speed:03}{delay}{speed:7F}{nl}となりま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}つま{keep:01}り、{speed:03}{delay}{speed:7F}日本で{keep:01}す。{page}事{keep:01}実、{speed:03}{delay}{speed:7F}私の知り合いに{keep:01}も、{speed:03}{delay}{speed:7F}{nl}{pair}《殺人ビデ{keep:01}オ》と銘{keep:01}打ったビデオを{nl}購入した人がいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}やはりニセモノ{keep:01}だったよう{keep:01}で、{speed:03}{delay}{speed:7F}{nl}彼はしばらく{nl}ずい{keep:01}ぶん腹を立てていまし{keep:01}た。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}彼はなぜか{nl}それを処分しようとせ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}それどころ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}何度も繰り返し見ていたようで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}ようで{keep:01}す』{unindent}{speed:03}{delay}{speed:7F}…{speed:03}{delay}{speed:7F}と言うのは{nl}他でもありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}私は家族からの伝聞に{keep:01}頼って{nl}これを書いているからで{keep:01}す。{page}彼は自分の部屋{keep:01}で、{speed:03}{delay}{speed:7F}そのビデオを{nl}回しながら首を吊りまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}幸い命は取り留めました{keep:01}が、{speed:03}{delay}{speed:7F}{nl}意識は未だに{keep:01}戻っていま{keep:02}せん。{page}家族はそのビデオを確認したそうです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}特定の部分だけを繰り返し見ていたらし{keep:01}く、{speed:03}{delay}{speed:7F}{nl}そこだけ{keep:01}テープがた{keep:01}るんで{nl}見ることができなく{keep:01}なっていたと{nl}いいま{keep:01}す。{page}その{keep:02}シーンは後半{keep:01}で、{speed:03}{delay}{speed:7F}{nl}既に殺人部分はとうに終{keep:01}わった{keep:01}後、{speed:03}{delay}{speed:7F}{nl}殺された{pair}（役{keep:01}の）男の顔を{nl}大写しにしている{keep:02}シーン{keep:01}だったようで{keep:01}す。{page}そこで{keep:01}テープ破損のため{nl}画像が大きくブレるのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}彼の家族による{keep:01}と、{speed:03}{delay}{speed:7F}{nl}その瞬{keep:01}間、{speed:03}{delay}{speed:7F}死体のあごが動くように{nl}見えたといいま{keep:01}す。{page}そし{keep:01}て、{speed:03}{delay}{speed:7F}た{keep:01}るんだ{keep:01}テープとは{nl}思えないほど鮮明{keep:01}に、{speed:03}{delay}{speed:7F}{nl}こういう声が{keep:01}入ったそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{font:01}{keep:01}もっと見たいか…{keep:01}…{font:00}」{unindent}{page}そう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}殺人を映したビデオ{keep:01}を、{speed:03}{delay}{speed:7F}商売にする{nl}方法が１つあるのを忘れていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}報道番組と称し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}テレビで大々的に流せ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}問題なく稼げま{keep:01}す。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY16AITA_02D7A",
+   "offset": 11642,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY16AITA_02D91",
+   "offset": 11665,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

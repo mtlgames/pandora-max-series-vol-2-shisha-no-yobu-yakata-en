@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/WOUND.DAT",
+ "entries": [
+  {
+   "id": "WOUND_0245C",
+   "offset": 9308,
+   "size": 19,
+   "ptr": [
+    3669
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "WOUND_02473",
+   "offset": 9331,
+   "size": 19,
+   "ptr": [
+    3925
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

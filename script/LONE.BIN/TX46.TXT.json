@@ -1,0 +1,44 @@
+{
+ "source": "LONE.BIN/TX46.TXT",
+ "entries": [
+  {
+   "id": "TX46_00000",
+   "offset": 0,
+   "size": 20,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "opponent",
+   "max": 20,
+   "jp": "ブッチ　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX46_00014",
+   "offset": 20,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "challenge",
+   "max": 60,
+   "jp": "ボキ、がんばるから見ててねチルちゃん。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX46_00050",
+   "offset": 80,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "result",
+   "max": 60,
+   "jp": "あれ、ボキ負けちゃったんですか？　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

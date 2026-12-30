@@ -5,6 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> `build/shisha_en.bin` + `.cue` (checks the dump against `rom.sha1` first; no patches yet)
 - Check:    `python -X utf8 tools/check.py`  (every test module in `tests/`, in parallel; the pre-commit hook runs this)
+- Extract:  `python -X utf8 tools/extract.py --audit work/re/data.jsonl` (fills missing script files only; see `docs/re/text.md`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/shisha_en.cue --out work/qa/smoke --frames 2600 --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/shisha_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --debugger --resume --sav-cases "work/saves/*.mcd" --sav-route "1000 -;6 start;120 -;6 start;900 -;6 down;40 -;6 circle;360 -;6 circle;360 -;6 up;30 -;6 circle;240 -;6 circle;800 -;6 circle;600 -" --sav-flag 0x80075970=00`
 - Viewer:   `python -X utf8 tools/skill.py emu.py build/shisha_en.cue --out work/qa/msgview --debugger --script tools/debug/msgview.lua --var "STRINGS_TSV='...'" --frames 20000` (or `--var "OFFSETS={0x7ab0,...}"`)

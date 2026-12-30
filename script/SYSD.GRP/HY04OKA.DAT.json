@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY04OKA.DAT",
+ "entries": [
+  {
+   "id": "HY04OKA_02280",
+   "offset": 8832,
+   "size": 683,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ある日の{keep:01}昼、{speed:03}{delay}{speed:7F}少女が街中を歩いている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}前方からとても懐かしい人物が{nl}歩いてくることに気がつきまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その人物{keep:01}は、{speed:03}{delay}{speed:7F}少女が数年{keep:01}前、{speed:03}{delay}{speed:7F}{nl}習い事をしていた時に{nl}お世話に{keep:01}なった先生でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}少女と先生は当然のように挨拶を交わ{keep:01}し、{speed:03}{delay}{speed:7F}{nl}二言三言会話をして別れまし{keep:01}た。{page}家に帰ると少女{keep:01}は、{speed:03}{delay}{speed:7F}出迎えた母親{keep:01}に、{speed:03}{delay}{speed:7F}{nl}街で恩師に{keep:01}会ったことを報告しまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}する{keep:01}と、{speed:03}{delay}{speed:7F}母親は驚{keep:01}き、{speed:03}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}青ざめた顔で{nl}少女にこう告げたので{keep:01}す。{page}{pair}「{indent}{keep:01}さっき連絡が{keep:01}あって{keep:01}ね。{speed:06}{delay}{speed:7F}{nl}その先{keep:01}生、{speed:03}{delay}{speed:7F}今日のお昼頃に{nl}病気で亡く{keep:01}なっ{keep:01}たん{keep:01}だって…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04OKA_025AB",
+   "offset": 9643,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04OKA_025C2",
+   "offset": 9666,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

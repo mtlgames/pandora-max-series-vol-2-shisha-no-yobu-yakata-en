@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02UCHI.DAT",
+ "entries": [
+  {
+   "id": "HY02UCHI_02280",
+   "offset": 8832,
+   "size": 616,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "友人が夜中に東京西部にあるダムを{nl}見に{keep:01}行ったときの話で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}彼は帰り際に駐車場で発車するとき{nl}横の車にぶつけてしまいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}周りには誰もいま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}彼はすぐさまその場を去りまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}いわゆる{pair}「{indent}当て逃{keep:01}げ」{unindent}で{keep:01}す。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}{keep:01}帰ってきて自分の車を{nl}見てみたとこ{keep:01}ろ、{speed:03}{delay}{speed:7F}彼の車には{nl}傷一つついていな{keep:01}かったそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}良く考えてみると来たときには横に車など{nl}停{keep:01}まっていま{keep:01}せんでした{keep:01}し、{speed:03}{delay}{speed:7F}{nl}あれだけ大きな駐車場なら{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}来たときライトでわかるはずで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}それ以来彼はそこには行きたがりま{keep:02}せん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02UCHI_02568",
+   "offset": 9576,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02UCHI_0257F",
+   "offset": 9599,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

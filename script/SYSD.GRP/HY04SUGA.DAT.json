@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY04SUGA.DAT",
+ "entries": [
+  {
+   "id": "HY04SUGA_02280",
+   "offset": 8832,
+   "size": 414,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "高校の{keep:01}頃、{speed:03}{delay}{speed:7F}友人と怪談話に{nl}花{pair}{keep:02}（？）を咲かせていた時のこ{keep:01}と。{page}{keep:01}めったに金縛りになど{nl}{keep:01}なったことのな{keep:01}かった私は{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}金縛{keep:01}り？{speed:05}{delay}{speed:7F}　{keep:01}そぉ{keep:01}～んなもの恐くな{keep:01}いっ{keep:01}て。{speed:05}{delay}{speed:7F}{nl}やれる{keep:01}もんなら{keep:01}やってみ{keep:01}ろって{keep:01}のー{nl}アハハハ{keep:02}ハッ」{unindent}と{keep:01}言っていた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}その晩ひどい耳鳴りがして{nl}金縛りになりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}金縛りといえどもあなどれま{keep:02}せん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04SUGA_0249E",
+   "offset": 9374,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04SUGA_024B5",
+   "offset": 9397,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

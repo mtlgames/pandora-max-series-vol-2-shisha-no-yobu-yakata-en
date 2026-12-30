@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/MUMMY.DAT",
+ "entries": [
+  {
+   "id": "MUMMY_027C0",
+   "offset": 10176,
+   "size": 19,
+   "ptr": [
+    4383
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MUMMY_027D7",
+   "offset": 10199,
+   "size": 19,
+   "ptr": [
+    4639
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

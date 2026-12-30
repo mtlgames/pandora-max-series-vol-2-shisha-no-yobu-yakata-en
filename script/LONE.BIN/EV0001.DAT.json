@@ -1,0 +1,83 @@
+{
+ "source": "LONE.BIN/EV0001.DAT",
+ "entries": [
+  {
+   "id": "EV0001_0006F",
+   "offset": 111,
+   "size": 68,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『よし、俺の勝ちやさかいに{nl}ダイクと出かけさしてもらうわ！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0001_00271",
+   "offset": 625,
+   "size": 94,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ビリー：『よう、楽しそうじゃねぇか！{page}カードゲームで盛り上がれるなんて{nl}いかにも貧乏人だな』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0001_00473",
+   "offset": 1139,
+   "size": 68,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『なんやねん、くされボンボン。{nl}お前には関係あらへんやろ！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0001_00675",
+   "offset": 1653,
+   "size": 128,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "マイケル：『それは違うぞ、一般庶民。{page}俺達はその少年を豪華なランチへ{nl}招待してやろうと思ったから、{page}こうして来てやったんだぞ』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0001_00877",
+   "offset": 2167,
+   "size": 336,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "グーリコ：『おおおおお、{nl}おい赤毛毛毛毛毛毛毛毛毛の毛の毛！{page}ダダダダダイクと会うためにせっかく{nl}こうしてボーヘイムからやっとこ{page}やっとこ飛び出しまして{nl}やってきましたというので、{page}今日のダイクは俺様ちゃんのものなんだな。{page}おおおおお、おま、おま、お前を{nl}ラストワンで{page}負かして拝んでみちゃうかもしれないから{nl}よろしく頼みますだぞ！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0001_00A79",
+   "offset": 2681,
+   "size": 68,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『誰やお前！{page}…こうなったら、{nl}まとめてかかって来んかい！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

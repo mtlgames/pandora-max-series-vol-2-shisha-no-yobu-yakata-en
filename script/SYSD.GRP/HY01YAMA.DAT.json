@@ -1,0 +1,95 @@
+{
+ "source": "SYSD.GRP/HY01YAMA.DAT",
+ "entries": [
+  {
+   "id": "HY01YAMA_0233C",
+   "offset": 9020,
+   "size": 443,
+   "ptr": [
+    99
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "そいつが{keep:01}死んだの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}つい先日のこと{keep:01}だっ{keep:01}た。{page}行方不明に{keep:01}なってから三日目{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ビルから飛び降り雨ざらしに{nl}{keep:01}なっているところを発見されたらし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}そいつとは昔は仲がよ{keep:01}かった{keep:01}が、{speed:03}{delay}{speed:7F}{nl}いじめられているのを{keep:01}知ってから{keep:01}は、{speed:03}{delay}{speed:7F}{nl}自分のほうから遠のくように{keep:01}なってい{keep:01}た。{page}葬式の帰{keep:01}り、{speed:03}{delay}{speed:7F}携帯に留守録が{keep:01}入ってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…{keep:01}めっせ～じガ…一件…{keep:01}入ッテイマス…{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01YAMA_024FB",
+   "offset": 9467,
+   "size": 9,
+   "ptr": [
+    120
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:02}ピーッ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01YAMA_0250E",
+   "offset": 9486,
+   "size": 275,
+   "ptr": [
+    176
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}「{indent}…………………………{nl}…………………………{nl}…………………………{nl}…………………………{nl}…{keep:01}なんで助けてくれな{keep:01}かっ{keep:01}たんだ{keep:01}よ」{unindent}{page}{pair}「{indent}…………………………{nl}…………………………{nl}…………………………{nl}…………………………{nl}………………………{color:04}死{keep:01}ね{color:07}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01YAMA_02625",
+   "offset": 9765,
+   "size": 279,
+   "ptr": [
+    205
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}（助け{keep:01}る？{keep:01}いったい何のこと{keep:01}だ。{speed:05}{delay}{speed:7F}）{nl}最初{keep:01}は、{speed:03}{delay}{speed:7F}何が{keep:01}なんだかわからな{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}着信履歴を見てみる{keep:01}と、{speed:03}{delay}{speed:7F}時刻は今{keep:01}日、{speed:03}{delay}{speed:7F}{nl}{keep:01}ちょうど御焼香をしていたとき{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}相手は…先日{keep:01}死んだそいつから{keep:01}だっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01YAMA_027BC",
+   "offset": 10172,
+   "size": 19,
+   "ptr": [
+    3452
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01YAMA_027D3",
+   "offset": 10195,
+   "size": 19,
+   "ptr": [
+    3708
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

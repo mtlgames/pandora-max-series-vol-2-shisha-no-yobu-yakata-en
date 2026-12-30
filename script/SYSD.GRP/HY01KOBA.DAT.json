@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY01KOBA.DAT",
+ "entries": [
+  {
+   "id": "HY01KOBA_02280",
+   "offset": 8832,
+   "size": 3022,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "不幸にもそれを手にしてし{keep:01}まった彼は{nl}まだ大学生でし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}厳しい受験戦争を無事に突破して{nl}志望の大学に合格した彼{keep:01}は、{speed:03}{delay}{speed:7F}{nl}両親に頼み{keep:01}込んで車を購入することを{nl}許してもらいまし{keep:01}た。{page}彼のお目当ての車は当時人気の{keep:01}あった{nl}２{keep:01}シー{keep:01}ターのス{keep:01}ポーツ{keep:02}カー。{speed:05}{delay}{speed:7F}{nl}学生である彼の経済力では{nl}新車を買えるはずも無{keep:01}く、{speed:03}{delay}{speed:7F}{nl}中古車を探すしかありま{keep:01}せんでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}中古といえども人気車種は台数も少な{keep:01}く、{speed:03}{delay}{speed:7F}{nl}さほど値段も下{keep:01}がってはいま{keep:02}せん。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}雑誌で一台だけ条件の良さそうな{nl}車が見つ{keep:01}かったの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}実物を見に{keep:02}ショップへ出かけまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}現物を目の前にし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}彼は衝動を押さえきれ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}即決で契約を{keep:01}結んでしまいまし{keep:01}た。{page}車が届いてか{keep:01}ら、{speed:03}{delay}{speed:7F}彼は毎日１００ｋｍくらい{nl}乗り回していたそうで{keep:01}す。{page}ある金曜日の{keep:01}夜。{speed:05}{delay}{speed:7F}{nl}彼がいつものようにドライブしている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}突{keep:01}如、{speed:03}{delay}{speed:7F}いつも路面を捉えているはずの{nl}タイヤ{keep:01}が、{speed:03}{delay}{speed:7F}鈍い感触と共に{nl}グ{keep:01}リップを失いまし{keep:01}た。{page}彼は車を止めてタイヤを調べました{keep:01}が、{speed:03}{delay}{speed:7F}{nl}特に異常は見つけられま{keep:01}せんでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}相変わらずタイヤの感触は{nl}おかしいままなの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}少し速度を落と{keep:01}し、{speed:03}{delay}{speed:7F}{nl}その日は安全運転で帰りまし{keep:01}た。{page}翌{keep:01}朝、{speed:03}{delay}{speed:7F}洗車ついでにタイヤを調べる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}生臭い粘着物がタイヤの溝に{nl}付着しているのを発見しまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼は丁寧にそれを拭{keep:01}い、{speed:03}{delay}{speed:7F}{nl}洗車を終えるとドライブに出かけまし{keep:01}た。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}次の日{keep:01}も、{speed:04}{delay}{speed:7F}その次の日{keep:01}も、{speed:04}{delay}{speed:7F}{nl}何度{keep:01}洗って{keep:01}も、{speed:03}{delay}{speed:7F}{keep:01}コースを変えて{keep:01}も、{speed:03}{delay}{speed:7F}{nl}{keep:01}走った後は生臭い粘着物が{nl}タイヤに付着していまし{keep:01}た。{page}数日後の{keep:01}夜、{speed:03}{delay}{speed:7F}今度はフ{keep:01}ロントガラスに{nl}怪しい影が{keep:01}映って見えるようになりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼が車を止{keep:01}め、{speed:03}{delay}{speed:7F}{keep:01}ルームライトを付{keep:01}け、{speed:03}{delay}{speed:7F}{nl}ガラスを確認すると{nl}その影は消えていまし{keep:01}た。{page}それから数日{keep:01}後、{speed:03}{delay}{speed:7F}{nl}今度は{keep:01}エン{keep:01}ジン{keep:01}ルームから{nl}悲鳴のような異音が{nl}聞こえる様になりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼は{keep:01}エン{keep:01}ジンの{keep:01}オー{keep:01}バー{keep:01}ホールと{nl}タイヤとフ{keep:01}ロントガラスの{nl}交換を依頼しまし{keep:01}た。{page}{keep:01}１ヶ月{keep:01}後、{speed:03}{delay}{speed:7F}車が修理から{keep:01}帰ってきまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼は自分でもタイヤとフ{keep:01}ロントガラスと{nl}{keep:01}エン{keep:01}ジン{keep:01}ルームを調{keep:01}べ、{speed:03}{delay}{speed:7F}{nl}異常が無いことを確認すると{nl}テスト走行に出かけまし{keep:01}た。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}走行{keep:01}中、{speed:03}{delay}{speed:7F}突如鼓膜を{nl}引き裂くような悲鳴が聞こ{keep:01}え、{speed:03}{delay}{speed:7F}{nl}タイヤがずるずると滑り出しまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼は突然の出来事に恐怖{keep:01}し、{speed:03}{delay}{speed:7F}{nl}{keep:01}ハンドルもブ{keep:01}レーキも間に合わず{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}カーブを曲がりきれずに{nl}谷に転落してしまいまし{keep:01}た。{page}引き上げられた車の{nl}リアウ{keep:01}インドウに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}どす黒い小さな手形が{nl}{keep:01}びっしりとついていたそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}他のガラスはみな粉々でした{keep:01}が、{speed:03}{delay}{speed:7F}{nl}破片から見る限{keep:01}り、{speed:03}{delay}{speed:7F}{nl}おそらく同じ様子{keep:01}だったろうという話で{keep:01}す。{page}後に聞いた話によると{nl}その車は前の{keep:01}オー{keep:01}ナーが事故を起こして{nl}幼い子供を死亡させてし{keep:01}まったそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}傷は塗装でごまかせて{keep:01}も、{speed:03}{delay}{speed:7F}{nl}怨念はごまかせな{keep:01}かったようで{keep:01}す。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01KOBA_02ECE",
+   "offset": 11982,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01KOBA_02EE5",
+   "offset": 12005,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

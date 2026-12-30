@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03TAKE.DAT",
+ "entries": [
+  {
+   "id": "HY03TAKE_02280",
+   "offset": 8832,
+   "size": 1356,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "あるお屋敷{keep:01}に、{speed:03}{delay}{speed:7F}{nl}病気で寝たきりの女の子がい{keep:01}たん{keep:01}だ。{speed:06}{delay}{speed:7F}{nl}その子{keep:01}は、{speed:03}{delay}{speed:7F}１つの日本人形を{nl}いつも大事に{keep:01}持っていて{keep:01}ね。{speed:06}{delay}{speed:7F}{nl}それ{keep:01}で、{speed:03}{delay}{speed:7F}毎日{keep:01}ベッド{keep:01}で、{speed:03}{delay}{speed:7F}{nl}その人形にこう話しかけてい{keep:01}たん{keep:01}だ。{page}{pair}「{indent}全く身動きできない私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}人形のお前と同じね…{keep:01}…。{speed:04}{delay}{speed:7F}{nl}どうせな{keep:01}ら、{speed:03}{delay}{speed:7F}何も考えない人形で{nl}生まれた方が幸せ{keep:01}だった{keep:01}わ」{keep:01}{unindent}{speed:05}{delay}{speed:7F}って{keep:01}ね。{page}する{keep:01}と、{speed:03}{delay}{speed:7F}ある{keep:01}日、{speed:03}{delay}{speed:7F}{nl}その人形がいきなりこう喋り出し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}私……１度でいいから人間になりた{keep:01}い。{speed:05}{delay}{speed:7F}{nl}本当に人形になりたいのな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}たった１日だけでいいか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}お互いの体を交換しな{keep:02}い？」{unindent}{speed:05}{delay}{speed:7F}と{keep:01}ね。{page}その女の子は躊躇する事もな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}人形の話に応じ{keep:01}たん{keep:01}だ。{speed:06}{delay}{speed:7F}{nl}する{keep:01}と、{speed:03}{delay}{speed:7F}人形の魂が女の子の体に入{keep:01}り、{speed:03}{delay}{speed:7F}{nl}女の子の魂は人形の体に{keep:01}入っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……結{keep:01}果、{speed:03}{delay}{speed:7F}{keep:01}たった１日の約束{keep:01}だったの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}人形はそのまま人間の女の子として{nl}生き続{keep:01}け、{speed:03}{delay}{speed:7F}病気も回復して{nl}健康な体に{keep:01}なっ{keep:01}たん{keep:01}だっ{keep:01}て。{page}それに対し{keep:01}て、{speed:03}{delay}{speed:7F}人形に{keep:01}なった女の子{keep:01}は、{speed:03}{delay}{speed:7F}{nl}最初の望み通りの{nl}ただの人形に{keep:01}なってし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}後悔して{keep:01}も、{speed:03}{delay}{speed:7F}もう遅い…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}その人形に{keep:01}なった女の子は{nl}死ぬ事もできず{keep:01}に、{speed:03}{delay}{speed:7F}{nl}今もどこかの店屋に{nl}置かれているそうだ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03TAKE_0284C",
+   "offset": 10316,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03TAKE_02863",
+   "offset": 10339,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

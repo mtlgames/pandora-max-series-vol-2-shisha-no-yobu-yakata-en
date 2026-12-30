@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/SHAKES.DAT",
+ "entries": [
+  {
+   "id": "SHAKES_045AC",
+   "offset": 17836,
+   "size": 19,
+   "ptr": [
+    11826
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SHAKES_045C3",
+   "offset": 17859,
+   "size": 19,
+   "ptr": [
+    12082
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

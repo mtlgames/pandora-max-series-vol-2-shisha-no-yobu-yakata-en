@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02KOBA.DAT",
+ "entries": [
+  {
+   "id": "HY02KOBA_02280",
+   "offset": 8832,
+   "size": 2132,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}《{keep:01}こっくり{keep:02}さん》や{pair}《{keep:02}キュー{keep:01}ピッド{keep:02}さん》を{nl}{keep:01}知っています{keep:01}か？{speed:06}{delay}{speed:7F}{nl}危険だから遊び半分で{keep:01}やっては{nl}いけないなどといわれています{keep:01}が、{speed:03}{delay}{speed:7F}{nl}どのように危険なのか知らない人も{nl}多いと思いま{keep:01}す。{speed:06}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}私が友人に誘われて{nl}{keep:01}こっくり{keep:01}さんを{keep:01}やった時の話で{keep:01}す。{page}中学生の{keep:01}頃、{speed:03}{delay}{speed:7F}私と友人２人は{keep:01}こっくり{keep:01}さんを{nl}やる為に深夜の教室に集{keep:01}まっていまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}私自身はあまり気が進まな{keep:01}かったのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{keep:01}メンツが足りないと言われて{nl}渋々ＯＫしてしまいまし{keep:01}た。{speed:06}{delay}{speed:7F}今でもこの時{keep:01}きっぱり{keep:01}断っておけば{nl}よ{keep:01}かったと後悔していま{keep:01}す。{page}始めは誰が誰を好きだと{keep:01}か、{speed:03}{delay}{speed:7F}{nl}他愛のない占いを{keep:01}やっていまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}そのう{keep:01}ち、{speed:03}{delay}{speed:7F}深夜という時間帯と緊張からくる{nl}疲労{keep:01}で、{speed:03}{delay}{speed:7F}友人の１人が居眠りを始めまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}それを見たもう１人の友人が{nl}{pair}『{indent}もう遅いからこれでラストにしよ{keep:01}う』{unindent}{nl}と言い出しまし{keep:01}た。{page}最後の質問は{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}この３人の内で誰が一番早く死ぬ{keep:02}か？』{unindent}{speed:05}{delay}{speed:7F}{nl}{keep:01}だったような気がしま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}私達３人は{pair}『{indent}{keep:01}こっくり{keep:02}さん、{speed:03}{delay}{speed:7F}{keep:01}こっくり{keep:01}さん…{keep:01}…』{unindent}と{nl}いつもの台詞を声を合わせて言いまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}けれど{keep:01}も、{speed:03}{delay}{speed:7F}いつまで{keep:01}たっても{nl}１０円玉が動く気配はありま{keep:02}せん。{page}しばらくし{keep:01}て、{speed:03}{delay}{speed:7F}私が１０円玉から{nl}手を離してしまおうと{keep:01}思った時でし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}隣で居眠りをしていた友人が体を{nl}１回痙攣させたかと思うと立ちあがりまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}そして私の方を振り{keep:01}返って一{keep:01}言。{speed:05}{delay}{speed:7F}{nl}{speed:04}{delay}{delay}{speed:7F}{font:01}{pair}『{indent}お前{keep:01}だ』{unindent}{font:00}{speed:05}{delay}{speed:7F}{nl}私はその言葉に驚いて飛びのきまし{keep:01}た。{page}{pair}『{indent}ま{keep:01}た、{speed:03}{delay}{speed:7F}悪い冗談を…{keep:01}…』{unindent}{speed:06}{delay}{speed:7F}と{nl}友人の肩を叩いた瞬{keep:01}間、{speed:03}{delay}{speed:7F}{nl}友人は私の首を絞め上げまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}もう１人の友人はそれを見て{nl}逃げ出してしまいまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}私は首を絞め上げる手を振り解く{keep:01}と、{speed:03}{delay}{speed:7F}{nl}靴も履き替えずに家に帰{keep:01}り、{speed:03}{delay}{speed:7F}{nl}布団の中で朝まで震えていまし{keep:01}た。{page}疲労と恐怖から重い足取りで登校する{keep:01}と、{speed:03}{delay}{speed:7F}{nl}２人の友人は無断欠席していまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}逃げ出した友人と{keep:01}は、{speed:03}{delay}{speed:7F}それ以来疎遠で{keep:01}す。{speed:06}{delay}{speed:7F}{nl}私の首を絞め上げた友人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}それ以来姿を見たことがありま{keep:02}せん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02KOBA_02B54",
+   "offset": 11092,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02KOBA_02B6B",
+   "offset": 11115,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

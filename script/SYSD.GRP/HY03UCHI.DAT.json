@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03UCHI.DAT",
+ "entries": [
+  {
+   "id": "HY03UCHI_02280",
+   "offset": 8832,
+   "size": 500,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "これは友人が実際に体験した話で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}その日も彼は泊り込みの{nl}残業をしていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}朝の五時ごろで{keep:01}しょう{keep:01}か、{speed:03}{delay}{speed:7F}{nl}彼が会社の外に出る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}一台の車が通りまし{keep:01}た。{page}そしてゴミ収集場から{nl}ひとつだけ袋を持ち{keep:01}去って{keep:01}いったので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}そのような時間に{keep:01}いったいな{keep:01}ぜ？{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}その謎は今でも解けていま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}い{keep:01}や、{speed:03}{delay}{speed:7F}解いてはいけないのかも知れま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}一番怖いのは本当は人間なのですから{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03UCHI_024F4",
+   "offset": 9460,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03UCHI_0250B",
+   "offset": 9483,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

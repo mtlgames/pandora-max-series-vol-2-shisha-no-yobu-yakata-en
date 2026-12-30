@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02IIDA.DAT",
+ "entries": [
+  {
+   "id": "HY02IIDA_02280",
+   "offset": 8832,
+   "size": 2193,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "会社帰{keep:01}り、{speed:03}{delay}{speed:7F}飲みに{keep:01}行った晩の{keep:01}事。{speed:05}{delay}{speed:7F}{nl}終電に間に合いそうにな{keep:01}かったた{keep:01}め、{speed:03}{delay}{speed:7F}{nl}私は友人の家に泊めてもらう事にしまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}彼の家に行くに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}暗{keep:01}く、{speed:03}{delay}{speed:7F}人通りのない路地を通らねばなら{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}多少恐くも{keep:01}あったのですが{keep:01}…。{page}問題の路地に{keep:01}入った{keep:01}時、{speed:03}{delay}{speed:7F}ふと人影が{nl}目に入{keep:01}り、{speed:03}{delay}{speed:7F}一瞬{pair}「{indent}出た{keep:03}か！？」{unindent}と思いました{keep:01}が、{speed:03}{delay}{speed:7F}{nl}よく見れば普通の中年の女{keep:01}性。{speed:05}{delay}{speed:7F}{nl}暗闇の{keep:01}中、{speed:03}{delay}{speed:7F}何かを懸命に探している様子{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:02}ちょっと変だなとは{keep:01}思っ{keep:01}たんです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}無視するのもどうかと思{keep:01}い、{speed:03}{delay}{speed:7F}{nl}声をかけてみ{keep:01}たんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あ{keep:01}の、{speed:03}{delay}{speed:7F}何かお探しです{keep:02}か？」{unindent}{page}女性{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}ゆっくりと私の方を振り{keep:01}返って{nl}言いまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}は{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}ずっと探して{keep:01}るんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}　{speed:04}{delay}{speed:7F}…………{speed:05}{delay}{speed:7F}この子の頭{keep:01}を」{unindent}{page}よく見る{keep:01}と、{speed:03}{delay}{speed:7F}その女性の隣に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}首のない血まみれの男の子の姿が{nl}{keep:01}うっすらと…{speed:05}{delay}{speed:7F}{nl}私は声をあげる事もでき{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}{keep:01}やっとのことでその場を逃げ出{keep:01}し、{speed:03}{delay}{speed:7F}{nl}友人の家へ駆け込みまし{keep:01}た。{page}ものすごい形相をしていたので{keep:01}しょう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}友人は私の顔を見るなり{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あのおば{keep:01}さんを見{keep:01}たんだ{keep:01}ろ」{unindent}{speed:05}{delay}{speed:7F}{nl}と言いまし{keep:01}た。{page}{pair}「{indent}もしかし{keep:01}て、{speed:03}{delay}{speed:7F}有名なの{keep:01}か？　あの幽霊{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}幽霊{keep:01}じゃない{keep:01}よ。{speed:06}{delay}{speed:7F}{nl}{keep:02}まぁ、{speed:03}{delay}{speed:7F}間違うのも無理ないけど{keep:01}ね。{speed:06}{delay}{speed:7F}{nl}１０年くらい前{keep:01}に、{speed:03}{delay}{speed:7F}この辺で殺人事件が{nl}{keep:01}あったらしくて{keep:01}さ。{speed:06}{delay}{speed:7F}{nl}{keep:01}で、{speed:03}{delay}{speed:7F}殺された男の子の首が{nl}見つからな{keep:01}かったらし{keep:01}いん{keep:02}だ。」{unindent}{page}{pair}「{indent}あの人はその子の母親{keep:01}で、{speed:03}{delay}{speed:7F}事件{keep:01}後、{speed:03}{delay}{speed:7F}{nl}{keep:01}ずっとあの辺を探して歩いて{keep:01}るって……{speed:05}{delay}{speed:7F}{nl}可哀想だよ{keep:02}なぁ」{unindent}{page}{pair}「{indent}{keep:01}じ、{speed:03}{delay}{speed:7F}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}あの女の人は生きてる人なの{keep:03}か！？」{unindent}{speed:05}{delay}{speed:7F}{nl}それを聞い{keep:01}て、{speed:03}{delay}{speed:7F}私はさらに恐怖を感じまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}生きている女性{keep:01}が、{speed:03}{delay}{speed:7F}{nl}自分の子供の幽霊を連れている{keep:01}なんて{keep:01}…、{speed:03}{delay}{speed:06}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}その子の首を探している{keep:01}なんて{keep:01}…！{page}{speed:05}{delay}{speed:7F}{nl}友人には幽霊の事は話さ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}来たのとは別の帰り道だけを教えてもら{keep:01}い、{speed:03}{delay}{speed:7F}{nl}夜が明けてすぐに帰りまし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02IIDA_02B91",
+   "offset": 11153,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02IIDA_02BA8",
+   "offset": 11176,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

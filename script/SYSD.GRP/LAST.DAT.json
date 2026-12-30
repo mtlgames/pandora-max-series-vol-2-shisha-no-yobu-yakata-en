@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/LAST.DAT",
+ "entries": [
+  {
+   "id": "LAST_026C4",
+   "offset": 9924,
+   "size": 19,
+   "ptr": [
+    4242
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LAST_026DB",
+   "offset": 9947,
+   "size": 19,
+   "ptr": [
+    4498
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

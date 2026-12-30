@@ -1,0 +1,425 @@
+{
+ "source": "SYSD.GRP/LASTONE.DAT",
+ "entries": [
+  {
+   "id": "LASTONE_032A0",
+   "offset": 12960,
+   "size": 83,
+   "ptr": [
+    942
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チコ：{nl}お{keep:02}わっ！{speed:05}{delay}{speed:7F}　{keep:01}な、{keep:01}なん{keep:01}や？{waitline}この気色悪い世界{keep:04}はぁぁぁ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_032F7",
+   "offset": 13047,
+   "size": 81,
+   "ptr": [
+    953
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ダイク：{nl}何かこ{keep:01}こっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}凄まじいぐらい現実離れしてない{keep:02}か！？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_0334C",
+   "offset": 13132,
+   "size": 86,
+   "ptr": [
+    1009
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}いるのよ{keep:02}ねぇ、{speed:04}{delay}{speed:7F}{nl}そう{keep:01}やって自分の基準だけで{waitline}ものを捉える奴がさ{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_033A6",
+   "offset": 13222,
+   "size": 42,
+   "ptr": [
+    1471
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}そうだよねえチル{keep:03}ちゃん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_033D4",
+   "offset": 13268,
+   "size": 34,
+   "ptr": [
+    1679
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも～{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_033FA",
+   "offset": 13306,
+   "size": 104,
+   "ptr": [
+    1773
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チコ：{nl}う{keep:02}わぁ！{speed:05}{delay}{speed:7F}　人の頭に勝手に{keep:01}乗んな{keep:01}や！{speed:05}{delay}{speed:7F}{nl}{keep:01}へんてこ{keep:01}モンス{keep:03}ター！！…{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03466",
+   "offset": 13414,
+   "size": 57,
+   "ptr": [
+    1809
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}あんたみたいな獅子舞頭に{nl}言われたくないわね{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_034A3",
+   "offset": 13475,
+   "size": 47,
+   "ptr": [
+    1861
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チコ：{nl}{keep:01}な、{speed:04}{delay}{speed:7F}{keep:01}なんやとコ{keep:02}ラァ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_034D6",
+   "offset": 13526,
+   "size": 75,
+   "ptr": [
+    1888
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}ホントだねチル{keep:03}ちゃん、{speed:04}{delay}{speed:7F}{nl}まるでお正月の気分だね{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03525",
+   "offset": 13605,
+   "size": 65,
+   "ptr": [
+    1986
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チコ：{nl}やかましいブ{keep:01}タ！　{waitline}焼き豚にして{keep:01}喰ってまう{keep:01}ど！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_0356A",
+   "offset": 13674,
+   "size": 72,
+   "ptr": [
+    2135
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}助けてチル{keep:03}ちゃん。{waitline}ボキ恐いよ～あのシシマイが恐いよ～{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_035B6",
+   "offset": 13750,
+   "size": 154,
+   "ptr": [
+    2199
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}あ{keep:01}ら、{speed:04}{delay}{speed:7F}丁度いい{keep:01}わ。{waitline}今獅子舞に噛まれる健康法が{nl}{keep:01}ブームだか{keep:01}ら、{waitline}{keep:01}ブッチも頭を思{keep:01}いっきり{nl}ガブリとしても{keep:01}らった{keep:01}ら？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03654",
+   "offset": 13908,
+   "size": 100,
+   "ptr": [
+    2306
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}チル{keep:02}ちゃんがそう言うな{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}ボキの頭{keep:01}噛んでも{keep:01}らっ{keep:01}ちゃおうかなあ{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_036BC",
+   "offset": 14012,
+   "size": 51,
+   "ptr": [
+    2365
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}頭蓋骨が砕けるまで{nl}{keep:01}噛んでもらいなさい…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_036F3",
+   "offset": 14067,
+   "size": 16,
+   "ptr": [
+    2411
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{speed:04}{delay}{speed:7F}フフフ{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03707",
+   "offset": 14087,
+   "size": 34,
+   "ptr": [
+    2493
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チコ：{nl}悪魔かおのれは…{speed:04}{delay}{speed:7F}{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_0372D",
+   "offset": 14125,
+   "size": 44,
+   "ptr": [
+    2529
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "しかしブタの方は{nl}救いようのないアホやなあ{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_0375D",
+   "offset": 14173,
+   "size": 34,
+   "ptr": [
+    2556
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも～{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03783",
+   "offset": 14211,
+   "size": 88,
+   "ptr": [
+    2634
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:02}えっ？　{speed:05}{delay}{speed:7F}獅子舞とラスト{keep:01}ワン{keep:01}で？　{speed:05}{delay}{speed:7F}{nl}いいわね…そ{keep:01}れ。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_037DF",
+   "offset": 14303,
+   "size": 163,
+   "ptr": [
+    2670
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ということで勝負しててもらうわ{keep:01}よ。{waitline}わたしが{keep:01}勝った{keep:01}ら、{waitline}ダイクはわたしの{nl}専属垢すり{keep:01}マッ{keep:01}サージ師に{nl}{keep:01}なってもらうか{keep:01}ら、{speed:04}{delay}{speed:7F}そのつもりでね{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03886",
+   "offset": 14470,
+   "size": 72,
+   "ptr": [
+    2719
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ダイク：{nl}え{keep:02}～っ！　{waitline}{keep:01}チ、{speed:04}{delay}{speed:7F}チコ{keep:01}なんとかしてく{keep:02}れぇ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_038D2",
+   "offset": 14546,
+   "size": 36,
+   "ptr": [
+    2755
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チコ：{nl}俺に任{keep:01}せんか{keep:02}いっ！　{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_038FA",
+   "offset": 14586,
+   "size": 51,
+   "ptr": [
+    2791
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}こんな{keep:01}へんてこな奴等相手に{nl}負け{keep:02}へんって{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03931",
+   "offset": 14641,
+   "size": 67,
+   "ptr": [
+    2818
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}あんた…{speed:04}{delay}{speed:7F}獅子舞のくせに{nl}言葉の暴力がすごいわよ{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03978",
+   "offset": 14712,
+   "size": 46,
+   "ptr": [
+    2900
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チコ：{nl}お前も人のこと言{keep:01}えんやろ{keep:02}がぁ！{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_039AA",
+   "offset": 14762,
+   "size": 40,
+   "ptr": [
+    2966
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……頭からか{keep:01}じったろかいな{keep:01}ホンマ{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03A52",
+   "offset": 14930,
+   "size": 19,
+   "ptr": [
+    6435
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "LASTONE_03A69",
+   "offset": 14953,
+   "size": 19,
+   "ptr": [
+    6691
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

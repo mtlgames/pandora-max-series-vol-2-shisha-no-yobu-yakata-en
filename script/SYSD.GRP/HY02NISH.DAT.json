@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02NISH.DAT",
+ "entries": [
+  {
+   "id": "HY02NISH_02280",
+   "offset": 8832,
+   "size": 1875,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "郊外に位置する深い山間{keep:01}に、{speed:03}{delay}{speed:7F}{nl}古びた神社があ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}この周辺の森林は自殺者が大変多{keep:01}く、{speed:03}{delay}{speed:7F}{nl}その浮かばれない霊が{nl}この神社に集うのだと言われてい{keep:01}る。{page}特{keep:01}に、{speed:03}{delay}{speed:7F}足を踏み入れた人の多くが{nl}何らかの形で目撃している…{nl}という噂が流れて以{keep:01}来、{speed:03}{delay}{speed:7F}{nl}神社はミステ{keep:01}リース{keep:01}ポットとして{nl}有名な場所とな{keep:01}り、{speed:03}{delay}{speed:7F}怖いもの見たさに{nl}遠路から来る者も多く{keep:01}なっ{keep:01}た。{page}今夜もこの神社{keep:01}に、{speed:03}{delay}{speed:7F}{nl}５人の若い男達の姿が{keep:01}あっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}多分に漏れ{keep:01}ず、{speed:03}{delay}{speed:7F}有名なミステ{keep:01}リース{keep:01}ポットの{nl}噂を聞き付け{keep:01}て、{speed:03}{delay}{speed:7F}{nl}はるばる車で{keep:01}やってきたの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}あまりの暗さと静寂さに戸惑いながら{keep:01}も、{speed:03}{delay}{speed:7F}{nl}彼らは鳥居をくぐり敷地へと{keep:01}入って{keep:01}いっ{keep:01}た。{page}神社と{keep:01}いっても普通想像されるようなものと{nl}くらべると非常に小さ{keep:01}く、{speed:03}{delay}{speed:7F}{nl}黒{keep:01}ずんだ石畳の奥{keep:01}に、{speed:03}{delay}{speed:7F}人１人{keep:01}やっと入れる{nl}ぐらいの境内がある程度のものであ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}それでも場所がら不気味さが{nl}充分伝わるの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}奇妙な期待感をもちながら{nl}見渡す５人{keep:01}だったが{keep:01}…。{page}結{keep:01}局、{speed:03}{delay}{speed:7F}１時間歩き{keep:01}回っても幽霊どころか{nl}怪奇現象の類すらな{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}噂では殆どの者が見たと言われている{keep:01}が、{speed:03}{delay}{speed:7F}{nl}所詮は誰かが流したデマ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}自分達に霊感がないかのどちらかだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}５人は入り口に止めてある車まで戻{keep:01}り、{speed:03}{delay}{speed:7F}{nl}神社をあとにし{keep:01}た。{page}５人は一息つこうと山間から離れた所にある{nl}２４時間営業の{keep:01}ファミ{keep:01}リーレスト{keep:01}ランで{nl}{keep:01}コー{keep:01}ヒーを飲む事にし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}椅子に腰を下ろ{keep:01}し、{speed:03}{delay}{speed:7F}{nl}先程の神社の話題で盛りあ{keep:01}がっている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}店員が水とおしぼりを{keep:01}テーブルに置い{keep:01}た。{speed:05}{delay}{speed:7F}{nl}１人{keep:01}が、{speed:03}{delay}{speed:7F}ふと気付いて声を掛け{keep:01}た。{page}{pair}「{indent}すいま{keep:02}せん、{speed:03}{delay}{speed:7F}{nl}水とおしぼりが１つ多{keep:01}いんですけど{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}する{keep:01}と、{speed:03}{delay}{speed:7F}店員は首を傾げながら{nl}空いている席を指してこう{keep:01}言っ{keep:01}た。{page}{pair}「{indent}そこの女性の方{keep:01}は、{speed:03}{delay}{speed:7F}{nl}お連れの方ですよね{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02NISH_02A53",
+   "offset": 10835,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02NISH_02A6A",
+   "offset": 10858,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

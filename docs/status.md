@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract (not started). Last build on 2026-12-31 at 02:15 AEDT was unpatched and byte-identical to the original.
+- **Phase:** 5. Engine spike and marker build (not started). Last build on 2026-12-31 at 02:15 AEDT was unpatched and byte-identical to the original.
 - **Done:**
   - **Phase 0:** Tools fetched, hooks wired, `build.py` + `check.py` + identity test, doctor passes, `emu.py --selfcheck` passes, owner's standing answers in `docs/decisions.md`.
   - **Phase 1 (Research and recon):** Complete and documented in `docs/re/` (`disc.md`, `compression.md`, `text.md`, `scripts.md`, `graphics.md`). Verified:
@@ -16,7 +16,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_save_editor.py`: mapped the full `PandoraBox950Sys` / `YKT0` variable schema (`0x8006059C`, 1,223 B buffer) + PS1 MC directory XOR; built game-written base (`work/saves/base.mcd`) and edited chapter/unlock saves (`day1_full.mcd`, `day2_unlocks.mcd`), all 3 proven to cold-boot load into gameplay (`--sav-flag 0x80075970=00`).
     - `tools/debug/msgview.lua`: cold-boot string viewer hooking VM opcode `12 0B` (`0x8002A6C4`/`0x8002A760`/`0x8002A7B0`), supporting both `OFFSETS={...}` and arbitrary `STRINGS_TSV='...'`, logging `TEXT <id>` and shooting every page inside the real dialogue box.
   - **Phase 3 (Identity build)** passed. `python -X utf8 tests/test_identity.py -v` verifies the BIN and CUE against `rom.sha1`, extracts into a fresh temporary directory, repacks and compares all 358,463,616 BIN bytes. The normal build matched SHA-1 `ffda78325fbda31857804212095c07020174719a`. Both test modules and the 2,600-frame cold-boot smoke test passed.
-- **Next:** Extract text from the original disc. Use `docs/re/text.md` and `docs/re/scripts.md` to test byte-exact string roundtrips and full coverage of text ranges, including executable and overlay strings.
+  - **Phase 4 (Extract)** passed `python -X utf8 tests/test_extract.py -v`. All 7,503 entries in 204 JSON files roundtrip against a fresh original disc extraction. All 18,237 script references, 1,141,548 pool bytes, 12,460 symbols and both copies of `JIKKEN.DAT` are accounted for. See `docs/re/scripts.md` and `docs/re/text.md` for the two pool formats, compiled strings, 18 keyboard row pointers and fixed records. `python -X utf8 tools/extract.py --audit work/re/data.jsonl` writes missing files and a non-text inventory.
+- **Next:** Choose the English encoding and font strategy, implement repacking and a marker build, smoke-test it and measure each text group in the emulator for the width gate. Preserve both directory entries for duplicate scripts. Test Latin name entry against the display grids and the separate row pointers. Compiled strings may also be reached by MIPS instructions and indexed addressing.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; `--selfcheck` proves pad input only).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. When convenient, open `tools/pcsx/pcsx-redux.exe` and check it takes keyboard input.

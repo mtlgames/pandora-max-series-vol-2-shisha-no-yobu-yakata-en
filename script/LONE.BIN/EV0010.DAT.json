@@ -1,0 +1,109 @@
+{
+ "source": "LONE.BIN/EV0010.DAT",
+ "entries": [
+  {
+   "id": "EV0010_00093",
+   "offset": 147,
+   "size": 38,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『悪いのう、勝たせてもろうてぇ{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0010_00295",
+   "offset": 661,
+   "size": 24,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "…あれ、あいつらは？』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0010_00497",
+   "offset": 1175,
+   "size": 50,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ダイク：『あれ、いつの間にか{nl}いなくなってる…』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0010_00699",
+   "offset": 1689,
+   "size": 40,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『あいつら一体なんやったんや？』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0010_0089B",
+   "offset": 2203,
+   "size": 56,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ダイク：『さあ…{nl}でも葵さんってすごい美人だったなあ』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0010_00A9D",
+   "offset": 2717,
+   "size": 82,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『確かにの。{page}だけど舞子とかいうナイスバディな{nl}姉ちゃんも捨てがたいでぇ』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0010_00C9F",
+   "offset": 3231,
+   "size": 48,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ダイク：『でも、{nl}清楚な感じの葵さんの方が…』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0010_00EA1",
+   "offset": 3745,
+   "size": 68,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『はいはいわかったから、{nl}邪魔が入らんうちに早よう行こうや』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY07KOBA.DAT",
+ "entries": [
+  {
+   "id": "HY07KOBA_02280",
+   "offset": 8832,
+   "size": 200,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "この{keep:01}ゲームを暗闇の中で一人で{speed:05}{delay}{speed:7F}{nl}プレイすることは避けてくださ{keep:01}い。{page}制作{keep:01}中、{speed:03}{delay}{speed:7F}既に数名のス{keep:01}タッフが{speed:05}{delay}{speed:7F}{nl}不幸にも志し半ばにして{speed:05}{delay}{speed:7F}{nl}帰らぬ人に{keep:01}なってしまいまし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07KOBA_023C8",
+   "offset": 9160,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07KOBA_023DF",
+   "offset": 9183,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

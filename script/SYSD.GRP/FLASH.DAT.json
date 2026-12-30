@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/FLASH.DAT",
+ "entries": [
+  {
+   "id": "FLASH_025E4",
+   "offset": 9700,
+   "size": 19,
+   "ptr": [
+    3974
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "FLASH_025FB",
+   "offset": 9723,
+   "size": 19,
+   "ptr": [
+    4230
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

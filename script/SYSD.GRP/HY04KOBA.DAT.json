@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY04KOBA.DAT",
+ "entries": [
+  {
+   "id": "HY04KOBA_02280",
+   "offset": 8832,
+   "size": 681,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "○○線{keep:01}は、{speed:03}{delay}{speed:7F}頻繁に人身事故で{nl}ス{keep:01}トップすることで知られていま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}路線のどこかに自殺の名所が{keep:01}あっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}皆そこで自殺を図るからだという{nl}{keep:01}もっぱらの噂で{keep:01}す。{page}私が聞いた話で{keep:01}は、{speed:03}{delay}{speed:7F}そこに立つ{keep:01}と、{speed:03}{delay}{speed:7F}飛び込むのを{keep:01}誘っているような{nl}無数の青白い手が伸びてき{keep:01}て、{speed:03}{delay}{speed:7F}{nl}それを見た人は本人の意思とは関係無{keep:01}く、{speed:03}{delay}{speed:7F}{nl}線路の中に引きずり込まれるのだそうで{keep:01}す。{page}それが本当であるかは知りま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}臆病な私は確認してないからで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}た{keep:01}だ、{speed:03}{delay}{speed:7F}それを確認しに{keep:01}行った私の友人は{nl}{keep:01}帰ってきま{keep:01}せんでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}青白い無数の手の中に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}私の友人の物もあるので{keep:01}しょう{keep:01}か。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04KOBA_025A9",
+   "offset": 9641,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04KOBA_025C0",
+   "offset": 9664,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02OKA.DAT",
+ "entries": [
+  {
+   "id": "HY02OKA_02280",
+   "offset": 8832,
+   "size": 1206,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "小学生の{keep:01}時、{speed:03}{delay}{speed:7F}友人たちと数名{keep:01}で、{speed:03}{delay}{speed:7F}{nl}家庭科のＫ先生の自宅まで{nl}遊びに{keep:01}行ったことがありま{keep:01}す。{page}先生は結婚はしています{keep:01}が、{speed:03}{delay}{speed:7F}{nl}子供はいま{keep:02}せん。{speed:06}{delay}{speed:7F}{nl}なの{keep:01}に、{speed:03}{delay}{speed:7F}先生の家には高校生ぐらいの{nl}男の子のものと分かる部屋がありまし{keep:01}た。{page}本棚には一昔前に流行した漫画や{nl}参考書が並{keep:01}び、{speed:03}{delay}{speed:7F}{nl}{keep:01}ベッドには布団が敷かれてい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}部屋には生活感があふれていま{keep:01}す。{speed:06}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}一匹の黒猫が{keep:01}ベッドの片隅で{nl}私たちを見つめていまし{keep:01}た。{page}先生の話で{keep:01}は、{speed:03}{delay}{speed:7F}以前身よりのない少年を{nl}下宿させていたそうです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}ある{keep:01}日、{speed:03}{delay}{speed:7F}原因不明の突然死によ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}その少年は{keep:01}死んでし{keep:01}まったそうで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}あの黒猫{keep:01}は、{speed:03}{delay}{speed:7F}少年が{nl}とてもかわい{keep:01}がっていた猫でし{keep:01}た。{page}少年のお葬式の{keep:01}日、{speed:03}{delay}{speed:7F}黒猫は喪主が{nl}座るはずの座布団の上に{keep:01}じっと{keep:01}座ったま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}動かな{keep:01}かったそうで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}何度どかして{keep:01}も、{speed:03}{delay}{speed:7F}すぐに{keep:01}戻ってき{keep:01}て、{speed:03}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}葬儀が終わるまで{nl}{keep:01}ずっと少年の遺体が収められた{nl}棺を見つめていたそうで{keep:01}す。{page}{keep:01}そんな黒猫が悲しまないように{keep:01}と、{speed:03}{delay}{speed:7F}{nl}少年の部屋は少年が{keep:01}死んだ時のま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}残してあるということでし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02OKA_027B6",
+   "offset": 10166,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02OKA_027CD",
+   "offset": 10189,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "source": "LONE.BIN/TX12.TXT",
+ "entries": [
+  {
+   "id": "TX12_00000",
+   "offset": 0,
+   "size": 20,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "opponent",
+   "max": 20,
+   "jp": "マイケル　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX12_00014",
+   "offset": 20,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "challenge",
+   "max": 60,
+   "jp": "貴様の様な下賎の輩に、負けるわけにはいかんな　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX12_00050",
+   "offset": 80,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "result",
+   "max": 60,
+   "jp": "ほ、本気を出さなかっただけだ、いい気になるなよ一般庶民！　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

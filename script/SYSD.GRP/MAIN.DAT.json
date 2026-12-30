@@ -1,0 +1,1250 @@
+{
+ "source": "SYSD.GRP/MAIN.DAT",
+ "entries": [
+  {
+   "id": "MAIN_0386A",
+   "offset": 14442,
+   "size": 4,
+   "ptr": [
+    863
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03891",
+   "offset": 14481,
+   "size": 10,
+   "ptr": [
+    884
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "０００１～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_038BA",
+   "offset": 14522,
+   "size": 10,
+   "ptr": [
+    905
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "１００１～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_038E3",
+   "offset": 14563,
+   "size": 10,
+   "ptr": [
+    926
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "１Ｘ０２～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_0390C",
+   "offset": 14604,
+   "size": 10,
+   "ptr": [
+    947
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "１０１３～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03935",
+   "offset": 14645,
+   "size": 10,
+   "ptr": [
+    968
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "１０１６～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_0395E",
+   "offset": 14686,
+   "size": 10,
+   "ptr": [
+    989
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "１０２６～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03987",
+   "offset": 14727,
+   "size": 10,
+   "ptr": [
+    1010
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "２００１～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_039B0",
+   "offset": 14768,
+   "size": 10,
+   "ptr": [
+    1031
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "２００５～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_039D9",
+   "offset": 14809,
+   "size": 10,
+   "ptr": [
+    1052
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "２０１７～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03A02",
+   "offset": 14850,
+   "size": 10,
+   "ptr": [
+    1073
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "２０１９～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03A2B",
+   "offset": 14891,
+   "size": 10,
+   "ptr": [
+    1094
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "２Ｘ０１～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03A54",
+   "offset": 14932,
+   "size": 10,
+   "ptr": [
+    1115
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３００１～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03A7D",
+   "offset": 14973,
+   "size": 10,
+   "ptr": [
+    1136
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０１３～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03AA6",
+   "offset": 15014,
+   "size": 10,
+   "ptr": [
+    1157
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０３０～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03ACF",
+   "offset": 15055,
+   "size": 10,
+   "ptr": [
+    1178
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０３６～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03AF8",
+   "offset": 15096,
+   "size": 10,
+   "ptr": [
+    1199
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０４７～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03B21",
+   "offset": 15137,
+   "size": 14,
+   "ptr": [
+    1220
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０５９ＥＥ～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03B4C",
+   "offset": 15180,
+   "size": 10,
+   "ptr": [
+    1241
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０６０～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03B71",
+   "offset": 15217,
+   "size": 12,
+   "ptr": [
+    1262
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０６３Ａ～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03B99",
+   "offset": 15257,
+   "size": 10,
+   "ptr": [
+    1283
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０６４～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03BBE",
+   "offset": 15294,
+   "size": 12,
+   "ptr": [
+    1304
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０６８Ｂ～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03BE6",
+   "offset": 15334,
+   "size": 10,
+   "ptr": [
+    1325
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０７３～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03C0B",
+   "offset": 15371,
+   "size": 10,
+   "ptr": [
+    1346
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "３０７８～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03C30",
+   "offset": 15408,
+   "size": 10,
+   "ptr": [
+    1367
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "８００８～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03C55",
+   "offset": 15445,
+   "size": 10,
+   "ptr": [
+    1388
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "９００１～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03C7A",
+   "offset": 15482,
+   "size": 10,
+   "ptr": [
+    1409
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "９１１９～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03C9F",
+   "offset": 15519,
+   "size": 6,
+   "ptr": [
+    1430
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "外伝１",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03CD4",
+   "offset": 15572,
+   "size": 4,
+   "ptr": [
+    1500
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03D27",
+   "offset": 15655,
+   "size": 4,
+   "ptr": [
+    1581
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03D7A",
+   "offset": 15738,
+   "size": 4,
+   "ptr": [
+    1662
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03DCD",
+   "offset": 15821,
+   "size": 4,
+   "ptr": [
+    1743
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03E20",
+   "offset": 15904,
+   "size": 4,
+   "ptr": [
+    1824
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03E73",
+   "offset": 15987,
+   "size": 4,
+   "ptr": [
+    1905
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03EC6",
+   "offset": 16070,
+   "size": 4,
+   "ptr": [
+    1986
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03F19",
+   "offset": 16153,
+   "size": 4,
+   "ptr": [
+    2067
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03F6C",
+   "offset": 16236,
+   "size": 4,
+   "ptr": [
+    2148
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_03FBF",
+   "offset": 16319,
+   "size": 4,
+   "ptr": [
+    2229
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04012",
+   "offset": 16402,
+   "size": 4,
+   "ptr": [
+    2310
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04065",
+   "offset": 16485,
+   "size": 4,
+   "ptr": [
+    2391
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_040B8",
+   "offset": 16568,
+   "size": 4,
+   "ptr": [
+    2472
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_0410B",
+   "offset": 16651,
+   "size": 4,
+   "ptr": [
+    2553
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_0415E",
+   "offset": 16734,
+   "size": 4,
+   "ptr": [
+    2634
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_041B1",
+   "offset": 16817,
+   "size": 4,
+   "ptr": [
+    2715
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04204",
+   "offset": 16900,
+   "size": 4,
+   "ptr": [
+    2796
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04257",
+   "offset": 16983,
+   "size": 4,
+   "ptr": [
+    2877
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_042AA",
+   "offset": 17066,
+   "size": 4,
+   "ptr": [
+    2958
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_042FD",
+   "offset": 17149,
+   "size": 4,
+   "ptr": [
+    3039
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04350",
+   "offset": 17232,
+   "size": 4,
+   "ptr": [
+    3120
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_043A3",
+   "offset": 17315,
+   "size": 4,
+   "ptr": [
+    3201
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_043F6",
+   "offset": 17398,
+   "size": 4,
+   "ptr": [
+    3282
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04449",
+   "offset": 17481,
+   "size": 4,
+   "ptr": [
+    3363
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_0449C",
+   "offset": 17564,
+   "size": 4,
+   "ptr": [
+    3444
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_044EF",
+   "offset": 17647,
+   "size": 4,
+   "ptr": [
+    3525
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04541",
+   "offset": 17729,
+   "size": 4,
+   "ptr": [
+    3606
+   ],
+   "codec": "sjis",
+   "box": "debug_choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04AC4",
+   "offset": 19140,
+   "size": 26,
+   "ptr": [
+    267
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}{keep:01}ムー{keep:01}ビー{keep:01}ループ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04AE2",
+   "offset": 19170,
+   "size": 9,
+   "ptr": [
+    283
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}一日目",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04AEF",
+   "offset": 19183,
+   "size": 19,
+   "ptr": [
+    299
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}何か音が聞こえる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04B06",
+   "offset": 19206,
+   "size": 20,
+   "ptr": [
+    315
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}デ{keep:01}バッグリスト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04B1E",
+   "offset": 19230,
+   "size": 21,
+   "ptr": [
+    336
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "色々ラベル{keep:02}ジャンプ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04B37",
+   "offset": 19255,
+   "size": 4,
+   "ptr": [
+    352
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "実験",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04B3F",
+   "offset": 19263,
+   "size": 4,
+   "ptr": [
+    368
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04B47",
+   "offset": 19271,
+   "size": 43,
+   "ptr": [
+    407
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "立てていない選択肢ラベルを表示しま{keep:01}す。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04B76",
+   "offset": 19318,
+   "size": 19,
+   "ptr": [
+    518
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "おしまいで{keep:01}す。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04B8D",
+   "offset": 19341,
+   "size": 37,
+   "ptr": [
+    570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "フラグ{number:22}番が{keep:01}立っていま{keep:02}せん。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04BB6",
+   "offset": 19382,
+   "size": 17,
+   "ptr": [
+    3922
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ダ{keep:01}ミーだみよ{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04BCB",
+   "offset": 19403,
+   "size": 15,
+   "ptr": [
+    5145
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その０",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04BDE",
+   "offset": 19422,
+   "size": 15,
+   "ptr": [
+    5161
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その１",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04BF1",
+   "offset": 19441,
+   "size": 15,
+   "ptr": [
+    5177
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その２",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04C04",
+   "offset": 19460,
+   "size": 15,
+   "ptr": [
+    5193
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その３",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04C17",
+   "offset": 19479,
+   "size": 15,
+   "ptr": [
+    5209
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その４",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04C2A",
+   "offset": 19498,
+   "size": 15,
+   "ptr": [
+    5225
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その５",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04C3D",
+   "offset": 19517,
+   "size": 15,
+   "ptr": [
+    5241
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その６",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04C50",
+   "offset": 19536,
+   "size": 15,
+   "ptr": [
+    5257
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その８",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04C63",
+   "offset": 19555,
+   "size": 15,
+   "ptr": [
+    5273
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その９",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04C76",
+   "offset": 19574,
+   "size": 17,
+   "ptr": [
+    5289
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}その１０",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04C8B",
+   "offset": 19595,
+   "size": 17,
+   "ptr": [
+    5305
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}ラビ戦闘",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04CA0",
+   "offset": 19616,
+   "size": 13,
+   "ptr": [
+    5321
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{speed:00}{spacing:00}{leading:00}戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04CB1",
+   "offset": 19633,
+   "size": 54,
+   "ptr": [
+    5593
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{speed:00}{keep:01}ロードが終了しまし{keep:01}た。タイトルに戻りま{keep:01}す。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04CEB",
+   "offset": 19691,
+   "size": 121,
+   "ptr": [
+    5623
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{nl}本編を開始するときは{pair}「{indent}つづきか{keep:01}ら」{unindent}{keep:01}を、{nl}おまけで遊びたいときは{pair}「{indent}おま{keep:01}け」{unindent}を{nl}{keep:01}選んでくださ{keep:01}い。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04D68",
+   "offset": 19816,
+   "size": 121,
+   "ptr": [
+    5641
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{nl}本編を開始するときは{pair}「{indent}はじめか{keep:01}ら」{unindent}{keep:01}を、{nl}おまけで遊びたいときは{pair}「{indent}おま{keep:01}け」{unindent}を{nl}{keep:01}選んでくださ{keep:01}い。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04E67",
+   "offset": 20071,
+   "size": 19,
+   "ptr": [
+    8904
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MAIN_04E7E",
+   "offset": 20094,
+   "size": 19,
+   "ptr": [
+    9160
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

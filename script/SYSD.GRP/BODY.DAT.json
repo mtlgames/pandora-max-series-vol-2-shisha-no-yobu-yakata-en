@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/BODY.DAT",
+ "entries": [
+  {
+   "id": "BODY_028C4",
+   "offset": 10436,
+   "size": 19,
+   "ptr": [
+    4624
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "BODY_028DB",
+   "offset": 10459,
+   "size": 19,
+   "ptr": [
+    4880
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

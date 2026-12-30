@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY04AITA.DAT",
+ "entries": [
+  {
+   "id": "HY04AITA_02280",
+   "offset": 8832,
+   "size": 1980,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "これ{keep:01}は、{speed:03}{delay}{speed:7F}私の友人の体験談で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}…い{keep:01}や、{speed:03}{delay}{speed:7F}体{keep:01}験、{speed:03}{delay}{speed:7F}と呼ぶのは{nl}{keep:02}ちょっとちがうかも知れま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}この話{keep:01}は、{speed:03}{delay}{speed:7F}現在も進行中なので{keep:01}す。{page}友人が夜遅く帰宅{keep:01}し、{speed:03}{delay}{speed:7F}自分の部屋に入ろうと{nl}ドアノブを{keep:01}握った{keep:01}ら、{speed:03}{delay}{speed:7F}{keep:01}湿っていたそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}その時は露でも降りたか{keep:01}な、{speed:03}{delay}{speed:7F}{keep:01}と、{speed:03}{delay}{speed:7F}{nl}特に気にせず寝てし{keep:01}まったらしいのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}次の日{keep:01}も、{speed:03}{delay}{speed:7F}その次の日{keep:01}も、{speed:03}{delay}{speed:7F}と毎日続く{keep:01}と、{speed:03}{delay}{speed:7F}{nl}さすがに気持ち悪く{keep:01}なってきたようでし{keep:01}た。{page}特{keep:01}に、{speed:03}{delay}{speed:7F}ドアノブというのは手で触れて{nl}はじめて分かるところですか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}パッと{keep:01}握って{keep:01}ジットリと{keep:01}湿っていた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}なんとなく嫌な感じになるのは当然で{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}私{keep:01}だって嫌で{keep:01}す。{page}そのうち彼女{keep:01}は、{speed:04}{delay}{speed:7F}{nl}{pair}「{indent}これは水ではないのではない{keep:01}か」{unindent}と{nl}考えはじめたようでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}ちょうどス{keep:01}トー{keep:01}カーという言葉が{nl}騒がれ始めた頃で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}郵便ポストに劇薬を塗{keep:01}る、{speed:03}{delay}{speed:7F}などと{keep:01}いっ{keep:01}た、{speed:03}{delay}{speed:7F}{nl}正体不明の物騒な事件も{nl}多発していまし{keep:01}た。{page}そうでなくと{keep:01}も、{speed:03}{delay}{speed:7F}ドアノブが{keep:01}湿っていた{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}{pair}「{indent}だれか濡れた手の人物が{keep:01}触ったから{keep:01}だ」{unindent}{speed:03}{delay}{speed:7F}と{nl}考えるの{keep:01}は、{speed:03}{delay}{speed:7F}ごく当たり前のことで{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}それだけで{keep:01}も、{speed:03}{delay}{speed:7F}{nl}ずい{keep:01}ぶんと気味の悪い話で{keep:01}す。{page}友人{keep:01}は、{speed:03}{delay}{speed:7F}そのうち手袋を嵌めて{nl}出社するようになりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}え{keep:01}え、{speed:03}{delay}{speed:7F}かなりやつれた感はあります{keep:01}が、{speed:03}{delay}{speed:7F}{nl}今でもたまに見かけます{keep:01}し、{speed:03}{delay}{speed:7F}{nl}話をすることもありま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}昔のよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}夜遅くまで残るということは絶対にしま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}必ず定時には{keep:01}帰ってしまいま{keep:01}す。{page}最近で{keep:01}は、{speed:03}{delay}{speed:7F}バス{keep:01}ルームに入る{nl}ドアのノブが{keep:01}湿っていると{keep:01}言っていますか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}自分の部屋の中でも手袋は{nl}嵌めたままなのではないで{keep:01}しょう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}バス{keep:01}ルームのドアノブが{keep:01}湿っている{keep:01}なん{keep:01}て、{speed:03}{delay}{speed:7F}{nl}当たり前のような気がす{keep:01}るんですが{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04AITA_02ABC",
+   "offset": 10940,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04AITA_02AD3",
+   "offset": 10963,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

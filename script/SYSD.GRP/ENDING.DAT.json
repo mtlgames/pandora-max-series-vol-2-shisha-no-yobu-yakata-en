@@ -1,0 +1,202 @@
+{
+ "source": "SYSD.GRP/ENDING.DAT",
+ "entries": [
+  {
+   "id": "ENDING_03018",
+   "offset": 12312,
+   "size": 14,
+   "ptr": [
+    249
+   ],
+   "codec": "sjis",
+   "box": "title",
+   "max": null,
+   "jp": "序章・時は平安",
+   "dup": "SLPS_025_00340",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_03042",
+   "offset": 12354,
+   "size": 14,
+   "ptr": [
+    366
+   ],
+   "codec": "sjis",
+   "box": "title",
+   "max": null,
+   "jp": "序章・時は平安",
+   "dup": "SLPS_025_00340",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_03554",
+   "offset": 13652,
+   "size": 13,
+   "ptr": [
+    463
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}セーブする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_03565",
+   "offset": 13669,
+   "size": 13,
+   "ptr": [
+    479
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}ロードする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_03576",
+   "offset": 13686,
+   "size": 10,
+   "ptr": [
+    495
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "何もしない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_03584",
+   "offset": 13700,
+   "size": 210,
+   "ptr": [
+    1577
+   ],
+   "codec": "engine",
+   "box": "credits",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　メ{keep:01}インプログラム{nl}　　大内　　崇{nl}　{nl}　プログラム{nl}　　小早川　大{nl}　　内野　裕介{nl}　{nl}　{keep:01}ゲームデザ{keep:01}イン{nl}　　會田　健二{nl}　{nl}　グラ{keep:02}フィック{nl}　　飯田　静可{nl}　　伊藤　幸子{nl}　　上野かおり{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_0365A",
+   "offset": 13914,
+   "size": 193,
+   "ptr": [
+    1588
+   ],
+   "codec": "engine",
+   "box": "credits",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　　小川まゆみ{nl}　　奥友　孝充{nl}　　田中　瑞穂{nl}　　中島まゆみ{nl}　　鳴上　　晶{nl}　　八巻　祐樹{nl}　{nl}　サ{keep:01}ウンド{nl}　　三垣　敦史{nl}　　橋本　泰弘{nl}　　根本　一朗{nl}　　{spacing:07}渡来亜人{spacing:01}{nl}　{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_0371F",
+   "offset": 14111,
+   "size": 236,
+   "ptr": [
+    1599
+   ],
+   "codec": "engine",
+   "box": "credits",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　シナリオ{nl}　　大池　叙子{nl}　　{nl}　{keep:01}キャラク{keep:01}ターデザ{keep:01}イン{nl}　　Ｋ２商会{pair}（佐藤　圭{keep:01}子）　{nl}　イ{keep:01}ベント{keep:01}データ{nl}　　榊田　真一{nl}　　高木　　真{nl}　　石山　博貴{nl}　　西沢　　暁{nl}　　武藤　雅幸{nl}　{nl}　デ{keep:01}バッ{keep:01}ガー{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_0380F",
+   "offset": 14351,
+   "size": 218,
+   "ptr": [
+    1610
+   ],
+   "codec": "engine",
+   "box": "credits",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　　山田　雅一{nl}　　古賀　三朗{nl}　　徳永　公人{nl}　　北吉健太郎{nl}　　飯塚　敬太{nl}　{nl}　スペ{keep:01}シャル{keep:01}サンクス{nl}　　飯島　貞子{nl}　　小池　　等{nl}　　長郷　衣子{nl}　　大楽　桂子{nl}　　竹内　文子{nl}　　石川都也子{nl}　{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_038ED",
+   "offset": 14573,
+   "size": 157,
+   "ptr": [
+    1621
+   ],
+   "codec": "engine",
+   "box": "credits",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　{keep:01}ディレク{keep:02}ション{nl}　　和田　慶子{nl}　　入間川竜哉{nl}　　福田　順子{nl}　　宍倉　尚子{nl}　　藤野　香織{nl}　{nl}　{nl}　{nl}　プロ{keep:02}デュース{nl}　　飯島　健男{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_0398E",
+   "offset": 14734,
+   "size": 60,
+   "ptr": [
+    1632
+   ],
+   "codec": "engine",
+   "box": "credits",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　　　製作著作{nl}　　　株式会社{keep:01}パンドラ{keep:01}ボックス{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_03A4A",
+   "offset": 14922,
+   "size": 19,
+   "ptr": [
+    7098
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ENDING_03A61",
+   "offset": 14945,
+   "size": 19,
+   "ptr": [
+    7354
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

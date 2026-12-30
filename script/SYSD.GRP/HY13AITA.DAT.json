@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY13AITA.DAT",
+ "entries": [
+  {
+   "id": "HY13AITA_02280",
+   "offset": 8832,
+   "size": 452,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "東京近郊の方な{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}どこの話か{keep:01}ピンとくると思いま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}やたらと人身事故の多い{nl}路線というものがありま{keep:01}す。{page}あまりに頻繁に止まるの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}乗客も慣{keep:01}れっこに{keep:01}なってしま{keep:01}い、{speed:03}{delay}{speed:7F}{nl}列車の中でそのことについて{nl}冗談を飛ばしたりしていま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}所{keep:01}詮、{speed:03}{delay}{speed:7F}他人事という事なので{keep:01}しょう{keep:01}か、{speed:03}{delay}{speed:7F}{nl}それと{keep:01}も、{speed:03}{delay}{speed:7F}乗客全員に降りかかる災難{keep:01}が、{speed:03}{delay}{speed:7F}{nl}そのうち起きるので{keep:01}しょう{keep:01}か。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY13AITA_024C4",
+   "offset": 9412,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY13AITA_024DB",
+   "offset": 9435,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

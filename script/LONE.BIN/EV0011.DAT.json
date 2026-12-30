@@ -1,0 +1,96 @@
+{
+ "source": "LONE.BIN/EV0011.DAT",
+ "entries": [
+  {
+   "id": "EV0011_00081",
+   "offset": 129,
+   "size": 44,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ダイク：『あれ、もとの場所に戻ってる…。』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0011_00283",
+   "offset": 643,
+   "size": 54,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『あれ？{nl}ホンマや…さっきのはなんやったんや』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0011_00485",
+   "offset": 1157,
+   "size": 54,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ボーボ：『おぉぉっ！{nl}２人とも無事だったか、うん！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0011_00687",
+   "offset": 1671,
+   "size": 82,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "リリス：『突然消えちゃうんだもん、{nl}リリスちゃんすっごいビックリしちゃったぞ！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0011_00889",
+   "offset": 2185,
+   "size": 38,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "パット：『お前達なんともないのか？』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0011_00A8B",
+   "offset": 2699,
+   "size": 70,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『おう！なんともあらへん。{nl}それよりダイク、とっとと行こか。』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0011_00C8D",
+   "offset": 3213,
+   "size": 28,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ダイク：『えっ…う、うん』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

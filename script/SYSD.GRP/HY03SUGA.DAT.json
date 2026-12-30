@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03SUGA.DAT",
+ "entries": [
+  {
+   "id": "HY03SUGA_02280",
+   "offset": 8832,
+   "size": 1604,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "近頃葬式の際に清め塩を配るのを止めよ{keep:01}う、{speed:03}{delay}{speed:7F}{nl}という運動がおきているらし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}死{keep:01}を、{speed:03}{delay}{speed:7F}特に肉親の死をタ{keep:01}ブー視するのは{nl}良くない{keep:01}と。{speed:05}{delay}{speed:7F}{nl}死は全ての人々が平等に必ず迎える{nl}事であ{keep:01}り、{speed:03}{delay}{speed:7F}葬式とはそれに伴う{nl}神聖な儀式である{keep:01}と。{page}しかる{keep:01}に、{speed:03}{delay}{speed:7F}塩をまくという事は{nl}邪悪なものを遠ざける行為であ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}神聖であるはずの儀式の終わりに{nl}何故塩をまくか{keep:01}…。{speed:05}{delay}{speed:7F}{nl}昨日まで共に暮らした人の死に対{keep:01}し、{speed:03}{delay}{speed:7F}{nl}何故塩をまくか{keep:01}…。{page}…なるほ{keep:01}ど。{speed:04}{delay}{speed:7F}{nl}一理あるような気もす{keep:01}る。{speed:05}{delay}{speed:7F}{nl}しかしこう{keep:01}いった風習は{nl}なかなか変えられないものであ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}特に恐怖心が伴うと{keep:01}…。{page}以{keep:01}前、{speed:03}{delay}{speed:7F}仕事の関係者の葬儀に{nl}立ち{keep:01}会った事があ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}急な事で職場の同僚と大慌てで葬儀に{nl}参列{keep:01}し、{speed:03}{delay}{speed:7F}そのま{keep:01}ま、{speed:03}{delay}{speed:7F}また仕事に{keep:01}戻っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}忙しい一日が終わ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}自宅でくつろいでいる{keep:01}時、{speed:03}{delay}{speed:7F}{nl}ふ{keep:01}と、{speed:03}{delay}{speed:7F}清めの塩を使うのを{nl}忘れていたことに気がつい{keep:01}た。{page}{pair}「{indent}まずい{keep:01}な」{unindent}とは{keep:01}思ったけれど仕方がな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}どうせ{keep:01}こんなもの迷信{keep:01}さ。{speed:04}{delay}{speed:7F}{nl}と{keep:01}思っている{keep:01}と、{speed:03}{delay}{speed:7F}足元に何かパサリと{nl}落ちてき{keep:01}て{speed:05}{delay}{speed:7F}、{speed:05}{delay}{speed:7F}よくよく見れば葬式の会場で{nl}配られた白い{keep:01}ハンカチ{keep:01}…。{page}おかし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ダイ{keep:01}ニング{keep:01}テーブルの上に{nl}置いておいたはずなの{keep:01}に。{speed:05}{delay}{speed:7F}{nl}そう{keep:01}思ったと{keep:01}たんに背筋がゾ{keep:02}～ッ。{speed:05}{delay}{speed:7F}{nl}部屋中に盛り塩をしてし{keep:01}まっ{keep:01}た。{page}いつか清め塩を配るのを止める事が{nl}一般的に{keep:01}なったら{nl}{speed:04}・・・・・・{speed:03}{nl}葬儀の帰りに塩を{keep:01}配ってもらえな{keep:01}かったら{nl}{speed:04}・・・・・・{speed:03}{speed:04}・・・・・・{speed:03}{nl}{keep:01}ずっと家に入れないかもしれな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03SUGA_02944",
+   "offset": 10564,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03SUGA_0295B",
+   "offset": 10587,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

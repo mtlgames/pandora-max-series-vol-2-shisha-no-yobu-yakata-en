@@ -1,0 +1,275 @@
+{
+ "source": "SYSD.GRP/MG_01.DAT",
+ "entries": [
+  {
+   "id": "MG_01_028C4",
+   "offset": 10436,
+   "size": 69,
+   "ptr": [
+    145
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{given:00}{nl}{pair}「{indent}いやあ…{nl}　私の勝ちです{keep:01}ね。{speed:05}{delay}{speed:7F}すいま{keep:02}せん」{unindent}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_0290D",
+   "offset": 10509,
+   "size": 51,
+   "ptr": [
+    256
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "葵{nl}{pair}「{indent}すごいです{keep:01}わ、{speed:03}{delay}{speed:7F}{family:00}{keep:02}さん」{unindent}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02944",
+   "offset": 10564,
+   "size": 65,
+   "ptr": [
+    459
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "省吾{nl}{pair}「{indent}{keep:03}チェッ！{speed:05}{delay}{speed:7F}{nl}　やられち{keep:01}まった{keep:02}か{bang}」{unindent}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02989",
+   "offset": 10633,
+   "size": 125,
+   "ptr": [
+    626
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "舞子{nl}{pair}「{indent}…あ～{keep:01}あ。{speed:05}{delay}{speed:7F}{nl}　あたしの予定だ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}こんなはず{keep:01}じゃ{nl}　な{keep:01}かっ{keep:01}たんだけど{keep:02}なぁ」{unindent}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02A0A",
+   "offset": 10762,
+   "size": 63,
+   "ptr": [
+    857
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "省吾{nl}{pair}「{indent}{keep:01}よっ{keep:02}しゃ！{speed:05}{delay}{speed:7F}{nl}　俺の勝ちだ{keep:02}ぜ{bang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02A4D",
+   "offset": 10829,
+   "size": 52,
+   "ptr": [
+    1060
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "葵{nl}{pair}「{indent}すごいです{keep:01}わ、{speed:03}{delay}{speed:7F}一条{keep:02}さん」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02A85",
+   "offset": 10885,
+   "size": 151,
+   "ptr": [
+    1242
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "舞子{nl}{pair}「{indent}あたしの予定だ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}こんなはず{keep:01}じゃ{nl}　な{keep:01}かっ{keep:01}たんだけど{keep:02}なぁ。{speed:05}{delay}{speed:7F}{nl}　さす{keep:01}が、{speed:03}{delay}{speed:7F}{keep:02}ショーゴだ{keep:01}ね」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02B20",
+   "offset": 11040,
+   "size": 54,
+   "ptr": [
+    1303
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{given:00}{nl}{pair}（あ～{keep:01}あ、{speed:03}{delay}{speed:7F}勝てな{keep:01}かったか{keep:01}…）{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02B5A",
+   "offset": 11098,
+   "size": 60,
+   "ptr": [
+    1534
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "舞子{nl}{pair}「{indent}決ま{keep:01}り！{speed:05}{delay}{speed:7F}{nl}　あたしの勝ち{keep:02}よ{bang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02B9A",
+   "offset": 11162,
+   "size": 52,
+   "ptr": [
+    1724
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "葵{nl}{pair}「{indent}すごいです{keep:01}わ、{speed:03}{delay}{speed:7F}植田{keep:02}さん」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02BD2",
+   "offset": 11218,
+   "size": 109,
+   "ptr": [
+    1905
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "省吾{nl}{pair}「{indent}{keep:03}チェッ！{speed:05}{delay}{speed:7F}{nl}　やられち{keep:01}まった{keep:01}か{bang}{nl}　さすがだ{keep:01}な、{speed:03}{delay}{speed:7F}マ{keep:01}イ！{speed:05}{delay}{speed:7F}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02C43",
+   "offset": 11331,
+   "size": 54,
+   "ptr": [
+    1966
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{given:00}{nl}{pair}（あ～{keep:01}あ、{speed:03}{delay}{speed:7F}勝てな{keep:01}かったか{keep:01}…）{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02C7D",
+   "offset": 11389,
+   "size": 68,
+   "ptr": [
+    2204
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "葵{nl}{pair}「{indent}…あ{keep:01}ら？{speed:05}{delay}{speed:7F}{nl}　私の勝ち…です{keep:01}か？{speed:05}{delay}{speed:7F}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02CC5",
+   "offset": 11461,
+   "size": 67,
+   "ptr": [
+    2394
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "舞子{nl}{pair}「{indent}葵{keep:01}さんて{keep:01}ば、{speed:03}{delay}{speed:7F}強い{keep:03}じゃん！{speed:05}{delay}{speed:7F}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02D0C",
+   "offset": 11532,
+   "size": 64,
+   "ptr": [
+    2575
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "省吾{nl}{pair}「{indent}{keep:01}すっか{keep:01}り、{speed:03}{delay}{speed:7F}やられち{keep:01}まった{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02D50",
+   "offset": 11600,
+   "size": 54,
+   "ptr": [
+    2636
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{given:00}{nl}{pair}（あ～{keep:01}あ、{speed:03}{delay}{speed:7F}勝てな{keep:01}かったか{keep:01}…）{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02DEA",
+   "offset": 11754,
+   "size": 19,
+   "ptr": [
+    5774
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "MG_01_02E01",
+   "offset": 11777,
+   "size": 19,
+   "ptr": [
+    6030
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

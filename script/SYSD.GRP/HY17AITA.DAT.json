@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY17AITA.DAT",
+ "entries": [
+  {
+   "id": "HY17AITA_02280",
+   "offset": 8832,
+   "size": 2659,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタリア料理がイタメシと呼ば{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}お{keep:01}しゃれな食事として定着して久し{keep:01}い。{speed:05}{delay}{speed:7F}{nl}実{keep:01}際、{speed:03}{delay}{speed:7F}道玄坂{keep:01}なんかにいく{keep:01}と、{speed:03}{delay}{speed:7F}{nl}それこそ{keep:01}ゲップが出るほどパスタ屋があ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}道玄坂ではないけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんな雰囲気の場所で起{keep:01}こった{keep:01}話。{page}ある女の子がパスタを{keep:01}頼んだ{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}半分食べたところ{keep:01}で、{speed:03}{delay}{speed:7F}黒コ{keep:01}ショウの{nl}粒の中{keep:01}に、{speed:03}{delay}{speed:7F}小さなハエが{nl}混{keep:01}じっているのを見つけ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:02}ちょっと驚いたけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}何度も来ている店{keep:01}だった{keep:01}し、{speed:03}{delay}{speed:7F}{nl}文句も言わずに{nl}そのまま残して{keep:01}帰ってきたらし{keep:01}い。{page}その件も忘れたこ{keep:01}ろ、{speed:03}{delay}{speed:7F}{nl}同じ店に{keep:01}行った{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}今度はコ{keep:01}ショウに２匹混{keep:01}じってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}さすがに女の子も{keep:01}怒っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}店員に{keep:01}言って作りなおしても{keep:01}らったらし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}おまけに{keep:01}サービス券を山ほども{keep:01}らっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}結局帰りはホクホク顔{keep:01}だったそう{keep:01}だ。{page}数日{keep:01}後、{speed:03}{delay}{speed:7F}{nl}彼女は{keep:01}サービス券をまとめて使おう{keep:01}と、{speed:03}{delay}{speed:7F}{nl}友達を何人か{keep:01}誘ってその店に{keep:01}行っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}２度と行く気がな{keep:01}かったのかもしれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}注文してから化粧室に行{keep:01}き、{speed:03}{delay}{speed:7F}{nl}{keep:01}帰ってくる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}もう皿は何枚か来てい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:01}みんな食べ始めてい{keep:01}た。{page}女の子{keep:01}も、{speed:03}{delay}{speed:7F}自分の皿に{nl}{keep:02}フォークをつけようとしたその{keep:01}時、{speed:03}{delay}{speed:7F}{nl}ハエが{keep:01}飛んでき{keep:01}て、{speed:03}{delay}{speed:7F}{nl}彼女のパスタに止{keep:01}まっ{keep:01}たんだそう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}それも３匹が次々{keep:01}と。{page}女の子が皿を見る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}今止{keep:01}まった３匹は{nl}黒コ{keep:01}ショウの粒にまぎれ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}もうどれだかわからな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{font:01}自分のた{keep:01}のんだパスタに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}コ{keep:01}ショウはか{keep:01}かってないはずなのに{keep:01}…。{font:00}{page}女の子は悲鳴をあげ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}友達の皿もろと{keep:01}も、{speed:03}{delay}{speed:7F}{nl}{keep:01}テーブルを{keep:01}ひっくり返したそう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}何匹いたかは知らない{keep:01}が、{speed:03}{delay}{speed:7F}{nl}たかだか小さなハエ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}ずい{keep:01}ぶん過剰反応な気もす{keep:01}る。{speed:05}{delay}{speed:7F}{nl}だ{keep:01}が、{speed:03}{delay}{speed:7F}ハエの出所を聞け{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}あなたもそうは思わないだろ{keep:01}う。{page}パスタ屋の{keep:01}入っている雑居ビルと{nl}隣のビルの間に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}わずかな隙間が{keep:01}あったのだ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}そこで干からびた行き倒れが発見され{keep:01}た。{speed:05}{delay}{speed:7F}{nl}全身に{keep:01}は、{speed:03}{delay}{speed:7F}何箇所か殴られるか{nl}ぶつかるかした跡が{keep:01}あったそう{keep:01}だ。{page}とはい{keep:01}え、{speed:03}{delay}{speed:7F}何故ハエが{nl}彼女の皿を{keep:01}選んだのか{keep:01}は、{speed:03}{delay}{speed:7F}{nl}結局謎のまま{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}彼女は霊感が強いのかもしれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}あるい{keep:01}は、{speed:03}{delay}{speed:7F}常連{keep:01}だったからかもしれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}たまた{keep:01}ま、{speed:03}{delay}{speed:7F}でもい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}祟りが理路整然としているとは{nl}限らないか{keep:01}ら。{page}でも私は実のとこ{keep:01}ろ、{speed:03}{delay}{speed:7F}{nl}行き倒れをその隙間に追い{keep:01}込んだの{keep:01}が、{speed:03}{delay}{speed:7F}{nl}実は彼女なのではないかと{keep:01}疑ってい{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY17AITA_02D63",
+   "offset": 11619,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY17AITA_02D7A",
+   "offset": 11642,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

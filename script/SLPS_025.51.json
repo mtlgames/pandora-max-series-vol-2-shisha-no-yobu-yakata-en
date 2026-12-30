@@ -1,0 +1,1910 @@
+{
+ "source": "SLPS_025.51",
+ "entries": [
+  {
+   "id": "SLPS_025_00028",
+   "offset": 40,
+   "size": 14,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 14,
+   "jp": "宝箱処理お助け",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0008C",
+   "offset": 140,
+   "size": 34,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 34,
+   "jp": "オーバーレイファイルの読み込み失敗",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_000FC",
+   "offset": 252,
+   "size": 26,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "disc_title",
+   "max": 26,
+   "jp": "ドラゴンナイツ・グロリアス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_001F8",
+   "offset": 504,
+   "size": 58,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 58,
+   "jp": "見慣れないモードを呼び出そうとしていました。あぶないなぁ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_002A4",
+   "offset": 676,
+   "size": 16,
+   "ptr": [
+    328816
+   ],
+   "codec": "engine",
+   "box": "item",
+   "max": 16,
+   "jp": "消毒用アルコール",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_002B8",
+   "offset": 696,
+   "size": 8,
+   "ptr": [
+    328800
+   ],
+   "codec": "engine",
+   "box": "item",
+   "max": 8,
+   "jp": "小さな鍵",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_002C4",
+   "offset": 708,
+   "size": 18,
+   "ptr": [
+    329060
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 18,
+   "jp": "１日目・３人で出発",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_002D8",
+   "offset": 728,
+   "size": 12,
+   "ptr": [
+    329048
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 12,
+   "jp": "見知らぬ少女",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_002E8",
+   "offset": 744,
+   "size": 20,
+   "ptr": [
+    329044
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "１日目・可奈のパズル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00300",
+   "offset": 768,
+   "size": 16,
+   "ptr": [
+    329040
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 16,
+   "jp": "１日目・神経衰弱",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00314",
+   "offset": 788,
+   "size": 18,
+   "ptr": [
+    329036
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 18,
+   "jp": "１日目・ラストワン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00328",
+   "offset": 808,
+   "size": 22,
+   "ptr": [
+    329032
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 22,
+   "jp": "１日目・植田さんの占い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00340",
+   "offset": 832,
+   "size": 14,
+   "ptr": [
+    329028
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 14,
+   "jp": "序章・時は平安",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00350",
+   "offset": 848,
+   "size": 16,
+   "ptr": [
+    329024
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 16,
+   "jp": "３日目・突入準備",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00364",
+   "offset": 868,
+   "size": 12,
+   "ptr": [
+    329020
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 12,
+   "jp": "３日目・人質",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00374",
+   "offset": 884,
+   "size": 26,
+   "ptr": [
+    329016
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 26,
+   "jp": "３日目・「ひとりで逃げて」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00390",
+   "offset": 912,
+   "size": 20,
+   "ptr": [
+    329012
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "３日目・植田さんの声",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_003A8",
+   "offset": 936,
+   "size": 22,
+   "ptr": [
+    329008
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 22,
+   "jp": "３日目・可奈ちゃん捜索",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_003C0",
+   "offset": 960,
+   "size": 16,
+   "ptr": [
+    329004
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 16,
+   "jp": "３日目・巨木の前",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_003D4",
+   "offset": 980,
+   "size": 18,
+   "ptr": [
+    329000
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 18,
+   "jp": "３日目・射抜かれて",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_003E8",
+   "offset": 1000,
+   "size": 18,
+   "ptr": [
+    328996
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 18,
+   "jp": "３日目・襲撃犯発見",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_003FC",
+   "offset": 1020,
+   "size": 12,
+   "ptr": [
+    328992
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 12,
+   "jp": "３日目・襲撃",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0040C",
+   "offset": 1036,
+   "size": 20,
+   "ptr": [
+    328984,
+    328988
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "３日目・「殺すわよ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00424",
+   "offset": 1060,
+   "size": 18,
+   "ptr": [
+    328980
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 18,
+   "jp": "３日目・消えた死体",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00438",
+   "offset": 1080,
+   "size": 16,
+   "ptr": [
+    328976
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 16,
+   "jp": "３日目・一条さん",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0044C",
+   "offset": 1100,
+   "size": 20,
+   "ptr": [
+    328972
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "３日目・葵さんの部屋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00464",
+   "offset": 1124,
+   "size": 20,
+   "ptr": [
+    328968
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "３日目・葵さんの元へ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0047C",
+   "offset": 1148,
+   "size": 24,
+   "ptr": [
+    328964
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 24,
+   "jp": "３日目・「知りたい…？」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00498",
+   "offset": 1176,
+   "size": 20,
+   "ptr": [
+    328956,
+    328960
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "３日目・佐倉老人死亡",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_004B0",
+   "offset": 1200,
+   "size": 12,
+   "ptr": [
+    328952
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 12,
+   "jp": "３日目・起床",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_004C0",
+   "offset": 1216,
+   "size": 12,
+   "ptr": [
+    328948
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 12,
+   "jp": "２日目・夕食",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_004D0",
+   "offset": 1232,
+   "size": 22,
+   "ptr": [
+    328944
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 22,
+   "jp": "２日目・扉の向こうから",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_004E8",
+   "offset": 1256,
+   "size": 20,
+   "ptr": [
+    328940
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "２日目・神田さん失神",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00500",
+   "offset": 1280,
+   "size": 12,
+   "ptr": [
+    328936
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 12,
+   "jp": "２日目・転倒",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00510",
+   "offset": 1296,
+   "size": 16,
+   "ptr": [
+    328932
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 16,
+   "jp": "２日目・森の捜索",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00524",
+   "offset": 1316,
+   "size": 22,
+   "ptr": [
+    328924,
+    328928
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 22,
+   "jp": "２日目・可奈ちゃん失踪",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0053C",
+   "offset": 1340,
+   "size": 20,
+   "ptr": [
+    328920
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "２日目・捜索場所選択",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00554",
+   "offset": 1364,
+   "size": 22,
+   "ptr": [
+    328916
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 22,
+   "jp": "２日目・神田さんの不安",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0056C",
+   "offset": 1388,
+   "size": 12,
+   "ptr": [
+    328912
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 12,
+   "jp": "２日目・起床",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0057C",
+   "offset": 1404,
+   "size": 14,
+   "ptr": [
+    328908
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 14,
+   "jp": "１日目・夕食後",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0058C",
+   "offset": 1420,
+   "size": 20,
+   "ptr": [
+    328904
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "１日目・神経衰弱終了",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_005A4",
+   "offset": 1444,
+   "size": 12,
+   "ptr": [
+    328900
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 12,
+   "jp": "１日目・夕食",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_005B4",
+   "offset": 1460,
+   "size": 20,
+   "ptr": [
+    328896
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "１日目・隠し階段発見",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_005CC",
+   "offset": 1484,
+   "size": 14,
+   "ptr": [
+    328892
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 14,
+   "jp": "１日目・鍵発見",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_005DC",
+   "offset": 1500,
+   "size": 22,
+   "ptr": [
+    328888
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 22,
+   "jp": "１日目・緒方さんの部屋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_005F4",
+   "offset": 1524,
+   "size": 18,
+   "ptr": [
+    328884
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 18,
+   "jp": "１日目・館探索開始",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00608",
+   "offset": 1544,
+   "size": 14,
+   "ptr": [
+    328880
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 14,
+   "jp": "１日目・夕暮れ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00618",
+   "offset": 1560,
+   "size": 20,
+   "ptr": [
+    328876
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "１日目・謎の老人登場",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00630",
+   "offset": 1584,
+   "size": 14,
+   "ptr": [
+    328872
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 14,
+   "jp": "１日目・館発見",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00640",
+   "offset": 1600,
+   "size": 18,
+   "ptr": [
+    328868
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 18,
+   "jp": "１日目・別荘へ出発",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00654",
+   "offset": 1620,
+   "size": 14,
+   "ptr": [
+    328864,
+    329056
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 14,
+   "jp": "１日目・無人駅",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00664",
+   "offset": 1636,
+   "size": 20,
+   "ptr": [
+    328860,
+    329052
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 20,
+   "jp": "序章・待ち合わせ場所",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0067C",
+   "offset": 1660,
+   "size": 10,
+   "ptr": [
+    328856
+   ],
+   "codec": "engine",
+   "box": "title",
+   "max": 10,
+   "jp": "序章・公園",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00734",
+   "offset": 1844,
+   "size": 24,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 24,
+   "jp": "帰るところはありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00750",
+   "offset": 1872,
+   "size": 25,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 25,
+   "jp": "データが開けなかった！998",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_0076C",
+   "offset": 1900,
+   "size": 52,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 52,
+   "jp": "文章式選択肢をスレッドに追加することに失敗しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_007A4",
+   "offset": 1956,
+   "size": 52,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 52,
+   "jp": "キー連打待ちをスレッドに追加することに失敗しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00A58",
+   "offset": 2648,
+   "size": 10,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 10,
+   "jp": "んなアホな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00A64",
+   "offset": 2660,
+   "size": 24,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 24,
+   "jp": "こんな時になんてことを！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00AB0",
+   "offset": 2736,
+   "size": 16,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 16,
+   "jp": "ミニゲームエラー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00ADC",
+   "offset": 2780,
+   "size": 35,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 35,
+   "jp": "オーバーレイファイルの読み込み失敗a",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00B1C",
+   "offset": 2844,
+   "size": 35,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 35,
+   "jp": "オーバーレイファイルの読み込み失敗b",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_00B6C",
+   "offset": 2924,
+   "size": 42,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 42,
+   "jp": "リプレイにて開けないファイルがありました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A340",
+   "offset": 172864,
+   "size": 14,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 14,
+   "jp": "ＣＯＮＶＥＲＴ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A34F",
+   "offset": 172879,
+   "size": 12,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 12,
+   "jp": "はい{nl}いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A35C",
+   "offset": 172892,
+   "size": 14,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 14,
+   "jp": "読む{nl}読まない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A36B",
+   "offset": 172907,
+   "size": 10,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 10,
+   "jp": "スロット１",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A376",
+   "offset": 172918,
+   "size": 84,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 84,
+   "jp": "パンドラＭＡＸシリーズの{nl}データコンバートを行います{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A3CB",
+   "offset": 173003,
+   "size": 138,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 138,
+   "jp": "ＭＡＸシリーズのデータが入った{nl}メモリーカードをスロットに挿入して{nl}{color:04}○{color:07}ボタンを押してください。{nl}（{color:01}×{color:07}ボタンでキャンセルします）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A456",
+   "offset": 173142,
+   "size": 48,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 48,
+   "jp": "データコンバートを終了して{nl}ゲームを始めますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A487",
+   "offset": 173191,
+   "size": 38,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 38,
+   "jp": "スロット１のメモリーカードを検索中です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A4AE",
+   "offset": 173230,
+   "size": 70,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 70,
+   "jp": "スロット１にメモリーカードがありません{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A4F5",
+   "offset": 173301,
+   "size": 88,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 88,
+   "jp": "スロット１のメモリーカードは{nl}フォーマットされていません{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A54E",
+   "offset": 173390,
+   "size": 88,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 88,
+   "jp": "スロット１のメモリーカードの{nl}データロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A5A7",
+   "offset": 173479,
+   "size": 80,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 80,
+   "jp": "スロット１のメモリーカードに{nl}変換可能なデータを見つけました{nl}データを変換します",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A5F8",
+   "offset": 173560,
+   "size": 96,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 96,
+   "jp": "スロット１のメモリーカードには{nl}変換可能なデータが見つかりません{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A659",
+   "offset": 173657,
+   "size": 64,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 64,
+   "jp": "データの変換を終了しました。{nl}ほかのデータをコンバートしますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A6C4",
+   "offset": 173764,
+   "size": 42,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 42,
+   "jp": "コンバートを行います。{nl}説明を読みますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_2A6EF",
+   "offset": 173807,
+   "size": 328,
+   "ptr": [],
+   "codec": "engine",
+   "box": "convert",
+   "max": 328,
+   "jp": "過去のパンドラＭＡＸシリーズを遊んだ{nl}パンドラＭＡＸシリーズでは、{nl}ゲームの「コンバート」が可能です。{nl}これは、過去にＭＡＸシリーズで{nl}遊んだデータがメモリーカードに{nl}ある場合、それを読み込んで、{nl}パラメータやアイテム、おまけを{nl}より充実させるシステムです。{nl}（元のデータには、影響を与えません）{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_50144",
+   "offset": 328004,
+   "size": 36,
+   "ptr": [
+    327996
+   ],
+   "codec": "engine",
+   "box": "disc",
+   "max": 36,
+   "jp": "{clear}『{string}』{nl}のＤＩＳＣをいれてください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_50169",
+   "offset": 328041,
+   "size": 32,
+   "ptr": [
+    328000
+   ],
+   "codec": "engine",
+   "box": "disc",
+   "max": 32,
+   "jp": "{clear}ＤＩＳＣのチェックをしています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5018A",
+   "offset": 328074,
+   "size": 34,
+   "ptr": [],
+   "codec": "engine",
+   "box": "disc",
+   "max": 34,
+   "jp": "{clear}『{string}』{nl}のＤＩＳＣではありません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_501AD",
+   "offset": 328109,
+   "size": 18,
+   "ptr": [],
+   "codec": "engine",
+   "box": "disc",
+   "max": 18,
+   "jp": "{clear}キャンセルします",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_501C0",
+   "offset": 328128,
+   "size": 26,
+   "ptr": [],
+   "codec": "engine",
+   "box": "disc",
+   "max": 26,
+   "jp": "{clear}データをロードしています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5058A",
+   "offset": 329098,
+   "size": 12,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "disc_title",
+   "max": 12,
+   "jp": "死者の呼ぶ館",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_50714",
+   "offset": 329492,
+   "size": 46,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "save_title",
+   "max": 46,
+   "jp": "死者の呼ぶ館　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_59EA0",
+   "offset": 368288,
+   "size": 8,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 8,
+   "jp": "ＳＡＶＥ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_59EA9",
+   "offset": 368297,
+   "size": 8,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 8,
+   "jp": "ＬＯＡＤ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_59EB2",
+   "offset": 368306,
+   "size": 22,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 22,
+   "jp": "ＳＬＯＴ１{nl}ＳＬＯＴ２",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_59EC9",
+   "offset": 368329,
+   "size": 54,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 54,
+   "jp": "メモリーカードをチェックしています{nl}抜かないでください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_59F00",
+   "offset": 368384,
+   "size": 66,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 66,
+   "jp": "メモリーカードがフォーマットされていません{nl}フォーマットしますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_59F43",
+   "offset": 368451,
+   "size": 76,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 76,
+   "jp": "メモリーカードがフォーマットされていません。{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_59F90",
+   "offset": 368528,
+   "size": 12,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 12,
+   "jp": "はい{nl}いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_59F9D",
+   "offset": 368541,
+   "size": 58,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 58,
+   "jp": "メモリーカードがありません{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_59FD8",
+   "offset": 368600,
+   "size": 62,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 62,
+   "jp": "メモリーカードが交換されました{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A017",
+   "offset": 368663,
+   "size": 58,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 58,
+   "jp": "メモリーカードをフォーマットしています{nl}抜かないでください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A052",
+   "offset": 368722,
+   "size": 92,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 92,
+   "jp": "メモリーカードに空きブロックがありません{nl}１ブロック必要です。{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A0AF",
+   "offset": 368815,
+   "size": 52,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 52,
+   "jp": "メモリーカードにセーブしています{nl}抜かないでください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A0E4",
+   "offset": 368868,
+   "size": 54,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 54,
+   "jp": "メモリーカードからロードしています{nl}抜かないでください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A11B",
+   "offset": 368923,
+   "size": 52,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 52,
+   "jp": "セーブに失敗しました{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A150",
+   "offset": 368976,
+   "size": 52,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 52,
+   "jp": "ロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A185",
+   "offset": 369029,
+   "size": 52,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 52,
+   "jp": "セーブが終了しました{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A1BA",
+   "offset": 369082,
+   "size": 44,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 44,
+   "jp": "ロードしました{nl}このデータでよろしいですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A1E7",
+   "offset": 369127,
+   "size": 52,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 52,
+   "jp": "既にデータが存在します{nl}上書きしてもよろしいですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A21C",
+   "offset": 369180,
+   "size": 66,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 66,
+   "jp": "メモリーカードにデータがありません{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A25F",
+   "offset": 369247,
+   "size": 134,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 134,
+   "jp": "設定を変更しました。{nl}他のセーブデータをロードした場合も、{nl}この設定が優先されるので注意してください。{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A2E6",
+   "offset": 369382,
+   "size": 88,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 88,
+   "jp": "以前の設定を優先したので、{nl}設定はロードしませんでした。{nl}{color:04}○{color:07}ボタンを押してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A33F",
+   "offset": 369471,
+   "size": 44,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 44,
+   "jp": "{string}{nl}{string}{string}{xy:B010}ＴＩＭＥ{decimal:03}：{decimal:02}：{decimal:02}{xy:E800}{decimal:03}回目",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_5A36C",
+   "offset": 369516,
+   "size": 44,
+   "ptr": [],
+   "codec": "engine",
+   "box": "card",
+   "max": 44,
+   "jp": "　このデータの続きを始める{nl}　タイトルに戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_6589C",
+   "offset": 415900,
+   "size": 4,
+   "ptr": [],
+   "codec": "sjis",
+   "box": "system",
+   "max": 4,
+   "jp": "むふ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658B4",
+   "offset": 415924,
+   "size": 6,
+   "ptr": [
+    328672,
+    328776
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 6,
+   "jp": "みどり",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658BC",
+   "offset": 415932,
+   "size": 4,
+   "ptr": [
+    328664,
+    328768
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "家隆",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658C8",
+   "offset": 415944,
+   "size": 4,
+   "ptr": [
+    328656,
+    328760
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "雅経",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658D0",
+   "offset": 415952,
+   "size": 2,
+   "ptr": [
+    328648,
+    328752
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 2,
+   "jp": "聡",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658D4",
+   "offset": 415956,
+   "size": 4,
+   "ptr": [
+    328644,
+    328652,
+    328748,
+    328756
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "佐倉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658DC",
+   "offset": 415964,
+   "size": 2,
+   "ptr": [
+    328640,
+    328744
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 2,
+   "jp": "葵",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658E0",
+   "offset": 415968,
+   "size": 4,
+   "ptr": [
+    328632,
+    328736
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "可奈",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658E8",
+   "offset": 415976,
+   "size": 4,
+   "ptr": [
+    328628,
+    328636,
+    328732,
+    328740
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "緒方",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658F0",
+   "offset": 415984,
+   "size": 4,
+   "ptr": [
+    328624,
+    328728
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "浩二",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_658F8",
+   "offset": 415992,
+   "size": 4,
+   "ptr": [
+    328620,
+    328724
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "神田",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65900",
+   "offset": 416000,
+   "size": 4,
+   "ptr": [
+    328616,
+    328720
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "美沙",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65908",
+   "offset": 416008,
+   "size": 4,
+   "ptr": [
+    328612,
+    328716
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "遠藤",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65910",
+   "offset": 416016,
+   "size": 4,
+   "ptr": [
+    328608,
+    328712
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "直樹",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65918",
+   "offset": 416024,
+   "size": 4,
+   "ptr": [
+    328604,
+    328708
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "植田",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65920",
+   "offset": 416032,
+   "size": 4,
+   "ptr": [
+    328600,
+    328704
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "舞子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65928",
+   "offset": 416040,
+   "size": 4,
+   "ptr": [
+    328596,
+    328700
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "一条",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65930",
+   "offset": 416048,
+   "size": 4,
+   "ptr": [
+    328592,
+    328696
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "省吾",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65938",
+   "offset": 416056,
+   "size": 4,
+   "ptr": [
+    328588,
+    328692
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "秋山",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65940",
+   "offset": 416064,
+   "size": 4,
+   "ptr": [
+    328584,
+    328688
+   ],
+   "codec": "engine",
+   "box": "name",
+   "max": 4,
+   "jp": "圭介",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65948",
+   "offset": 416072,
+   "size": 6,
+   "ptr": [
+    328832
+   ],
+   "codec": "engine",
+   "box": "item",
+   "max": 6,
+   "jp": "マッチ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65950",
+   "offset": 416080,
+   "size": 2,
+   "ptr": [
+    328824
+   ],
+   "codec": "engine",
+   "box": "item",
+   "max": 2,
+   "jp": "斧",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_65954",
+   "offset": 416084,
+   "size": 4,
+   "ptr": [
+    328808
+   ],
+   "codec": "engine",
+   "box": "item",
+   "max": 4,
+   "jp": "お酒",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SLPS_025_6595C",
+   "offset": 416092,
+   "size": 6,
+   "ptr": [
+    328792
+   ],
+   "codec": "engine",
+   "box": "item",
+   "max": 6,
+   "jp": "クルミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

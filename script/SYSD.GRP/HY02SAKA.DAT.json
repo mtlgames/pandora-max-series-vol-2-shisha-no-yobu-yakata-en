@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02SAKA.DAT",
+ "entries": [
+  {
+   "id": "HY02SAKA_02280",
+   "offset": 8832,
+   "size": 1898,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺の名前は{color:06}{keep:01}Ａ{color:07}。{speed:05}{delay}{speed:7F}{nl}Ｋ県のＩ小学校に{keep:01}通っている６年生{keep:01}だ。{page}最{keep:01}近、{speed:03}{delay}{speed:7F}俺らの間{keep:01}で、{speed:03}{delay}{speed:7F}{nl}不思議な現象が起{keep:01}こってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}クラスメイトの仲のよい５人{nl}{color:06}Ｂ{keep:01}君{color:07}、{speed:03}{delay}{speed:7F}{color:06}Ｃ{keep:01}さん{color:07}、{speed:03}{delay}{speed:7F}{color:06}Ｄ{keep:01}君{color:07}、{speed:03}{delay}{speed:7F}{color:06}Ｅ{keep:01}さん{color:07}。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}{keep:01}俺。{page}この５人{keep:01}が、{speed:03}{delay}{speed:7F}なぜか同じ夢を見るの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}も、{speed:03}{delay}{speed:7F}見た夢が何らかの形と{keep:01}なって{nl}現実の世界でも起こ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}はじめは気持ち悪いと{keep:01}思ってた{keep:01}が、{speed:03}{delay}{speed:7F}{nl}最近で{keep:01}は、{speed:03}{delay}{speed:7F}夢の内容を意識して{nl}変える方法を編み出し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}楽しいス{keep:01}クールライフを{keep:01}送ってい{keep:01}る。{page}俺らの成績は{keep:01}トップクラ{keep:01}ス、{speed:03}{delay}{speed:7F}{nl}それにス{keep:01}ポーツ万{keep:01}能。{speed:05}{delay}{speed:7F}{nl}どちらも夢の力で手に入れた力{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}ま{keep:01}あ、{speed:03}{delay}{speed:7F}俺らにかかれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}{keep:01}なん{keep:01}だって思いのま{keep:01}まって事だ{keep:01}な。{page}俺らはつい{keep:01}に、{speed:03}{delay}{speed:7F}{nl}人を殺してみることにし{keep:01}た。{page}そし{keep:01}て、{speed:03}{delay}{speed:7F}Ｆ君が首を吊る夢を{nl}{keep:01}みんなで見{keep:01}たん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}結{keep:01}構、{speed:03}{delay}{speed:7F}リアルな夢{keep:01}だった{keep:01}な。{page}Ｆ君{keep:01}は、{speed:03}{delay}{speed:7F}自分の部屋で首を{keep:01}吊って自殺し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}まさか本当に殺せる{keep:01}なんて{nl}{keep:01}思ってな{keep:01}かったの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:02}ちょっと{keep:02}ショック{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}で{keep:01}も、{speed:03}{delay}{speed:7F}すぐに慣れ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}気に入らない奴がいる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}片っ端から何らかの処分を{nl}与えるように{keep:01}なっ{keep:01}た。{page}で{keep:01}も、{speed:03}{delay}{speed:7F}好き放題{keep:01}やったあとの罰{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ものすごく悲惨なモノ{keep:01}だっ{keep:01}た。{page}ある{keep:01}日、{speed:03}{delay}{speed:7F}仲間割れが起{keep:01}こっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}それぞれに言いたい放題{keep:01}で、{speed:03}{delay}{speed:7F}{nl}結局収まりがつか{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}５人とも不機嫌に{keep:01}帰って{keep:01}いっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺もかなり腹を立てていたけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}結{keep:01}局、{speed:03}{delay}{speed:7F}気の落ち着かないままに{nl}床につい{keep:01}た。{page}その日の夢は悲惨{keep:01}だっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}５人で{keep:01}取っ組み{keep:01}合った結{keep:01}果、{speed:03}{delay}{speed:7F}{nl}学校の屋上から団子状態のまま落下し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}全員{keep:01}死んでしまうという夢{keep:01}だったのだ…{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02SAKA_02A6A",
+   "offset": 10858,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02SAKA_02A81",
+   "offset": 10881,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

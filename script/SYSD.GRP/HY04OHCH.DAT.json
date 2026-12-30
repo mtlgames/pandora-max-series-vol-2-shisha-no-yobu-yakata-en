@@ -1,0 +1,65 @@
+{
+ "source": "SYSD.GRP/HY04OHCH.DAT",
+ "entries": [
+  {
+   "id": "HY04OHCH_022D4",
+   "offset": 8916,
+   "size": 1092,
+   "ptr": [
+    83
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "大学生のご多分に漏れ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}僕{keep:01}も、{speed:03}{delay}{speed:7F}学校の授業{keep:01}なんか{keep:01}そっちのけ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}日夜アルバイトに明け暮れていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}そんなと{keep:01}き、{speed:03}{delay}{speed:7F}自動車部の高橋{pair}（仮{keep:01}名）が{nl}先輩のつてで安い車を{keep:01}買ったと{nl}{keep:01}言ってき{keep:01}たんで{keep:01}す。{page}だいぶ年式も古い車だ{keep:01}し、{speed:03}{delay}{speed:7F}{nl}ぼろぼろだろうとタカをく{keep:01}くって見に{keep:01}行った{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}内装関係が多少くたびれてはいるけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}全く快調そのもので{keep:01}す。{page}早{keep:01}速、{speed:03}{delay}{speed:7F}二人でお披露目ドライブに行きまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}時間を忘れて遊び{keep:01}回っている間に{nl}{keep:01}すっかり夜にな{keep:01}り、{speed:03}{delay}{speed:7F}運転に疲れた高橋を{nl}後部座席{keep:01}に、{speed:03}{delay}{speed:7F}代わりに僕が高橋の家まで{nl}運転することにしまし{keep:01}た。{page}僕は高橋の家を知らな{keep:01}かったの{keep:01}で、{speed:03}{delay}{speed:7F}{nl}高橋に道を聞きつつ進みまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}そこを右{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}その信号を越えて左{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}僕は高橋の言うとおりに{nl}車を走らせていまし{keep:01}た。{page}{pair}「{indent}後は{keep:01}ずっと{keep:01}まっすぐ{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}アクセルを踏み込{keep:01}み、{speed:03}{delay}{speed:7F}車を加速させると{nl}正面に行き止まりの看板{keep:02}が！！{speed:05}{delay}{speed:7F}{nl}瞬間{keep:01}に、{speed:03}{delay}{speed:7F}僕はブ{keep:01}レーキを踏み込みまし{keep:01}た。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04OHCH_0271C",
+   "offset": 10012,
+   "size": 863,
+   "ptr": [
+    128
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{page}車は{keep:01}なんとか看板の前で止まりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その先は工事中の橋{keep:01}で、{speed:03}{delay}{speed:7F}{nl}落ちたらまず命はな{keep:01}かったで{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}{font:01}{pair}「{indent}………{keep:01}チッ……{keep:01}…」{unindent}{font:00}{speed:05}{delay}{speed:7F}{nl}後ろから低い男の声が聞こえまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}お{keep:01}い！何{keep:01}いっ{keep:01}てんだ{keep:03}よ！！」{unindent}{speed:05}{delay}{speed:7F}{nl}と僕は振り向きつつ高橋を怒鳴りまし{keep:01}た。{page}する{keep:01}と、{speed:03}{delay}{speed:7F}高橋は目をこすりながら{nl}{keep:01}キョ{keep:01}トンとした様子{keep:01}で、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}どうし{keep:01}たんだ{keep:01}よ、{speed:03}{delay}{speed:7F}俺{keep:01}なんか{keep:01}言っ{keep:02}た？」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}あ{keep:01}れ？　おまえまさか今まで{keep:01}…」{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}え{keep:01}…？　{keep:01}ずっと寝てたけど{keep:01}…」{unindent}{page}それか{keep:01}ら、{speed:03}{delay}{speed:7F}高橋の運転で{nl}高橋の家まで行きまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}来た道と{speed:04}{delay}{speed:7F}反対の方向へ向けて{keep:01}…。{speed:05}{delay}{speed:7F}{nl}それからすぐに高橋は車を業者に{nl}{keep:01}売ってしまいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その後あの車はどう{keep:01}なったの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}知る由もありま{keep:02}せん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04OHCH_02AFB",
+   "offset": 11003,
+   "size": 19,
+   "ptr": [
+    3375
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY04OHCH_02B12",
+   "offset": 11026,
+   "size": 19,
+   "ptr": [
+    3631
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,3698 @@
+{
+ "source": "SYSD.GRP/SI03_04.DAT",
+ "entries": [
+  {
+   "id": "SI03_04_072D2",
+   "offset": 29394,
+   "size": 20,
+   "ptr": [
+    189
+   ],
+   "codec": "sjis",
+   "box": "title",
+   "max": null,
+   "jp": "３日目・植田さんの声",
+   "dup": "SLPS_025_00390",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0759C",
+   "offset": 30108,
+   "size": 26,
+   "ptr": [
+    3537
+   ],
+   "codec": "sjis",
+   "box": "title",
+   "max": null,
+   "jp": "３日目・「ひとりで逃げて」",
+   "dup": "SLPS_025_00374",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_079FB",
+   "offset": 31227,
+   "size": 12,
+   "ptr": [
+    11563
+   ],
+   "codec": "sjis",
+   "box": "title",
+   "max": null,
+   "jp": "３日目・人質",
+   "dup": "SLPS_025_00364",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08044",
+   "offset": 32836,
+   "size": 81,
+   "ptr": [
+    159
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}腕に{keep:01}しっかりと人形を抱い{keep:01}て、{speed:03}{delay}{speed:7F}{nl}館へ{keep:01}戻っ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08099",
+   "offset": 32921,
+   "size": 82,
+   "ptr": [
+    317
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "？？？{nl}{pair}「{indent}……もう……{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}もうすぐ…………から…………{keep:01}ね」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_080EF",
+   "offset": 33007,
+   "size": 157,
+   "ptr": [
+    349
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "あれ…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}館の中から声が聞こえ{keep:01}る。{waitline}この声は……{wait}植田{keep:01}さん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}{keep:01}いったい何{keep:01}を、{speed:03}{delay}{speed:7F}{nl}ボソボソ話しているのだろ{keep:01}う？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08190",
+   "offset": 33168,
+   "size": 63,
+   "ptr": [
+    548
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…あ{keep:01}れ？{speed:05}{delay}{speed:7F}　誰もいな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}何故だ…{keep:01}…？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_081D3",
+   "offset": 33235,
+   "size": 22,
+   "ptr": [
+    609
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "空耳{keep:01}だったの{keep:01}か？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_081ED",
+   "offset": 33261,
+   "size": 20,
+   "ptr": [
+    630
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "確かに聞こえたはずだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08205",
+   "offset": 33285,
+   "size": 189,
+   "ptr": [
+    670
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…おかし{keep:01}い。{speed:05}{delay}{speed:7F}{nl}確かに声が聞こえたはずだ{keep:01}…。{page}どこか別の部屋に{keep:01}行ったの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}だけ{keep:01}ど、{speed:03}{delay}{speed:7F}ここからすぐ行ける場所{keep:01}で、{speed:03}{delay}{speed:7F}{nl}怪しい場所といえば…{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_082C6",
+   "offset": 33478,
+   "size": 339,
+   "ptr": [
+    825
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "やは{keep:01}り、{speed:03}{delay}{speed:7F}{color:04}開かずの間{color:7F}だ{keep:01}な。{waitline}{pair}『{indent}絶対に近づいてはいけな{keep:01}い』{unindent}{keep:01}と、{speed:03}{delay}{speed:7F}{nl}佐倉老人に約束させられた…この{keep:01}扉。{waitline}だが…その佐倉老人は亡くな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}ここにいるのは俺ひとり{keep:01}…。{speed:05}{delay}{speed:7F}{nl}この扉に近づくことを咎める者{keep:01}は、{speed:03}{delay}{speed:7F}{nl}誰も…いな{keep:01}い。{page}今なら…開けられるかもしれない{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0841D",
+   "offset": 33821,
+   "size": 6,
+   "ptr": [
+    885
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "開ける",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08427",
+   "offset": 33831,
+   "size": 6,
+   "ptr": [
+    906
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "やめる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08431",
+   "offset": 33841,
+   "size": 179,
+   "ptr": [
+    946
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "空耳{keep:01}だったのか{keep:01}…？{waitline}…ここ数{keep:01}日、{speed:03}{delay}{speed:7F}{nl}いろいろなことが起こり過ぎ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}精神的に{keep:01}参っている…{wait}そのせい{keep:01}で、{speed:03}{delay}{speed:7F}{nl}幻聴が聞こえたのかもしれな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_084E8",
+   "offset": 34024,
+   "size": 101,
+   "ptr": [
+    1202
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "今度の{keep:01}は、{speed:03}{delay}{speed:7F}空耳{keep:01}なんか{keep:01}じゃな{keep:01}い！{speed:05}{delay}{speed:7F}{nl}確かに…葵{keep:01}さんの悲鳴{keep:01}だっ{keep:02}た！！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08551",
+   "offset": 34129,
+   "size": 102,
+   "ptr": [
+    1364
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…よ{keep:01}し、{speed:03}{delay}{speed:7F}開けてみよ{keep:01}う。{waitline}俺は扉のノブへ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}おそるおそる…手を伸ばし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_085BB",
+   "offset": 34235,
+   "size": 46,
+   "ptr": [
+    1433
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…………{keep:01}…？{speed:05}{delay}{speed:7F}{nl}何か…聞こえ{keep:01}る。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_085ED",
+   "offset": 34285,
+   "size": 62,
+   "ptr": [
+    1444
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…不気味な音{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}人の声のような気もする…{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0862F",
+   "offset": 34351,
+   "size": 6,
+   "ptr": [
+    1505
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "開ける",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08639",
+   "offset": 34361,
+   "size": 17,
+   "ptr": [
+    1526
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "やは{keep:01}り、やめる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0864E",
+   "offset": 34382,
+   "size": 136,
+   "ptr": [
+    1573
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "………だめ{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}この扉を開けること{keep:01}は、{speed:03}{delay}{speed:7F}{nl}佐倉老人との約束を破ることにな{keep:01}る。{waitline}この扉を開けるのは…やめよ{keep:01}う。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_086DA",
+   "offset": 34522,
+   "size": 71,
+   "ptr": [
+    1728
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺{keep:01}が、{speed:03}{delay}{speed:7F}自分の部屋{keep:01}へ、{speed:03}{delay}{speed:7F}{nl}戻ろうとした瞬間…{keep:01}…！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08725",
+   "offset": 34597,
+   "size": 25,
+   "ptr": [
+    1854
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "今の声は……葵{keep:02}さん{interrobang}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08742",
+   "offset": 34626,
+   "size": 32,
+   "ptr": [
+    1893
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "よ{keep:01}し、{speed:03}{delay}{speed:7F}開ける{keep:01}ぞ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08766",
+   "offset": 34662,
+   "size": 154,
+   "ptr": [
+    1968
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……………………………………………{page}……………………………………………{page}…………だめ{keep:01}だ、{speed:03}{delay}{speed:7F}開かな{keep:01}い。{waitline}今{keep:01}は、{speed:03}{delay}{speed:7F}あきらめるか…{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08804",
+   "offset": 34820,
+   "size": 71,
+   "ptr": [
+    2116
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺{keep:01}が、{speed:03}{delay}{speed:7F}自分の部屋{keep:01}へ、{speed:03}{delay}{speed:7F}{nl}戻ろうとした瞬間…{keep:01}…！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0884F",
+   "offset": 34895,
+   "size": 25,
+   "ptr": [
+    2242
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "今の声は……葵{keep:02}さん{interrobang}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0886C",
+   "offset": 34924,
+   "size": 66,
+   "ptr": [
+    2324
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……その瞬{keep:01}間、{speed:03}{delay}{speed:7F}{nl}俺は弾かれたように駆け出してい{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_088B2",
+   "offset": 34994,
+   "size": 129,
+   "ptr": [
+    2497
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……あ{keep:02}あっ！{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さんの部屋へ続{keep:01}く、{speed:03}{delay}{speed:7F}{nl}階段の扉が開いてい{keep:01}る。{waitline}葵{keep:01}さんの身に何か{keep:01}あったのか{keep:01}…{interrobang}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08937",
+   "offset": 35127,
+   "size": 99,
+   "ptr": [
+    2696
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}開いたままの扉へ駆け{keep:01}寄っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}する{keep:01}と、{speed:03}{delay}{speed:7F}そこには…{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0899E",
+   "offset": 35230,
+   "size": 40,
+   "ptr": [
+    2914
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵{keep:01}さん…{keep:02}…{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_089CA",
+   "offset": 35274,
+   "size": 64,
+   "ptr": [
+    2946
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……そこに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんがうずく{keep:01}まってい{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08A0E",
+   "offset": 35342,
+   "size": 84,
+   "ptr": [
+    3010
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}大丈夫です{keep:01}か？{speed:05}{delay}{speed:7F}{nl}{keep:01}いったい…どうし{keep:01}たんで{keep:02}す？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08A66",
+   "offset": 35430,
+   "size": 96,
+   "ptr": [
+    3060
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}……え{keep:01}え、{speed:03}{delay}{speed:7F}それ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}階段を踏み外してし{keep:01}まって{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08ACA",
+   "offset": 35530,
+   "size": 103,
+   "ptr": [
+    3107
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}立てますか…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}{keep:02}さぁ！{speed:05}{delay}{speed:7F}　{keep:01}しっかりつか{keep:01}まって…{keep:02}…！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08B35",
+   "offset": 35637,
+   "size": 48,
+   "ptr": [
+    3157
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}{keep:01}え、{speed:03}{delay}{speed:7F}ええ…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08B69",
+   "offset": 35689,
+   "size": 167,
+   "ptr": [
+    3189
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…………軽{keep:01}い！{speed:05}{delay}{speed:7F}{nl}見た目より{keep:01}ずっと軽{keep:01}い。{speed:05}{delay}{speed:7F}{nl}強く抱きしめた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}折れてしまいそうな程に…{keep:01}…。{waitline}{keep:01}なんて……華奢な身体だろう{keep:01}か。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08C14",
+   "offset": 35860,
+   "size": 65,
+   "ptr": [
+    3253
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}お部屋ま{keep:01}で、{speed:03}{delay}{speed:7F}お送りま{keep:01}しょ{keep:01}う」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08C59",
+   "offset": 35929,
+   "size": 109,
+   "ptr": [
+    3303
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}いい{keep:01}え、{speed:03}{delay}{speed:7F}いい{keep:01}え、{speed:03}{delay}{speed:7F}{nl}{keep:01}私、{speed:03}{delay}{speed:7F}大切な話が{keep:01}あって来ました{keep:01}の」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08CCA",
+   "offset": 36042,
+   "size": 104,
+   "ptr": [
+    3350
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}だった{keep:01}ら、{speed:03}{delay}{speed:7F}俺の部屋へ行きます{keep:01}か？{speed:05}{delay}{speed:7F}{nl}ここの隣りですから{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08D36",
+   "offset": 36150,
+   "size": 81,
+   "ptr": [
+    3400
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}…え{keep:01}え、{speed:03}{delay}{speed:7F}{nl}すみま{keep:02}せん、{speed:03}{delay}{speed:7F}{family:00}{keep:01}さん{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08D8B",
+   "offset": 36235,
+   "size": 60,
+   "ptr": [
+    3856
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…それ{keep:01}で、{speed:03}{delay}{speed:7F}話というの{keep:02}は？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08DCB",
+   "offset": 36299,
+   "size": 76,
+   "ptr": [
+    3906
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}…今す{keep:01}ぐ、{speed:03}{delay}{speed:7F}{nl}あなたひとりで逃げてくださ{keep:01}い」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08E1B",
+   "offset": 36379,
+   "size": 33,
+   "ptr": [
+    3953
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}え…{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08E40",
+   "offset": 36416,
+   "size": 163,
+   "ptr": [
+    4003
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}私に残された時間はあとわずか{keep:01}…。{speed:05}{delay}{speed:7F}{nl}今なら…あなたひとりだけな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}なんとか逃がすことができま{keep:01}す。{waitline}だから……{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08EE7",
+   "offset": 36583,
+   "size": 134,
+   "ptr": [
+    4035
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "葵{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}すがるような…{keep:01}…、{speed:03}{delay}{speed:7F}{nl}何かを訴えかけるような視線{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}じっと俺の顔を見つめてい{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08F71",
+   "offset": 36721,
+   "size": 108,
+   "ptr": [
+    4067
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}…{family:00}{keep:02}さん、{speed:03}{delay}{speed:7F}{nl}手遅れにならぬうち{keep:01}に、{speed:03}{delay}{speed:7F}{nl}この館からお逃げくださ{keep:01}い」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08FE1",
+   "offset": 36833,
+   "size": 6,
+   "ptr": [
+    4182
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "逃げる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08FEB",
+   "offset": 36843,
+   "size": 8,
+   "ptr": [
+    4203
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "逃げない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_08FF7",
+   "offset": 36855,
+   "size": 87,
+   "ptr": [
+    4326
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}だめで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}逃げるわけには行きま{keep:02}せん」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09052",
+   "offset": 36946,
+   "size": 219,
+   "ptr": [
+    4376
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}……{keep:01}私、{speed:03}{delay}{speed:7F}{nl}あなたを死なせたくありま{keep:02}せん。{waitline}そして…{wait}あなたが助かるに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}この館から逃げるし{keep:01}か、{speed:03}{delay}{speed:7F}{nl}方法がないので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}お願{keep:01}い、{speed:03}{delay}{speed:7F}逃げて{keep:02}…！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09131",
+   "offset": 37169,
+   "size": 6,
+   "ptr": [
+    4491
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "逃げる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0913B",
+   "offset": 37179,
+   "size": 8,
+   "ptr": [
+    4512
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "逃げない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09147",
+   "offset": 37191,
+   "size": 119,
+   "ptr": [
+    4635
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…わかりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}あなたがそこまで言うのな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}俺は…逃げることにしま{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_091C2",
+   "offset": 37314,
+   "size": 45,
+   "ptr": [
+    4685
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}ありがとうございま{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_091F3",
+   "offset": 37363,
+   "size": 59,
+   "ptr": [
+    4732
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}ただ…最後に１つだけ教えてくださ{keep:01}い」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09232",
+   "offset": 37426,
+   "size": 47,
+   "ptr": [
+    4782
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}{keep:01}なんで{keep:01}しょう{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09265",
+   "offset": 37477,
+   "size": 86,
+   "ptr": [
+    4829
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}あなたは何{keep:01}故、{speed:03}{delay}{speed:7F}俺だけを…{nl}逃がしてくれるのです{keep:02}か？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_092BF",
+   "offset": 37567,
+   "size": 102,
+   "ptr": [
+    4879
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}…………それは…{nl}あなた{keep:01}が、{speed:03}{delay}{speed:7F}私の大事な……{nl}………運命の人だから{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09329",
+   "offset": 37673,
+   "size": 174,
+   "ptr": [
+    4926
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}それ{keep:01}は、{speed:03}{delay}{speed:7F}どういう意味{keep:01}なんで{keep:01}す{interrobang}{speed:05}{delay}{speed:7F}{nl}あなたは{keep:01}ずっ{keep:01}と、{speed:03}{delay}{speed:7F}何かを隠してい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺は…あなたの何{keep:01}なんです{keep:02}か{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_093DB",
+   "offset": 37851,
+   "size": 85,
+   "ptr": [
+    4996
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}もう…時間がありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}さ{keep:01}あ、{speed:03}{delay}{speed:7F}早{keep:02}く！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09434",
+   "offset": 37940,
+   "size": 36,
+   "ptr": [
+    5043
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵{keep:01}さん{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0945C",
+   "offset": 37980,
+   "size": 43,
+   "ptr": [
+    5093
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}……………早{keep:03}く！！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0948B",
+   "offset": 38027,
+   "size": 96,
+   "ptr": [
+    5134
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "その悲痛な叫び声{keep:01}に、{speed:03}{delay}{speed:7F}俺はもうこれ以上{nl}葵{keep:01}さんの前にいることが出来な{keep:01}かっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_094EF",
+   "offset": 38127,
+   "size": 25,
+   "ptr": [
+    5209
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺は部屋を飛び出{keep:01}し、{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0950C",
+   "offset": 38156,
+   "size": 21,
+   "ptr": [
+    5270
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "階段を駆け下{keep:01}り、{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09525",
+   "offset": 38181,
+   "size": 23,
+   "ptr": [
+    5381
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "館を後にした…{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09540",
+   "offset": 38208,
+   "size": 307,
+   "ptr": [
+    5518
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "森へ{keep:01}入って{keep:01}も、{speed:03}{delay}{speed:7F}俺は走り続け{keep:01}た。{waitline}全て{keep:01}は、{speed:03}{delay}{speed:7F}この森に踏み{keep:01}込んでし{keep:01}まった{nl}時に始{keep:01}まったの{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}俺達を迷わ{keep:01}せ、{speed:03}{delay}{speed:7F}{nl}あの館へと導いた迷いの森{keep:01}…。{waitline}俺は走り抜けたその先{keep:01}に、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんのいる館があることを{nl}一{keep:01}瞬、{speed:03}{delay}{speed:7F}期待してし{keep:01}まっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09677",
+   "offset": 38519,
+   "size": 141,
+   "ptr": [
+    5552
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……………だ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}気がついた時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}俺は森の外に{keep:01}立ってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}振り返ると……………{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09708",
+   "offset": 38664,
+   "size": 39,
+   "ptr": [
+    5767
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "森の中の…森の中の館が燃えてい{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09733",
+   "offset": 38707,
+   "size": 822,
+   "ptr": [
+    5810
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "誰が…何のために{keep:01}…？{speed:05}{delay}{speed:7F}{nl}もしかし{keep:01}て、{speed:03}{delay}{speed:7F}葵{keep:01}さんが自ら……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}結{keep:01}局、{speed:03}{delay}{speed:7F}俺は葵{keep:01}さんのことを{nl}何ひとつとして知ることが出来な{keep:01}かっ{keep:01}た。{waitline}断片的な謎のイ{keep:01}メージ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}葵{keep:01}さんの悲痛な叫び声{keep:01}…。{speed:05}{delay}{speed:7F}{nl}それだけが俺の思い出として{nl}いつまでも{keep:01}残っ{keep:01}た。{page}２泊３日の別荘体験ツ{keep:02}アー。{speed:05}{delay}{speed:7F}{nl}これがそのすべてであ{keep:01}る。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}この事件以{keep:01}来、{speed:03}{delay}{speed:7F}会社も辞めて{nl}別の職に就い{keep:01}た。{speed:05}{delay}{speed:7F}それでも時{keep:01}々、{speed:03}{delay}{speed:7F}{nl}あの不思議な夢を見ることがあ{keep:01}る。{page}そし{keep:01}て、{speed:03}{delay}{speed:7F}葵{keep:01}さんの顔だけは{keep:01}はっきりと{nl}記憶に残り今でも忘れることは{nl}できな{keep:01}い。{speed:05}{delay}{speed:7F}いつ{keep:01}か、{speed:03}{delay}{speed:7F}どこかで彼女に{nl}出会えそうな気がしてならな{keep:01}い。{waitline}俺は今日も街の雑踏の{keep:01}中、{speed:03}{delay}{speed:7F}葵{keep:01}さんに{nl}似た顔を気づかぬうちに探しているの{nl}{keep:01}だった{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09A6D",
+   "offset": 39533,
+   "size": 207,
+   "ptr": [
+    5916
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……やは{keep:01}り、{speed:03}{delay}{speed:7F}だめで{keep:01}す。{waitline}大切なお客様を残し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺ひとりだ{keep:01}け、{speed:03}{delay}{speed:7F}{nl}逃げるわけには行きま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}逃げる時{keep:01}は、{speed:03}{delay}{speed:7F}全員一緒でないと…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09B40",
+   "offset": 39744,
+   "size": 128,
+   "ptr": [
+    5966
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}それは…{wait}できま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}あなただけ{keep:01}なんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}私が…{wait}逃がしてあげられるのは{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09BC4",
+   "offset": 39876,
+   "size": 43,
+   "ptr": [
+    6013
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}俺ひとりだけ…{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09BF3",
+   "offset": 39923,
+   "size": 235,
+   "ptr": [
+    6063
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}明日の朝{keep:01}を、{speed:03}{delay}{speed:7F}{nl}館の中で迎えてはいけま{keep:02}せん。{waitline}早く逃げない{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{speed:03}あなたも…{speed:7F}聡{keep:01}さんのように……{keep:01}…。{waitline}{keep:01}私、{speed:03}{delay}{speed:7F}{keep:01}そんなの耐えられま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}お願いです…逃げて…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09CE2",
+   "offset": 40162,
+   "size": 100,
+   "ptr": [
+    6095
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……明日の{keep:01}朝、{speed:03}{delay}{speed:7F}{nl}俺は{keep:01}死んでしまうというの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}佐倉老人と同じように{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09D4A",
+   "offset": 40266,
+   "size": 74,
+   "ptr": [
+    6127
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}早くお逃げくださ{keep:01}い！{speed:05}{delay}{speed:7F}{nl}{family:00}{keep:01}さん{keep:03}…！！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09D98",
+   "offset": 40344,
+   "size": 14,
+   "ptr": [
+    6242
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "ひとりで逃げる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09DAA",
+   "offset": 40362,
+   "size": 16,
+   "ptr": [
+    6263
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "葵を連れて逃げる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09DBE",
+   "offset": 40382,
+   "size": 23,
+   "ptr": [
+    6284
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}みんなを連れて逃げる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09DD9",
+   "offset": 40409,
+   "size": 174,
+   "ptr": [
+    6474
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…わかりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}この館から脱出しま{keep:01}しょ{keep:01}う。{waitline}だけ{keep:01}ど、{speed:03}{delay}{speed:7F}俺ひとり{keep:01}じゃありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}他の皆{keep:01}さんも一緒に…で{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09E8B",
+   "offset": 40587,
+   "size": 55,
+   "ptr": [
+    6524
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}{family:00}{keep:02}さん、{speed:03}{delay}{speed:7F}それは…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09EC6",
+   "offset": 40646,
+   "size": 163,
+   "ptr": [
+    6571
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}もしここで{keep:01}…、{speed:03}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}ひとりで逃げたりした{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}きっと後悔しま{keep:01}す。{waitline}最後まで手を尽くしま{keep:01}しょ{keep:02}う。」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09F6D",
+   "offset": 40813,
+   "size": 43,
+   "ptr": [
+    6621
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}……………………{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_09F9C",
+   "offset": 40860,
+   "size": 108,
+   "ptr": [
+    6668
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…そし{keep:01}て、{speed:03}{delay}{speed:7F}{wait}葵{keep:02}さん。{speed:05}{delay}{speed:7F}{nl}逃げる時{keep:01}は、{speed:03}{delay}{speed:7F}あなたも一緒で{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A00C",
+   "offset": 40972,
+   "size": 130,
+   "ptr": [
+    6893
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女{nl}{pair}「{indent}雅経様{keep:01}…！{waitline}あなた様ひとりでお逃げくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}我は女子なれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}足手まといになりもう{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A092",
+   "offset": 41106,
+   "size": 155,
+   "ptr": [
+    6940
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "男{nl}{pair}「{indent}何を言う…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}そなたを残{keep:01}し、{speed:03}{delay}{speed:7F}{nl}ひとり逃げて何にな{keep:01}る？{waitline}この身ひとつなら{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}逃げようなどとは思わ{keep:01}ぬ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A131",
+   "offset": 41265,
+   "size": 27,
+   "ptr": [
+    6990
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女{nl}{pair}「{indent}雅経様{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A150",
+   "offset": 41296,
+   "size": 64,
+   "ptr": [
+    7126
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}…私のこと{keep:01}は、{speed:03}{delay}{speed:7F}心配いりま{keep:02}せん」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A194",
+   "offset": 41364,
+   "size": 193,
+   "ptr": [
+    7173
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}何を{keep:01}言ってい{keep:01}るんで{keep:01}す！{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さん……{wait}あな{keep:01}た、{speed:03}{delay}{speed:7F}ひとり{keep:01}ぼっちに{nl}{keep:01}なってしまう{keep:01}じゃないです{keep:01}か。{waitline}それなのに…心配いらない{keep:01}なんて{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A259",
+   "offset": 41561,
+   "size": 39,
+   "ptr": [
+    7223
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}{family:00}{keep:01}さん…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A284",
+   "offset": 41604,
+   "size": 204,
+   "ptr": [
+    7270
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}今は……{keep:01}こんなことを言う時では{nl}ないのかもしれない……でも{keep:01}…。{waitline}葵{keep:01}さん……{wait}あなたさえよ{keep:01}かった{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}俺と{wait}一緒に来てくれま{keep:01}せん{keep:01}か？{waitline}俺は…あなたと…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A354",
+   "offset": 41812,
+   "size": 230,
+   "ptr": [
+    7476
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "男{nl}{pair}「{indent}巫女{keep:01}よ、{speed:03}{delay}{speed:7F}{nl}我{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}もっとそなたと共にいた{keep:01}い。{waitline}…そなた{keep:01}が、{speed:03}{delay}{speed:7F}{nl}夢占でしか見たことがないとい{keep:01}う、{speed:03}{delay}{speed:7F}{nl}この洞窟の外に広がる現世{keep:01}を、{speed:03}{delay}{speed:7F}{nl}心行くまで見せてやりたいの{keep:01}だ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A43E",
+   "offset": 42046,
+   "size": 27,
+   "ptr": [
+    7526
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女{nl}{pair}「{indent}雅経様{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A45D",
+   "offset": 42077,
+   "size": 27,
+   "ptr": [
+    7573
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "男{nl}{pair}「{indent}巫女よ{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A47C",
+   "offset": 42108,
+   "size": 83,
+   "ptr": [
+    7623
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女{nl}{pair}「{indent}真の名でお呼びくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}……{pair}『{indent}{keep:01}葵』{unindent}と……{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A4D3",
+   "offset": 42195,
+   "size": 38,
+   "ptr": [
+    7817
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵{keep:01}さん…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A4FD",
+   "offset": 42237,
+   "size": 117,
+   "ptr": [
+    7893
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}…わかりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}どこまでやれるかわかりま{keep:01}せんが…{nl}……{keep:01}やってみま{keep:01}しょ{keep:01}う」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A576",
+   "offset": 42358,
+   "size": 40,
+   "ptr": [
+    7940
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}それ{keep:01}じゃあ{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A5A2",
+   "offset": 42402,
+   "size": 46,
+   "ptr": [
+    8182
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "部屋の扉{keep:01}が、{speed:03}{delay}{speed:7F}乱暴に開けられ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A5D4",
+   "offset": 42452,
+   "size": 118,
+   "ptr": [
+    8321
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "驚いて振り返る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこに{keep:01}は、{speed:03}{delay}{speed:7F}恐ろしい形相をし{keep:01}た、{speed:03}{delay}{speed:7F}{nl}一条{keep:01}さんが{keep:01}立ってい{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A64E",
+   "offset": 42574,
+   "size": 62,
+   "ptr": [
+    8353
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}マイが……{wait}いなく{keep:01}なった………{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A690",
+   "offset": 42640,
+   "size": 70,
+   "ptr": [
+    8400
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}えっ…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さんが…{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A6DA",
+   "offset": 42714,
+   "size": 137,
+   "ptr": [
+    8498
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}バック{keep:01}レん{keep:01}じゃ{keep:02}ねぇ！{speed:05}{delay}{speed:7F}{nl}お{keep:01}い、{speed:03}{delay}{speed:7F}{given:00}！{speed:05}{delay}{speed:7F}{nl}テ{keep:01}メーがマイを隠し{keep:01}たんだ{keep:03}ろっ！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A767",
+   "offset": 42855,
+   "size": 35,
+   "ptr": [
+    8545
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}俺が…{keep:02}…{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A78E",
+   "offset": 42894,
+   "size": 88,
+   "ptr": [
+    8647
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}わかりまし{keep:01}た。{speed:05}{delay}{speed:7F}逃げま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}ただし{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A7EA",
+   "offset": 42986,
+   "size": 35,
+   "ptr": [
+    8697
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}ただし{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A811",
+   "offset": 43025,
+   "size": 43,
+   "ptr": [
+    8744
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}あなたも一緒で{keep:02}す！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A840",
+   "offset": 43072,
+   "size": 33,
+   "ptr": [
+    8794
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{keep:05}{indent}！！！！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A865",
+   "offset": 43109,
+   "size": 130,
+   "ptr": [
+    9019
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女{nl}{pair}「{indent}雅経様{keep:01}…！{waitline}あなた様ひとりでお逃げくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}我は女子なれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}足手まといになりもう{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A8EB",
+   "offset": 43243,
+   "size": 155,
+   "ptr": [
+    9066
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "男{nl}{pair}「{indent}何を言う…{keep:01}…！{speed:05}{delay}{speed:7F}{nl}そなたを残{keep:01}し、{speed:03}{delay}{speed:7F}{nl}ひとり逃げて何にな{keep:01}る？{waitline}この身ひとつなら{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}逃げようなどとは思わ{keep:01}ぬ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A98A",
+   "offset": 43402,
+   "size": 27,
+   "ptr": [
+    9116
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女{nl}{pair}「{indent}雅経様{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A9A9",
+   "offset": 43433,
+   "size": 64,
+   "ptr": [
+    9252
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}…私のこと{keep:01}は、{speed:03}{delay}{speed:7F}心配いりま{keep:02}せん」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0A9ED",
+   "offset": 43501,
+   "size": 201,
+   "ptr": [
+    9299
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}何を{keep:01}言ってい{keep:01}るんで{keep:01}す！{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さん……{wait}あな{keep:01}た、{speed:03}{delay}{speed:7F}ひとり{keep:01}ぼっちに{nl}{keep:01}なってしまう{keep:01}じゃないです{keep:01}か。{speed:05}{delay}{speed:7F}{nl}それなのに…心配いらない{keep:01}なんて{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0AABA",
+   "offset": 43706,
+   "size": 39,
+   "ptr": [
+    9349
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}{family:00}{keep:01}さん…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0AAE5",
+   "offset": 43749,
+   "size": 204,
+   "ptr": [
+    9396
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}今は……{keep:01}こんなことを言う時では{nl}ないのかもしれない……でも{keep:01}…。{waitline}葵{keep:01}さん……{wait}あなたさえよ{keep:01}かった{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}俺と{wait}一緒に来てくれま{keep:01}せん{keep:01}か？{waitline}俺は…あなたと…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0ABB5",
+   "offset": 43957,
+   "size": 230,
+   "ptr": [
+    9568
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "男{nl}{pair}「{indent}巫女{keep:01}よ、{speed:03}{delay}{speed:7F}{nl}我{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}もっとそなたと共にいた{keep:01}い。{waitline}…そなた{keep:01}が、{speed:03}{delay}{speed:7F}{nl}夢占でしか見たことがないとい{keep:01}う、{speed:03}{delay}{speed:7F}{nl}この洞窟の外に広がる現世{keep:01}を、{speed:03}{delay}{speed:7F}{nl}心行くまで見せてやりたいの{keep:01}だ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0AC9F",
+   "offset": 44191,
+   "size": 27,
+   "ptr": [
+    9618
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女{nl}{pair}「{indent}雅経様{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0ACBE",
+   "offset": 44222,
+   "size": 27,
+   "ptr": [
+    9665
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "男{nl}{pair}「{indent}巫女よ{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0ACDD",
+   "offset": 44253,
+   "size": 83,
+   "ptr": [
+    9715
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女{nl}{pair}「{indent}真の名でお呼びくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}……{pair}『{indent}{keep:01}葵』{unindent}と……{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0AD34",
+   "offset": 44340,
+   "size": 38,
+   "ptr": [
+    9887
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵{keep:01}さん…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0AD5E",
+   "offset": 44382,
+   "size": 117,
+   "ptr": [
+    9965
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}…わかりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}どこまでやれるかわかりま{keep:01}せんが…{nl}……{keep:01}やってみま{keep:01}しょ{keep:01}う」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0ADD7",
+   "offset": 44503,
+   "size": 135,
+   "ptr": [
+    10012
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}よ{keep:01}し、{speed:03}{delay}{speed:7F}そうと決まれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}グズグズする時間はありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}急いで逃げま{keep:01}しょ{keep:01}う」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0AE62",
+   "offset": 44642,
+   "size": 268,
+   "ptr": [
+    10203
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺は葵{keep:01}さんの手を取{keep:01}り、{speed:03}{delay}{speed:7F}{nl}部屋の扉を開け{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…辺りには誰もいな{keep:01}い。{waitline}お客様を置いて逃げる{keep:01}なんて…{nl}俺は営業{keep:01}マン失格{keep:01}だ。{waitline}で{keep:01}も、{speed:03}{delay}{speed:7F}それでもい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}俺はすべてを捨ててで{keep:01}も、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんと一緒にいた{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0AF72",
+   "offset": 44914,
+   "size": 140,
+   "ptr": [
+    10235
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}俺が必{keep:01}ず、{speed:03}{delay}{speed:7F}あなたを助けて見せま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}だからそれまでの{keep:01}間、{speed:03}{delay}{speed:7F}{nl}少し我慢していてくださ{keep:01}い」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B002",
+   "offset": 45058,
+   "size": 39,
+   "ptr": [
+    10246
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}……………は{keep:01}い」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B02D",
+   "offset": 45101,
+   "size": 173,
+   "ptr": [
+    10278
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺が抱き上げる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんは恥ずかしそうにうつむい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}小さくそう答え{keep:01}た。{waitline}…さ{keep:01}あ、{speed:03}{delay}{speed:7F}早く{keep:01}こんなところから{nl}逃げ出さなければ{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B0DE",
+   "offset": 45278,
+   "size": 198,
+   "ptr": [
+    10382
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}腕に抱いた葵{keep:01}さんをかばいなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}急いで階段を駆け下り{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼女{keep:01}を、{speed:03}{delay}{speed:7F}無事に外の世界へ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}た{keep:01}だ、{speed:03}{delay}{speed:7F}それだけのために…{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B1A8",
+   "offset": 45480,
+   "size": 40,
+   "ptr": [
+    10535
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "玄関{keep:01}ホールにも他の人の姿はな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B1D4",
+   "offset": 45524,
+   "size": 85,
+   "ptr": [
+    10567
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵{keep:02}さん、{speed:03}{delay}{speed:7F}外へ出ます{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}…いいです{keep:02}ね？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B22D",
+   "offset": 45613,
+   "size": 111,
+   "ptr": [
+    10599
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "葵{keep:01}さんが小さくうなず{keep:01}き、{speed:03}{delay}{speed:7F}{nl}俺が扉のノブ{keep:01}に、{speed:03}{delay}{speed:7F}手をかけようとした{nl}その時{keep:01}だっ{keep:02}た！！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B2A0",
+   "offset": 45728,
+   "size": 46,
+   "ptr": [
+    10713
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "玄関の扉{keep:01}が、{speed:03}{delay}{speed:7F}乱暴に開けられ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B2D2",
+   "offset": 45778,
+   "size": 162,
+   "ptr": [
+    10852
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "扉の向こうに{keep:01}は、{speed:03}{delay}{speed:7F}恐ろしい形相をした{nl}一条{keep:01}さんが{keep:01}立ってい{keep:01}た。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}葵{keep:01}さんを下ろ{keep:01}し、{speed:03}{delay}{speed:7F}{nl}一条{keep:01}さんに向き{keep:01}直っ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B378",
+   "offset": 45944,
+   "size": 62,
+   "ptr": [
+    10884
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}マイが……{wait}いなく{keep:01}なった………{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B3BA",
+   "offset": 46010,
+   "size": 70,
+   "ptr": [
+    10931
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}えっ…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さんが…{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B404",
+   "offset": 46084,
+   "size": 137,
+   "ptr": [
+    11029
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}バック{keep:01}レん{keep:01}じゃ{keep:02}ねぇ！{speed:05}{delay}{speed:7F}{nl}お{keep:01}い、{speed:03}{delay}{speed:7F}{given:00}！{speed:05}{delay}{speed:7F}{nl}テ{keep:01}メーがマイを隠し{keep:01}たんだ{keep:03}ろっ！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B491",
+   "offset": 46225,
+   "size": 35,
+   "ptr": [
+    11076
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}俺が…{keep:02}…{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B4B8",
+   "offset": 46264,
+   "size": 273,
+   "ptr": [
+    11164
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}…んだ{keep:02}とぉ{interrobang}{speed:05}{delay}{speed:7F}{nl}テ{keep:01}メー{keep:01}が、{speed:03}{delay}{speed:7F}隠したに決{keep:01}まっ{keep:01}てん{keep:01}だ！{waitline}テ{keep:02}メー、{speed:03}{delay}{speed:7F}何かあるとす{keep:01}ぐ、{speed:03}{delay}{speed:7F}{nl}マイに色目{keep:01}使ってた{keep:01}じゃ{keep:01}ねぇ{keep:01}か！{waitline}俺が知らないとでも{keep:01}思った{keep:01}か{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}さぁ……マイを出せ{keep:02}よ！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B5CD",
+   "offset": 46541,
+   "size": 342,
+   "ptr": [
+    11221
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}…んだ{keep:02}とぉ{interrobang}{speed:05}{delay}{speed:7F}{nl}テ{keep:01}メー{keep:01}が、{speed:03}{delay}{speed:7F}隠したに決{keep:01}まっ{keep:01}てん{keep:01}だ！{waitline}テ{keep:02}メー、{speed:03}{delay}{speed:7F}何かあるとす{keep:01}ぐ、{speed:03}{delay}{speed:7F}{nl}俺の機嫌を{keep:01}伺ってただろう{keep:02}がっ！{waitline}あ{keep:01}りゃ{keep:01}あ、{speed:03}{delay}{speed:7F}マイに近づくための口実{nl}{keep:01}だっ{keep:01}たんだよ{keep:01}な？{waitline}俺が知らないとでも{keep:01}思った{keep:01}か{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}さぁ……マイを出せ{keep:02}よ！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B727",
+   "offset": 46887,
+   "size": 37,
+   "ptr": [
+    11275
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}知りま{keep:03}せん！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B750",
+   "offset": 46928,
+   "size": 104,
+   "ptr": [
+    11358
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}ウル{keep:03}セェ！！{nl}早{keep:01}く、{speed:03}{delay}{speed:7F}マイを出せ{keep:01}…！{speed:05}{delay}{speed:7F}{nl}さもないと……{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B7BC",
+   "offset": 47036,
+   "size": 48,
+   "ptr": [
+    11556
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……し{keep:01}まっ{keep:01}た、{speed:03}{delay}{speed:7F}葵{keep:01}さん{keep:02}がっ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B7F0",
+   "offset": 47088,
+   "size": 126,
+   "ptr": [
+    11948
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条{keep:01}さん……い{keep:01}や、{speed:03}{delay}{speed:7F}一条{keep:01}は、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんを人質に取{keep:01}り、{speed:03}{delay}{speed:7F}{nl}その首筋に刃物を突きつけてい{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B872",
+   "offset": 47218,
+   "size": 157,
+   "ptr": [
+    12033
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}さぁ{keep:01}…！{speed:05}{delay}{speed:7F}{nl}これなら話す気に{keep:01}なっただろ{keep:01}う！{speed:05}{delay}{speed:7F}{nl}早{keep:01}く、{speed:03}{delay}{speed:7F}マイを出せ{keep:01}…！{waitline}マイを…どこに隠し{keep:03}たっ{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0B913",
+   "offset": 47379,
+   "size": 277,
+   "ptr": [
+    12065
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……だめ{keep:01}だ！{speed:05}{delay}{speed:7F}{nl}一条の目を見ればわかる……{keep:01}…。{waitline}{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}今、{speed:03}{delay}{speed:7F}俺が何を{keep:01}言っても{nl}聞き入れてくれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}このまま{keep:01}じゃ…葵{keep:01}さん{keep:03}がっ！！{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}どうすればい{keep:01}いんだ{keep:01}…{interrobang}{waitline}…………………………そう{keep:01}だ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BA2C",
+   "offset": 47660,
+   "size": 41,
+   "ptr": [
+    12129
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…わかりました{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BA59",
+   "offset": 47705,
+   "size": 50,
+   "ptr": [
+    12179
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}よし…それでい{keep:01}いん{keep:01}だ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BA8F",
+   "offset": 47759,
+   "size": 173,
+   "ptr": [
+    12226
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…その代わ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}ひとつだけ条件がありま{keep:01}す。{waitline}…葵{keep:01}さんを放してくださ{keep:01}い。{waitline}……でなけれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}俺は一言も{keep:01}しゃべりま{keep:02}せん」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BB40",
+   "offset": 47936,
+   "size": 99,
+   "ptr": [
+    12301
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}…いいだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}だけ{keep:01}ど、{speed:03}{delay}{speed:7F}こいつを解放するの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BBA7",
+   "offset": 48039,
+   "size": 42,
+   "ptr": [
+    12337
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "テ{keep:01}メーが{keep:01}しゃ{keep:01}べってから{keep:01}だ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BBD5",
+   "offset": 48085,
+   "size": 44,
+   "ptr": [
+    12369
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……ク{keep:02}ソッ！{speed:05}{delay}{speed:7F}{nl}だめか……{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BC05",
+   "offset": 48133,
+   "size": 104,
+   "ptr": [
+    12454
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:02}さぁ、{speed:03}{delay}{speed:7F}早くマイを出せ{keep:01}…！{speed:05}{delay}{speed:7F}{nl}マイを…どこに隠し{keep:01}たん{keep:02}だ{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BC71",
+   "offset": 48241,
+   "size": 42,
+   "ptr": [
+    12501
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}植田{keep:01}さんは…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BC9F",
+   "offset": 48287,
+   "size": 16,
+   "ptr": [
+    12572
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "開かずの間にいる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BCB3",
+   "offset": 48307,
+   "size": 28,
+   "ptr": [
+    12593
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "ダイ{keep:01}ニング{keep:01}ルームにいる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BCD3",
+   "offset": 48339,
+   "size": 64,
+   "ptr": [
+    12701
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}植田{keep:01}さんは{color:04}開かずの間{color:7F}にいま{keep:02}す！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BD17",
+   "offset": 48407,
+   "size": 134,
+   "ptr": [
+    12733
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}とっさ{keep:01}に、{speed:03}{delay}{speed:7F}俺は{keep:01}叫ん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さんがいるとしたら…{nl}あそこしかな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}そんな気がし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BDA1",
+   "offset": 48545,
+   "size": 53,
+   "ptr": [
+    12857
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{color:04}開かずの間{color:7F}だと…{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BDDA",
+   "offset": 48602,
+   "size": 84,
+   "ptr": [
+    12904
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}え{keep:01}え。{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}あそこにいま{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BE32",
+   "offset": 48690,
+   "size": 41,
+   "ptr": [
+    12979
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}よし……行く{keep:01}ぞ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BE5F",
+   "offset": 48735,
+   "size": 71,
+   "ptr": [
+    13026
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:02}さぁ、{speed:03}{delay}{speed:7F}葵{keep:01}さんを解放してくださ{keep:02}い！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BEAA",
+   "offset": 48810,
+   "size": 99,
+   "ptr": [
+    13101
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}いい{keep:01}ぜ。{speed:05}{delay}{speed:7F}{nl}…ただ{keep:01}し、{speed:03}{delay}{speed:7F}{color:04}開かずの間{color:7F}に着いてから{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BF11",
+   "offset": 48913,
+   "size": 69,
+   "ptr": [
+    13148
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}何{keep:01}だっ{keep:01}て{interrobang}{speed:05}{delay}{speed:7F}{nl}約束が違うぞ{keep:03}…！！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BF5A",
+   "offset": 48986,
+   "size": 146,
+   "ptr": [
+    13223
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}当然だろ{keep:01}…？{speed:05}{delay}{speed:7F}{nl}テ{keep:01}メーが嘘をついてないとい{keep:01}う、{speed:03}{delay}{speed:7F}{nl}証拠は{keep:02}ねぇんだから{keep:01}な。{waitline}一緒に来てもらう{keep:01}ぜ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0BFF0",
+   "offset": 49136,
+   "size": 16,
+   "ptr": [
+    13364
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "一条と一緒に行く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C004",
+   "offset": 49156,
+   "size": 8,
+   "ptr": [
+    13385
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "行かない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C010",
+   "offset": 49168,
+   "size": 165,
+   "ptr": [
+    13596
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}嘘つ{keep:01}くん{keep:01}じゃ{keep:02}ねぇ！{speed:05}{delay}{speed:7F}{nl}そこは{keep:01}さっき探した{keep:01}が、{speed:03}{delay}{speed:7F}{nl}誰もいな{keep:01}かった{keep:02}ぞ！！{waitline}{keep:01}そんなにこの女を殺されたいの{keep:02}か{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C0B9",
+   "offset": 49337,
+   "size": 39,
+   "ptr": [
+    13678
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}…………{keep:03}…っ！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C0E4",
+   "offset": 49380,
+   "size": 398,
+   "ptr": [
+    13710
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "葵{keep:01}さんが危な{keep:01}い。{speed:05}{delay}{speed:7F}{nl}どうしたらい{keep:01}いん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}どこにい{keep:01}るん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}考え{keep:01}ろ！{speed:05}{delay}{speed:7F}　考え{keep:01}るんだ{keep:02}…！！{page}…………{keep:02}…！！{nl}一条は{nl}{pair}「{indent}そこは{keep:01}さっき探し{keep:01}た」{unindent}と{keep:01}言っ{keep:01}た。{waitline}……ということ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}館の中の行ける場所{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すべて探したに違いな{keep:01}い。{waitline}…この館の中で{nl}俺達が行けな{keep:01}かった場所といえば…{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C276",
+   "offset": 49782,
+   "size": 17,
+   "ptr": [
+    13771
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "開かずの間{keep:01}だ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C28B",
+   "offset": 49803,
+   "size": 72,
+   "ptr": [
+    13914
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}植田{keep:01}さんは…{nl}閉ざされし扉の奥にいるはずで{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C2D7",
+   "offset": 49879,
+   "size": 169,
+   "ptr": [
+    13946
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺が何も言えずに{keep:01}黙っている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんがかすれるような声{keep:01}で、{speed:03}{delay}{speed:7F}{nl}そう答え{keep:01}た。{waitline}{speed:03}閉ざされし…扉…{keep:01}…？{speed:05}{delay}{speed:7F}{speed:7F}{nl}それは…まさ{keep:02}かっ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C384",
+   "offset": 50052,
+   "size": 59,
+   "ptr": [
+    14045
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}…例の{color:04}開かずの間{color:7F}のことだ{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C3C3",
+   "offset": 50115,
+   "size": 31,
+   "ptr": [
+    14127
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}はい{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C3E6",
+   "offset": 50150,
+   "size": 130,
+   "ptr": [
+    14234
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}嘘は{keep:01}言って{keep:01}ねぇみたいだ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}よ{keep:01}し、{speed:03}{delay}{speed:7F}{given:00}、{speed:03}{delay}{speed:7F}{nl}テ{keep:01}メーも一緒に来{keep:01}るん{keep:01}だ。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C46C",
+   "offset": 50284,
+   "size": 35,
+   "ptr": [
+    14270
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{color:04}開かずの間{color:7F}へ行く{keep:02}ぞ！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C493",
+   "offset": 50323,
+   "size": 16,
+   "ptr": [
+    14411
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "一条と一緒に行く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C4A7",
+   "offset": 50343,
+   "size": 8,
+   "ptr": [
+    14432
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "行かない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C4B3",
+   "offset": 50355,
+   "size": 41,
+   "ptr": [
+    14569
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……わかりまし{keep:01}た」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C4E0",
+   "offset": 50400,
+   "size": 94,
+   "ptr": [
+    14601
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "悔しいが…人質に{keep:01}なっている葵{keep:01}さんの{nl}ことを考える{keep:01}と、{speed:03}{delay}{speed:7F}こう答えるしかな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C542",
+   "offset": 50498,
+   "size": 57,
+   "ptr": [
+    14642
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺達{keep:01}は、{speed:03}{delay}{speed:7F}{color:04}開かずの間{color:7F}へと向{keep:01}かっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C57F",
+   "offset": 50559,
+   "size": 72,
+   "ptr": [
+    14781
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……あの扉{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}あの扉の向こうに{color:04}開かずの間{color:7F}があ{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C5CB",
+   "offset": 50635,
+   "size": 39,
+   "ptr": [
+    15134
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}……着いた{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C5F6",
+   "offset": 50678,
+   "size": 71,
+   "ptr": [
+    15181
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:02}さぁ、{speed:03}{delay}{speed:7F}葵{keep:01}さんを解放してくださ{keep:02}い！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C641",
+   "offset": 50753,
+   "size": 161,
+   "ptr": [
+    15256
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}…まだ{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}マイがいる所ま{keep:01}で、{speed:03}{delay}{speed:7F}{nl}き{keep:01}ちんと案内してもらわ{keep:01}ねぇと{keep:01}な。{waitline}{given:00}！{speed:05}{delay}{speed:7F}{nl}その扉を早く開けろ{keep:02}…！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C6E6",
+   "offset": 50918,
+   "size": 11,
+   "ptr": [
+    15396
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "わ{keep:01}かった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C6F5",
+   "offset": 50933,
+   "size": 6,
+   "ptr": [
+    15422
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "イヤだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C6FF",
+   "offset": 50943,
+   "size": 45,
+   "ptr": [
+    15547
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}俺は絶対に行きま{keep:02}せん」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C730",
+   "offset": 50992,
+   "size": 48,
+   "ptr": [
+    15597
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}ほぉ…どうして{keep:02}だ？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C764",
+   "offset": 51044,
+   "size": 132,
+   "ptr": [
+    15644
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}佐倉{keep:01}さんと約束した{keep:01}じゃないです{keep:01}か！{speed:05}{delay}{speed:7F}{nl}絶対{keep:01}に、{speed:03}{delay}{speed:7F}あの部屋には{nl}近づかな{keep:01}いって{keep:02}…！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C7EC",
+   "offset": 51180,
+   "size": 205,
+   "ptr": [
+    15719
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:02}はん！{speed:05}{delay}{speed:7F}　{keep:01}アンタ…この状況が{nl}{keep:01}ちっともわ{keep:01}かって{keep:02}ねぇんだ{keep:01}な。{waitline}{keep:01}死んだジイ{keep:01}サン{keep:01}と、{speed:03}{delay}{speed:7F}この女{keep:01}…！{speed:05}{delay}{speed:7F}{nl}ジイ{keep:01}サンの方が大事{keep:01}だっての{keep:02}か{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C8BD",
+   "offset": 51389,
+   "size": 64,
+   "ptr": [
+    15751
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "そう叫ぶな{keep:01}り、{speed:03}{delay}{speed:7F}一条は{nl}刃物を持つ手に力を入れ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C901",
+   "offset": 51457,
+   "size": 42,
+   "ptr": [
+    15850
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}{keep:01}あっ…………{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C92F",
+   "offset": 51503,
+   "size": 85,
+   "ptr": [
+    15882
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "葵{keep:01}さんの首か{keep:01}ら、{speed:03}{delay}{speed:7F}血が一筋流れ落ち{keep:01}る。{speed:05}{delay}{speed:7F}{nl}…ちく{keep:01}しょ{keep:01}う！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0C988",
+   "offset": 51592,
+   "size": 176,
+   "ptr": [
+    15972
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条は血を払うため{keep:01}に、{speed:03}{delay}{speed:7F}{nl}床に向けて刃物を{keep:01}振っ{keep:01}た。{waitline}赤いシミが……………{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}床に吸い込まれて消え{keep:01}た{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}なん{keep:01}だ、{speed:03}{delay}{speed:7F}今の{keep:01}は？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CA3C",
+   "offset": 51772,
+   "size": 109,
+   "ptr": [
+    16063
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}さ{keep:01}あ、{speed:03}{delay}{speed:7F}これでわ{keep:01}かっただ{keep:01}ろ？{speed:05}{delay}{speed:7F}{nl}{keep:01}アンタは…どうしたらい{keep:02}い？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CAAD",
+   "offset": 51885,
+   "size": 45,
+   "ptr": [
+    16170
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}………………………{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CADE",
+   "offset": 51934,
+   "size": 180,
+   "ptr": [
+    16220
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}どうし{keep:01}た？{speed:05}{delay}{speed:7F}{nl}来るの{keep:01}か、{speed:03}{delay}{speed:7F}来ないのか…{nl}{keep:01}はっきりし{keep:01}て、{speed:03}{delay}{speed:7F}もらおう{keep:01}じゃ{keep:01}ねぇ{keep:01}か！{waitline}{keep:01}もっとも…来な{keep:01}かった場合は…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CB96",
+   "offset": 52118,
+   "size": 64,
+   "ptr": [
+    16277
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ニヤリと口を歪めて{nl}一条{keep:01}が、{speed:03}{delay}{speed:7F}刃物をちらつかせ{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CBDA",
+   "offset": 52186,
+   "size": 114,
+   "ptr": [
+    16362
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}どうなるか…{nl}わ{keep:01}かっ{keep:01}てんだろ{keep:01}う？{speed:05}{delay}{speed:7F}{nl}さ{keep:01}あ、{speed:03}{delay}{speed:7F}どうす{keep:01}るん{keep:03}だ！！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CC50",
+   "offset": 52304,
+   "size": 89,
+   "ptr": [
+    16394
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…どうした{keep:01}ら、{speed:03}{delay}{speed:7F}い{keep:01}いん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}このままでは…葵{keep:01}さんが危な{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CCAD",
+   "offset": 52397,
+   "size": 52,
+   "ptr": [
+    16493
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}{family:00}{keep:01}さん…行きま{keep:01}しょ{keep:01}う」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CCE5",
+   "offset": 52453,
+   "size": 53,
+   "ptr": [
+    16540
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}あ、{speed:03}{delay}{speed:7F}葵{keep:01}さん{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CD1E",
+   "offset": 52510,
+   "size": 117,
+   "ptr": [
+    16590
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}い{keep:01}いんで{keep:01}す。{speed:05}{delay}{speed:7F}聡{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}もう{keep:01}…。{speed:05}{delay}{speed:7F}{nl}だから…い{keep:01}いんで{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CD97",
+   "offset": 52631,
+   "size": 239,
+   "ptr": [
+    16637
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}あの中には…何か見られたくない{nl}ものがあ{keep:01}るんで{keep:01}しょ{keep:01}う？{waitline}だか{keep:01}ら、{speed:03}{delay}{speed:7F}佐倉{keep:01}さんは{nl}絶対に近づくなと…{keep:01}…。{waitline}あなたにも関係のあるもの{keep:01}じゃ{nl}な{keep:01}いんです{keep:01}か？{speed:05}{delay}{speed:7F}{nl}本当に…い{keep:01}いんです{keep:02}か{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CE8A",
+   "offset": 52874,
+   "size": 187,
+   "ptr": [
+    16687
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}できれば…あなたにだけは{nl}知られたくな{keep:01}かっ{keep:01}た。{waitline}でも…こう{keep:01}なってし{keep:01}まって{keep:01}は、{speed:03}{delay}{speed:7F}{nl}仕方ありま{keep:01}せん{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{family:00}{keep:01}さん…行きま{keep:01}しょ{keep:01}う」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CF49",
+   "offset": 53065,
+   "size": 77,
+   "ptr": [
+    16769
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}…話し合い{keep:01}は、{speed:03}{delay}{speed:7F}{nl}まと{keep:01}まったみたいだ{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CF9A",
+   "offset": 53146,
+   "size": 41,
+   "ptr": [
+    16816
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…一緒に行きま{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0CFC7",
+   "offset": 53191,
+   "size": 57,
+   "ptr": [
+    16857
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺達{keep:01}は、{speed:03}{delay}{speed:7F}{color:04}開かずの間{color:7F}へと向{keep:01}かっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D004",
+   "offset": 53252,
+   "size": 72,
+   "ptr": [
+    16996
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……あの扉{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}あの扉の向こうに{color:04}開かずの間{color:7F}があ{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D050",
+   "offset": 53328,
+   "size": 39,
+   "ptr": [
+    17349
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}……着いた{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D07B",
+   "offset": 53371,
+   "size": 71,
+   "ptr": [
+    17396
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:02}さぁ、{speed:03}{delay}{speed:7F}葵{keep:01}さんを解放してくださ{keep:02}い！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D0C6",
+   "offset": 53446,
+   "size": 161,
+   "ptr": [
+    17471
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}…まだ{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}マイがいる所ま{keep:01}で、{speed:03}{delay}{speed:7F}{nl}き{keep:01}ちんと案内してもらわ{keep:01}ねぇと{keep:01}な。{waitline}{given:00}！{speed:05}{delay}{speed:7F}{nl}その扉を早く開けろ{keep:02}…！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D16B",
+   "offset": 53611,
+   "size": 44,
+   "ptr": [
+    17553
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}{keep:01}待ってくださ{keep:02}い！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D19B",
+   "offset": 53659,
+   "size": 153,
+   "ptr": [
+    17635
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}何だ{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}　まさ{keep:01}か、{speed:03}{delay}{speed:7F}今さら{nl}{pair}『{indent}開けてはいけな{keep:01}い』{unindent}と{keep:01}か、{speed:03}{delay}{speed:7F}{nl}言う気{keep:01}じゃ{keep:01}ねぇだろう{keep:02}な？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D238",
+   "offset": 53816,
+   "size": 144,
+   "ptr": [
+    17717
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}違いま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}この扉{keep:01}は、{speed:03}{delay}{speed:7F}{family:00}{keep:01}さんでは{nl}開けることが出来ま{keep:02}せん。{waitline}だから…私を自由にしてくださ{keep:01}い」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D2CC",
+   "offset": 53964,
+   "size": 94,
+   "ptr": [
+    17799
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}…んなこと{keep:01}言っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺を騙す気{keep:01}じゃ{keep:01}ねぇの{keep:02}か？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D32E",
+   "offset": 54062,
+   "size": 95,
+   "ptr": [
+    17881
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}嘘だと思うのな{keep:01}ら、{speed:03}{delay}{speed:7F}ご自分で{nl}お試しになればいいで{keep:01}しょう{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D391",
+   "offset": 54161,
+   "size": 67,
+   "ptr": [
+    17988
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}よー{keep:01}し、{speed:03}{delay}{speed:7F}おとなしくしてろ{keep:01}よ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D3D8",
+   "offset": 54232,
+   "size": 184,
+   "ptr": [
+    18114
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "そう言うと一条{keep:01}は、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんをつ{keep:01}かんだま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}もう片方の手をドアノブに伸ばし{keep:01}た。{waitline}刃物が…首筋から離れ{keep:01}た！{speed:05}{delay}{speed:7F}{nl}助けるな{keep:01}ら、{speed:03}{delay}{speed:7F}今{keep:02}だ！！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D494",
+   "offset": 54420,
+   "size": 17,
+   "ptr": [
+    18175
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "葵{keep:01}さんを助ける",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D4A9",
+   "offset": 54441,
+   "size": 8,
+   "ptr": [
+    18196
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "見ている",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D4B5",
+   "offset": 54453,
+   "size": 51,
+   "ptr": [
+    18236
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺は一条めがけ{keep:01}て、{speed:03}{delay}{speed:7F}飛びか{keep:01}かっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D4EC",
+   "offset": 54508,
+   "size": 84,
+   "ptr": [
+    18339
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…だ{keep:01}が、{speed:03}{delay}{speed:7F}一瞬早く一条の右手{keep:01}が、{speed:03}{delay}{speed:7F}{nl}俺の腹部に{keep:01}ヒットす{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D544",
+   "offset": 54596,
+   "size": 44,
+   "ptr": [
+    18433
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…{keep:01}ぐっ…………{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D574",
+   "offset": 54644,
+   "size": 159,
+   "ptr": [
+    18648
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}やっぱり{keep:01}な。{speed:05}{delay}{speed:7F}{nl}{keep:01}そんなことだろう{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}思った{keep:01}ぜ。{waitline}俺{keep:01}が、{speed:03}{delay}{speed:7F}本気で信じたとでも{nl}{keep:01}思ったの{keep:02}か？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D617",
+   "offset": 54807,
+   "size": 31,
+   "ptr": [
+    18695
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}くそ{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D63A",
+   "offset": 54842,
+   "size": 131,
+   "ptr": [
+    18745
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}やっぱ{keep:01}り、{speed:03}{delay}{speed:7F}{keep:01}アンタが開け{keep:01}るん{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}また反抗される{keep:01}と、{speed:03}{delay}{speed:7F}面倒だから{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D6C1",
+   "offset": 54977,
+   "size": 11,
+   "ptr": [
+    18885
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "わ{keep:01}かった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D6D0",
+   "offset": 54992,
+   "size": 6,
+   "ptr": [
+    18911
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "イヤだ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D6DA",
+   "offset": 55002,
+   "size": 96,
+   "ptr": [
+    19295
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}どうやら…本当みたいだ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}よ{keep:01}し、{speed:03}{delay}{speed:7F}{keep:01}やってみ{keep:01}ろ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D73E",
+   "offset": 55102,
+   "size": 241,
+   "ptr": [
+    19327
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条{keep:01}が、{speed:03}{delay}{speed:7F}葵{keep:01}さんを扉の前に立たせ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ま{keep:01}だ、{speed:03}{delay}{speed:7F}右手に刃物を{keep:01}持ってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}…油断は出来な{keep:01}い。{page}葵{keep:01}さんは大きく息を吸う{keep:01}と、{speed:03}{delay}{speed:7F}{nl}扉に向けて手をかざし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}すると……{keep:02}…！！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D833",
+   "offset": 55347,
+   "size": 95,
+   "ptr": [
+    19430
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "扉の表面がグ{keep:01}ニャリと歪{keep:01}み、{speed:03}{delay}{speed:7F}{nl}無数の木の根が張り巡らされてできた{nl}壁が現れ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D896",
+   "offset": 55446,
+   "size": 131,
+   "ptr": [
+    19499
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "葵{keep:01}さん{keep:01}が、{speed:03}{delay}{speed:7F}更に手を近づける{keep:01}と、{speed:03}{delay}{speed:7F}{nl}根はその手を避けるようにし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}一斉にその身を縮めてい{keep:01}く。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D91D",
+   "offset": 55581,
+   "size": 122,
+   "ptr": [
+    19549
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "気がついた時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}そこに{keep:01}あったはずの扉は完全に消{keep:01}え、{speed:03}{delay}{speed:7F}{nl}{keep:01}ポッカリとした暗闇が…{keep:01}あっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D99B",
+   "offset": 55707,
+   "size": 35,
+   "ptr": [
+    19681
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "これは…{wait}地下へ降りる階段{keep:01}だ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0D9C2",
+   "offset": 55746,
+   "size": 162,
+   "ptr": [
+    19817
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}何{keep:01}だっ{keep:01}てんだ{keep:01}よ{interrobang}{speed:05}{delay}{speed:7F}　この扉{keep:01}は{interrobang}{speed:05}{delay}{speed:7F}{nl}………………まあい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}この先にマイ{keep:01}が、{speed:03}{delay}{speed:7F}い{keep:01}るんだ{keep:02}な？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0DA68",
+   "offset": 55912,
+   "size": 56,
+   "ptr": [
+    19897
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "佐倉　葵{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}そのはずです{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0DAA4",
+   "offset": 55972,
+   "size": 145,
+   "ptr": [
+    19977
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条　省吾{nl}{pair}「{indent}それ{keep:02}じゃ、{speed:03}{delay}{speed:7F}降りる{keep:01}ぞ。{speed:05}{delay}{speed:7F}{nl}{given:00}！{speed:05}{delay}{speed:7F}　テ{keep:01}メーが先頭{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}嫌とは言わせ{keep:01}ねぇから{keep:02}な！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0DB39",
+   "offset": 56121,
+   "size": 63,
+   "ptr": [
+    20009
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "一条{keep:01}は、{speed:03}{delay}{speed:7F}再び葵{keep:01}さんの首に{nl}刃物を押し当て{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0DB7C",
+   "offset": 56188,
+   "size": 88,
+   "ptr": [
+    20063
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…わ{keep:01}かって{keep:01}る。{speed:05}{delay}{speed:7F}{nl}だから…{wait}葵{keep:01}さんには何もする{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0DBD8",
+   "offset": 56280,
+   "size": 142,
+   "ptr": [
+    20095
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺は先頭を{keep:01}きっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}その不気味な地下階段へ{nl}足を踏み入れ{keep:01}た。{waitline}後ろか{keep:01}ら、{speed:03}{delay}{speed:7F}一条と葵{keep:01}さんも{nl}慎重についてく{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0DC6A",
+   "offset": 56426,
+   "size": 156,
+   "ptr": [
+    20280
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "俺達{keep:01}は、{speed:03}{delay}{speed:7F}{nl}緩やかな螺旋を{keep:01}下って{keep:01}行っ{keep:01}た。{waitline}下れば下るほ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}じ{keep:01}わっとした重たい空気{keep:01}が、{speed:03}{delay}{speed:7F}{nl}まとわりついてく{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0DD0A",
+   "offset": 56586,
+   "size": 168,
+   "ptr": [
+    20372
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……やが{keep:01}て、{speed:03}{delay}{speed:7F}{nl}むせかえるような土の匂い{keep:01}に、{speed:03}{delay}{speed:7F}{nl}意識がもうろうとし始めた{keep:01}頃、{waitline}俺達の前に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}奇妙な空間が広{keep:01}がってい{keep:01}た。{speed:05}{delay}{speed:7F}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0DE32",
+   "offset": 56882,
+   "size": 19,
+   "ptr": [
+    24158
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SI03_04_0DE49",
+   "offset": 56905,
+   "size": 19,
+   "ptr": [
+    24414
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

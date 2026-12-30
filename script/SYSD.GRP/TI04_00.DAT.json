@@ -1,0 +1,3350 @@
+{
+ "source": "SYSD.GRP/TI04_00.DAT",
+ "entries": [
+  {
+   "id": "TI04_00_0D37C",
+   "offset": 54140,
+   "size": 103,
+   "ptr": [
+    2422
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{nl}ここ{keep:01}は、{speed:04}{delay}{speed:7F}世界のどこかにあ{keep:01}る、{speed:04}{delay}{speed:7F}{nl}地図にない場{keep:01}所、{speed:04}{delay}{speed:7F}ご{keep:01}ちゃ村で{keep:01}す。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0D3E7",
+   "offset": 54247,
+   "size": 51,
+   "ptr": [
+    2463
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{nl}ご{keep:01}ちゃ村{keep:01}は、{speed:04}{delay}{speed:7F}平和でのどかで{keep:01}す。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0D41E",
+   "offset": 54302,
+   "size": 198,
+   "ptr": [
+    2548
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{nl}チル{keep:02}ちゃん{keep:01}と、{speed:04}{delay}{speed:7F}仲良しのケ{keep:01}ロッパは{nl}今日も元気に{keep:01}遊んでいま{keep:01}す。{waitline}{keep:02}あっ、{speed:03}{delay}{speed:7F}うわさをすれ{keep:01}ば、{speed:04}{delay}{speed:7F}{keep:01}さっそく{nl}チル{keep:02}ちゃんとケ{keep:01}ロッパが{nl}{keep:01}やってきまし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0D4E8",
+   "offset": 54504,
+   "size": 445,
+   "ptr": [
+    3364
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}私{keep:01}ね、{speed:04}{delay}{speed:7F}つくづく思う{keep:01}の。{speed:05}{delay}{speed:7F}{nl}日本そ{keep:01}ばってある{keep:01}じゃな{keep:01}い？{waitline}よくそばのことを二八そ{keep:01}ばって{nl}言うけれ{keep:01}ど、{speed:04}{delay}{speed:7F}あ{keep:01}れって不思議よ{keep:01}ね。{waitline}{keep:01}昔、{speed:03}{delay}{speed:7F}そばの値段は１６文{keep:01}だったか{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}２×８で１６{keep:01}文。{speed:05}{delay}{speed:7F}だから{nl}二八そばに{keep:01}なっ{keep:01}たって説があるの{keep:01}よ。{waitline}でも{keep:01}さ、{speed:03}{delay}{speed:7F}{keep:01}そんなことで{nl}わざわざ命名すると思{keep:01}う？{speed:05}{delay}{speed:7F}{nl}ね{keep:01}え、{speed:03}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ、{speed:04}{delay}{speed:7F}聞いて{keep:01}る？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0D6A9",
+   "offset": 54953,
+   "size": 32,
+   "ptr": [
+    3406
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0D6CD",
+   "offset": 54989,
+   "size": 396,
+   "ptr": [
+    3440
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}そう{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:01}そんなに昔から{nl}掛け算{keep:01}なんて{keep:01}あったのかしら{keep:01}ね。{waitline}かりに{keep:01}あったとして{keep:01}も、{speed:04}{delay}{speed:7F}{nl}{keep:01}そんなことで命名したものを{nl}庶民が認めると思{keep:01}う？{waitline}私は認めないわ{keep:01}よ。{waitline}だいたい２×{keep:01}８ってのが変{keep:01}よ。{waitline}それ{keep:01}だったら８＋８で八八そばと{keep:01}か、{speed:04}{delay}{speed:7F}{nl}６×３で六三そばでも{nl}いいわけ{keep:01}じゃな{keep:01}い。{waitline}だから{keep:01}ね、{speed:04}{delay}{speed:7F}{nl}私はこの説は間違いだと思う{keep:01}の。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0D85D",
+   "offset": 55389,
+   "size": 34,
+   "ptr": [
+    3492
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももももも{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0D883",
+   "offset": 55427,
+   "size": 1549,
+   "ptr": [
+    3544
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}そうよ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}{keep:01}あんたもそう思うで{keep:02}しょ。{waitline}それで{keep:01}ね、{speed:03}{delay}{speed:7F}有力なの{keep:01}が、{speed:04}{delay}{speed:7F}{nl}そば粉８割でつなぎ２割が{nl}普通の日本そばの比率だか{keep:01}ら、{waitline}それで二八そ{keep:01}ばって呼ぶように{nl}{keep:01}なったという説{keep:01}よ。{waitline}これな{keep:01}ら、{speed:04}{delay}{speed:7F}私もわかる{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}作り方がそのまま語源に{keep:01}なって{nl}いるの{keep:01}は、{speed:04}{delay}{speed:7F}とても納得のいくこと{keep:01}よ。{waitline}でも{keep:01}ね、{speed:04}{delay}{speed:7F}ここから先が問題なの{keep:01}よ。{waitline}外一そ{keep:01}ばって何{keep:01}よ。{waitline}そば粉１０割につなぎ１割で{nl}あわせて１１割だか{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}外一そば{keep:01}だって言うの{keep:01}よ。{waitline}ふざ{keep:01}けん{keep:01}じゃないわ{keep:01}よ。{waitline}１１{keep:01}割ってな{keep:01}に？{speed:05}{delay}{speed:7F}{nl}１１{keep:01}割っていうの{keep:01}は。{waitline}野球を見てご{keep:01}らんなさい{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}どんな{keep:01}バッ{keep:01}ター{keep:01}だっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}１０割を超える奴はいないの{keep:01}よ。{waitline}全打席{keep:01}ヒットを{keep:01}打っ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}初めて１０割{keep:01}バッ{keep:01}ターなの{keep:01}よ。{waitline}他人の打席を{keep:01}ぶん{keep:01}どって{keep:01}打っても{nl}１１割にはならないのよ{keep:01}ね。{waitline}１０{keep:01}割っていうの{keep:01}は、{speed:04}{delay}{speed:7F}{nl}１００{keep:01}パー{keep:01}セントのことで{keep:01}しょう{keep:01}が。{waitline}それを超え{keep:01}るっていうのは{nl}どういうことなの{keep:01}よ。{waitline}そば粉を１０割{keep:01}使っていま{keep:01}すって{speed:04}{delay}{speed:7F}{nl}{keep:01}言ったほう{keep:01}が、{speed:03}{delay}{speed:7F}すごそうだか{keep:01}らっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}嘘ついて{keep:01}るん{keep:01}じゃないわ{keep:01}よ。{waitline}そば粉１０割につなぎ１割な{keep:01}ら、{waitline}本当{keep:01}は、{speed:04}{delay}{speed:7F}そば粉約{keep:01}９．１割と{nl}つなぎ約{keep:01}０．９{keep:01}割って言うのが{nl}正直で{keep:01}しょう{keep:01}が。{waitline}そこで私は考えまし{keep:01}た。{waitline}つなぎにそば粉を使うの{keep:01}よ。{waitline}ど{keep:01}う？{speed:04}{delay}{speed:7F}　これな{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}どれだけつなぎを{keep:01}使っても{nl}完璧な１０割そば{keep:01}よ。{waitline}正真正{keep:01}銘、{speed:04}{delay}{speed:7F}そば粉だけのそば{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}売れると思わな{keep:01}い？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0DE94",
+   "offset": 56980,
+   "size": 28,
+   "ptr": [
+    3596
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももも{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0DEB4",
+   "offset": 57012,
+   "size": 17,
+   "ptr": [
+    3695
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}な{keep:01}に、",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0DEC9",
+   "offset": 57033,
+   "size": 32,
+   "ptr": [
+    3731
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{speed:04}{delay}{speed:7F}すでにあ{keep:01}るっ{keep:01}て？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0DEED",
+   "offset": 57069,
+   "size": 61,
+   "ptr": [
+    3783
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも{keep:01}も、{speed:04}{delay}{speed:7F}{keep:01}もー{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0DF2E",
+   "offset": 57134,
+   "size": 101,
+   "ptr": [
+    3835
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}しか{keep:01}も、{speed:03}{delay}{speed:7F}それすら嘘をついてい{keep:01}て、{nl}少しはつなぎを{keep:01}使っているで{keep:01}すっ{keep:01}て？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0DF97",
+   "offset": 57239,
+   "size": 24,
+   "ptr": [
+    3887
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んも{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0DFB3",
+   "offset": 57267,
+   "size": 135,
+   "ptr": [
+    3939
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…{keep:02}まー、{speed:04}{delay}{speed:7F}日本ていう国は{nl}なかなか商売上手{keep:01}じゃない{keep:01}の。{waitline}たかがそばごときで{nl}嘘をついてどう{keep:01}すんのかし{keep:01}ら。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E03E",
+   "offset": 57406,
+   "size": 35,
+   "ptr": [
+    3991
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E065",
+   "offset": 57445,
+   "size": 80,
+   "ptr": [
+    4043
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}なに{keep:01}よ。{speed:05}{delay}{speed:7F}そばを{nl}馬鹿に{keep:01}すん{keep:01}なって{keep:01}言っ{keep:01}てん{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E0B9",
+   "offset": 57529,
+   "size": 33,
+   "ptr": [
+    4095
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E0DE",
+   "offset": 57566,
+   "size": 65,
+   "ptr": [
+    4147
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}どうして{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}たかがそば{keep:01}じゃないの{keep:01}さ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E123",
+   "offset": 57635,
+   "size": 37,
+   "ptr": [
+    4199
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E14C",
+   "offset": 57676,
+   "size": 319,
+   "ptr": [
+    4251
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}されどそばで{keep:01}すっ{keep:01}て。{waitline}{keep:01}あん{keep:01}た、{speed:03}{delay}{speed:7F}ああ言えばこう言う奴{keep:01}ね。{speed:04}{delay}{speed:7F}{nl}いいわ{keep:01}よ、{speed:03}{delay}{speed:7F}これ以上話しても{nl}{keep:01}あんたと{keep:01}じゃ結論は導き出せない{keep:01}わ。{waitline}交渉決裂{keep:01}ね。{waitline}そばの話はやめま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}私たちは凧あげにき{keep:01}たんだか{keep:01}ら。{speed:05}{delay}{speed:7F}{nl}{keep:01}さっさとあげ{keep:01}ちゃいま{keep:02}しょ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E28F",
+   "offset": 57999,
+   "size": 58,
+   "ptr": [
+    4401
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}さ。{speed:04}{delay}{speed:7F}{keep:01}で、{speed:03}{delay}{speed:7F}どう{keep:01}すん{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E2CD",
+   "offset": 58061,
+   "size": 37,
+   "ptr": [
+    4453
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E2F6",
+   "offset": 58102,
+   "size": 193,
+   "ptr": [
+    4505
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}なに{keep:01}よ、{speed:03}{delay}{speed:7F}{nl}{keep:01}あんたが{keep:01}知って{keep:01}るん{keep:01}じゃないわ{keep:01}け？{waitline}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}どう{keep:01}やって遊ぶの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}こうして凧を{keep:01}持っていても{nl}馬鹿みたい{keep:01}じゃな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E3BB",
+   "offset": 58299,
+   "size": 33,
+   "ptr": [
+    4557
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E3E0",
+   "offset": 58336,
+   "size": 69,
+   "ptr": [
+    4609
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}何か試してみろで{keep:01}すっ{keep:01}て？{speed:05}{delay}{speed:7F}{nl}…仕方ないわ{keep:01}ね。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E429",
+   "offset": 58409,
+   "size": 10,
+   "ptr": [
+    4643
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "凧を投げる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E437",
+   "offset": 58423,
+   "size": 8,
+   "ptr": [
+    4659
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "凧と話す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E443",
+   "offset": 58435,
+   "size": 13,
+   "ptr": [
+    4675
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}走ってみる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E454",
+   "offset": 58452,
+   "size": 157,
+   "ptr": [
+    4824
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}そういえ{keep:01}ば、{speed:05}{delay}{speed:7F}凧あ{keep:01}げっていうの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}凧を{keep:01}持って走{keep:01}るって話を{waitline}聞いたことがある{keep:01}わ。とにか{keep:01}く、{keep:01}走ってみま{keep:02}しょ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E4F5",
+   "offset": 58613,
+   "size": 55,
+   "ptr": [
+    5246
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…{keep:02}はぁ、{speed:04}{delay}{speed:7F}{keep:02}はぁ、{speed:04}{delay}{speed:7F}は{keep:01}あ。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E530",
+   "offset": 58672,
+   "size": 157,
+   "ptr": [
+    5263
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}た、{speed:03}{delay}{speed:7F}凧あ{keep:01}げっていうのは…{nl}{keep:01}ず、{speed:05}{delay}{speed:7F}ずい{keep:01}ぶんと疲れるもの{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}{keep:01}で、{speed:03}{delay}{speed:7F}ど{keep:01}う？{speed:05}{delay}{speed:7F}　凧は上{keep:01}がったかし{keep:01}ら？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E5D1",
+   "offset": 58833,
+   "size": 39,
+   "ptr": [
+    5331
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E5FC",
+   "offset": 58876,
+   "size": 90,
+   "ptr": [
+    5399
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…そ{keep:01}う。{speed:05}{delay}{speed:7F}まだ走りたりな{keep:01}いって{nl}こと{keep:01}ね。{speed:05}{delay}{speed:7F}頑張りま{keep:02}しょ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E65A",
+   "offset": 58970,
+   "size": 87,
+   "ptr": [
+    5656
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:06}はぁーーーっ、{speed:04}{delay}{speed:7F}{keep:07}はぁーーーーっ、{speed:04}{delay}{speed:7F}{keep:0A}はぁーーーーーーーっ、{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E6B5",
+   "offset": 59061,
+   "size": 215,
+   "ptr": [
+    5693
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}も、{speed:03}{delay}{speed:7F}もうだめだ{keep:01}わ。{speed:05}{delay}{speed:7F}これ以上走る{keep:01}と、{speed:04}{delay}{speed:7F}{nl}{keep:01}死んでしまう{keep:01}わ。{waitline}{speed:05}{delay}{speed:7F}{keep:01}ど、{speed:04}{delay}{speed:7F}どうかし{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}ケ{keep:01}ロッ{keep:01}パ？　{speed:05}{delay}{speed:7F}私の凧は{nl}天高く舞いあ{keep:01}がっているかし{keep:01}ら？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E790",
+   "offset": 59280,
+   "size": 41,
+   "ptr": [
+    5761
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももももも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E7BD",
+   "offset": 59325,
+   "size": 227,
+   "ptr": [
+    5839
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}……{keep:01}ゆ、{speed:03}{delay}{speed:7F}許せない{keep:01}わ。{waitline}凧あげが{keep:01}こんなに{keep:01}ハードな{nl}ス{keep:01}ポーツ{keep:01}だった{keep:01}なん{keep:01}て。{waitline}今すぐにでも{nl}オ{keep:01}リン{keep:01}ピック競技にするべきだわ{keep:01}よ。{waitline}…{keep:01}い、{speed:03}{delay}{speed:7F}行くわ{keep:01}よ、{speed:04}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E8A4",
+   "offset": 59556,
+   "size": 26,
+   "ptr": [
+    6239
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}い{keep:02}たっ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E8C2",
+   "offset": 59586,
+   "size": 21,
+   "ptr": [
+    6250
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:03}きゃっ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E8DB",
+   "offset": 59611,
+   "size": 45,
+   "ptr": [
+    6960
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}あ、{speed:05}{delay}{speed:7F}チル{keep:03}ちゃん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E90C",
+   "offset": 59660,
+   "size": 71,
+   "ptr": [
+    7009
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}どこ見て歩い{keep:01}てんの{keep:01}よ！{speed:05}{delay}{speed:7F}{nl}気をつけなさいよ{keep:01}ね！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E957",
+   "offset": 59735,
+   "size": 58,
+   "ptr": [
+    7044
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}ご{keep:01}めんなさ{keep:01}い、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E995",
+   "offset": 59797,
+   "size": 38,
+   "ptr": [
+    7172
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}まった{keep:01}く、{speed:04}{delay}{speed:7F}もう…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E9BF",
+   "offset": 59839,
+   "size": 11,
+   "ptr": [
+    7262
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:02}あっ{bang}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0E9CE",
+   "offset": 59854,
+   "size": 143,
+   "ptr": [
+    7417
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}凧が壊れ{keep:02}ちゃった{keep:01}じゃない{keep:01}の！{waitline}これ{keep:01}じゃ凧あげができないわ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}どうしてく{keep:01}れんの{keep:01}よ、{speed:03}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EA61",
+   "offset": 60001,
+   "size": 118,
+   "ptr": [
+    7519
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}…ご{keep:01}めん{keep:01}よ、{speed:04}{delay}{speed:7F}ご{keep:01}めん{keep:01}よ、{speed:04}{delay}{speed:7F}{nl}チル{keep:03}ちゃん。{speed:05}{delay}{speed:7F}僕が凧を{keep:01}買って来る{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EADB",
+   "offset": 60123,
+   "size": 122,
+   "ptr": [
+    7574
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}ダメ{keep:01}よ。{speed:05}{delay}{speed:7F}私は今すぐに{nl}凧あげをしたい{keep:01}の。{waitline}今するからこ{keep:01}そ、{speed:04}{delay}{speed:7F}{nl}凧あげの意味があるの{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EB59",
+   "offset": 60249,
+   "size": 55,
+   "ptr": [
+    7639
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}…ボ{keep:01}キ、{speed:04}{delay}{speed:7F}どうすればいい{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EB94",
+   "offset": 60308,
+   "size": 25,
+   "ptr": [
+    7703
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}そうねえ{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EBB1",
+   "offset": 60337,
+   "size": 19,
+   "ptr": [
+    7737
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}ブッチを凧にする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EBC8",
+   "offset": 60360,
+   "size": 27,
+   "ptr": [
+    7753
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}ブッチに凧を直してもらう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EBE7",
+   "offset": 60391,
+   "size": 18,
+   "ptr": [
+    7769
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "とりあえず噛み付き",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EBFD",
+   "offset": 60413,
+   "size": 45,
+   "ptr": [
+    8380
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}きゃあ～～～～～～～{keep:01}～{bang}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EC2E",
+   "offset": 60462,
+   "size": 93,
+   "ptr": [
+    9065
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}きゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{keep:01}きゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}{keep:01}きゃあ～～～～～～～～{keep:01}～{bang}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EC8F",
+   "offset": 60559,
+   "size": 36,
+   "ptr": [
+    9843
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}直して{keep:01}ちょうだい{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0ECB7",
+   "offset": 60599,
+   "size": 88,
+   "ptr": [
+    9868
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}え？　{speed:05}{delay}{speed:7F}ボ{keep:01}キ、{speed:04}{delay}{speed:7F}{nl}凧に{keep:01}なんて{keep:01}触ったことない{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0ED13",
+   "offset": 60691,
+   "size": 154,
+   "ptr": [
+    9893
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}大丈夫{keep:01}よ。{speed:05}{delay}{speed:7F}直しなさい{keep:01}よ。{waitline}最初からやる気がない{keep:01}なんて{nl}人間失格{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:01}そんなことで{nl}２１世紀は生きていけないわ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EDB1",
+   "offset": 60849,
+   "size": 69,
+   "ptr": [
+    9918
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}は{keep:01}い。{speed:05}{delay}{speed:7F}ボ{keep:01}キ、{speed:04}{delay}{speed:7F}{keep:01}やってみる{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EDFA",
+   "offset": 60922,
+   "size": 66,
+   "ptr": [
+    9943
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}そう{keep:01}ね、{speed:03}{delay}{speed:7F}偉い子{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}ブッチ{keep:01}は。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EE40",
+   "offset": 60992,
+   "size": 19,
+   "ptr": [
+    10332
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}ど{keep:01}う？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EE57",
+   "offset": 61015,
+   "size": 76,
+   "ptr": [
+    10379
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:02}うん。{speed:05}{delay}{speed:7F}いい感じだ{keep:01}よ。{waitline}もうすぐできそうだ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EEA7",
+   "offset": 61095,
+   "size": 72,
+   "ptr": [
+    11083
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}は{keep:01}い。{speed:05}{delay}{speed:7F}チル{keep:03}ちゃん、{speed:04}{delay}{speed:7F}完成しまし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EEF3",
+   "offset": 61171,
+   "size": 44,
+   "ptr": [
+    11196
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…こ{keep:01}れ、{speed:04}{delay}{speed:7F}なにかし{keep:01}ら？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EF23",
+   "offset": 61219,
+   "size": 47,
+   "ptr": [
+    11239
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}えへへ{keep:01}…、{speed:04}{delay}{speed:7F}凧だ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EF56",
+   "offset": 61270,
+   "size": 68,
+   "ptr": [
+    11272
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…{keep:01}なん{keep:01}か、{speed:04}{delay}{speed:7F}{nl}私の{keep:01}知っている凧と違う{keep:01}わ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0EF9E",
+   "offset": 61342,
+   "size": 98,
+   "ptr": [
+    11297
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}そうか{keep:01}な。{speed:05}{delay}{speed:7F}ボ{keep:01}キ、{speed:04}{delay}{speed:7F}{keep:01}凧って{nl}{keep:01}どんなのだかわからないか{keep:01}ら。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F004",
+   "offset": 61444,
+   "size": 80,
+   "ptr": [
+    11338
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…{keep:01}さっきまで私が{keep:01}持っていた{nl}ものと{keep:01}は、明らかに違うもの{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F058",
+   "offset": 61528,
+   "size": 37,
+   "ptr": [
+    11382
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}…ご{keep:01}めんなさ{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F081",
+   "offset": 61569,
+   "size": 160,
+   "ptr": [
+    11422
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:02}まー、{speed:04}{delay}{speed:7F}いい{keep:01}わ。{waitline}上がればい{keep:01}いんだか{keep:01}ら、{speed:04}{delay}{speed:7F}上がれ{keep:01}ば。{speed:05}{delay}{speed:7F}{nl}{keep:01}さ、{speed:03}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ、{speed:04}{delay}{speed:7F}あげて{keep:01}ちょうだ{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F125",
+   "offset": 61733,
+   "size": 22,
+   "ptr": [
+    11579
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}え？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F13F",
+   "offset": 61759,
+   "size": 34,
+   "ptr": [
+    11616
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}あげるの{keep:01}よ、凧{keep:01}を？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F165",
+   "offset": 61797,
+   "size": 41,
+   "ptr": [
+    11641
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}どう{keep:01}やってあげる{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F192",
+   "offset": 61842,
+   "size": 99,
+   "ptr": [
+    11666
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}知らないわ{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:01}凧っていうの{keep:01}は、{speed:04}{delay}{speed:7F}{nl}とにかく{keep:01}走ってあげるの{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F1F9",
+   "offset": 61945,
+   "size": 26,
+   "ptr": [
+    11691
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}走る{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F217",
+   "offset": 61975,
+   "size": 42,
+   "ptr": [
+    11716
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}そう{keep:01}よ。{speed:05}{delay}{speed:7F}走るの{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F245",
+   "offset": 62021,
+   "size": 35,
+   "ptr": [
+    11741
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}これを{keep:01}持っ{keep:01}て？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F26C",
+   "offset": 62060,
+   "size": 21,
+   "ptr": [
+    11766
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}そう{keep:01}ね。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F285",
+   "offset": 62085,
+   "size": 26,
+   "ptr": [
+    12023
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}走る{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F2A3",
+   "offset": 62115,
+   "size": 19,
+   "ptr": [
+    12048
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}え{keep:01}え。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F2BA",
+   "offset": 62138,
+   "size": 46,
+   "ptr": [
+    12341
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…早{keep:01}く、{speed:04}{delay}{speed:7F}走りなさい{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F2EC",
+   "offset": 62188,
+   "size": 136,
+   "ptr": [
+    12403
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}走ってる{keep:01}よ、{speed:04}{delay}{speed:7F}ボ{keep:01}キ。{waitline}ものすごいス{keep:01}ピードで{nl}{keep:01}走ってい{keep:01}るんだ{keep:01}よ、{speed:04}{delay}{speed:7F}ボ{keep:01}キ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F378",
+   "offset": 62328,
+   "size": 104,
+   "ptr": [
+    12428
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}ものすごいス{keep:01}ピー{keep:01}ドっていうの{keep:01}は、{speed:04}{delay}{speed:7F}{nl}ものすごい遅いス{keep:01}ピー{keep:01}ドってこと{keep:01}ね。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F3E4",
+   "offset": 62436,
+   "size": 92,
+   "ptr": [
+    12453
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:02}はぁ、{speed:04}{delay}{speed:7F}{keep:02}はぁ、{speed:04}{delay}{speed:7F}{keep:01}はぁ…{speed:04}{delay}{speed:7F}{nl}凧は上{keep:01}がったか{keep:01}な？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F444",
+   "offset": 62532,
+   "size": 89,
+   "ptr": [
+    12478
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}上がるわけないで{keep:02}しょ、{speed:04}{delay}{speed:7F}{nl}{keep:01}そんなス{keep:01}ピードで歩いて{keep:01}たん{keep:02}じゃ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F4A1",
+   "offset": 62625,
+   "size": 127,
+   "ptr": [
+    12519
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}も、{speed:03}{delay}{speed:7F}もうだめだ{keep:01}よ、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん。{waitline}これ以{keep:01}上、{speed:04}{delay}{speed:7F}{keep:01}走ったら{keep:01}死ん{keep:01}じゃう{keep:01}よ。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F524",
+   "offset": 62756,
+   "size": 15,
+   "ptr": [
+    12686
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…あ{keep:02}うっ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F537",
+   "offset": 62775,
+   "size": 42,
+   "ptr": [
+    12761
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…壊れたわ{keep:01}よ、{speed:04}{delay}{speed:7F}{keep:01}凧。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F565",
+   "offset": 62821,
+   "size": 82,
+   "ptr": [
+    12803
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}ご{keep:01}めん{keep:01}よ、{speed:04}{delay}{speed:7F}ご{keep:01}めん{keep:01}よ、{speed:04}{delay}{speed:7F}{nl}すぐに直す{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F5BB",
+   "offset": 62907,
+   "size": 40,
+   "ptr": [
+    13232
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…これも凧{keep:01}だって言う{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F5E7",
+   "offset": 62951,
+   "size": 32,
+   "ptr": [
+    13265
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}…違うかし{keep:01}ら？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F60B",
+   "offset": 62987,
+   "size": 68,
+   "ptr": [
+    13306
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:02}まー、{speed:04}{delay}{speed:7F}いい{keep:01}わ。{speed:05}{delay}{speed:7F}{keep:01}さっさとあげ{keep:01}て。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F653",
+   "offset": 63059,
+   "size": 34,
+   "ptr": [
+    13404
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}これをあげる{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F679",
+   "offset": 63097,
+   "size": 55,
+   "ptr": [
+    13429
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}え{keep:01}え。{waitline}凧は上{keep:01}がって初めて凧なの{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F6B4",
+   "offset": 63156,
+   "size": 110,
+   "ptr": [
+    13624
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}…重い{keep:01}よ、{speed:04}{delay}{speed:7F}重い{keep:01}よ、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん。{waitline}持ちあがらない{keep:01}よ、{speed:04}{delay}{speed:7F}こ{keep:01}れ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F726",
+   "offset": 63270,
+   "size": 95,
+   "ptr": [
+    13657
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}気合{keep:01}よ、{speed:04}{delay}{speed:7F}気合が足りないの{keep:01}よ！　{waitline}頑張りなさ{keep:01}い、{speed:04}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F789",
+   "offset": 63369,
+   "size": 49,
+   "ptr": [
+    13807
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}…{keep:01}う、{speed:04}{delay}{speed:7F}{keep:06}うーーーーん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F7BE",
+   "offset": 63422,
+   "size": 66,
+   "ptr": [
+    14195
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}……{keep:01}ブッ{keep:01}チ、{speed:04}{delay}{speed:7F}{nl}どこに{keep:01}行ったのかし{keep:01}ら。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F804",
+   "offset": 63492,
+   "size": 39,
+   "ptr": [
+    14231
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んももももも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F82F",
+   "offset": 63535,
+   "size": 205,
+   "ptr": [
+    14282
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}まったくひどい{keep:01}もん{keep:01}ね。{waitline}人の凧をメ{keep:01}チャク{keep:01}チャにしておいて{nl}逃げる{keep:01}なん{keep:01}て。{waitline}今度見つけた{keep:01}ら、{speed:04}{delay}{speed:7F}{keep:01}とっちめてやる{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}行きま{keep:02}しょ、{speed:04}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F900",
+   "offset": 63744,
+   "size": 29,
+   "ptr": [
+    14316
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}ん{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F921",
+   "offset": 63777,
+   "size": 63,
+   "ptr": [
+    14746
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}そうだ{keep:01}わ、{speed:04}{delay}{speed:7F}{nl}{keep:01}あんた凧になりなさい{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F964",
+   "offset": 63844,
+   "size": 22,
+   "ptr": [
+    14781
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}え？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F97E",
+   "offset": 63870,
+   "size": 36,
+   "ptr": [
+    14800
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}あんたが凧になる{keep:01}の。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F9A6",
+   "offset": 63910,
+   "size": 39,
+   "ptr": [
+    14825
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}ボキは{keep:01}ブッチだ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0F9D1",
+   "offset": 63953,
+   "size": 108,
+   "ptr": [
+    14850
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}そんなこと{keep:01}知っているわ{keep:01}よ。{waitline}さ{keep:01}あ、{speed:04}{delay}{speed:7F}{keep:01}さっさとこの糸を{nl}身体にまきつけて{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FA41",
+   "offset": 64065,
+   "size": 26,
+   "ptr": [
+    14875
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}…は{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FA5F",
+   "offset": 64095,
+   "size": 88,
+   "ptr": [
+    15203
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…{keep:01}なん{keep:01}か、{speed:04}{delay}{speed:7F}{nl}おいしそうに{keep:01}なったわ{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FABB",
+   "offset": 64187,
+   "size": 108,
+   "ptr": [
+    15244
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}恐い{keep:01}よ、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん、{speed:04}{delay}{speed:7F}{nl}{keep:01}そんな目で見たらいやだ{keep:01}よ、{speed:04}{delay}{speed:7F}ボ{keep:01}キ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FB2B",
+   "offset": 64299,
+   "size": 143,
+   "ptr": [
+    15269
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}大丈夫{keep:01}よ。{speed:05}{delay}{speed:7F}海のタコは食べて{keep:01}も、{speed:04}{delay}{speed:7F}{nl}空の凧は食べない{keep:01}わ。{waitline}{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}あげるわ{keep:01}よ、{speed:04}{delay}{speed:7F}い{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FBBE",
+   "offset": 64446,
+   "size": 26,
+   "ptr": [
+    15294
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}…は{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FBDC",
+   "offset": 64476,
+   "size": 19,
+   "ptr": [
+    15464
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:03}ぎゃっ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FBF3",
+   "offset": 64499,
+   "size": 111,
+   "ptr": [
+    15672
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "　{speed:05}{delay}{speed:7F}{keep:01}お、{speed:03}{delay}{speed:7F}重い{keep:01}わ、{speed:04}{delay}{speed:7F}{keep:01}ブッ{keep:01}チ。{waitline}どい{keep:01}て、{speed:04}{delay}{speed:7F}早くどいて{keep:01}ちょうだい{keep:01}よ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FC66",
+   "offset": 64614,
+   "size": 126,
+   "ptr": [
+    15689
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ブッチ：{nl}{keep:01}そ、{speed:03}{delay}{speed:7F}{keep:01}そんなこと言われて{keep:01}も、{speed:04}{delay}{speed:7F}{nl}ボキ身動きできない{keep:01}よ。{waitline}ご{keep:01}めん{keep:01}よ、チル{keep:03}ちゃん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FCE8",
+   "offset": 64744,
+   "size": 138,
+   "ptr": [
+    15706
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:06}きゃーーーー！{speed:05}{delay}{speed:7F}{nl}重{keep:01}い、{speed:04}{delay}{speed:7F}重{keep:01}い、{speed:04}{delay}{speed:7F}重{keep:04}いーーー！{waitline}ケ{keep:01}ロッ{keep:01}パ、{speed:04}{delay}{speed:7F}{keep:01}なんとかしなさい{keep:01}よ！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FD76",
+   "offset": 64886,
+   "size": 158,
+   "ptr": [
+    16047
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:08}ぎゃーーーーーっ！{speed:05}{delay}{speed:7F}{nl}なにし{keep:01}てんの{keep:01}よ、{keep:01}あん{keep:01}た！{waitline}さらに{keep:01}乗っ{keep:01}かってどうするつもり{keep:01}よ。{waitline}{keep:01}死ん{keep:01}じゃう{keep:01}じゃない{keep:01}の！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FE18",
+   "offset": 65048,
+   "size": 293,
+   "ptr": [
+    16298
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "山猫先生：{nl}{keep:02}やっ！　{speed:05}{delay}{speed:7F}なにかと思えば{nl}チル君だ{keep:01}ね。{waitline}それ{keep:01}は、{speed:04}{delay}{speed:7F}{nl}{pair}『{indent}親亀の上に子亀が{keep:01}乗ってる{keep:01}よ』{unindent}{waitline}{keep:01}ごっこだ{keep:01}ね。{speed:05}{delay}{speed:7F}面白そうだ{keep:01}ね。{waitline}{speed:05}{delay}{speed:7F}いや{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}元気が{keep:01}あって{keep:01}とってもいい{keep:01}よ、{waitline}先生も仲間に入れて{nl}も{keep:01}らっ{keep:01}ちゃおうか{keep:01}な。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FF41",
+   "offset": 65345,
+   "size": 64,
+   "ptr": [
+    16342
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…先{keep:01}生、{speed:04}{delay}{speed:7F}{keep:01}し、{speed:03}{delay}{speed:7F}{keep:01}死んでしま{keep:01}う。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_0FF85",
+   "offset": 65413,
+   "size": 180,
+   "ptr": [
+    16398
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "山猫先生：{nl}{keep:01}はっ{keep:01}はっ{keep:01}は、{speed:04}{delay}{speed:7F}冗談だ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}それよ{keep:01}り、{speed:04}{delay}{speed:7F}チル{keep:01}君。{waitline}{keep:01}みんなで大判焼きを食べに行こ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}先生がお{keep:01}ごってあげるか{keep:01}ら。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1003D",
+   "offset": 65597,
+   "size": 273,
+   "ptr": [
+    16641
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "山猫先生：{nl}や{keep:01}あ、{speed:04}{delay}{speed:7F}チル{keep:01}君。{waitline}{keep:01}すっかり{nl}{pair}『{indent}親亀の上に子亀が{keep:01}乗ってる{keep:01}よ』{unindent}{speed:05}{delay}{speed:7F}{nl}{keep:01}ごっこに夢中に{keep:01}なってい{keep:01}るんだ{keep:01}ね。{waitline}わ{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}それ{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}先生が{keep:01}買って来て上げるから{keep:01}ね。{waitline}ここで{keep:01}遊んでいなさ{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10152",
+   "offset": 65874,
+   "size": 33,
+   "ptr": [
+    16775
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…先生…助けて…{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10177",
+   "offset": 65911,
+   "size": 62,
+   "ptr": [
+    17249
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}とりあえ{keep:01}ず、{speed:04}{delay}{speed:7F}{nl}凧と話してみようかし{keep:01}ら。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_101B9",
+   "offset": 65977,
+   "size": 37,
+   "ptr": [
+    17283
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_101E2",
+   "offset": 66018,
+   "size": 99,
+   "ptr": [
+    17317
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}うるさいわ{keep:01}ね。{speed:05}{delay}{speed:7F}{keep:01}あんたの{nl}意見{keep:01}なん{keep:01}か、{speed:04}{delay}{speed:7F}今は聞いていないわ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10249",
+   "offset": 66121,
+   "size": 31,
+   "ptr": [
+    17361
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1026C",
+   "offset": 66156,
+   "size": 185,
+   "ptr": [
+    17411
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…なに{keep:01}よ。{speed:05}{delay}{speed:7F}凧と話しても{nl}意味がな{keep:01}いって言う{keep:01}の？{waitline}いい{keep:01}じゃないの{keep:01}よ。{waitline}何事も行動を起こすのが大事{keep:01}よ。{waitline}この世に無駄な行動{keep:01}なんて{nl}な{keep:01}いんだか{keep:01}ら。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10329",
+   "offset": 66345,
+   "size": 90,
+   "ptr": [
+    17512
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}ね{keep:01}え、{speed:04}{delay}{speed:7F}凧{keep:03}ちゃん。{waitline}{keep:01}あん{keep:01}た、{speed:04}{delay}{speed:7F}どう{keep:01}やって上がる{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10387",
+   "offset": 66439,
+   "size": 150,
+   "ptr": [
+    17616
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}私{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}あんたと仲良くなりたい{keep:01}の。{waitline}いい子{keep:01}ね。{speed:05}{delay}{speed:7F}お姉{keep:01}さん{keep:01}に、{speed:04}{delay}{speed:7F}{nl}{keep:02}ちょっとだけ教えてくれないかし{keep:01}ら。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10421",
+   "offset": 66593,
+   "size": 243,
+   "ptr": [
+    17704
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…恥ずかしがることないの{keep:01}よ。{waitline}{keep:02}ちょっ{keep:01}と、{speed:04}{delay}{speed:7F}上{keep:01}がってくれるだけで{nl}いい{keep:01}の、{speed:04}{delay}{speed:7F}{keep:01}あん{keep:01}た、{speed:03}{delay}{speed:7F}凧で{keep:02}しょ。{waitline}空に上{keep:01}がってほしいの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}{keep:01}え、{speed:03}{delay}{speed:7F}きい{keep:01}てん{keep:01}の、{speed:04}{delay}{speed:7F}{keep:01}あん{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10518",
+   "offset": 66840,
+   "size": 436,
+   "ptr": [
+    17819
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}ね{keep:01}え、{speed:03}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ。{waitline}私{keep:01}だっ{keep:01}て、{speed:04}{delay}{speed:7F}馬鹿{keep:01}じゃないの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}普{keep:01}通、{speed:04}{delay}{speed:7F}凧と話す{keep:01}なんていう選択肢が{nl}考えられ{keep:01}る？{waitline}{keep:01}そんな{keep:01}もん作られた日{keep:01}にゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}私{keep:01}だって仕方なく凧と話を{nl}しなければならない{keep:01}じゃないの{keep:01}さ。{waitline}一{keep:01}体、{speed:04}{delay}{speed:7F}いつまで話しつづけさせる{nl}のかし{keep:01}ら。{speed:05}{delay}{speed:7F}馬鹿らし{keep:01}くっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}{keep:01}やって{keep:01}らんないわ{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}こんな{keep:01}の。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_106D0",
+   "offset": 67280,
+   "size": 75,
+   "ptr": [
+    18115
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}も{keep:01}う、{speed:04}{delay}{speed:7F}{keep:01}帰って寝るわ{keep:01}よ、{speed:04}{delay}{speed:7F}{nl}ケ{keep:01}ロッ{keep:01}パ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1071F",
+   "offset": 67359,
+   "size": 227,
+   "ptr": [
+    18531
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}選択肢を作るほうも選ぶほうも{nl}少しは考えなさ{keep:01}いって{keep:01}の。{waitline}{keep:01}ちっと{keep:01}は、{speed:04}{delay}{speed:7F}動かされるほうの身にも{nl}{keep:01}なってほし{keep:01}いって{keep:01}もん{keep:01}よ。{speed:05}{delay}{speed:7F}そもそ{keep:01}も、{speed:04}{delay}{speed:7F}{nl}凧と{keep:01}なんか話しする馬鹿いないわ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10806",
+   "offset": 67590,
+   "size": 443,
+   "ptr": [
+    18653
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}私も{keep:01}ね、{speed:04}{delay}{speed:7F}いろいろと悩みとか{nl}{keep:01}あんの{keep:01}よ。{speed:05}{delay}{speed:7F}そ{keep:01}りゃ{keep:01}あ、{speed:04}{delay}{speed:7F}年頃だし{keep:01}ね。{waitline}恋とかしたい{keep:01}し。{speed:05}{delay}{speed:7F}…それがど{keep:01}う？{speed:05}{delay}{speed:7F}{nl}恋を語るような人物がどこにいる{keep:01}の？{waitline}ふざけた連中{keep:01}ばっかり出てき{keep:01}て、{speed:04}{delay}{speed:7F}{nl}私は{keep:01}なんだか悲しく{keep:01}なっ{keep:01}ちゃうわ{keep:01}よ。{waitline}一生懸命仕事して{keep:01}りゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}{pair}『{indent}凧と話{keep:01}せ』{unindent}で{keep:01}すっ{keep:01}て？{speed:05}{delay}{speed:7F}つくづく{nl}馬鹿にされてるわよ{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}私っ{keep:01}て。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_109C5",
+   "offset": 68037,
+   "size": 43,
+   "ptr": [
+    18992
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…勝手におしまいにしないで{keep:01}よ。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_109F4",
+   "offset": 68084,
+   "size": 70,
+   "ptr": [
+    19057
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "この話の主役は私だ{keep:01}し、{speed:04}{delay}{speed:7F}{nl}私がし{keep:01}きっ{keep:01}てんだから{keep:01}ね。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10A3E",
+   "offset": 68158,
+   "size": 808,
+   "ptr": [
+    19338
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…私は{keep:01}ね、{speed:04}{delay}{speed:7F}{nl}本当は{keep:01}とってもいい子なの{keep:01}よ、{waitline}見{keep:01}りゃあわかるで{keep:02}しょ、{speed:04}{delay}{speed:7F}見{keep:01}りゃ{keep:01}あ。{waitline}{keep:01}こんなにかわい{keep:01}いんだ{keep:02}もん。{waitline}根は素直でいい子なの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}で{keep:01}も、{speed:04}{delay}{speed:7F}役を演じる{keep:01}のって大変なの{keep:01}よ。{waitline}{keep:02}まー、{speed:04}{delay}{speed:7F}私くらいの大物になれば{nl}何でもこなせるけれ{keep:01}ど。{waitline}それこ{keep:01}そ、{speed:04}{delay}{speed:7F}{nl}恋愛ものから{keep:01}ハードボイル{keep:01}ド、{speed:04}{delay}{speed:7F}{nl}アク{keep:02}ションものも大丈{keep:01}夫。{waitline}ホ{keep:01}ラーはいや{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}安っぽいか{keep:01}ら。{waitline}{keep:02}まー、{speed:04}{delay}{speed:7F}な{keep:01}に。{speed:05}{delay}{speed:7F}{nl}とにかく私が言いたいのは{keep:01}ね、{waitline}２１世紀は間違いなく私の時{keep:01}代って{nl}こと{keep:01}よ。{waitline}これからしばらくの{keep:01}間、{speed:04}{delay}{speed:7F}{nl}ちまたではチル{keep:02}ちゃん旋風が{nl}吹き荒れるから{keep:01}ね。{waitline}今のうちに私のこ{keep:01}と、{speed:04}{delay}{speed:7F}{nl}先物買いしておくとお得{keep:01}よ。{waitline}い{keep:01}い？　{speed:05}{delay}{speed:7F}忘れない{keep:01}で。{waitline}{keep:01}シー・{keep:01}ユー・アゲ{keep:02}イン。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10D6A",
+   "offset": 68970,
+   "size": 63,
+   "ptr": [
+    19374
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}さ、{speed:04}{delay}{speed:7F}いいわ{keep:01}よ。{speed:05}{delay}{speed:7F}出て{keep:01}らっ{keep:01}しゃ{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10DAD",
+   "offset": 69037,
+   "size": 110,
+   "ptr": [
+    19612
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}いいこ{keep:01}と。{speed:05}{delay}{speed:7F}この世界は{nl}私がし{keep:01}きって{keep:01}るんだから{keep:01}ね。{waitline}勝手に出てき{keep:01}ちゃだめ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10E1F",
+   "offset": 69151,
+   "size": 44,
+   "ptr": [
+    19753
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}わかれ{keep:01}ば、{speed:04}{delay}{speed:7F}よろし{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10E4F",
+   "offset": 69199,
+   "size": 137,
+   "ptr": [
+    20095
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}とりあえ{keep:01}ず、{speed:04}{delay}{speed:7F}投げてみようかし{keep:01}ら。{waitline}そうすれ{keep:01}ば、{speed:04}{delay}{speed:7F}上がるか{keep:01}も。{speed:05}{delay}{speed:7F}{nl}{keep:01}ね、{speed:04}{delay}{speed:7F}ケ{keep:01}ロッ{keep:01}パ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10EDC",
+   "offset": 69340,
+   "size": 37,
+   "ptr": [
+    20139
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ケ{keep:01}ロッパ{keep:01}：{nl}んもももも{keep:01}も。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10F05",
+   "offset": 69381,
+   "size": 59,
+   "ptr": [
+    20183
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}さ{keep:01}て、{speed:04}{delay}{speed:7F}{keep:01}どっちに投げようかしら{keep:01}ね。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10F44",
+   "offset": 69444,
+   "size": 2,
+   "ptr": [
+    20217
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "右",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10F4A",
+   "offset": 69450,
+   "size": 2,
+   "ptr": [
+    20233
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "左",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10F50",
+   "offset": 69456,
+   "size": 19,
+   "ptr": [
+    20371
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}え{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10F67",
+   "offset": 69479,
+   "size": 38,
+   "ptr": [
+    20976
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}なにす{keep:01}るんだ{keep:02}よん！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10F91",
+   "offset": 69521,
+   "size": 47,
+   "ptr": [
+    21212
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}あ{keep:01}ら、{speed:04}{delay}{speed:7F}ご{keep:01}めんなさ{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_10FC4",
+   "offset": 69572,
+   "size": 92,
+   "ptr": [
+    21252
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}{keep:01}なんの恨みが{keep:01}あっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}凧{keep:01}なんかを投げつけ{keep:01}るんだ{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11024",
+   "offset": 69668,
+   "size": 62,
+   "ptr": [
+    21292
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}投げ{keep:01}たん{keep:01}じゃない{keep:01}わ。{speed:05}{delay}{speed:7F}あげたの{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11066",
+   "offset": 69734,
+   "size": 130,
+   "ptr": [
+    21413
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}…あげ{keep:01}るん{keep:01}だった{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}{keep:02}ちゃんと糸を{keep:01}持ってあげろ{keep:02}よん！{waitline}お前{keep:01}は、糸ごと投げつけた{keep:02}よん！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_110EC",
+   "offset": 69868,
+   "size": 79,
+   "ptr": [
+    21453
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}あ{keep:01}ら、{speed:04}{delay}{speed:7F}{keep:01}あん{keep:01}た、{speed:04}{delay}{speed:7F}{nl}凧のあげ方{keep:01}知ってる{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1113F",
+   "offset": 69951,
+   "size": 70,
+   "ptr": [
+    21491
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}当たり前だ{keep:02}よん。{waitline}馬鹿にす{keep:01}るん{keep:01}じゃない{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11189",
+   "offset": 70025,
+   "size": 41,
+   "ptr": [
+    21619
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}は{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_111B6",
+   "offset": 70070,
+   "size": 32,
+   "ptr": [
+    21670
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}{keep:01}なんだ{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_111DA",
+   "offset": 70106,
+   "size": 21,
+   "ptr": [
+    21712
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}あげ{keep:01}て。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_111F3",
+   "offset": 70131,
+   "size": 119,
+   "ptr": [
+    21760
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}馬鹿も休み休み言えだ{keep:02}よん。{waitline}何{keep:01}で、{speed:04}{delay}{speed:7F}お前のために凧を{nl}あげなく{keep:01}ちゃならな{keep:01}いんだ{keep:02}よん！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1126E",
+   "offset": 70254,
+   "size": 27,
+   "ptr": [
+    21799
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}いくらほし{keep:01}い？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1128D",
+   "offset": 70285,
+   "size": 84,
+   "ptr": [
+    21906
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}…それを早く言え{keep:02}よん。{speed:05}{delay}{speed:7F}{nl}やだ{keep:02}よん、チル{keep:02}ちゃんた{keep:01}ら。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_112E5",
+   "offset": 70373,
+   "size": 82,
+   "ptr": [
+    21923
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ま{keep:01}あ、{speed:04}{delay}{speed:7F}壊れた凧の直し代を含めて{nl}２０{keep:01}ゴール{keep:01}ドってとこだ{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1133B",
+   "offset": 70459,
+   "size": 91,
+   "ptr": [
+    21946
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}いい{keep:01}わ。{speed:05}{delay}{speed:7F}{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{nl}{keep:01}さっさと{keep:01}やって{keep:01}ちょうだ{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1139A",
+   "offset": 70554,
+   "size": 74,
+   "ptr": [
+    21987
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}う{keep:01}ひょ{keep:01}ひょ{keep:01}ひょ{keep:01}ひょ{keep:02}ひょ。{waitline}すぐにやる{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_113E8",
+   "offset": 70632,
+   "size": 29,
+   "ptr": [
+    22203
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}できた{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11409",
+   "offset": 70665,
+   "size": 41,
+   "ptr": [
+    22226
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}じゃ{keep:01}あ、早くあげて{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11436",
+   "offset": 70710,
+   "size": 27,
+   "ptr": [
+    22265
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}いい{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11455",
+   "offset": 70741,
+   "size": 93,
+   "ptr": [
+    22430
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:05}きゃーーー、{speed:04}{delay}{speed:7F}すご{keep:01}い。{waitline}イタチ{keep:01}男、{speed:04}{delay}{speed:7F}見なおし{keep:02}ちっゃた{keep:01}わ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_114B6",
+   "offset": 70838,
+   "size": 97,
+   "ptr": [
+    22462
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}オイラはすご{keep:01}いんだ{keep:02}よん。{waitline}さ{keep:01}あ、{speed:04}{delay}{speed:7F}早く２０{keep:01}ゴールドおくれ{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1151B",
+   "offset": 70939,
+   "size": 44,
+   "ptr": [
+    22494
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}もっと上にあげないとだめ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1154B",
+   "offset": 70987,
+   "size": 35,
+   "ptr": [
+    22526
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}お安いご用だ{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11572",
+   "offset": 71026,
+   "size": 129,
+   "ptr": [
+    22641
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}すごい{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}{keep:01}あんなに{keep:01}ちっ{keep:01}ちゃく{keep:01}なっ{keep:02}ちゃっ{keep:01}た。{waitline}{keep:01}もっと{keep:01}よ、{speed:04}{delay}{speed:7F}{keep:01}もっとあげ{keep:01}て。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_115F7",
+   "offset": 71159,
+   "size": 55,
+   "ptr": [
+    22673
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}…これ以上は糸がないから{nl}だめだ{keep:02}よん。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11632",
+   "offset": 71218,
+   "size": 47,
+   "ptr": [
+    22699
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}さ、{speed:04}{delay}{speed:7F}２０{keep:01}ゴールドおくれ{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11665",
+   "offset": 71269,
+   "size": 71,
+   "ptr": [
+    22731
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}おサイフ{keep:01}は、{speed:04}{delay}{speed:7F}{nl}あの凧の中にし{keep:01}まっておいた{keep:01}の。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_116B0",
+   "offset": 71344,
+   "size": 79,
+   "ptr": [
+    22823
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}{keep:01}なん{keep:01}なんだ{keep:02}よん！{waitline}それ{keep:01}じゃあすぐに凧を下ろす{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11703",
+   "offset": 71427,
+   "size": 79,
+   "ptr": [
+    22865
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}だ{keep:01}め！　{speed:05}{delay}{speed:7F}凧を下ろした{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}お金あげないわ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11756",
+   "offset": 71510,
+   "size": 84,
+   "ptr": [
+    23031
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}…お{keep:01}前、{speed:04}{delay}{speed:7F}自分が何を{keep:01}言ってるか{nl}わ{keep:01}かってるのか{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_117AE",
+   "offset": 71598,
+   "size": 19,
+   "ptr": [
+    23072
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}え{keep:01}え。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_117C5",
+   "offset": 71621,
+   "size": 94,
+   "ptr": [
+    23104
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}どう{keep:01}やって{nl}２０{keep:01}ゴールドもらえばい{keep:01}いんだ{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11827",
+   "offset": 71719,
+   "size": 33,
+   "ptr": [
+    23136
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}自分で考えなさい{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1184C",
+   "offset": 71756,
+   "size": 175,
+   "ptr": [
+    23523
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}・・考え{keep:01}たっ{keep:01}て、{speed:04}{delay}{speed:7F}わか{keep:01}らんものは{nl}わか{keep:01}らん{keep:02}よん！{waitline}どうにもな{keep:01}らん{keep:02}よん！{waitline}頭がグ{keep:01}チャグ{keep:01}チャに{nl}{keep:01}なってきた{keep:01}よん{keep:01}よん{keep:02}よん！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_118FF",
+   "offset": 71935,
+   "size": 42,
+   "ptr": [
+    23555
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}いい案があ{keep:01}るんだけれど{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1192D",
+   "offset": 71981,
+   "size": 61,
+   "ptr": [
+    23601
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}{keep:01}なんだ{keep:02}よん！　{speed:05}{delay}{speed:7F}教えてくれ{keep:02}よん！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1196E",
+   "offset": 72046,
+   "size": 60,
+   "ptr": [
+    23633
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}２０{keep:01}ゴールドくれれば{nl}教えてあげてもいい{keep:01}わ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_119AE",
+   "offset": 72110,
+   "size": 112,
+   "ptr": [
+    23665
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}いい{keep:02}よん。{speed:05}{delay}{speed:7F}２０{keep:01}ゴールドで頭が{nl}{keep:01}すっきりするな{keep:01}ら、{speed:04}{delay}{speed:7F}安い{keep:01}もんだ{keep:02}よん。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11A22",
+   "offset": 72226,
+   "size": 45,
+   "ptr": [
+    23707
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ほ{keep:01}い、{speed:04}{delay}{speed:7F}２０{keep:01}ゴールドだ{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11A53",
+   "offset": 72275,
+   "size": 23,
+   "ptr": [
+    23776
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}ありが{keep:01}と。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11A6E",
+   "offset": 72302,
+   "size": 60,
+   "ptr": [
+    23910
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}早く教えてくれ{keep:02}よん！{waitline}楽になりたい{keep:02}よん！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11AAE",
+   "offset": 72366,
+   "size": 72,
+   "ptr": [
+    23956
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}私の靴下の中に隠してある{nl}２０{keep:01}ゴールドを渡せばいいの{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11AFA",
+   "offset": 72442,
+   "size": 62,
+   "ptr": [
+    24053
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}{keep:03}なーーん{keep:01}だ、{speed:04}{delay}{speed:7F}簡単{keep:01}だった{keep:02}よん。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11B3C",
+   "offset": 72508,
+   "size": 99,
+   "ptr": [
+    24157
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "それ{keep:01}じゃ{keep:01}あ、{speed:04}{delay}{speed:7F}凧を渡す{keep:02}よん。{speed:05}{delay}{speed:7F}{nl}落とさないように{nl}気をつけ{keep:01}るんだ{keep:02}よん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11BA3",
+   "offset": 72611,
+   "size": 40,
+   "ptr": [
+    24298
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}は{keep:01}い、{speed:04}{delay}{speed:7F}ありが{keep:01}と。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11BCF",
+   "offset": 72655,
+   "size": 62,
+   "ptr": [
+    24482
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イタチ男：{nl}儲{keep:01}かった{keep:02}よん、{speed:04}{delay}{speed:7F}儲{keep:01}かった{keep:02}よん。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11C11",
+   "offset": 72721,
+   "size": 66,
+   "ptr": [
+    24563
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "２０{keep:01}ゴールド{nl}儲{keep:01}かっ{keep:02}ちゃった{keep:01}よん{keep:01}よんよ～{keep:02}～ん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11C57",
+   "offset": 72791,
+   "size": 42,
+   "ptr": [
+    24674
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}世の{keep:01}中、賢く生きなく{keep:02}ちゃ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11C85",
+   "offset": 72837,
+   "size": 19,
+   "ptr": [
+    25068
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}え{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11C9C",
+   "offset": 72860,
+   "size": 103,
+   "ptr": [
+    25785
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:02}まー、{speed:04}{delay}{speed:7F}{keep:01}チャマおば{keep:02}さん。{waitline}そ{keep:01}れ、{speed:04}{delay}{speed:7F}新しい{keep:02}ファッ{keep:02}ションかし{keep:01}ら？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11D07",
+   "offset": 72967,
+   "size": 97,
+   "ptr": [
+    25920
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}こ{keep:01}りゃ{keep:01}あ、{speed:04}{delay}{speed:7F}{keep:01}あんたが投げた凧が{nl}突き刺{keep:01}さったの{keep:01}さ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11D6C",
+   "offset": 73068,
+   "size": 44,
+   "ptr": [
+    25957
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:02}まー、{speed:04}{delay}{speed:7F}運がいいわ{keep:01}ね。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11D9C",
+   "offset": 73116,
+   "size": 51,
+   "ptr": [
+    26004
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}運が悪いの間違いだ{keep:01}ろ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11DD3",
+   "offset": 73171,
+   "size": 64,
+   "ptr": [
+    26041
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}それ{keep:01}で、{speed:04}{delay}{speed:7F}{nl}凧を返しにきてくれたのかし{keep:01}ら？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11E17",
+   "offset": 73239,
+   "size": 71,
+   "ptr": [
+    26088
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}その前{keep:01}に、{speed:04}{delay}{speed:7F}ご{keep:01}めんなさいだ{keep:01}ろ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11E62",
+   "offset": 73314,
+   "size": 30,
+   "ptr": [
+    26184
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}ご{keep:01}めんなさ{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11E84",
+   "offset": 73348,
+   "size": 37,
+   "ptr": [
+    26236
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}はい{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11EAD",
+   "offset": 73389,
+   "size": 95,
+   "ptr": [
+    26481
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}それよ{keep:01}り、{speed:04}{delay}{speed:7F}{keep:01}あんた{nl}{keep:01}こんなところで何し{keep:01}てんだ{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11F10",
+   "offset": 73488,
+   "size": 31,
+   "ptr": [
+    26506
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}凧をあげている{keep:01}の。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11F33",
+   "offset": 73523,
+   "size": 120,
+   "ptr": [
+    26531
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}{keep:01}あん{keep:01}た、{speed:04}{delay}{speed:7F}あ{keep:01}りゃあどう見{keep:01}たって{nl}あげ{keep:01}てん{keep:01}じゃなくて投げ{keep:01}てんだ{keep:01}ろ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11FAF",
+   "offset": 73647,
+   "size": 66,
+   "ptr": [
+    26556
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}だっ{keep:01}て、{speed:04}{delay}{speed:7F}{nl}あげ方がわかな{keep:01}いんだ{keep:02}もん。{waitline}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_11FF5",
+   "offset": 73717,
+   "size": 44,
+   "ptr": [
+    26567
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さんは{keep:01}知っている{keep:01}の？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_12025",
+   "offset": 73765,
+   "size": 192,
+   "ptr": [
+    26626
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}あたし{keep:01}だって知らない{keep:01}よ。{waitline}で{keep:01}も、{speed:03}{delay}{speed:7F}あた{keep:02}しゃ、{speed:04}{delay}{speed:7F}空を飛べるから{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}いい{keep:01}よ、{speed:04}{delay}{speed:7F}そいつをくわえて{nl}空を{keep:01}飛んであげよう{keep:01}か。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_120E9",
+   "offset": 73961,
+   "size": 68,
+   "ptr": [
+    26822
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:01}ほん{keep:01}と{interrobang}　{speed:04}{delay}{speed:7F}おば{keep:02}さん、{speed:04}{delay}{speed:7F}大好き{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_12131",
+   "offset": 74033,
+   "size": 60,
+   "ptr": [
+    26847
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}さ{keep:01}あ、{speed:04}{delay}{speed:7F}貸してご{keep:02}らん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_12171",
+   "offset": 74097,
+   "size": 19,
+   "ptr": [
+    26872
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}は{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_12188",
+   "offset": 74120,
+   "size": 91,
+   "ptr": [
+    27304
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}どうだ{keep:01}い、{speed:04}{delay}{speed:7F}チル{keep:03}ちゃん。{waitline}{keep:01}こんな{keep:01}もんかね{keep:01}え。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_121E7",
+   "offset": 74215,
+   "size": 76,
+   "ptr": [
+    27341
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}すご{keep:01}い、{speed:04}{delay}{speed:7F}すご{keep:01}い。{waitline}すごい{keep:01}わ、{speed:04}{delay}{speed:7F}おば{keep:02}さん。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_12237",
+   "offset": 74295,
+   "size": 52,
+   "ptr": [
+    27724
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}{keep:01}もっと高く飛ぶか{keep:01}い？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1226F",
+   "offset": 74351,
+   "size": 25,
+   "ptr": [
+    27735
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}え{keep:01}え。{speed:05}{delay}{speed:7F}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_1228C",
+   "offset": 74380,
+   "size": 19,
+   "ptr": [
+    27789
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "お願いする{keep:01}わ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_122A3",
+   "offset": 74403,
+   "size": 64,
+   "ptr": [
+    27855
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}そろそ{keep:01}ろ、{speed:04}{delay}{speed:7F}離そうかね{keep:01}え。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_122E7",
+   "offset": 74471,
+   "size": 30,
+   "ptr": [
+    27906
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}{keep:04}はーーーー{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_12309",
+   "offset": 74505,
+   "size": 88,
+   "ptr": [
+    28068
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}チャマおば{keep:01}さん：{nl}チル{keep:03}ちゃん、{speed:04}{delay}{speed:7F}{nl}バ{keep:01}ランスよく操作す{keep:01}るんだ{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_12365",
+   "offset": 74597,
+   "size": 144,
+   "ptr": [
+    28312
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}あ{keep:01}ら、{speed:03}{delay}{speed:7F}結構難しいわ{keep:01}ね、{speed:04}{delay}{speed:7F}{nl}凧あ{keep:01}げっていうの{keep:01}も。{waitline}あ{keep:01}ら、{speed:04}{delay}{speed:7F}{keep:02}よっ、{speed:03}{delay}{speed:7F}{keep:02}とっ、{speed:03}{delay}{speed:7F}{keep:02}はっ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_123F9",
+   "offset": 74745,
+   "size": 75,
+   "ptr": [
+    28628
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "チル：{nl}…こ{keep:01}れって仕返しかし{keep:01}ら、{speed:04}{delay}{speed:7F}{nl}ね{keep:01}え、ケ{keep:01}ロッ{keep:01}パ？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_124C4",
+   "offset": 74948,
+   "size": 19,
+   "ptr": [
+    34964
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TI04_00_124DB",
+   "offset": 74971,
+   "size": 19,
+   "ptr": [
+    35220
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

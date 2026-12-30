@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY02TAKE.DAT",
+ "entries": [
+  {
+   "id": "HY02TAKE_02280",
+   "offset": 8832,
+   "size": 604,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "夜の九時{keep:01}頃、{speed:03}{delay}{speed:7F}一人の女の子が{nl}同級生の子たち{keep:01}に、{speed:03}{delay}{speed:7F}学校のトイレに{nl}閉じ込められ{keep:02}ちゃっ{keep:01}たん{keep:01}だっ{keep:01}て。{speed:06}{delay}{speed:7F}{nl}そのま{keep:01}ま、{speed:03}{delay}{speed:7F}トイレから出してもらえ{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}放置されたその日の夜{keep:01}中、{speed:03}{delay}{speed:7F}{nl}学校が原因不明の火事に{keep:01}なって{nl}全焼してし{keep:01}まっ{keep:01}たん{keep:01}だ。{page}で{keep:01}も、{speed:03}{delay}{speed:7F}その女の子の死体は{nl}見つからな{keep:01}かった…{keep:01}…。{page}しばらくし{keep:01}て、{speed:03}{delay}{speed:7F}焼跡に新しい校舎が{nl}{keep:01}建っ{keep:01}たんだけ{keep:01}ど、{speed:03}{delay}{speed:7F}それ以{keep:01}来、{speed:03}{delay}{speed:7F}{nl}学校のトイレから人のすすり泣く声が{nl}聞こえてきた{keep:01}り、{speed:03}{delay}{speed:7F}{nl}夜一人でトイレに入るとそのまま{nl}出られなく{keep:01}なったりするらしい{keep:01}よ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02TAKE_0255C",
+   "offset": 9564,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY02TAKE_02573",
+   "offset": 9587,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

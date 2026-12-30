@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/FLOWER.DAT",
+ "entries": [
+  {
+   "id": "FLOWER_02534",
+   "offset": 9524,
+   "size": 19,
+   "ptr": [
+    3904
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "FLOWER_0254B",
+   "offset": 9547,
+   "size": 19,
+   "ptr": [
+    4160
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

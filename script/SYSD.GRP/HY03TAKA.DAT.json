@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03TAKA.DAT",
+ "entries": [
+  {
+   "id": "HY03TAKA_02280",
+   "offset": 8832,
+   "size": 1360,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:02}キャンプ{keep:01}インストラク{keep:01}ターの免許を{nl}{keep:01}持っていた私{keep:01}は、{speed:03}{delay}{speed:7F}その夏休{keep:01}み、{speed:03}{delay}{speed:7F}{nl}小学生の{keep:02}キャンプ旅行に{nl}同行する事になりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:02}キャンプといえ{keep:01}ば、{speed:03}{delay}{speed:7F}肝試し大{keep:01}会。{speed:05}{delay}{speed:7F}{nl}今回の{keep:02}キャンプもその計画がありまし{keep:01}た。{page}私は子供たちを連{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}山道を歩くス{keep:01}タッフとし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:01}真っ暗な山道を歩いていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ス{keep:01}タッフとはい{keep:01}え、{speed:03}{delay}{speed:7F}どこに仕掛けが{nl}あるかは聞かされ{keep:01}ず、{speed:03}{delay}{speed:7F}外灯も無い山道{keep:01}を、{speed:03}{delay}{speed:7F}{nl}懐中電灯一つで歩くのですから{nl}心細いもので{keep:01}す。{page}子供たちを連れて歩いている私の前{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ゆるい左曲がりの{keep:01}カーブが現れた時で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}木々の隙間か{keep:01}ら、{speed:03}{delay}{speed:7F}道の先にい{keep:01}る、{speed:03}{delay}{speed:7F}{nl}杖をついた老人の姿が見えたので{keep:01}す。{page}私は{keep:02}ギョッとし{keep:01}て、{speed:03}{delay}{speed:7F}こちらに{keep:01}向って来る{nl}老人を見つめました{keep:01}が、{speed:03}{delay}{speed:7F}{nl}すぐにス{keep:01}タッフの一人だろうと安心しまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}いくら{keep:01}進んで{keep:01}も、{speed:03}{delay}{speed:7F}{nl}一向にその老人とはすれ違わないので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}いつの間にか{nl}{keep:01}ゴールに着いていまし{keep:01}た。{page}体が震えている私のＴ{keep:01}シャツの{nl}すそをつ{keep:01}かんだ一人の子供{keep:01}が、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}すれ違わな{keep:01}かった{keep:01}ね」{unindent}と言いまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}後{keep:01}日、{speed:03}{delay}{speed:7F}私はある事に気づきまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}外灯一つも無いあの場所{keep:01}で、{speed:03}{delay}{speed:7F}{nl}なぜ私たちはあの老人を見ることが{nl}出来たので{keep:01}しょうか{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03TAKA_02850",
+   "offset": 10320,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03TAKA_02867",
+   "offset": 10343,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

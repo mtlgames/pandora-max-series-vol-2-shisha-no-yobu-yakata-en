@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03SHAC.DAT",
+ "entries": [
+  {
+   "id": "HY03SHAC_02280",
+   "offset": 8832,
+   "size": 2088,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}今、{speed:03}{delay}{speed:7F}後ろを{font:01}振り返らないで{font:00}くださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}これか{keep:01}ら、{speed:03}{delay}{speed:7F}あなたの元に霊を呼びま{keep:01}す。{speed:06}{delay}{speed:7F}{nl}そうで{keep:01}す、{speed:03}{delay}{speed:7F}あなたの後ろにで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}だか{keep:01}ら、{speed:03}{delay}{speed:7F}決して後ろを{font:01}{nl}振り返らないで{font:00}くださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}信じ{keep:01}る、{speed:03}{delay}{speed:7F}信じないはご自由です{keep:01}が、{speed:03}{delay}{speed:7F}{nl}決して後ろだけは{font:01}振り返らないで{font:00}くださ{keep:01}い。{page}人{keep:01}は、{speed:03}{delay}{speed:7F}背中に目が付いていま{keep:02}せん。{speed:06}{delay}{speed:7F}{nl}ですか{keep:01}ら、{speed:03}{delay}{speed:7F}人間は特に{color:04}背後の気配{color:07}と{nl}いうものが気にな{keep:01}り、{speed:03}{delay}{speed:7F}勘が鋭くなるそうで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}目に見えるもの{keep:01}は、{speed:03}{delay}{speed:7F}視覚に頼{keep:01}り、{speed:03}{delay}{speed:7F}{nl}気配や勘に頼ることはありま{keep:02}せん。{speed:06}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}目にみえないもの{keep:01}は、{speed:03}{delay}{speed:7F}五感にはない{nl}第六感というものが感じ取るので{keep:01}す。{page}ですか{keep:01}ら、{speed:03}{delay}{speed:7F}人間は自分の目が届かない{nl}背中に何かがいるという気配を{nl}感じ取れるので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}あなた{keep:01}も、{speed:03}{delay}{speed:7F}今までに何度か背中に{nl}{color:04}見えない何かの存在{color:07}を感じたことが{nl}あるで{keep:01}しょ{keep:01}う？{page}そうで{keep:01}す。{speed:04}{delay}{speed:7F}{nl}その気配の中のいくつかは{nl}霊である可能性があるので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}ま{keep:01}だ、{speed:03}{delay}{font:01}振り返らないで{font:00}くださ{keep:01}い。{page}静か{keep:01}に、{speed:03}{delay}{speed:7F}{keep:01}ゆっくりと深呼吸をし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}精神を落ち着けてくださ{keep:01}い。{speed:06}{delay}{speed:7F}{nl}あなたの感覚を研ぎ澄ませるので{keep:01}す。{speed:06}{delay}{speed:7F}{nl}見えない存在{keep:01}を、{speed:03}{delay}{speed:7F}{keep:01}ぼんやり{keep:01}と、{speed:03}{delay}{speed:7F}そして次第に{nl}{keep:01}はっきりと感じ{keep:01}取って{keep:01}いってもらいま{keep:01}す。{speed:06}{delay}{speed:7F}{nl}後ろを{font:01}振り返らず{font:00}{keep:01}に、{speed:03}{delay}{speed:7F}{nl}大きく息を{keep:01}吸ってくださ{keep:01}い。{speed:06}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}{keep:01}ゆっくりと吐いてくださ{keep:01}い。{page}後ろ{keep:01}に、{speed:03}{delay}{speed:7F}何かがいるのを感じます{keep:01}か？{speed:05}{delay}{speed:7F}{nl}何かの気配を感じた{keep:01}ら、{speed:03}{delay}{speed:7F}あなたの元に{nl}{keep:01}きっと霊が{keep:01}やってきたので{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}後はどう{keep:01}ぞ、{speed:03}{delay}{speed:7F}ご自由{keep:01}に。{speed:05}{delay}{speed:7F}{nl}後ろを{font:01}振り向き{font:00}ます{keep:01}か？{speed:05}{delay}{speed:7F}{nl}どう{keep:01}ぞ、{speed:03}{delay}{font:01}振り向いて{font:00}くださ{keep:01}い。{page}で{keep:01}も、{speed:03}{delay}{speed:7F}霊は見えま{keep:01}せん{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}そのと{keep:01}き、{speed:03}{delay}{speed:7F}霊はすでにあなたの{nl}背中に移動していますか{keep:01}ら。{speed:05}{delay}{speed:7F}{nl}あなたは何度{font:01}振り向こう{font:00}と{keep:01}も、{speed:03}{delay}{speed:7F}{nl}自分の背中を見ることはできま{keep:02}せん。{speed:06}{delay}{speed:7F}{nl}確かな気配を感じて{keep:01}も、{speed:03}{delay}{speed:7F}{nl}あなたの背中に目はないのですから{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03SHAC_02B28",
+   "offset": 11048,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03SHAC_02B3F",
+   "offset": 11071,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

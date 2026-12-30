@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY01SUGA.DAT",
+ "entries": [
+  {
+   "id": "HY01SUGA_02280",
+   "offset": 8832,
+   "size": 1405,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "何が恐い{keep:01}かっ{keep:01}て、{speed:03}{delay}{speed:7F}都会の一人暮らしくらい{nl}恐いも{keep:01}のってないですよ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}{speed:05}{delay}{speed:7F}{nl}今私が{keep:01}住んでいる部屋は{keep:01}マン{keep:02}ションの{nl}２０２号{keep:01}室。{speed:06}{delay}{speed:7F}左隣にある２０１号室は{nl}空き部屋{keep:01}で、{speed:03}{delay}{speed:7F}右隣にある２０３号室には{nl}おばあ{keep:01}さんが一人で暮らしているけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}いつも留守がちだしほ{keep:01}とんど挨拶さえ{nl}交わさないという状{keep:01}態。{page}隣からはごくたまに食器の音が{nl}聞こえたりはするけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}それ以外は{keep:01}まったく生活感を感じさせない{nl}人{keep:01}で、{speed:03}{delay}{speed:7F}{keep:01}夜、{speed:03}{delay}{speed:7F}部屋にいると本当に自分が{nl}世界に独り{keep:01}ぼっちだな{keep:01}～って思{keep:01}う。{page}ところがある晩珍しく隣の部屋から{nl}ガサゴソという物{keep:01}音。{speed:05}{delay}{speed:7F}{nl}{keep:01}なんだか床を{keep:01}引っかくみたいな変な音{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{pair}（あ{keep:01}れ？珍しい{keep:01}な）とは{keep:01}思ったけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}隣人が何をしていようが私には関係のない{nl}事だし気にしないで寝てし{keep:01}まっ{keep:01}た。{page}ところが２～３日後隣室は大騒ぎ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}大勢の人が出たり{keep:01}入ったり{nl}警察まで出てくる始{keep:01}末。{speed:05}{delay}{speed:7F}{nl}何事かと驚いて聞いてみる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}隣人はどうやら１週間ほど前に{nl}亡く{keep:01}なっていたらし{keep:01}い。{page}連絡がとれないのでおかしいと{keep:01}思った{nl}家族が部屋を訪れてみたとこ{keep:01}ろ、{speed:03}{delay}{speed:7F}{nl}台所の床に倒れたまま{nl}息をひき{keep:01}とっていたとか{keep:01}…。{page}でも１週間くらいならまだいいほうですよ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}私ももう半年以上も家族と連絡を{nl}{keep:01}とっていない始{keep:01}末。{speed:05}{delay}{speed:7F}{nl}何か{keep:01}あった時の事を考えると{nl}本当に不安になるもので{keep:01}す。{speed:05}{delay}{speed:03}{nl}コワイコワ{keep:01}イ。{speed:7F}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01SUGA_0287D",
+   "offset": 10365,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01SUGA_02894",
+   "offset": 10388,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/WOOD.DAT",
+ "entries": [
+  {
+   "id": "WOOD_045D0",
+   "offset": 17872,
+   "size": 19,
+   "ptr": [
+    10991
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "WOOD_045E7",
+   "offset": 17895,
+   "size": 19,
+   "ptr": [
+    11247
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

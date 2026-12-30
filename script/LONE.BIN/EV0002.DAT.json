@@ -1,0 +1,96 @@
+{
+ "source": "LONE.BIN/EV0002.DAT",
+ "entries": [
+  {
+   "id": "EV0002_00081",
+   "offset": 129,
+   "size": 52,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『口ほどにもないやん、{nl}ほな行こかダイク！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0002_00283",
+   "offset": 643,
+   "size": 124,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チャランポ：『今日は勇気を出して、{nl}ダイクちゃんを{page}デートに誘いに来たのなの～。{page}だから、連れてってほしくないのなの～！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0002_00485",
+   "offset": 1157,
+   "size": 84,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ゴンザレス：『ダイクちゃーん、{page}君の為にセンチなポエムを{nl}作ってきたぜっベイベ！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0002_00687",
+   "offset": 1671,
+   "size": 64,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『うわぁ、なんやぁこいつら！？{nl}俺とは別世界の住人や！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0002_00889",
+   "offset": 2185,
+   "size": 92,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "クリフ：『ダイク、なんだこの連中は？{page}父さんはお前を{nl}そのような子に育てた覚えはないぞ！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0002_00A8B",
+   "offset": 2699,
+   "size": 38,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ダイク：『と、父さんいつの間に！？』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0002_00C8D",
+   "offset": 3213,
+   "size": 56,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『まいったなぁ、オヤジと変人が{nl}相手かいなぁ…』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

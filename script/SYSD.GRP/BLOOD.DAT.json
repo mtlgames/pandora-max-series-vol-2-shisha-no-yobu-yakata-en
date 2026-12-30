@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/BLOOD.DAT",
+ "entries": [
+  {
+   "id": "BLOOD_02F80",
+   "offset": 12160,
+   "size": 19,
+   "ptr": [
+    5711
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "BLOOD_02F97",
+   "offset": 12183,
+   "size": 19,
+   "ptr": [
+    5967
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

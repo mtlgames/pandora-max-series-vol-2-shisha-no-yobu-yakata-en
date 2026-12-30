@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/FLAME.DAT",
+ "entries": [
+  {
+   "id": "FLAME_02884",
+   "offset": 10372,
+   "size": 19,
+   "ptr": [
+    4602
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "FLAME_0289B",
+   "offset": 10395,
+   "size": 19,
+   "ptr": [
+    4858
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "source": "LONE.BIN/EV0003.DAT",
+ "entries": [
+  {
+   "id": "EV0003_000A5",
+   "offset": 165,
+   "size": 72,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『ふう、なんとか勝ったでぇ！{nl}いくらなんでも、もう誰もこんやろ』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0003_002A7",
+   "offset": 679,
+   "size": 48,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "シグナス：『俺達を忘れちゃあ困るぜ{nl}お前さん』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0003_004A9",
+   "offset": 1193,
+   "size": 48,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『なんで酔っ払いのおっさんが{nl}来んねん』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0003_006AB",
+   "offset": 1707,
+   "size": 108,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "バーナード：『チコ君って言ったっけ？{page}僕もダイク君とは、{nl}是非１度お出かけしたいと{page}思ってたところなんだ』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0003_008AD",
+   "offset": 2221,
+   "size": 52,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "シグナス：『そういう事だから、{nl}勝負してもらうぜ』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0003_00AAF",
+   "offset": 2735,
+   "size": 74,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "タートス：『研修生の身でありながら随分と{nl}余裕だな、この腰抜けどもが！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0003_00CB1",
+   "offset": 3249,
+   "size": 46,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『うわっ！{nl}なんで教官までが来るんや』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0003_00EB3",
+   "offset": 3763,
+   "size": 130,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "シグナス：『よーし、{nl}人数もそろったところで１つ提案がある。{page}ここからは、《勝利方法を変更》して{nl}決着をつけようじゃないか？　』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0003_010B5",
+   "offset": 4277,
+   "size": 90,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『酔っ払いが勝手に決めんなや！{page}ま、やり方変えようが何しようが俺は負けへんでぇ！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

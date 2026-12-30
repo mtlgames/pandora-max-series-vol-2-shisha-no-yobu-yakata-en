@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/GREEN.DAT",
+ "entries": [
+  {
+   "id": "GREEN_02400",
+   "offset": 9216,
+   "size": 19,
+   "ptr": [
+    3569
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "GREEN_02417",
+   "offset": 9239,
+   "size": 19,
+   "ptr": [
+    3825
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

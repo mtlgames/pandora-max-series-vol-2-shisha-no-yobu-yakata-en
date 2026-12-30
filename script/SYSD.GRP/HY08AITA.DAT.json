@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY08AITA.DAT",
+ "entries": [
+  {
+   "id": "HY08AITA_02280",
+   "offset": 8832,
+   "size": 2920,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "知人のス{keep:01}キー{keep:01}ヤーが入院したと聞いたと{keep:01}き、{speed:03}{delay}{speed:7F}{nl}正{keep:01}直、{speed:03}{delay}{speed:7F}私には信じられま{keep:01}せんでし{keep:01}た。{page}あえて名前は伏せます{keep:01}が、{speed:03}{delay}{speed:7F}{nl}その人{keep:01}は、{speed:03}{delay}{speed:7F}地元では{nl}ス{keep:01}ノー{keep:01}ボード競技の先駆者とし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:01}ケーブルＴＶ{nl}{pair}（山岳地帯なので普及が早{keep:01}かったので{keep:01}す）{nl}で取り上げられたこともあ{keep:01}る、{speed:03}{delay}{speed:7F}{nl}{keep:02}ちょっとした有名人で{keep:01}す。{page}その彼が半死半生で{nl}病院に運ばれたと{keep:01}き、{speed:03}{delay}{speed:7F}{nl}家族の方もかなり驚いたようでし{keep:01}た。{page}しか{keep:01}も、{speed:03}{delay}{speed:7F}さらに家族を困惑させたの{keep:01}が、{speed:03}{delay}{speed:7F}{nl}彼のうわごとでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}彼は{keep:01}ベッドの中{keep:01}で、{speed:03}{delay}{speed:7F}{nl}こううめきつづけたそうで{keep:01}す。{speed:07}{delay}{speed:7F}{nl}{pair}『{indent}雪{keep:01}女』{unindent}{speed:06}{delay}{speed:7F}と…{keep:01}…。{page}お見舞いに{keep:01}行った{keep:01}時、{speed:03}{delay}{speed:7F}{nl}一つ気に{keep:01}なったの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}骨折が足{keep:01}だったことで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}愛好者の方ならご存知かも知れま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}ス{keep:01}トックを持たないス{keep:01}ノー{keep:01}ボードで{keep:01}は、{speed:03}{delay}{speed:7F}{nl}骨折は足より腕のほうが多いので{keep:01}す。{page}私がそのことを家族に訊ねる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}彼自身には話さな{keep:01}い、{speed:03}{delay}{speed:7F}{nl}という条件付き{keep:01}で、{speed:03}{delay}{speed:7F}{nl}短い話を聞かせてもらえまし{keep:01}た。{page}{keep:01}なんでも事故{keep:01}は、{speed:03}{delay}{speed:7F}{nl}頂上付近で起きたそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}ス{keep:01}キー場から大きく離れ{keep:01}た、{speed:03}{delay}{speed:7F}{nl}ス{keep:01}ノー{keep:01}ボー{keep:01}ダーどころか{nl}ス{keep:01}キー{keep:01}ヤーもあまり行かないあたり{keep:01}だっ{keep:01}た、{speed:03}{delay}{speed:7F}{nl}ということでし{keep:01}た。{page}ところで皆{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}樹氷をご存知で{keep:01}しょう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}雪から顔を出した樹幹{keep:01}に、{speed:03}{delay}{speed:7F}{nl}空気中の水分が氷結してできた{nl}オブ{keep:01}ジェで{keep:01}す。{page}東北や北海道で{keep:01}は、{speed:03}{delay}{speed:7F}ロ{keep:01}マン{keep:01}チックな{nl}冬の風物詩として知られていま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}実際に見たことのない人は{nl}ご存知ないかもしれま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}樹氷というの{keep:01}は、{speed:03}{delay}{speed:7F}イ{keep:01}メージより{keep:01}ずっと大き{keep:01}く、{speed:03}{delay}{speed:7F}{nl}怪物的な外見をしているので{keep:01}す。{page}加え{keep:01}て、{speed:03}{delay}{speed:7F}樹氷に{keep:01}は、{speed:03}{delay}{speed:7F}一般の人が{nl}あまり知らない特徴がもう１つありま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}あれは雪ではな{keep:01}く、{speed:03}{delay}{speed:7F}{nl}強風で木に吹き付けられた{nl}水分が{keep:01}凍ったもので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}早い話が氷……つま{keep:01}り、{speed:03}{delay}{speed:7F}硬いので{keep:01}す。{page}彼{keep:01}は、{speed:03}{delay}{speed:7F}その樹氷にぶつ{keep:01}かったそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}{keep:01}凍った枝が足の間に食い込{keep:01}み、{speed:03}{delay}{speed:7F}{nl}まるでねじ切るように{keep:01}折ったらし{keep:01}い、{speed:03}{delay}{speed:7F}{nl}ということでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}樹氷の１つ{keep:01}が、{speed:03}{delay}{speed:7F}雪女に見えたのだろう{nl}……警察はそう結論したようで{keep:01}す。{page}意識を取り戻した彼{keep:01}は、{speed:03}{delay}{speed:7F}{nl}自分のうわごとなど{nl}覚えていないようでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そのた{keep:01}め、{speed:03}{delay}{speed:7F}いらぬ刺激を避けるた{keep:01}め、{speed:03}{delay}{speed:7F}{nl}彼の家族は{pair}（雪女を含{keep:01}め）事故の話を{nl}避けてい{keep:01}た、{speed:03}{delay}{speed:7F}というわけで{keep:01}す。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}家族が私に口止めした理由{keep:01}が、{speed:03}{delay}{speed:7F}{nl}実はもう１つありま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}彼の入院{keep:01}中、{speed:03}{delay}{speed:7F}{nl}その地方は雪解け{keep:01}シー{keep:01}ズンになりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}彼が激突した木か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}あるものが見つかりまし{keep:01}た。{page}若い女性の首吊り遺体で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}彼{keep:01}は、{speed:03}{delay}{speed:7F}はるか足元に{nl}女性をぶら下げた木{keep:01}に、{speed:03}{delay}{speed:7F}{nl}激突したのでし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY08AITA_02E68",
+   "offset": 11880,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY08AITA_02E7F",
+   "offset": 11903,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY01NAKA.DAT",
+ "entries": [
+  {
+   "id": "HY01NAKA_02280",
+   "offset": 8832,
+   "size": 301,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "この百物語の原稿を課せら{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}夜{keep:01}ベッドで横になりながら{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}怖い話{keep:01}なんて{keep:01}そんなに知らないよ{keep:02}なー」{unindent}{speed:05}{delay}{speed:7F}{nl}などとつらつら考えていた{keep:01}ら、{speed:03}{delay}{speed:06}{delay}{speed:7F}後ろから{speed:05}{delay}{speed:7F}{nl}{font:01}{speed:04}{pair}「{indent}聞きた{keep:02}い？」{unindent}{font:00}{speed:05}{delay}{speed:7F}{nl}という女の声がし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……聞きたくな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01NAKA_0242D",
+   "offset": 9261,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01NAKA_02444",
+   "offset": 9284,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

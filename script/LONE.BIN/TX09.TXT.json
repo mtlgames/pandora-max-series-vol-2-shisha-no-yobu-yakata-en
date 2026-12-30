@@ -1,0 +1,44 @@
+{
+ "source": "LONE.BIN/TX09.TXT",
+ "entries": [
+  {
+   "id": "TX09_00000",
+   "offset": 0,
+   "size": 20,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "opponent",
+   "max": 20,
+   "jp": "ルーベンガルツ　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX09_00014",
+   "offset": 20,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "challenge",
+   "max": 60,
+   "jp": "私の美貌と才能に太刀打ちできるかな？ハハハッ。　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX09_00050",
+   "offset": 80,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "result",
+   "max": 60,
+   "jp": "私といる方が絶対にいいんだ！　ダイク君、道をあやまるなよ。　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

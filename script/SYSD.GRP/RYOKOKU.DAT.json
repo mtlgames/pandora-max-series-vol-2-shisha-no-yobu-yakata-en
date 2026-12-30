@@ -1,0 +1,245 @@
+{
+ "source": "SYSD.GRP/RYOKOKU.DAT",
+ "entries": [
+  {
+   "id": "RYOKOKU_0634D",
+   "offset": 25421,
+   "size": 112,
+   "ptr": [
+    906
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "たく{keep:01}さんの王国が共存するこの世{keep:01}界。{nl}人々はそれぞれの街や村に別{keep:01}れ、{nl}それぞれの暮らしを{keep:01}営んでいました",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_063D8",
+   "offset": 25560,
+   "size": 88,
+   "ptr": [
+    991
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "この物語{keep:01}は、{nl}点在する{keep:01}そんな小さな村の一つ{nl}{color:06}イフ{keep:01}レー村{color:7F}から始まりま{keep:01}す。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_0643A",
+   "offset": 25658,
+   "size": 95,
+   "ptr": [
+    2686
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "アルフ{keep:01}レッド{nl}{pair}「{indent}村{keep:01}長、{speed:03}オレ…勇者になるよ{speed:03}・・・・・・{speed:7F}{speed:05}{delay}{speed:7F}{keep:01}だっ{keep:01}て」{unindent}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_064B1",
+   "offset": 25777,
+   "size": 59,
+   "ptr": [
+    3968
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}『{indent}モテるというだけで{nl}勇者になることを決意し{keep:02}た！』{unindent}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_064F6",
+   "offset": 25846,
+   "size": 47,
+   "ptr": [
+    4713
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "イ{keep:01}リー{keep:01}シャ{nl}{pair}「{indent}大丈夫ですか{keep:02}～？」{unindent}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_06529",
+   "offset": 25897,
+   "size": 83,
+   "ptr": [
+    4824
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}イ{keep:01}リー{keep:01}シャ{nl}{pair}「{indent}アルが勇者になるのでした{keep:01}ら、わたくしもついていきます～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_06580",
+   "offset": 25984,
+   "size": 12,
+   "ptr": [
+    4941
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{fx3}{color:04}＠{color:7F}{endfx3}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_06590",
+   "offset": 26000,
+   "size": 4,
+   "ptr": [
+    4991
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "」{unindent}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_065A6",
+   "offset": 26022,
+   "size": 46,
+   "ptr": [
+    5948
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}『{indent}可愛い顔して全てを{keep:01}ぶっ飛ば{keep:02}す！』{unindent}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_065DE",
+   "offset": 26078,
+   "size": 82,
+   "ptr": [
+    6383
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}ターレス{nl}{pair}「{indent}アルフ{keep:01}レッ{keep:01}ド！　この世は{speed:05}{fx2}肉体美{endfx2}{speed:7F}{keep:05}じゃー！！」{unindent}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_06642",
+   "offset": 26178,
+   "size": 29,
+   "ptr": [
+    7161
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}『{indent}肉体美がご自{keep:02}慢！』{unindent}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_06669",
+   "offset": 26217,
+   "size": 91,
+   "ptr": [
+    7571
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}フォル{keep:01}キュアス{nl}{pair}「{indent}アルフ{keep:01}レッ{keep:01}ド、{nl}お前より私の方が勇者にふさわし{keep:02}い！」{unindent}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_066D6",
+   "offset": 26326,
+   "size": 38,
+   "ptr": [
+    8301
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}『{indent}勇者に{keep:01}とって不足な{keep:02}し！』{unindent}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_0670E",
+   "offset": 26382,
+   "size": 87,
+   "ptr": [
+    9690
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "モテるとだまされ旅に出{keep:01}た、{nl}見習い勇者アルフ{keep:01}レッドを待つものは{nl}栄えある未{keep:01}来？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_067EB",
+   "offset": 26603,
+   "size": 19,
+   "ptr": [
+    17687
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "RYOKOKU_06802",
+   "offset": 26626,
+   "size": 19,
+   "ptr": [
+    17943
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

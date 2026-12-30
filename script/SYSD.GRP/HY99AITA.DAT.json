@@ -1,0 +1,65 @@
+{
+ "source": "SYSD.GRP/HY99AITA.DAT",
+ "entries": [
+  {
+   "id": "HY99AITA_0228C",
+   "offset": 8844,
+   "size": 45,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "　{nl}　{nl}　{nl}　　　　制作担当者より一{keep:01}言。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY99AITA_022BD",
+   "offset": 8893,
+   "size": 659,
+   "ptr": [
+    78
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}《百物{keep:01}語》をここまでお読みくだ{keep:01}さって{nl}ありがとうございま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}プレイ中の皆{keep:01}さん{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ここでひとつお詫びをしなくてはなりま{keep:02}せん。{page}この百物語{keep:01}は、{speed:03}{delay}{speed:7F}実際に複数の人間から{nl}怪談を募集することで作られていま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}本当の百物語に近い形式というわけで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}数えた人はお気づきかも{nl}知れま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}実は怪談は九十九個しか{nl}{keep:01}入っておりま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}作品のひとつを没にした結果で{keep:01}す。{page}集{keep:01}まったもののう{keep:01}ち、{speed:03}{delay}{speed:7F}その作品だけが{nl}無記名{keep:01}だったた{keep:01}め、{speed:03}{delay}{speed:7F}今回の収録を{nl}見送らせて頂きまし{keep:01}た。{nl}ご了承くださ{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY99AITA_025D0",
+   "offset": 9680,
+   "size": 19,
+   "ptr": [
+    3325
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY99AITA_025E7",
+   "offset": 9703,
+   "size": 19,
+   "ptr": [
+    3581
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

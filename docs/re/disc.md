@@ -23,7 +23,7 @@ Used by all 12 `*.GRP` files **and** all 7 archive `*.BIN` files (`DCHD.BIN`, `D
 | `0x00` | `u32 hdr_size` — header size in bytes (entries + filename strings; matches `ROTENTRY.BIN` word 2) |
 | `0x04` | `u32 count` — number of entries |
 | `0x08` | `count` × 12-byte entries: `u16 name_off`, `u16 unk` (ignored by `0x80019FD4`), `u32 size` (bytes), `u32 data_off` (byte offset, always a multiple of `0x800`, shifted `>> 11` by `0x8001A14C` to get sector offset) |
-| after table | NUL-terminated ASCII filenames |
+| after table | NUL-terminated CP932 filenames (mostly ASCII, also `告BGM.TXT`) |
 | `align(hdr_size, 0x800)` | Entry payloads, each padded to a `0x800`-byte sector boundary |
 
 ### `ROTENTRY.BIN` (904 bytes, **verified** via `0x80019FD4`)

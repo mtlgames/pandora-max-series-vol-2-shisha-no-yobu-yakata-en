@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY06AITA.DAT",
+ "entries": [
+  {
+   "id": "HY06AITA_02280",
+   "offset": 8832,
+   "size": 1530,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "沖縄旅行{keep:01}中、{speed:03}{delay}{speed:7F}タク{keep:01}シーに{keep:01}乗ったときのこ{keep:01}と。{speed:05}{delay}{speed:7F}{nl}私が東京から来た{keep:01}ゲーム製作者だと{nl}告げる{keep:01}と、{speed:03}{delay}{speed:7F}ドライ{keep:01}バーの{keep:01}おっ{keep:01}さん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}面白い話をしてくれ{keep:01}た。{page}{pair}「{indent}ウチの娘が{keep:01}ね、{speed:03}{delay}{speed:7F}い{keep:01}ろんな{keep:01}モンを見るです{keep:01}よ」{unindent}{speed:05}{delay}{speed:7F}{nl}…この辺には{pair}『{indent}セ{keep:01}ジ』{unindent}という概念があ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}簡単に{keep:01}言ってしまう{keep:01}と、{speed:03}{delay}{speed:7F}女系家族に遺伝する{nl}霊能力みたいなもの{keep:01}だ。{page}セジに限ら{keep:01}ず、{speed:03}{delay}{speed:7F}沖縄には土着の霊的文化が色濃く{keep:01}残ってい{keep:01}る。{speed:06}{delay}{speed:7F}{nl}今回の旅行がその取材を兼ねていたのは{nl}確かだが{keep:01}…。{page}{pair}「{indent}強すぎ{keep:01}るんで{keep:01}しょう{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}見えすぎ{keep:01}て、{speed:03}{delay}{speed:7F}端から見るとマブイが{nl}落ちたようになることもありまし{keep:01}た」{unindent}{speed:05}{delay}{speed:7F}{nl}マブイ…ここらの方言で{pair}『{indent}{keep:01}魂』{unindent}のこと{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}放心状態やキツネツキのような状態を{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}マブイを落と{keep:01}す』{unindent}と言うらしいこと{keep:01}は、{speed:03}{delay}{speed:7F}{nl}その時点でも{keep:01}知ってはい{keep:01}た。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}偶然{keep:01}乗ったタク{keep:01}シー{keep:01}で、{speed:03}{delay}{speed:7F}{nl}いきなり{keep:01}そんな話を切り出されるとは{keep:01}…。{speed:05}{delay}{speed:7F}{nl}大変なことを聞いている気がして{nl}{keep:01}ルームミ{keep:01}ラーを見た{keep:01}が、{speed:03}{delay}{speed:7F}{nl}そこに{keep:01}映った表情{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}乗った時と同{keep:01}様、{speed:03}{delay}{speed:7F}柔和なまま{keep:01}だ。{page}{keep:01}おっ{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}そのまま話を続け{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:01}で、{speed:03}{delay}{speed:7F}沖縄を離れたいと言い出し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}東京の{keep:01}ナントカいうデザ{keep:01}イン学校に{nl}{keep:01}行っ{keep:01}たんです{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}そした{keep:01}ら、{speed:03}{delay}{speed:7F}格好まで{nl}おかしく{keep:01}なってしまいまし{keep:01}た」{unindent}{speed:05}{delay}{speed:7F}{nl}{keep:01}おっ{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}そう{keep:01}言って{nl}おおらかに{keep:01}笑ったので{keep:01}あっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY06AITA_028FA",
+   "offset": 10490,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY06AITA_02911",
+   "offset": 10513,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

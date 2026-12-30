@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY05TANA.DAT",
+ "entries": [
+  {
+   "id": "HY05TANA_02280",
+   "offset": 8832,
+   "size": 325,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ひとつひとだまあらわれて{speed:05}{delay}{speed:7F}{nl}ふたつふらりとふゆうれい{speed:05}{delay}{speed:7F}{nl}{keep:01}みっつみつめ{keep:01}りゃみつくびが{speed:05}{delay}{speed:7F}{nl}{keep:01}よっつよかぜによろめいて{speed:05}{delay}{speed:7F}{nl}いつついつまでいつくのか{page}{keep:01}むっつむかいはむじなのおやど{speed:05}{delay}{speed:7F}{nl}ななつななしのされこうべ{speed:05}{delay}{speed:7F}{nl}{keep:01}やっつやつれて{speed:05}{delay}{speed:7F}{nl}くでくびくくり{speed:05}{delay}{speed:7F}{nl}とうでとうとうなかまいり{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05TANA_02445",
+   "offset": 9285,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05TANA_0245C",
+   "offset": 9308,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

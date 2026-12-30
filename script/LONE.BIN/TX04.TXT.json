@@ -1,0 +1,44 @@
+{
+ "source": "LONE.BIN/TX04.TXT",
+ "entries": [
+  {
+   "id": "TX04_00000",
+   "offset": 0,
+   "size": 20,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "opponent",
+   "max": 20,
+   "jp": "リリス　　　　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX04_00014",
+   "offset": 20,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "challenge",
+   "max": 60,
+   "jp": "赤毛なんて、リリスちゃんが軽くひねってやるんだから。　　　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "TX04_00050",
+   "offset": 80,
+   "size": 60,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "result",
+   "max": 60,
+   "jp": "赤毛に負けたぁ～～～。リリスちゃん、すごいショック……。　　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

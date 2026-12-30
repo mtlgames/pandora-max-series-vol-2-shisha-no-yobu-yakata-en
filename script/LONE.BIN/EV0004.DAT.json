@@ -1,0 +1,122 @@
+{
+ "source": "LONE.BIN/EV0004.DAT",
+ "entries": [
+  {
+   "id": "EV0004_000A5",
+   "offset": 165,
+   "size": 44,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『カードは俺の方が一枚上手やなぁ！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0004_002A7",
+   "offset": 679,
+   "size": 54,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "グリッケン：『お前の連勝をストップさせて{nl}見せよう』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0004_004A9",
+   "offset": 1193,
+   "size": 76,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ルーベンガルツ：『ダイク君どうだね？{nl}私と一緒なら優雅な休日を約束しよう』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0004_006AB",
+   "offset": 1707,
+   "size": 28,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ギルディ：『…来るがいい』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0004_008AD",
+   "offset": 2221,
+   "size": 54,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『なんで、《暁の三竜士》がここに{nl}おんねん！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0004_00AAF",
+   "offset": 2735,
+   "size": 66,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "グリッケン：『理由など要らん！{nl}男はしゃべるよりだまって動け！』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0004_00CB1",
+   "offset": 3249,
+   "size": 70,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ルーベンガルツ：『ダイク君に個人的な{nl}興味があるとだけ言っておこう』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0004_00EB3",
+   "offset": 3763,
+   "size": 40,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "ギルディ：『…今の発言、誤解を招くぞ』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "EV0004_010B5",
+   "offset": 4277,
+   "size": 40,
+   "ptr": [],
+   "codec": "fixed",
+   "box": "event",
+   "max": 511,
+   "jp": "チコ：『はいはい、バトルやりますよ～』{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

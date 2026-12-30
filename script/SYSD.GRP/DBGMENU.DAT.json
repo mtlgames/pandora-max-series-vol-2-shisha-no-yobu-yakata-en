@@ -1,0 +1,2720 @@
+{
+ "source": "SYSD.GRP/DBGMENU.DAT",
+ "entries": [
+  {
+   "id": "DBGMENU_0435C",
+   "offset": 17244,
+   "size": 7,
+   "ptr": [
+    45
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}実験",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04367",
+   "offset": 17255,
+   "size": 4,
+   "ptr": [
+    66
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "序章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0436F",
+   "offset": 17263,
+   "size": 4,
+   "ptr": [
+    82
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04377",
+   "offset": 17271,
+   "size": 4,
+   "ptr": [
+    98
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0437F",
+   "offset": 17279,
+   "size": 4,
+   "ptr": [
+    114
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04387",
+   "offset": 17287,
+   "size": 6,
+   "ptr": [
+    130
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "その他",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04391",
+   "offset": 17297,
+   "size": 4,
+   "ptr": [
+    146
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "演出",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04399",
+   "offset": 17305,
+   "size": 17,
+   "ptr": [
+    162
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "フラグ{keep:02}チェック",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_043AE",
+   "offset": 17326,
+   "size": 6,
+   "ptr": [
+    178
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "親密度",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_043B8",
+   "offset": 17336,
+   "size": 15,
+   "ptr": [
+    194
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "デ{keep:01}バッグ情報",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_043CB",
+   "offset": 17355,
+   "size": 4,
+   "ptr": [
+    210
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_043D3",
+   "offset": 17363,
+   "size": 8,
+   "ptr": [
+    254
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "最初から",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_043DF",
+   "offset": 17375,
+   "size": 15,
+   "ptr": [
+    275
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "公園の{keep:01}ベンチ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_043F2",
+   "offset": 17394,
+   "size": 8,
+   "ptr": [
+    296
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "駅前から",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_043FE",
+   "offset": 17406,
+   "size": 8,
+   "ptr": [
+    334
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１章最初",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0440A",
+   "offset": 17418,
+   "size": 8,
+   "ptr": [
+    355
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "森の出口",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04416",
+   "offset": 17430,
+   "size": 8,
+   "ptr": [
+    376
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "館の入口",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04422",
+   "offset": 17442,
+   "size": 2,
+   "ptr": [
+    411
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "次",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04428",
+   "offset": 17448,
+   "size": 4,
+   "ptr": [
+    427
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "死体",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04430",
+   "offset": 17456,
+   "size": 6,
+   "ptr": [
+    443
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "みどり",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0443A",
+   "offset": 17466,
+   "size": 25,
+   "ptr": [
+    459
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "フ{keep:01}ラッ{keep:01}シュ{keep:01}バック",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04457",
+   "offset": 17495,
+   "size": 8,
+   "ptr": [
+    475
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "攻撃だす",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04463",
+   "offset": 17507,
+   "size": 8,
+   "ptr": [
+    491
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "血しぶき",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0446F",
+   "offset": 17519,
+   "size": 8,
+   "ptr": [
+    507
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "波動ドア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0447B",
+   "offset": 17531,
+   "size": 6,
+   "ptr": [
+    523
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "花びら",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04485",
+   "offset": 17541,
+   "size": 6,
+   "ptr": [
+    539
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "もどる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0448F",
+   "offset": 17551,
+   "size": 2,
+   "ptr": [
+    572
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "根",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04495",
+   "offset": 17557,
+   "size": 8,
+   "ptr": [
+    588
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "ゆらめき",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044A1",
+   "offset": 17569,
+   "size": 6,
+   "ptr": [
+    604
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "断末魔",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044AB",
+   "offset": 17579,
+   "size": 6,
+   "ptr": [
+    620
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "ミイラ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044B5",
+   "offset": 17589,
+   "size": 10,
+   "ptr": [
+    636
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "首を絞める",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044C3",
+   "offset": 17603,
+   "size": 8,
+   "ptr": [
+    652
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "森の出口",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044CF",
+   "offset": 17615,
+   "size": 2,
+   "ptr": [
+    668
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "傷",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044D5",
+   "offset": 17621,
+   "size": 2,
+   "ptr": [
+    684
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "矢",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044DB",
+   "offset": 17627,
+   "size": 6,
+   "ptr": [
+    700
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "もどる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044E5",
+   "offset": 17637,
+   "size": 8,
+   "ptr": [
+    887
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２章最初",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044F1",
+   "offset": 17649,
+   "size": 8,
+   "ptr": [
+    908
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "森の入口",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_044FD",
+   "offset": 17661,
+   "size": 8,
+   "ptr": [
+    946
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３章最初",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04509",
+   "offset": 17673,
+   "size": 6,
+   "ptr": [
+    984
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "花びら",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04513",
+   "offset": 17683,
+   "size": 8,
+   "ptr": [
+    1000
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "花びら２",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0451F",
+   "offset": 17695,
+   "size": 10,
+   "ptr": [
+    1016
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "血しぶきＡ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0452D",
+   "offset": 17709,
+   "size": 10,
+   "ptr": [
+    1032
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "血しぶきＢ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0453B",
+   "offset": 17723,
+   "size": 10,
+   "ptr": [
+    1048
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "血しぶき２",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04549",
+   "offset": 17737,
+   "size": 8,
+   "ptr": [
+    1064
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "血で拭く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04555",
+   "offset": 17749,
+   "size": 10,
+   "ptr": [
+    1080
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "血で拭く２",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04563",
+   "offset": 17763,
+   "size": 11,
+   "ptr": [
+    2658
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "デ{keep:01}バッグ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04572",
+   "offset": 17778,
+   "size": 14,
+   "ptr": [
+    2696
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "フラグをたてる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04584",
+   "offset": 17796,
+   "size": 14,
+   "ptr": [
+    2712
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "フラグをおろす",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04596",
+   "offset": 17814,
+   "size": 10,
+   "ptr": [
+    2728
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "周回プラス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_045A4",
+   "offset": 17828,
+   "size": 4,
+   "ptr": [
+    2744
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_045AC",
+   "offset": 17836,
+   "size": 8,
+   "ptr": [
+    2805
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "アイテム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_045B8",
+   "offset": 17848,
+   "size": 4,
+   "ptr": [
+    2821
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_045C0",
+   "offset": 17856,
+   "size": 4,
+   "ptr": [
+    2837
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_045C8",
+   "offset": 17864,
+   "size": 4,
+   "ptr": [
+    2853
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_045D0",
+   "offset": 17872,
+   "size": 6,
+   "ptr": [
+    2869
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２週目",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_045DA",
+   "offset": 17882,
+   "size": 4,
+   "ptr": [
+    2885
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_045E2",
+   "offset": 17890,
+   "size": 18,
+   "ptr": [
+    2938
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}ライ{keep:01}ター入手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_045F8",
+   "offset": 17912,
+   "size": 13,
+   "ptr": [
+    2954
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}マッチ入手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04609",
+   "offset": 17929,
+   "size": 8,
+   "ptr": [
+    2970
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "お酒入手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04615",
+   "offset": 17941,
+   "size": 17,
+   "ptr": [
+    2986
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "アル{keep:01}コール入手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0462A",
+   "offset": 17962,
+   "size": 6,
+   "ptr": [
+    3002
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "斧入手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04634",
+   "offset": 17972,
+   "size": 8,
+   "ptr": [
+    3018
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "人形入手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04640",
+   "offset": 17984,
+   "size": 15,
+   "ptr": [
+    3034
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}ハンカチ入手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04653",
+   "offset": 18003,
+   "size": 12,
+   "ptr": [
+    3050
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "小さな鍵入手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04663",
+   "offset": 18019,
+   "size": 6,
+   "ptr": [
+    3066
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "クルミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0466D",
+   "offset": 18029,
+   "size": 4,
+   "ptr": [
+    3082
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04675",
+   "offset": 18037,
+   "size": 11,
+   "ptr": [
+    3121
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}０００７",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04684",
+   "offset": 18052,
+   "size": 8,
+   "ptr": [
+    3137
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "０００８",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04690",
+   "offset": 18064,
+   "size": 10,
+   "ptr": [
+    3153
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１００３Ｃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0469E",
+   "offset": 18078,
+   "size": 10,
+   "ptr": [
+    3169
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１４Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_046AC",
+   "offset": 18092,
+   "size": 10,
+   "ptr": [
+    3185
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１５Ｃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_046BA",
+   "offset": 18106,
+   "size": 10,
+   "ptr": [
+    3201
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１５Ｆ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_046C8",
+   "offset": 18120,
+   "size": 8,
+   "ptr": [
+    3217
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１５",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_046D4",
+   "offset": 18132,
+   "size": 8,
+   "ptr": [
+    3233
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１８",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_046E0",
+   "offset": 18144,
+   "size": 14,
+   "ptr": [
+    3249
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１３ＣＡＡ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_046F2",
+   "offset": 18162,
+   "size": 4,
+   "ptr": [
+    3265
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_046FA",
+   "offset": 18170,
+   "size": 15,
+   "ptr": [
+    3304
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}２００４ＡＢ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0470D",
+   "offset": 18189,
+   "size": 12,
+   "ptr": [
+    3320
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＣ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0471D",
+   "offset": 18205,
+   "size": 12,
+   "ptr": [
+    3336
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＢ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0472D",
+   "offset": 18221,
+   "size": 14,
+   "ptr": [
+    3352
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１００４ＡＥＢ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0473F",
+   "offset": 18239,
+   "size": 12,
+   "ptr": [
+    3368
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＧ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0474F",
+   "offset": 18255,
+   "size": 12,
+   "ptr": [
+    3384
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＪ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0475F",
+   "offset": 18271,
+   "size": 14,
+   "ptr": [
+    3400
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＪＡ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04771",
+   "offset": 18289,
+   "size": 2,
+   "ptr": [
+    3416
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "次",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04777",
+   "offset": 18295,
+   "size": 11,
+   "ptr": [
+    3455
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}８００２",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04786",
+   "offset": 18310,
+   "size": 10,
+   "ptr": [
+    3471
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０２１Ｃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04794",
+   "offset": 18324,
+   "size": 8,
+   "ptr": [
+    3487
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０１０",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_047A0",
+   "offset": 18336,
+   "size": 8,
+   "ptr": [
+    3503
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０２６",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_047AC",
+   "offset": 18348,
+   "size": 8,
+   "ptr": [
+    3519
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０２４",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_047B8",
+   "offset": 18360,
+   "size": 10,
+   "ptr": [
+    3535
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０１０Ｄ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_047C6",
+   "offset": 18374,
+   "size": 10,
+   "ptr": [
+    3551
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０１８Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_047D4",
+   "offset": 18388,
+   "size": 10,
+   "ptr": [
+    3567
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０１５Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_047E2",
+   "offset": 18402,
+   "size": 4,
+   "ptr": [
+    3583
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_047EA",
+   "offset": 18410,
+   "size": 13,
+   "ptr": [
+    3622
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}３０５０Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_047FB",
+   "offset": 18427,
+   "size": 8,
+   "ptr": [
+    3638
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "７００３",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04807",
+   "offset": 18439,
+   "size": 8,
+   "ptr": [
+    3654
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "７００４",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04813",
+   "offset": 18451,
+   "size": 10,
+   "ptr": [
+    3670
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "７００５Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04821",
+   "offset": 18465,
+   "size": 8,
+   "ptr": [
+    3686
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "７００６",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0482D",
+   "offset": 18477,
+   "size": 10,
+   "ptr": [
+    3702
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３０３８Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0483B",
+   "offset": 18491,
+   "size": 8,
+   "ptr": [
+    3718
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３０３６",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04847",
+   "offset": 18503,
+   "size": 12,
+   "ptr": [
+    3734
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３０７７ＡＡ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04857",
+   "offset": 18519,
+   "size": 10,
+   "ptr": [
+    3750
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３０４２Ｂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04865",
+   "offset": 18533,
+   "size": 4,
+   "ptr": [
+    3766
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0486D",
+   "offset": 18541,
+   "size": 8,
+   "ptr": [
+    3805
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "アイテム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04879",
+   "offset": 18553,
+   "size": 4,
+   "ptr": [
+    3821
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04881",
+   "offset": 18561,
+   "size": 4,
+   "ptr": [
+    3837
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04889",
+   "offset": 18569,
+   "size": 4,
+   "ptr": [
+    3853
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３章",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04891",
+   "offset": 18577,
+   "size": 6,
+   "ptr": [
+    3869
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２週目",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0489B",
+   "offset": 18587,
+   "size": 4,
+   "ptr": [
+    3885
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_048A3",
+   "offset": 18595,
+   "size": 14,
+   "ptr": [
+    3938
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}ライ{keep:01}ター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_048B5",
+   "offset": 18613,
+   "size": 9,
+   "ptr": [
+    3954
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}マッチ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_048C2",
+   "offset": 18626,
+   "size": 4,
+   "ptr": [
+    3970
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "お酒",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_048CA",
+   "offset": 18634,
+   "size": 13,
+   "ptr": [
+    3986
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "アル{keep:01}コール",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_048DB",
+   "offset": 18651,
+   "size": 2,
+   "ptr": [
+    4002
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "斧",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_048E1",
+   "offset": 18657,
+   "size": 4,
+   "ptr": [
+    4018
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "人形",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_048E9",
+   "offset": 18665,
+   "size": 11,
+   "ptr": [
+    4034
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{keep:01}ハンカチ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_048F8",
+   "offset": 18680,
+   "size": 8,
+   "ptr": [
+    4050
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "小さな鍵",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04904",
+   "offset": 18692,
+   "size": 6,
+   "ptr": [
+    4066
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "クルミ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0490E",
+   "offset": 18702,
+   "size": 4,
+   "ptr": [
+    4082
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04916",
+   "offset": 18710,
+   "size": 11,
+   "ptr": [
+    4121
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}０００７",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04925",
+   "offset": 18725,
+   "size": 8,
+   "ptr": [
+    4137
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "０００８",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04931",
+   "offset": 18737,
+   "size": 10,
+   "ptr": [
+    4153
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１００３Ｃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0493F",
+   "offset": 18751,
+   "size": 10,
+   "ptr": [
+    4169
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１４Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0494D",
+   "offset": 18765,
+   "size": 10,
+   "ptr": [
+    4185
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１５Ｃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0495B",
+   "offset": 18779,
+   "size": 10,
+   "ptr": [
+    4201
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１５Ｆ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04969",
+   "offset": 18793,
+   "size": 8,
+   "ptr": [
+    4217
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１５",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04975",
+   "offset": 18805,
+   "size": 8,
+   "ptr": [
+    4233
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１８",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04981",
+   "offset": 18817,
+   "size": 14,
+   "ptr": [
+    4249
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１０１３ＣＡＡ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04993",
+   "offset": 18835,
+   "size": 4,
+   "ptr": [
+    4265
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_0499B",
+   "offset": 18843,
+   "size": 15,
+   "ptr": [
+    4304
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}２００４ＡＢ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_049AE",
+   "offset": 18862,
+   "size": 12,
+   "ptr": [
+    4320
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＣ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_049BE",
+   "offset": 18878,
+   "size": 12,
+   "ptr": [
+    4336
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＢ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_049CE",
+   "offset": 18894,
+   "size": 14,
+   "ptr": [
+    4352
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "１００４ＡＥＢ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_049E0",
+   "offset": 18912,
+   "size": 12,
+   "ptr": [
+    4368
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＧ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_049F0",
+   "offset": 18928,
+   "size": 12,
+   "ptr": [
+    4384
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＪ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A00",
+   "offset": 18944,
+   "size": 14,
+   "ptr": [
+    4400
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２００４ＡＪＡ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A12",
+   "offset": 18962,
+   "size": 2,
+   "ptr": [
+    4416
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "次",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A18",
+   "offset": 18968,
+   "size": 11,
+   "ptr": [
+    4455
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}８００２",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A27",
+   "offset": 18983,
+   "size": 10,
+   "ptr": [
+    4471
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０２１Ｃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A35",
+   "offset": 18997,
+   "size": 8,
+   "ptr": [
+    4487
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０１０",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A41",
+   "offset": 19009,
+   "size": 8,
+   "ptr": [
+    4503
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０２６",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A4D",
+   "offset": 19021,
+   "size": 8,
+   "ptr": [
+    4519
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０２４",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A59",
+   "offset": 19033,
+   "size": 10,
+   "ptr": [
+    4535
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０１０Ｄ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A67",
+   "offset": 19047,
+   "size": 10,
+   "ptr": [
+    4551
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０１８Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A75",
+   "offset": 19061,
+   "size": 10,
+   "ptr": [
+    4567
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "２０１５Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A83",
+   "offset": 19075,
+   "size": 4,
+   "ptr": [
+    4583
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A8B",
+   "offset": 19083,
+   "size": 13,
+   "ptr": [
+    4622
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "{leading:00}３０５０Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04A9C",
+   "offset": 19100,
+   "size": 8,
+   "ptr": [
+    4638
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "７００３",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04AA8",
+   "offset": 19112,
+   "size": 8,
+   "ptr": [
+    4654
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "７００４",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04AB4",
+   "offset": 19124,
+   "size": 10,
+   "ptr": [
+    4670
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "７００５Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04AC2",
+   "offset": 19138,
+   "size": 8,
+   "ptr": [
+    4686
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "７００６",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04ACE",
+   "offset": 19150,
+   "size": 10,
+   "ptr": [
+    4702
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３０３８Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04ADC",
+   "offset": 19164,
+   "size": 8,
+   "ptr": [
+    4718
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３０３６",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04AE8",
+   "offset": 19176,
+   "size": 12,
+   "ptr": [
+    4734
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３０７７ＡＡ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04AF8",
+   "offset": 19192,
+   "size": 10,
+   "ptr": [
+    4750
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "３０４２Ｂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04B06",
+   "offset": 19206,
+   "size": 4,
+   "ptr": [
+    4766
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04B0E",
+   "offset": 19214,
+   "size": 38,
+   "ptr": [
+    6117
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "クリア回数　{number:22}{nl}ドラナイフラグ　{number:22}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04B38",
+   "offset": 19256,
+   "size": 12,
+   "ptr": [
+    6149
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "親密度増やす",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04B48",
+   "offset": 19272,
+   "size": 12,
+   "ptr": [
+    6165
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "親密度減らす",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04B58",
+   "offset": 19288,
+   "size": 11,
+   "ptr": [
+    6181
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "リ{keep:01}セット",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04B67",
+   "offset": 19303,
+   "size": 4,
+   "ptr": [
+    6197
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04B6F",
+   "offset": 19311,
+   "size": 14,
+   "ptr": [
+    6251
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "一条　省吾足す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04B81",
+   "offset": 19329,
+   "size": 14,
+   "ptr": [
+    6267
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "植田　舞子足す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04B93",
+   "offset": 19347,
+   "size": 14,
+   "ptr": [
+    6283
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "遠藤　直樹足す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04BA5",
+   "offset": 19365,
+   "size": 14,
+   "ptr": [
+    6299
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "神田　美沙足す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04BB7",
+   "offset": 19383,
+   "size": 14,
+   "ptr": [
+    6315
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "緒方　浩二足す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04BC9",
+   "offset": 19401,
+   "size": 14,
+   "ptr": [
+    6331
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "緒方　可奈足す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04BDB",
+   "offset": 19419,
+   "size": 14,
+   "ptr": [
+    6347
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "佐倉　　葵足す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04BED",
+   "offset": 19437,
+   "size": 14,
+   "ptr": [
+    6363
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "佐倉　　聡足す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04BFF",
+   "offset": 19455,
+   "size": 4,
+   "ptr": [
+    6379
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04C07",
+   "offset": 19463,
+   "size": 14,
+   "ptr": [
+    6441
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "一条　省吾引く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04C19",
+   "offset": 19481,
+   "size": 14,
+   "ptr": [
+    6457
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "植田　舞子引く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04C2B",
+   "offset": 19499,
+   "size": 14,
+   "ptr": [
+    6473
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "遠藤　直樹引く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04C3D",
+   "offset": 19517,
+   "size": 14,
+   "ptr": [
+    6489
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "神田　美沙引く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04C4F",
+   "offset": 19535,
+   "size": 14,
+   "ptr": [
+    6505
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "緒方　浩二引く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04C61",
+   "offset": 19553,
+   "size": 14,
+   "ptr": [
+    6521
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "緒方　可奈引く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04C73",
+   "offset": 19571,
+   "size": 14,
+   "ptr": [
+    6537
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "佐倉　　葵引く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04C85",
+   "offset": 19589,
+   "size": 14,
+   "ptr": [
+    6553
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "佐倉　　聡引く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04C97",
+   "offset": 19607,
+   "size": 4,
+   "ptr": [
+    6569
+   ],
+   "codec": "engine",
+   "box": "choice",
+   "max": null,
+   "jp": "戻る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04D1B",
+   "offset": 19739,
+   "size": 19,
+   "ptr": [
+    10178
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DBGMENU_04D32",
+   "offset": 19762,
+   "size": 19,
+   "ptr": [
+    10434
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

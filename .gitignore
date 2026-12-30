@@ -16,6 +16,8 @@ tools/*/
 *.nds
 *.iso
 *.bin
+!script/LONE.BIN/
+!script/DCHO.BIN/
 *.cue
 *.sav
 *.srm

@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY11AITA.DAT",
+ "entries": [
+  {
+   "id": "HY11AITA_02280",
+   "offset": 8832,
+   "size": 93,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "眠る{keep:01}前、{speed:03}{delay}{speed:7F}縁側を通る人魂を見{keep:01}た。{waitline}すこしし{keep:01}て、{speed:03}{delay}{speed:7F}母が亡く{keep:01}なっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY11AITA_0235D",
+   "offset": 9053,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY11AITA_02374",
+   "offset": 9076,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

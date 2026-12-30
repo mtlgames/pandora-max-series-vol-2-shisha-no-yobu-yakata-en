@@ -1,0 +1,65 @@
+{
+ "source": "SYSD.GRP/HY01SISI.DAT",
+ "entries": [
+  {
+   "id": "HY01SISI_022D4",
+   "offset": 8916,
+   "size": 227,
+   "ptr": [
+    83
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "残業で{keep:01}すっかり遅く{keep:01}なってし{keep:01}まった私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}街灯もまばらな夜道を急いでいまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}いつも通る十字路に差しか{keep:01}かったときで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}突然車がもの凄いス{keep:01}ピードで{nl}右折してきまし{keep:01}た。{speed:04}{delay}{speed:7F}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01SISI_023BB",
+   "offset": 9147,
+   "size": 802,
+   "ptr": [
+    128
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "私は慌てて道の端に飛び退{keep:01}き、{speed:03}{delay}{speed:7F}{nl}車が通り過ぎるのを{keep:02}ギュッと目を閉じて{nl}待ちまし{keep:01}た。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}車の通る気配も止まる気配も{nl}ありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}恐る恐る目を開ける{keep:01}と、{speed:03}{delay}{speed:7F}街灯が{keep:01}ぼんやりと{nl}辺りを照らしているだけ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}車は忽然と消えていまし{keep:01}た。{page}私の膝はガクガクと震えまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その場所では何年か{keep:01}前、{speed:03}{delay}{speed:7F}夜中にス{keep:01}ピードを{nl}出しすぎて右折し損{keep:01}なった車が{nl}壁に激突{keep:01}し、{speed:03}{delay}{speed:7F}運転手が亡くなるという事故が{nl}起きていたので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}この十字路では以前から{pair}「{indent}出{keep:01}る」{unindent}という噂が{nl}{keep:01}あったのです{keep:01}が、{speed:03}{delay}{speed:7F}まさか私までこのような{nl}体験をするとは思いも寄りま{keep:01}せんでし{keep:01}た。{page}それ以{keep:01}来、{speed:03}{delay}{speed:7F}{nl}私は別の道を通るようになりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}最近でも時{keep:01}々、{speed:03}{delay}{speed:7F}あの十字路の噂を{nl}耳にすることがありま{keep:01}す。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01SISI_0275D",
+   "offset": 10077,
+   "size": 19,
+   "ptr": [
+    3375
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01SISI_02774",
+   "offset": 10100,
+   "size": 19,
+   "ptr": [
+    3631
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

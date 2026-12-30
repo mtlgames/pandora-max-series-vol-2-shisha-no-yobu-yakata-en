@@ -1,0 +1,320 @@
+{
+ "source": "SYSD.GRP/JIKKEN.DAT",
+ "entries": [
+  {
+   "id": "JIKKEN_04DBC",
+   "offset": 19900,
+   "size": 36,
+   "ptr": [
+    893
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "Ｘ：{number:22}　Ｙ：{number:22}　Ｗ：{number:22}　Ｈ：{number:22}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_04DE4",
+   "offset": 19940,
+   "size": 8,
+   "ptr": [
+    996
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "きたね{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_04DF0",
+   "offset": 19952,
+   "size": 210,
+   "ptr": [
+    1675
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　メ{keep:01}インプログラム{nl}　　大内　　崇{nl}　{nl}　プログラム{nl}　　小早川　大{nl}　　内野　裕介{nl}　{nl}　{keep:01}ゲームデザ{keep:01}イン{nl}　　會田　健二{nl}　{nl}　グラ{keep:02}フィック{nl}　　飯田　静可{nl}　　伊藤　幸子{nl}　　上野かおり{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_04EC6",
+   "offset": 20166,
+   "size": 193,
+   "ptr": [
+    1686
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　　小川まゆみ{nl}　　奥友　孝充{nl}　　田中　瑞穂{nl}　　中島まゆみ{nl}　　鳴上　　晶{nl}　　八巻　祐樹{nl}　{nl}　サ{keep:01}ウンド{nl}　　三垣　敦史{nl}　　橋本　泰弘{nl}　　根本　一朗{nl}　　{spacing:07}渡来亜人{spacing:01}{nl}　{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_04F8B",
+   "offset": 20363,
+   "size": 240,
+   "ptr": [
+    1697
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　シナリオ{nl}　　　　大池　叙子{nl}　　{nl}　{keep:01}キャラク{keep:01}ターデザ{keep:01}イン{nl}　　Ｋ２商会{pair}（佐藤　圭{keep:01}子）　{nl}　イ{keep:01}ベント{keep:01}データ{nl}　　榊田　真一{nl}　　高木　　真{nl}　　石山　博貴{nl}　　西沢　　暁{nl}　　武藤　雅幸{nl}　{nl}　デ{keep:01}バッ{keep:01}ガー{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_0507F",
+   "offset": 20607,
+   "size": 218,
+   "ptr": [
+    1708
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　　山田　雅一{nl}　　古賀　三朗{nl}　　徳永　公人{nl}　　北吉健太郎{nl}　　飯塚　敬太{nl}　{nl}　スペ{keep:01}シャル{keep:01}サンクス{nl}　　飯島　貞子{nl}　　小池　　等{nl}　　長郷　衣子{nl}　　大楽　桂子{nl}　　竹内　文子{nl}　　石川都也子{nl}　{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_0515D",
+   "offset": 20829,
+   "size": 157,
+   "ptr": [
+    1719
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　{keep:01}ディレク{keep:02}ション{nl}　　和田　慶子{nl}　　入間川竜哉{nl}　　福田　順子{nl}　　宍倉　尚子{nl}　　藤野　香織{nl}　{nl}　{nl}　{nl}　プロ{keep:02}デュース{nl}　　飯島　健男{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_051FE",
+   "offset": 20990,
+   "size": 60,
+   "ptr": [
+    1730
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{spacing:01}{leading:02}　　　製作著作{nl}　　　株式会社{keep:01}パンドラ{keep:01}ボックス{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_0523E",
+   "offset": 21054,
+   "size": 6,
+   "ptr": [
+    3571
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "はなな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_05248",
+   "offset": 21064,
+   "size": 15,
+   "ptr": [
+    3837
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}左手前の扉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_0525B",
+   "offset": 21083,
+   "size": 15,
+   "ptr": [
+    4546
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}左手前の扉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_0526E",
+   "offset": 21102,
+   "size": 15,
+   "ptr": [
+    4582
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}左中央の扉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_05281",
+   "offset": 21121,
+   "size": 13,
+   "ptr": [
+    4618
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}左奥の扉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_05292",
+   "offset": 21138,
+   "size": 15,
+   "ptr": [
+    4655
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}右手前の扉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_052A5",
+   "offset": 21157,
+   "size": 15,
+   "ptr": [
+    4692
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}右中央の扉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_052B8",
+   "offset": 21176,
+   "size": 13,
+   "ptr": [
+    4729
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}右奥の扉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_052C9",
+   "offset": 21193,
+   "size": 16,
+   "ptr": [
+    4766
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}{keep:01}ホールへ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_052DD",
+   "offset": 21213,
+   "size": 22,
+   "ptr": [
+    4802
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{clear}{speed:00}ソ{keep:02}ファーに座る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_052F7",
+   "offset": 21239,
+   "size": 19,
+   "ptr": [
+    4827
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:02}ジャンプしたよ{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_0538A",
+   "offset": 21386,
+   "size": 19,
+   "ptr": [
+    12653
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "JIKKEN_053A1",
+   "offset": 21409,
+   "size": 19,
+   "ptr": [
+    12909
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

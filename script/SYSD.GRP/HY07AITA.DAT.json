@@ -1,0 +1,155 @@
+{
+ "source": "SYSD.GRP/HY07AITA.DAT",
+ "entries": [
+  {
+   "id": "HY07AITA_023F8",
+   "offset": 9208,
+   "size": 2843,
+   "ptr": [
+    83
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "都会には変{keep:01}わった商売があるもので{keep:01}す。{speed:05}{delay}{speed:7F}{nl}ヒトやモノが集まる場所に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ビジネス{keep:02}チャンスが広{keep:01}がっているので{keep:01}す。{page}たとえ{keep:01}ば、{speed:03}{delay}{speed:7F}自動で電話をかける機{keep:01}械、{speed:03}{delay}{speed:7F}{nl}というものがありま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}これを{keep:01}使ってイタズラ電話を送り続けれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}{keep:02}ちょっとした怪談ト{keep:01}リックの出来上がり…{nl}とい{keep:01}う、{speed:03}{delay}{speed:7F}三文小説家に{keep:01}とっては{nl}まことに便利なシロモノで{keep:01}す。{page}{keep:01}が、{speed:03}{delay}{speed:7F}今回はそう{keep:01}いった話ではありま{keep:02}せん。{speed:05}{delay}{speed:7F}{nl}それを{keep:01}使った{keep:01}ベン{keep:02}チャービジネスの話で{keep:01}す。{page}例えば…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}忙しく{keep:01}て、{speed:03}{delay}{speed:7F}田舎になかなか連絡ができな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}そろそろ親の健康が心配{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}…{keep:01}そんな人のため{keep:01}に、{speed:03}{delay}{speed:7F}自動で{nl}{keep:01}モー{keep:01}ニング{keep:01}コールをする商売がありま{keep:01}す。{page}手元のチラシから{nl}概要を書き出してみると{keep:01}…、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}{color:06}１：毎{keep:01}朝、{speed:03}{delay}{speed:7F}その会社の{keep:01}コン{keep:02}ピュータ{keep:01}が、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}　自動で電話をかけ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}２：依頼人の親が電話を取る{keep:01}と、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}　{keep:01}メッ{keep:01}セージが流れ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}　{pair}『{indent}おはようございま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}お元気ですか{keep:01}…』{unindent}{page}３：電話が取られたことを{speed:05}{delay}{speed:7F}{nl}　{keep:01}コン{keep:02}ピュータが確認する{keep:01}と、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}　依頼人に{pair}《親御{keep:01}さんは健康で{keep:01}す》{speed:05}{delay}{speed:7F}{nl}　と通知す{keep:01}る。{speed:05}{delay}{speed:7F}{nl}{color:07}…{keep:01}まったく世知辛い話で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{keep:01}が、{speed:03}{delay}{speed:7F}今は話を続けま{keep:01}しょ{keep:01}う。{page}正月休みのことで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}ある人{keep:01}が、{speed:03}{delay}{speed:7F}田舎に暮す親のため{keep:01}に、{speed:03}{delay}{speed:7F}{nl}その会社と契約しまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}通知をいつでも受け取れるように{nl}{keep:01}メッ{keep:01}セージ機能付きの携帯電話を契約{keep:01}し、{speed:03}{delay}{speed:7F}{nl}ついでに親の電話{keep:01}も、{speed:03}{delay}{speed:7F}黒電話から{nl}最新式のものへと交換しまし{keep:01}た。{page}これで安心して仕事に集中できま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}彼は故郷に錦を飾るつもり{keep:01}で、{speed:03}{delay}{speed:7F}{nl}仕事に専念しまし{keep:01}た。{page}さ{keep:01}て、{speed:03}{delay}{speed:7F}お盆も近くな{keep:01}り、{speed:03}{delay}{speed:7F}彼も久しぶりに{nl}帰省できることとなりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}さっそく実家に電話をすると{nl}留守番電話で{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{keep:01}きっと畑にでも出てい{keep:01}るんだろ{keep:01}う、{speed:03}{delay}{speed:7F}{nl}と{keep:01}思った彼{keep:01}は、{speed:03}{delay}{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}俺で{keep:01}す。{speed:06}{delay}{speed:7F}お盆休みには帰省しま{keep:01}す」{unindent}{speed:05}{delay}{speed:7F}{nl}とだけ入れて電話を切りまし{keep:01}た。{page}数日{keep:01}後、{speed:03}{delay}{speed:7F}電車を乗り継ぎ田舎に{keep:01}帰ってみる{keep:01}と、{speed:03}{delay}{speed:7F}実家はやはり留守のようでし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}（…おかしいな…{nl}留守番電話を聞いていないのか{keep:01}な）{speed:05}{delay}{speed:7F}{nl}そう思いつつ玄関の引き戸を掴む{keep:01}と、{speed:03}{delay}{speed:7F}{nl}鍵がか{keep:01}かっていま{keep:02}せん。{page}開けたと{keep:01}たん異臭が鼻を突きま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}慌てて駆け{keep:01}込んだ男が見たの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}変わり果てた両親の姿でし{keep:01}た。{page}{speed:05}{delay}{speed:7F}………{speed:05}{delay}{speed:7F}部屋の隅で電話の{keep:01}ランプが{nl}赤く点滅していま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{pair}（…俺の声{keep:01}を、{speed:03}{delay}{speed:7F}{nl}二人は聞いてくれたのだろうか{keep:01}…）{speed:05}{delay}{speed:7F}{nl}呆然としながら{keep:01}も、{speed:03}{delay}{speed:7F}彼は考えまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}震える手で{pair}《再{keep:01}生》ボ{keep:01}タンを押す{keep:01}と、{speed:03}{delay}{speed:7F}{nl}無機質な合成音声が流れてきまし{keep:01}た。{page}{speed:04}{delay}{speed:7F}{pair}『{indent}登録数・１９４件で{keep:01}す』{unindent}{speed:04}{delay}{speed:7F}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07AITA_02F17",
+   "offset": 12055,
+   "size": 118,
+   "ptr": [
+    116
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}『{indent}１月４日・午前７時録{keep:01}音』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}おはようございま{keep:01}す、{speed:03}{delay}{speed:7F}お元気です{keep:01}か？{keep:01}…』{unindent}{speed:05}{delay}{speed:7F}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07AITA_02F91",
+   "offset": 12177,
+   "size": 118,
+   "ptr": [
+    149
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}『{indent}１月５日・午前７時録{keep:01}音』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}おはようございま{keep:01}す、{speed:03}{delay}{speed:7F}お元気です{keep:01}か？{keep:01}…』{unindent}{speed:05}{delay}{speed:7F}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07AITA_0300B",
+   "offset": 12299,
+   "size": 118,
+   "ptr": [
+    182
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}『{indent}１月６日・午前７時録{keep:01}音』{unindent}{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}おはようございま{keep:01}す、{speed:03}{delay}{speed:7F}お元気です{keep:01}か？{keep:01}…』{unindent}{speed:05}{delay}{speed:7F}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07AITA_03085",
+   "offset": 12421,
+   "size": 14,
+   "ptr": [
+    243
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…………　　{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07AITA_03097",
+   "offset": 12439,
+   "size": 14,
+   "ptr": [
+    296
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "………　　　{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07AITA_030A9",
+   "offset": 12457,
+   "size": 14,
+   "ptr": [
+    349
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……　　　　{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07AITA_030BB",
+   "offset": 12475,
+   "size": 4,
+   "ptr": [
+    402
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07AITA_0313F",
+   "offset": 12607,
+   "size": 19,
+   "ptr": [
+    3667
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY07AITA_03156",
+   "offset": 12630,
+   "size": 19,
+   "ptr": [
+    3923
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

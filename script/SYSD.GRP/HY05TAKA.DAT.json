@@ -1,0 +1,65 @@
+{
+ "source": "SYSD.GRP/HY05TAKA.DAT",
+ "entries": [
+  {
+   "id": "HY05TAKA_022D4",
+   "offset": 8916,
+   "size": 544,
+   "ptr": [
+    83
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "これ{keep:01}は、{speed:03}{delay}{speed:7F}私の知人が{nl}実際に体験した話で{keep:01}す。{page}その{keep:01}日、{speed:03}{delay}{speed:7F}Ｓ{keep:01}さんはなかなか寝付けず{nl}ＴＶなどを見て時間をつぶしていたそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}ふと時計を見る{keep:01}と、{speed:03}{delay}{speed:7F}深夜二{keep:01}時。{speed:05}{delay}{speed:7F}{nl}学校があるＳ{keep:01}さんは明日のことも考{keep:01}え、{speed:03}{delay}{speed:7F}{nl}眠気もないま{keep:01}ま、{speed:03}{delay}{speed:7F}部屋のドアを閉め{nl}{keep:01}ベッドに入りまし{keep:01}た。{page}何十分か経過{keep:01}し、{speed:03}{delay}{speed:7F}Ｓ{keep:01}さんがうとうとしてきた{keep:01}時、{speed:03}{delay}{speed:7F}{nl}部屋のドアが{keep:01}ゆっくりと開きだしまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}兄が{keep:01}入ってきたのだろ{keep:01}う」{unindent}と{nl}Ｓ{keep:01}さんが{keep:01}思った瞬{keep:01}間、{speed:03}{delay}{speed:7F}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05TAKA_024F8",
+   "offset": 9464,
+   "size": 706,
+   "ptr": [
+    128
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "強烈な金縛りがＳ{keep:01}さんを襲いまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}Ｓ{keep:01}さんが金縛りに苦{keep:01}しんでいる{keep:01}中、{speed:03}{delay}{speed:7F}{nl}謎の気配{keep:01}が、{speed:03}{delay}{speed:7F}一{keep:01}歩、{speed:03}{delay}{speed:7F}また一歩と{nl}Ｓ{keep:01}さんに近づいてきたそうで{keep:01}す。{page}そし{keep:01}て、{speed:03}{delay}{speed:7F}その気配が止{keep:01}まった場所{keep:01}に、{speed:03}{delay}{speed:7F}{nl}Ｓ{keep:01}さんは戦慄を覚えたそうで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}Ｓ{keep:01}さんの{keep:01}ベッドは部屋の隅においてあ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}二方向が壁に密着しているのです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}気配{keep:01}は、{speed:03}{delay}{speed:7F}その壁の中に立ち{nl}Ｓ{keep:01}さんをただただ{pair}「{indent}{keep:05}ジーーーー」{unindent}と{nl}見下ろしているので{keep:01}す。{page}Ｓ{keep:01}さんが{keep:01}やっとの思いで{nl}金縛りを解いた時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すでに朝に{keep:01}なっていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}昨日閉めたはずのドア{keep:01}は、{speed:03}{delay}{speed:7F}{nl}静かに開いていたそうで{keep:01}す。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05TAKA_0283A",
+   "offset": 10298,
+   "size": 19,
+   "ptr": [
+    3375
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY05TAKA_02851",
+   "offset": 10321,
+   "size": 19,
+   "ptr": [
+    3631
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

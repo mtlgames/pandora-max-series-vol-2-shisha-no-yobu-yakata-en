@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY01OHCH.DAT",
+ "entries": [
+  {
+   "id": "HY01OHCH_02280",
+   "offset": 8832,
+   "size": 1312,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "友人から聞いた話で{keep:01}す。{speed:06}{delay}{speed:7F}{nl}当{keep:01}時、{speed:03}{delay}{speed:7F}友人の同僚{keep:01}だった{nl}山本{keep:01}さんと斉藤{keep:01}さんという方{keep:01}が、{speed:03}{delay}{speed:7F}{nl}休日にバイクで琵琶湖の方へ{nl}{keep:01}ツー{keep:01}リングしていたそうで{keep:01}す。{page}道{keep:01}中、{speed:03}{delay}{speed:7F}ふと山本{keep:01}さんが{nl}後ろを見てみる{keep:01}と、{speed:03}{delay}{speed:7F}斉藤{keep:01}さんの姿が{nl}見えなく{keep:01}なっていまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}どこかの信号でつか{keep:01}まったのか{keep:02}なぁ、{speed:03}{delay}{speed:7F}{keep:01}と、{speed:03}{delay}{speed:7F}{nl}山本{keep:01}さんはその場にバイクを止めて{nl}{keep:01}待っていまし{keep:01}た。{page}１５分位で{keep:01}しょう{keep:01}か、{speed:03}{delay}{speed:7F}{nl}しばらくすると山本{keep:01}さんの目の前を{nl}斉藤{keep:01}さんが走り抜けていきまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}どうやら斉藤{keep:01}さんは山本{keep:01}さんに{nl}気がつかな{keep:01}かったようで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}山本{keep:01}さんは慌てて斉藤{keep:01}さんの後を{nl}追いかけまし{keep:01}た。{page}しか{keep:01}し、{speed:03}{delay}{speed:7F}いくら追いかけても{nl}一向に斉藤{keep:01}さんの姿が見えま{keep:02}せん。{speed:06}{delay}{speed:7F}{nl}結{keep:01}局、{speed:03}{delay}{speed:7F}山本{keep:01}さんが琵琶湖に到着して{keep:01}も、{speed:03}{delay}{speed:7F}{nl}斉藤{keep:01}さんに会うことはありま{keep:01}せんでし{keep:01}た。{page}次の{keep:01}日、{speed:03}{delay}{speed:7F}山本{keep:01}さんが会社に行くと{nl}なにやら{keep:01}みんながざわついていま{keep:01}す。{speed:06}{delay}{speed:7F}{nl}何事かと話を聞く{keep:01}と、{speed:03}{delay}{speed:7F}{speed:05}{delay}{speed:7F}{nl}{font:01}昨日斉藤{keep:01}さんが交通事故で{keep:01}死ん{keep:01}だ{font:00}、{speed:03}{delay}{speed:7F}{speed:05}{delay}{speed:7F}{nl}というので{keep:01}す。{speed:06}{delay}{speed:7F}{page}事故現場は{keep:01}ちょうど山本{keep:01}さんが{nl}斉藤{keep:01}さんを見{keep:01}失った場所から{nl}少し手前の交差{keep:01}点。{speed:06}{delay}{speed:7F}{nl}山本{keep:01}さんが見たあの斉藤{keep:01}さんの姿は{nl}{keep:01}いったい何{keep:01}だったので{keep:01}しょうか{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01OHCH_02820",
+   "offset": 10272,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY01OHCH_02837",
+   "offset": 10295,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY18AITA.DAT",
+ "entries": [
+  {
+   "id": "HY18AITA_02280",
+   "offset": 8832,
+   "size": 414,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ある路線{pair}（あえて名は伏せ{keep:01}る）{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ほぼ全ての区間が地下か{nl}立体交差なのだ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}なぜかありもしない{nl}踏み切りの音が聞こえる場所が{nl}一箇所あるとい{keep:01}う。{page}それ{keep:01}は、{speed:03}{delay}{speed:7F}その路線ではじめての{nl}死亡事故が起{keep:01}こったあたり{keep:01}で、{speed:03}{delay}{speed:7F}{nl}直線なのにもかかわら{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}列車は徐行するらし{keep:01}い。{page}最{keep:01}近、{speed:03}{delay}{speed:7F}その列車のドアに指を挟ま{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}切断した人がいるそう{keep:01}だ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY18AITA_0249E",
+   "offset": 9374,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY18AITA_024B5",
+   "offset": 9397,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,1715 @@
+{
+ "source": "SYSD.GRP/SIOS02.DAT",
+ "entries": [
+  {
+   "id": "SIOS02_04A98",
+   "offset": 19096,
+   "size": 51,
+   "ptr": [
+    85
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…それ{keep:01}は、{speed:03}{delay}{speed:7F}１本の電話で始{keep:01}まっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04ACF",
+   "offset": 19151,
+   "size": 53,
+   "ptr": [
+    110
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}「{indent}お{keep:01}い、{speed:03}{delay}{speed:7F}電話が{keep:01}鳴ってる{keep:02}ぞ！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04B08",
+   "offset": 19208,
+   "size": 66,
+   "ptr": [
+    366
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}「{indent}いつもありがとうございま{keep:01}す。{speed:05}{delay}{speed:7F}{nl}こちら…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04B4E",
+   "offset": 19278,
+   "size": 99,
+   "ptr": [
+    377
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "？？？{nl}{pair}「{indent}もしもし{keep:01}…{interrobang}{speed:04}{delay}{speed:7F}　もしもし{keep:01}…{bang}{speed:05}{delay}{speed:7F}{nl}…お{keep:01}お、{keep:01}やっと出た{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04BB5",
+   "offset": 19381,
+   "size": 97,
+   "ptr": [
+    388
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "グロリアス社員{nl}{pair}「{indent}こち{keep:01}ら、{nl}{pair}『{indent}賃貸のグロリアス・{keep:04}チェーン』{unindent}で{nl}ございま{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04C1A",
+   "offset": 19482,
+   "size": 149,
+   "ptr": [
+    399
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "？？？{nl}{pair}「{indent}{keep:01}そんなことはわ{keep:01}かっとりま{keep:01}す！{speed:05}{delay}{speed:7F}{nl}{keep:01}こっちは急ぎの用{keep:01}なんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{keep:01}もっと早く出ら{keep:01}れんのです{keep:02}か{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04CB3",
+   "offset": 19635,
+   "size": 89,
+   "ptr": [
+    410
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "グロリアス社員{nl}{pair}「{indent}あの…失礼です{keep:01}が、{speed:04}{delay}{speed:7F}{nl}……どちら様で{keep:01}しょう{keep:02}か？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04D10",
+   "offset": 19728,
+   "size": 142,
+   "ptr": [
+    421
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}わしです{keep:01}か？　わし{keep:01}は、{speed:03}{delay}{speed:7F}北{keep:01}村。{speed:05}{delay}{speed:7F}{nl}おたくの別荘の管理をまかされとる{nl}北村宗一{keep:01}郎っ{keep:01}ちゅう者で{keep:02}す！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04DA2",
+   "offset": 19874,
+   "size": 162,
+   "ptr": [
+    432
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "グロリアス社員{nl}{pair}「{indent}別荘管理人の…{speed:03}{delay}{speed:7F}北村…{speed:03}{delay}{speed:7F}様です{keep:01}ね？{speed:05}{delay}{speed:7F}{nl}少々お待ちくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ただ{keep:01}今、{speed:03}{delay}{speed:7F}担当の者と代わりま{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04E48",
+   "offset": 20040,
+   "size": 87,
+   "ptr": [
+    644
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}は{keep:01}い、{speed:03}{delay}{speed:7F}お電話代わりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}管理部の工藤で{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04EA3",
+   "offset": 20131,
+   "size": 53,
+   "ptr": [
+    655
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}お{keep:01}お、{speed:03}{delay}{speed:7F}工藤{keep:01}さんか{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04EDC",
+   "offset": 20188,
+   "size": 158,
+   "ptr": [
+    666
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}いつもご苦労様で{keep:01}す、{speed:03}{delay}{speed:7F}北村{keep:02}さん。{speed:05}{delay}{speed:7F}{nl}どうされ{keep:01}たんです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}あなたに{keep:01}は、{speed:03}{delay}{speed:7F}確か今日から…{keep:01}…{speed:03}{delay}{speed:7F}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_04F7E",
+   "offset": 20350,
+   "size": 221,
+   "ptr": [
+    677
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}{pair}『{indent}別荘見学ツ{keep:02}アー』{unindent}{keep:01}で、{speed:03}{delay}{speed:7F}{nl}客が６人と社員が１{keep:01}人。{speed:05}{delay}{speed:7F}{nl}{keep:01}こっちへ来るか{keep:01}ら、{waitline}案内を頼{keep:01}むぅ申され{keep:01}たん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}確か…{speed:05}{delay}{speed:7F}工藤{keep:01}さん{keep:02}じゃったはず{nl}です{keep:02}が？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0505F",
+   "offset": 20575,
+   "size": 122,
+   "ptr": [
+    688
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}え{keep:01}え、{speed:03}{delay}{speed:7F}そうです{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}…{speed:03}{delay}{speed:7F}それ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}お客様の反応はいかがです{keep:02}か？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_050DD",
+   "offset": 20701,
+   "size": 59,
+   "ptr": [
+    699
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}……{speed:03}{delay}{speed:7F}……{speed:03}{delay}{speed:7F}……{keep:01}…{speed:03}{delay}{speed:7F}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0511C",
+   "offset": 20764,
+   "size": 44,
+   "ptr": [
+    710
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}北村{speed:03}{delay}{speed:7F}{keep:01}さん{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0514C",
+   "offset": 20812,
+   "size": 129,
+   "ptr": [
+    721
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}わしを…から{keep:01}かっと{keep:01}るんです{speed:03}{delay}{speed:7F}{keep:01}か？{nl}……{speed:05}{delay}{speed:7F}客な{keep:01}ど、{speed:03}{delay}{speed:7F}誰も来{keep:01}ちゃおりま{keep:01}せん{keep:01}よ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_051D1",
+   "offset": 20945,
+   "size": 36,
+   "ptr": [
+    732
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}{keep:01}えっ……{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_051F9",
+   "offset": 20985,
+   "size": 379,
+   "ptr": [
+    743
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}約束の時間どころ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}最終電車が{keep:01}行って３０分{keep:01}たっても{nl}誰も{keep:01}来んので{keep:01}す！{waitline}おかげ{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}こっちは今まで待ちぼうけ{nl}く{keep:01}らっ{keep:01}たんです{keep:01}ぞ！{nl}{speed:04}{delay}{speed:7F}{nl}{keep:01}いったいどう{keep:01}なっと{keep:01}るんですか{keep:01}…{interrobang}{waitline}…{keep:01}そっちの都合{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}ツ{keep:02}アー』{unindent}は中止に{keep:01}なったと{keep:01}か、{speed:03}{delay}{speed:7F}{nl}言{keep:01}うん{keep:01}じゃないで{keep:01}しょうな{keep:02}…{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_05378",
+   "offset": 21368,
+   "size": 74,
+   "ptr": [
+    754
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}…{keep:01}い、い{keep:01}え！{speed:03}{delay}{speed:7F}決して{keep:01}そんなことは…{keep:02}…！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_053C6",
+   "offset": 21446,
+   "size": 240,
+   "ptr": [
+    765
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}それ{keep:01}じゃ{keep:01}あ、{speed:03}{delay}{speed:7F}{nl}{keep:01}なんで客は{keep:01}来んのです{keep:01}か？{waitline}…客だけ{keep:02}じゃぁな{keep:01}い、{speed:03}{delay}{speed:7F}{nl}おたくの社員{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}いったい何をしと{keep:01}るんです{keep:01}か{interrobang}{speed:03}{delay}{speed:7F}{nl}{keep:01}まった{keep:01}く、{speed:03}{delay}{speed:7F}これだから都会の…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_054BA",
+   "offset": 21690,
+   "size": 499,
+   "ptr": [
+    776
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}とにか{keep:01}く、{speed:03}{delay}{speed:7F}そちらへ向かう途中{keep:01}で、{speed:03}{delay}{speed:7F}{nl}何か手違いが起{keep:01}こっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}到着が遅れてるのかもしれま{keep:02}せん。{waitline}…{speed:03}{delay}{speed:7F}私{keep:01}は、{speed:03}{delay}{speed:7F}{nl}関係者に確認を{keep:01}取ってみま{keep:01}す。{waitline}申し訳ありま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}北村{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}もう一{keep:01}度、{speed:03}{delay}{speed:7F}{nl}駅の方へ{keep:01}行っていただけま{keep:01}せん{keep:01}か？{waitline}それ{keep:01}で、{speed:03}{delay}{speed:7F}誰もいないようでした{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}別荘で{keep:01}待っていてくださ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}明日に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}私{keep:01}が、そちらへ向かいますので{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_056B1",
+   "offset": 22193,
+   "size": 104,
+   "ptr": [
+    787
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}…{speed:03}{delay}{speed:7F}…{speed:03}{delay}{speed:7F}わかりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}工藤{keep:01}さんがそう申され{keep:01}るんなら{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0571D",
+   "offset": 22301,
+   "size": 71,
+   "ptr": [
+    798
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}何か{keep:01}あった{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}すぐに連絡をくださ{keep:01}い」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_05768",
+   "offset": 22376,
+   "size": 69,
+   "ptr": [
+    809
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}…え{keep:01}え、{speed:03}{delay}{speed:7F}そちら{keep:01}さんも{nl}お願いしま{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_057B1",
+   "offset": 22449,
+   "size": 44,
+   "ptr": [
+    943
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "話{keep:01}は、{speed:03}{delay}{speed:7F}３０分前にさかのぼ{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_057E1",
+   "offset": 22497,
+   "size": 170,
+   "ptr": [
+    1174
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "最終電車も{keep:01}行ってし{keep:01}まっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}遅{keep:01}い！{speed:05}{delay}{speed:7F}　遅すぎる{keep:01}…{bang}{speed:03}{delay}{speed:7F}{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}いつに{keep:01}なった{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}来{keep:01}るん{keep:01}じゃ{keep:01}…{interrobang}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0588F",
+   "offset": 22671,
+   "size": 500,
+   "ptr": [
+    1206
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（{indent}わし{keep:01}は、{speed:03}{delay}{speed:7F}{keep:02}ちゃんと時間通りに…{speed:03}{delay}{speed:7F}{nl}い{keep:01}や、{speed:03}{delay}{speed:7F}約束の時間よ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}２０分は早くここに来て{keep:01}おった{keep:01}ぞ。{speed:05}{delay}{speed:7F}{waitline}待ち合わせの相手{keep:01}は、{speed:03}{delay}{speed:7F}客だから{keep:01}な。{speed:05}{delay}{speed:7F}{nl}…客を待たせるわけにはい{keep:02}かん。{waitline}しかし…{speed:03}{delay}{speed:7F}遅{keep:01}い。{waitline}都会の人間は時間にうるさい…{keep:01}と、{speed:05}{delay}{speed:7F}{nl}聞いて{keep:01}おった{keep:01}が、{speed:03}{delay}{speed:7F}{nl}あれは嘘{keep:01}だったの{keep:01}か？{waitline}それとも…{speed:03}{delay}{speed:7F}待ち合わせの相手{keep:01}が、{speed:03}{delay}{speed:7F}{nl}どうせ田舎者だから{keep:01}と、{speed:03}{delay}{speed:7F}{nl}高を括られておるのか{keep:02}…？）{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_05A87",
+   "offset": 23175,
+   "size": 165,
+   "ptr": [
+    1288
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "落ち着きな{keep:01}く、{speed:03}{delay}{speed:7F}そこら中{keep:01}を、{speed:03}{delay}{speed:7F}{nl}うろつき{keep:01}回っていた北村{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ふ{keep:01}と{speed:03}{delay}{speed:7F}、胸ポ{keep:01}ケットに手を入れ{keep:01}た。{speed:03}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{speed:7F}　{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_05B30",
+   "offset": 23344,
+   "size": 163,
+   "ptr": [
+    1349
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこに入れておいた紙切れ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}かすかな音を立て{keep:01}る。{speed:05}{delay}{speed:7F}{nl}本社から送られてき{keep:01}た、{speed:03}{delay}{speed:7F}売り別荘の{nl}宣伝用のチラシ{keep:01}だ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_05BD7",
+   "offset": 23511,
+   "size": 195,
+   "ptr": [
+    1514
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "疲れたあなた{keep:01}へ、{speed:03}{delay}{speed:7F}{nl}最後に泣いたのはいつです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}最後に{keep:01}笑ったのはいつです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}素顔の自分を受け入れて欲しい…{speed:03}{delay}{speed:7F}{nl}そう{keep:01}思ったことはありま{keep:01}せん{keep:01}か？{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_05C9E",
+   "offset": 23710,
+   "size": 154,
+   "ptr": [
+    1546
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:02}さぁ、{speed:03}{delay}{speed:7F}都会の喧騒を離{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}大自然の懐へ戻りま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}山{keep:01}が、{speed:03}{delay}{speed:7F}森{keep:01}が、{speed:03}{delay}{speed:7F}あなたを{keep:01}待っていま{keep:01}す！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_05D3C",
+   "offset": 23868,
+   "size": 1583,
+   "ptr": [
+    1771
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（{indent}{keep:01}こん{keep:01}な、{speed:03}{delay}{speed:7F}ペラペラの紙切れ１枚{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}みんな騙されてしま{keep:01}うん{keep:02}じゃ。{speed:05}{delay}{speed:7F}{nl}わし{keep:01}も、{speed:03}{delay}{speed:7F}そう{keep:02}じゃった…{speed:03}{delay}{speed:7F}{keep:01}…。{waitline}リストラ後{keep:01}に、{speed:03}{delay}{speed:7F}{nl}再就職先を探していた時{nl}避暑地にある別荘{keep:01}で、{speed:03}{delay}{speed:7F}{nl}臨時{keep:01}オー{keep:01}ナーを募集してると聞{keep:01}き、{waitline}応募したはず{keep:02}じゃっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ところ{keep:01}が、{speed:03}{delay}{speed:7F}ただの雇われ管理人{keep:01}…。{speed:05}{delay}{speed:7F}{nl}おかげ{keep:01}で、{speed:03}{delay}{speed:7F}{keep:01}こんな田舎暮らし{keep:02}じゃ。{waitline}あの時か{keep:01}ら、{speed:03}{delay}{speed:7F}都会者{keep:01}は、{speed:03}{delay}{speed:7F}{nl}信用し{keep:01}ちゃい{keep:01}かんと{keep:01}思っと{keep:01}る。{waitline}…だいた{keep:01}い、{speed:03}{delay}{speed:7F}{nl}このうたい文句が気に入{keep:02}らん。{waitline}なに{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}都会の喧騒を離{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}大自然の懐へ戻りま{keep:01}しょ{keep:01}う』{unindent}{keep:02}じゃ！{waitline}ここ{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}そんな御大層{keep:01}な、{speed:03}{delay}{speed:7F}{nl}場所なものか{keep:01}い！{waitline}ここ{keep:01}は、{speed:03}{delay}{speed:7F}急激な過疎化が進{keep:01}み、{speed:03}{delay}{speed:7F}{nl}廃村寸前の寂れた田舎に過{keep:02}ぎん。{waitline}……{speed:03}{delay}{speed:7F}{keep:01}そんなこ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}突{keep:01}然、{speed:03}{delay}{speed:7F}{keep:01}こんな田舎に転勤させられた{speed:03}{delay}{speed:7F}{nl}わしが１番よく{keep:01}知ってお{keep:01}る。{waitline}{keep:01}こんな不便な田舎{keep:01}に、{speed:03}{delay}{speed:7F}{nl}別荘を持ちたがる酔狂{keep:01}なん{keep:01}ぞ、{speed:03}{delay}{speed:7F}{nl}そうそういるはずがな{keep:01}いん{keep:02}じゃ。{waitline}……まさ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}逃げ{keep:01}たん{keep:01}じゃなかろう{keep:01}な？{waitline}想像していた場所{keep:01}と、{speed:03}{delay}{speed:7F}{nl}実際の環境があまりに違うか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}客が{speed:03}{delay}{speed:7F}{pair}「{indent}だまされ{keep:02}た！」{unindent}{speed:03}{delay}{speed:7F}と思うて{keep:01}も、{speed:03}{delay}{speed:7F}{nl}不思議はな{keep:01}い。{waitline}帰りの電車{keep:01}に、{speed:03}{delay}{speed:7F}再び乗り{keep:01}込ん{keep:01}で、{speed:03}{delay}{speed:7F}{nl}そのまま{keep:01}帰ってし{keep:01}まっ{keep:01}たん{keep:01}じゃ{keep:01}…{speed:03}{delay}{speed:7F}。{waitline}…う{keep:01}む、{speed:03}{delay}{speed:7F}あり{keep:01}えん話{keep:01}じゃあな{keep:01}い。{waitline}昨{keep:01}日、{speed:03}{delay}{speed:7F}夫婦２人掛かり{keep:01}で、{speed:03}{delay}{speed:7F}{nl}夜遅くまで{nl}別荘を掃除したというに{keep:01}…）{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0636F",
+   "offset": 25455,
+   "size": 119,
+   "ptr": [
+    1803
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{pair}「{indent}………………{keep:02}はぁ」{unindent}{waitline}北村は深くため息をつきなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}また胸ポ{keep:01}ケットにチラシをし{keep:01}まっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_063EA",
+   "offset": 25578,
+   "size": 173,
+   "ptr": [
+    1899
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（{indent}わしらの苦労{keep:01}は、{speed:03}{delay}{speed:7F}{nl}水の泡に{keep:01}なっ{keep:01}たん{keep:01}じゃな{keep:01}…。{waitline}…{speed:03}{delay}{speed:7F}それにしても…{speed:03}{delay}{speed:7F}電話の１本ぐらい{nl}よこすのが最低の礼儀{keep:01}じゃろう{keep:01}に）{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0649B",
+   "offset": 25755,
+   "size": 97,
+   "ptr": [
+    1999
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "腹立ち紛れ{keep:01}に、近くの木を軽く{nl}蹴りなが{keep:01}ら、北村はここに来てからの{nl}口癖をひとりごち{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06500",
+   "offset": 25856,
+   "size": 82,
+   "ptr": [
+    2031
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}これだか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}都会の人間は信用で{keep:01}きんの{keep:01}じゃ{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06556",
+   "offset": 25942,
+   "size": 167,
+   "ptr": [
+    2097
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…{speed:03}{delay}{speed:7F}北村の待ち人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}その日の深夜に{keep:01}なって{keep:01}も、{speed:03}{delay}{speed:7F}{nl}ついに現れることはな{keep:01}かった{keep:01}…。{page}…{speed:03}{delay}{speed:7F}そし{keep:01}て、{speed:03}{delay}{speed:7F}その翌日の早{keep:01}朝。{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06601",
+   "offset": 26113,
+   "size": 73,
+   "ptr": [
+    2170
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "都内にある不動産屋の電話{keep:01}が、{speed:03}{delay}{speed:7F}{nl}再び鳴り響いたの{keep:01}だっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0664E",
+   "offset": 26190,
+   "size": 328,
+   "ptr": [
+    2395
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}もしもし…{speed:03}{delay}{speed:7F}北村{keep:02}さん{interrobang}{speed:03}{delay}{speed:7F}{nl}私で{keep:01}す、{speed:03}{delay}{speed:7F}工藤で{keep:01}す！{waitline}どうです{keep:01}…？{speed:03}{delay}{speed:7F}{nl}何か進展はありました{keep:01}か？{waitline}{speed:03}…{delay}…{delay}…{delay}{speed:7F}そうです{keep:01}か。{speed:05}{delay}{speed:7F}{nl}こちらも電車の切符が{nl}取れまし{keep:01}た。{waitline}今日の午後一番{keep:01}で、{speed:03}{delay}{speed:7F}{nl}そちらに向かいますから{keep:01}…。{speed:05}{delay}{speed:7F}{nl}はい…お願いします…では{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0679A",
+   "offset": 26522,
+   "size": 96,
+   "ptr": [
+    2690
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…数時間{keep:01}後。{speed:05}{delay}{speed:7F}{nl}工藤{keep:01}は、{speed:03}{delay}{speed:7F}約束通りの時間{keep:01}に、{speed:03}{delay}{speed:7F}{nl}駅に姿を見せ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_067FE",
+   "offset": 26622,
+   "size": 152,
+   "ptr": [
+    2722
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}…北村{keep:01}さんです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}お会いするのは初めてでした{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}はじめまし{keep:01}て。{waitline}別荘販売担当{keep:01}の、{speed:03}{delay}{speed:7F}工藤で{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0689A",
+   "offset": 26778,
+   "size": 123,
+   "ptr": [
+    2733
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}北村宗一郎です{keep:01}…。{waitline}…わしは警察に協力を仰いだほうが{nl}い{keep:01}いん{keep:01}じゃないかと思{keep:01}うんです{nl}がね{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06919",
+   "offset": 26905,
+   "size": 92,
+   "ptr": [
+    2744
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}そういうわけにはいきま{keep:02}せん{bang}{speed:03}{delay}{speed:7F}{nl}警察{keep:01}なんて…困{keep:01}るんで{keep:02}す！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06979",
+   "offset": 27001,
+   "size": 39,
+   "ptr": [
+    2776
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "予想外の工藤の剣幕に北村は驚い{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_069A4",
+   "offset": 27044,
+   "size": 188,
+   "ptr": [
+    2808
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}そうは{keep:01}言って{keep:01}も、人が行方不明に{nl}{keep:01}なっと{keep:01}るんで{keep:01}しょう{keep:01}が？{waitline}警察のお世話になると{keep:01}いって{keep:01}も、{speed:03}{delay}{speed:7F}{nl}我々が犯罪人になるわけでもないで{nl}{keep:01}しょうに{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06A64",
+   "offset": 27236,
+   "size": 103,
+   "ptr": [
+    2819
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}一条のご子息が行方不明{keep:01}なんて{nl}知れた{keep:01}ら、{speed:03}{delay}{speed:7F}私もあなたも即クビ{nl}です{keep:02}よ！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06ACF",
+   "offset": 27343,
+   "size": 127,
+   "ptr": [
+    2830
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}…{keep:01}なん{keep:01}だってわしがクビに{nl}な{keep:01}るんです{keep:01}か{interrobang}{waitline}わしはた{keep:01}だ、{speed:03}{delay}{speed:7F}駅で{keep:01}待ってただけ{nl}です{keep:02}ぞ{bang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06B52",
+   "offset": 27474,
+   "size": 354,
+   "ptr": [
+    2841
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}{keep:01}なんであろう{keep:01}と、{speed:03}{delay}{speed:7F}この事が知れたら{nl}関係者はただ{keep:01}じゃすみま{keep:01}せん{keep:01}よ！{waitline}…本社のお得意先の一条グ{keep:01}ループ{nl}相手ですから{keep:01}ね、{speed:03}{delay}{speed:7F}誰かが必ず責任を{nl}取らされま{keep:01}す。{speed:05}{delay}{speed:7F}あなた{keep:01}なんて格好の{nl}{keep:01}ター{keep:01}ゲットです{keep:01}よ！{waitline}…いいです{keep:01}か？{speed:03}{delay}{speed:7F}{nl}私とあなたで手がかりだけでも{nl}見つけなければ確実にクビです{keep:01}よ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06CB8",
+   "offset": 27832,
+   "size": 27,
+   "ptr": [
+    2852
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}……{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06CD7",
+   "offset": 27863,
+   "size": 457,
+   "ptr": [
+    2863
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}…それで{keep:01}は、本題に入りま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}…私は今{keep:01}日、{speed:03}{delay}{speed:7F}{nl}昨日の{pair}『{indent}別荘見学ツ{keep:02}アー』{unindent}{keep:01}と、{waitline}同じ{keep:01}ルートをた{keep:01}どっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}ここまで来たのですが{keep:01}…、{speed:03}{delay}{speed:7F}{nl}彼ら{keep:01}が、{speed:03}{delay}{speed:7F}この駅で下車したの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}どうやら間違いないようで{keep:01}す。{waitline}電車の乗客が覚えていまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}普{keep:01}段、{speed:03}{delay}{speed:7F}人の乗り降りがない駅{keep:01}で、{speed:03}{delay}{speed:7F}{nl}７人もの人間{keep:01}が、{speed:03}{delay}{speed:7F}{nl}一度に下車し{keep:01}たんですから{keep:01}ね」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06EA4",
+   "offset": 28324,
+   "size": 132,
+   "ptr": [
+    2874
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}それ{keep:01}じゃあ…{speed:03}{delay}{speed:7F}ツ{keep:01}アー客{keep:01}は、{speed:03}{delay}{speed:7F}{nl}この駅を出{keep:01}て、{speed:03}{delay}{speed:7F}{nl}それから行方不明に{keep:01}なったと{keep:02}…？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_06F2C",
+   "offset": 28460,
+   "size": 282,
+   "ptr": [
+    2885
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}え{keep:01}え{speed:03}{delay}{speed:7F}、その通りで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}それ{keep:01}で、{speed:03}{delay}{speed:7F}お客様がどこに{keep:01}行って{nl}し{keep:01}まったかということなのです{keep:01}が、{waitline}この辺りに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}確か森がありましたよ{keep:01}ね？{speed:03}{delay}{speed:7F}{nl}そこに迷い{keep:01}込んでし{keep:01}まった可能性は{speed:03}{delay}{speed:7F}{nl}考えられま{keep:01}せん{keep:02}か？」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0704A",
+   "offset": 28746,
+   "size": 258,
+   "ptr": [
+    2896
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}森{keep:01}…？{speed:03}{delay}{speed:7F}{nl}…そう{keep:01}か、{speed:03}{delay}{speed:7F}あの森{keep:01}か。{speed:05}{delay}{speed:7F}{nl}確かに別荘とは目と鼻の先です{keep:01}な。{waitline}うむ…{speed:03}{delay}{speed:7F}充分に考えられる{keep:01}ぞ。{speed:05}{delay}{speed:7F}{nl}あそこ{keep:01}は、{speed:03}{delay}{speed:7F}確か…{speed:03}{delay}{speed:7F}{keep:01}なんとかの森と{speed:03}{delay}{speed:7F}{nl}呼ばれ{keep:01}とったはず{keep:01}じゃ{keep:01}し」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07150",
+   "offset": 29008,
+   "size": 40,
+   "ptr": [
+    2907
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}探してみま{keep:01}しょ{keep:01}う」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0717C",
+   "offset": 29052,
+   "size": 93,
+   "ptr": [
+    2999
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "森近くまで車で乗り付けた{nl}北村と工藤{keep:01}は{speed:03}{delay}{speed:7F}、森の入り口へ向{keep:01}かって{nl}歩いてい{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_071DD",
+   "offset": 29149,
+   "size": 107,
+   "ptr": [
+    3074
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（{indent}……何{keep:01}じゃろ{keep:01}う？{speed:03}{delay}{speed:7F}{nl}なにかはわか{keep:01}らん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}嫌な予感がする…{keep:01}…）{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0724C",
+   "offset": 29260,
+   "size": 163,
+   "ptr": [
+    3199
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（{indent}この森に{keep:01}入ってはい{keep:01}かん{keep:01}と、{waitline}地元の誰かから聞いた気も{nl}す{keep:01}るん{keep:01}じゃ{keep:01}が、{speed:03}{delay}{speed:7F}それが{nl}なぜ{keep:01}だったか…{speed:03}{delay}{speed:7F}思い出{keep:01}せん{keep:01}…）{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_072F3",
+   "offset": 29427,
+   "size": 36,
+   "ptr": [
+    3397
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}…不吉{keep:01}じゃ{keep:01}な」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0731B",
+   "offset": 29467,
+   "size": 160,
+   "ptr": [
+    3408
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}なに{keep:01}言って{keep:01}るんです{keep:01}か。{speed:05}{delay}{speed:7F}{nl}ただのカラス{keep:01}じゃないです{keep:01}か。{waitline}あれくらいで驚いていた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}東京には住めま{keep:01}せん{keep:01}よ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_073BF",
+   "offset": 29631,
+   "size": 37,
+   "ptr": [
+    3419
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}………………{keep:02}はぁ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_073E8",
+   "offset": 29672,
+   "size": 76,
+   "ptr": [
+    3430
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}……{keep:02}さぁ、{speed:03}{delay}{speed:7F}{nl}{keep:01}もっと奥を探してみま{keep:01}しょ{keep:01}う」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07438",
+   "offset": 29752,
+   "size": 162,
+   "ptr": [
+    3574
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "しばらくの{keep:01}間、{speed:03}{delay}{speed:7F}{nl}北村と工藤{keep:01}は、{speed:03}{delay}{speed:7F}森の中を歩き続け{keep:01}た。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}人影はおろ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}動物の姿すら見あたらな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_074DE",
+   "offset": 29918,
+   "size": 236,
+   "ptr": [
+    3606
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}…さすが{keep:01}に、{speed:03}{delay}{speed:7F}これだけ広いと{nl}今日中に手がかりを探すのは{nl}辛いです{keep:01}ね。{waitline}手分けして探しま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}私{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}こっちを探しますか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}北村{keep:01}さんは{keep:01}そっちをお願いしま{keep:01}す」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_075CE",
+   "offset": 30158,
+   "size": 61,
+   "ptr": [
+    3728
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "そう{keep:01}言っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}工藤は森の奥へと姿を消し{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0760F",
+   "offset": 30223,
+   "size": 138,
+   "ptr": [
+    3771
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "それからしばらく{keep:01}は、{speed:03}{delay}{speed:7F}{nl}北村{keep:01}は、{speed:03}{delay}{speed:7F}１人で森の中を歩き{keep:01}回っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}だ{keep:01}が、{speed:03}{delay}{speed:7F}やはり人影は見えな{keep:01}い。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0769D",
+   "offset": 30365,
+   "size": 68,
+   "ptr": [
+    3803
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（{indent}…ここへ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}誰も来ていないので{keep:02}は？）{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_076E5",
+   "offset": 30437,
+   "size": 92,
+   "ptr": [
+    3835
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…ふ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}そんな考えが北村の頭に浮か{keep:01}ぶ。{speed:05}{delay}{speed:7F}{nl}その時…{keep:01}…{speed:03}{delay}{speed:7F}！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07745",
+   "offset": 30533,
+   "size": 63,
+   "ptr": [
+    3914
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村の前方にある茂みの陰{keep:01}で、{speed:03}{delay}{speed:7F}{nl}何かが{keep:01}光っ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07788",
+   "offset": 30600,
+   "size": 46,
+   "ptr": [
+    3946
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（…何{keep:02}じゃ、{speed:03}{delay}{speed:7F}あ{keep:03}りゃ？）{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_077BA",
+   "offset": 30650,
+   "size": 54,
+   "ptr": [
+    4075
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（…これ{keep:01}は、{speed:03}{delay}{speed:7F}万年{keep:02}筆{speed:03}{delay}{speed:7F}？）{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_077F4",
+   "offset": 30708,
+   "size": 75,
+   "ptr": [
+    4107
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{keep:01}は、{speed:03}{delay}{speed:7F}その光る物を手に取る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}丹念に調べ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07843",
+   "offset": 30787,
+   "size": 604,
+   "ptr": [
+    4139
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（{indent}やはり万年筆{keep:02}じゃ。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}も、{speed:03}{delay}{speed:7F}一目でわかる高級品の{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}ペン軸にイニ{keep:01}シャルが{keep:01}入ってい{keep:01}る。{waitline}{pair}『{indent}Ｓ・{keep:01}Ｉ』{unindent}{keep:01}…？{speed:05}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}Ｉ』{unindent}{keep:01}は、{speed:03}{delay}{speed:7F}一条の{pair}『{indent}{keep:01}Ｉ』{unindent}{keep:02}じゃ！{speed:03}{delay}{speed:7F}{nl}そう{keep:02}じゃ、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}一条グ{keep:01}ルー{keep:01}プ』{unindent}の御曹{keep:01}司。{waitline}確か彼の名前は{pair}『{indent}一条省吾』{keep:01}{unindent}！{speed:03}{delay}{speed:7F}{nl}これ{keep:01}は、{speed:03}{delay}{speed:7F}彼の物に相違な{keep:01}い{bang}{speed:03}{delay}{speed:7F}{waitline}…ということ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}ツ{keep:01}アー{keep:01}客』{unindent}の一行{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここを{keep:01}通ったのに違いないわ{keep:01}い。{speed:05}{delay}{speed:7F}{nl}…{keep:01}じゃ{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}いったいどこへ…{keep:02}…？）{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07AA3",
+   "offset": 31395,
+   "size": 45,
+   "ptr": [
+    4171
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{keep:01}が、{speed:03}{delay}{speed:7F}そう{keep:01}思った瞬間{keep:01}…！{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07AD4",
+   "offset": 31444,
+   "size": 80,
+   "ptr": [
+    4346
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "ふい{keep:01}に、{speed:03}{delay}{speed:7F}けたたましい悲鳴{keep:01}が、{speed:03}{delay}{speed:7F}{nl}森の中に響き{keep:01}渡っ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07B28",
+   "offset": 31528,
+   "size": 76,
+   "ptr": [
+    4378
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（{indent}今の悲鳴は…{keep:01}…{interrobang}{speed:03}{delay}{speed:7F}{nl}まさか…{speed:03}{delay}{speed:7F}工藤{keep:03}さん{bang}）{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07B78",
+   "offset": 31608,
+   "size": 76,
+   "ptr": [
+    4452
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{keep:01}は、{speed:03}{delay}{speed:7F}弾かれたよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}声のした方へ{keep:01}走っ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07BC8",
+   "offset": 31688,
+   "size": 125,
+   "ptr": [
+    4488
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…そこ{keep:01}に、{speed:03}{delay}{speed:7F}工藤はい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}腰が抜けて立てないの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}地面の上にペタリと座り{keep:01}込んでい{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07C49",
+   "offset": 31817,
+   "size": 50,
+   "ptr": [
+    4499
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "…そし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}その工藤の前には…{keep:01}…。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07C7F",
+   "offset": 31871,
+   "size": 120,
+   "ptr": [
+    4741
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}{keep:01}ミ、{speed:03}{delay}{speed:7F}{keep:01}ミ、{speed:03}{delay}{speed:7F}{keep:01}ミ、{speed:03}{delay}{speed:7F}ミ{keep:01}イ、{speed:03}{delay}{speed:7F}ミイラ{keep:01}だ！{speed:03}{delay}{speed:7F}{nl}ミイラが…{keep:02}…{bang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07CFB",
+   "offset": 31995,
+   "size": 145,
+   "ptr": [
+    4773
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "あごの震えが止まら{keep:01}ず、{speed:03}{delay}{speed:7F}{nl}歯がガチガチと耳障りな音をた{keep:01}て、{speed:03}{delay}{speed:7F}{nl}自分の顔が恐怖で引き{keep:01}つっていくのが{nl}{keep:01}はっきりとわか{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07D90",
+   "offset": 32144,
+   "size": 148,
+   "ptr": [
+    4805
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}まさか……{wait}迷いの森が本当に…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}そんな…{speed:03}{delay}{speed:7F}バカな…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}ここは…人食いの森……{speed:03}{delay}{speed:7F}で…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07E28",
+   "offset": 32296,
+   "size": 111,
+   "ptr": [
+    4837
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "そう{keep:01}言っ{keep:01}て、{speed:03}{delay}{speed:7F}工藤が振り{keep:01}返っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その顔{keep:01}も、{speed:03}{delay}{speed:7F}恐怖に引き{keep:01}つってい{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07E9B",
+   "offset": 32411,
+   "size": 35,
+   "ptr": [
+    4869
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}（…人食いの森…{keep:02}…？）{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07EC2",
+   "offset": 32450,
+   "size": 220,
+   "ptr": [
+    5036
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}{keep:01}く、{speed:03}{delay}{speed:7F}工藤{keep:01}さん{keep:01}…！{speed:03}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}何と{keep:01}言ったかね{keep:01}…{interrobang}{waitline}人食いの{keep:01}森ってどういうことか{keep:01}ね{interrobang}{speed:03}{delay}{speed:7F}{nl}工藤{keep:01}さん{keep:01}…！{speed:03}{delay}{speed:7F}{nl}{keep:01}あんたは何を{keep:01}知っと{keep:01}るんです{keep:02}か{interrobang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_07FA2",
+   "offset": 32674,
+   "size": 136,
+   "ptr": [
+    5047
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}迷いの森…{speed:05}{delay}{speed:7F}人食い……{speed:05}{delay}{speed:7F}の…{speed:05}{delay}{speed:7F}{keep:01}り。{speed:05}{delay}{speed:7F}{nl}帰ら……{speed:05}{delay}{speed:7F}ず……{speed:05}{delay}{speed:7F}も…{speed:05}{delay}{speed:7F}り……{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0802E",
+   "offset": 32814,
+   "size": 52,
+   "ptr": [
+    5058
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}工藤{keep:01}さん…{speed:03}{delay}{speed:7F}工藤{keep:03}さん{bang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_08066",
+   "offset": 32870,
+   "size": 104,
+   "ptr": [
+    5183
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "謎の女{nl}{pair}「{indent}迷いの森{keep:01}は、{speed:05}{delay}{speed:7F}人食いの{keep:01}森。{speed:06}{delay}{speed:7F}{nl}迷いの森{keep:01}は、{speed:05}{delay}{speed:7F}帰らずの{keep:01}森」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_080D2",
+   "offset": 32978,
+   "size": 184,
+   "ptr": [
+    5215
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "いつのまに現れたの{keep:01}か、{speed:03}{delay}{speed:7F}{nl}北村と工藤の目の前{keep:01}に、{speed:03}{delay}{speed:7F}{nl}１人の女が{keep:01}立ってい{keep:01}た。{speed:03}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{speed:7F}　{nl}左腕に巻かれた包帯の白さ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}奇妙に目立{keep:01}つ。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0818E",
+   "offset": 33166,
+   "size": 104,
+   "ptr": [
+    5247
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "謎の女{nl}{pair}「{indent}迷いの森{keep:01}は、{speed:05}{delay}{speed:7F}人食いの{keep:01}森。{speed:06}{delay}{speed:7F}{nl}迷いの森{keep:01}は、{speed:05}{delay}{speed:7F}帰らずの{keep:01}森」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_081FA",
+   "offset": 33274,
+   "size": 163,
+   "ptr": [
+    5279
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女{keep:01}は、{speed:03}{delay}{speed:7F}か細い声で歌うように呟く{keep:01}と、{speed:03}{delay}{speed:7F}{nl}音も立てず{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}ゆっくりと歩み{keep:01}寄って来{keep:01}る。{speed:03}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{delay}{speed:7F}　{nl}……する{keep:01}と、{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_082A1",
+   "offset": 33441,
+   "size": 66,
+   "ptr": [
+    5379
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "工藤{nl}{pair}「{indent}{keep:01}ギ、{speed:03}{delay}{speed:7F}{keep:0C}ギャァァァァァァァァァッ！{speed:03}{delay}{speed:7F}{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_082E7",
+   "offset": 33511,
+   "size": 34,
+   "ptr": [
+    5416
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}く、{speed:03}{delay}{speed:7F}来る{keep:03}なぁ{bang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0830D",
+   "offset": 33549,
+   "size": 89,
+   "ptr": [
+    5552
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "そう叫ぶやいな{keep:01}や、{speed:03}{delay}{speed:7F}工藤{keep:01}は、{speed:03}{delay}{speed:7F}{nl}一目散に走り{keep:01}去ってし{keep:01}まっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0836A",
+   "offset": 33642,
+   "size": 48,
+   "ptr": [
+    5616
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}{keep:01}く、{speed:03}{delay}{speed:7F}工藤{keep:04}さんっ{bang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0839E",
+   "offset": 33694,
+   "size": 47,
+   "ptr": [
+    5648
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{keep:01}も、{speed:03}{delay}{speed:7F}慌てて工藤を追おうとするが{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_083D1",
+   "offset": 33745,
+   "size": 82,
+   "ptr": [
+    5788
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "張り出した木の根に足を取ら{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}その場に倒れ{keep:01}込んでし{keep:01}まっ{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_08427",
+   "offset": 33831,
+   "size": 41,
+   "ptr": [
+    5924
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}あ…{speed:05}{delay}{speed:7F}ああ…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_08454",
+   "offset": 33876,
+   "size": 98,
+   "ptr": [
+    5956
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "倒れて身動きが取れない北村{keep:01}に、{speed:03}{delay}{speed:7F}{nl}不気味な女が１歩{speed:05}{delay}{speed:7F}１歩{speed:05}{delay}{speed:7F}近づいて来{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_084BA",
+   "offset": 33978,
+   "size": 234,
+   "ptr": [
+    6014
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "謎の女{nl}{pair}「{indent}うふふふふふふ…{speed:03}{delay}{speed:7F}見たわ{keep:01}ね。{speed:05}{delay}{speed:7F}{nl}…ここ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}私と直樹{keep:01}さんの秘密の場所なの{keep:01}よ。{waitline}私と直樹{keep:01}さん以外の人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここにいてはいけないのよ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}うふうふふふふふふ{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_085A8",
+   "offset": 34216,
+   "size": 108,
+   "ptr": [
+    6046
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "……見る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}女{keep:01}は、{speed:03}{delay}{speed:7F}その手に人の頭くらい{keep:01}の、{speed:03}{delay}{speed:7F}{nl}大きさの石を抱えてい{keep:01}る。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_08618",
+   "offset": 34328,
+   "size": 84,
+   "ptr": [
+    6149
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}{keep:01}な、{speed:03}{delay}{speed:7F}{keep:01}なん{keep:01}なん{keep:02}じゃ、{speed:03}{delay}{speed:7F}{nl}{keep:01}あんた{keep:03}はっ{bang}」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_08670",
+   "offset": 34416,
+   "size": 346,
+   "ptr": [
+    6160
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "謎の女{nl}{pair}「{indent}うふふふふふふ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}あなたは直樹{keep:01}さん{keep:01}じゃない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}だか{keep:01}ら、{speed:03}{delay}{speed:7F}ここにいてはいけない{keep:01}の。{waitline}あなたは私{keep:01}じゃない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}だか{keep:01}ら、{speed:03}{delay}{speed:7F}今すぐ消えて{keep:01}ちょうだ{keep:01}い。{waitline}私と直樹{keep:01}さん以外の人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ここにいてはいけな{keep:01}いんだから{keep:01}…。{speed:05}{delay}{speed:7F}{nl}うふうふふふふふふ{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_087CE",
+   "offset": 34766,
+   "size": 43,
+   "ptr": [
+    6226
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}た…{speed:03}{delay}{speed:7F}たすけ…{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_087FD",
+   "offset": 34813,
+   "size": 58,
+   "ptr": [
+    6258
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "女は北村の頭上{keep:01}に、{speed:03}{delay}{speed:7F}{nl}その石を振り下ろし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0883B",
+   "offset": 34875,
+   "size": 123,
+   "ptr": [
+    6629
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "謎の女{nl}{pair}「{indent}うふふふふ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}ここ{keep:01}は、{speed:03}{delay}{speed:7F}私と直樹{keep:01}さんだけ{keep:01}の、{speed:03}{delay}{speed:7F}{nl}秘密の場所なのよ{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_088BA",
+   "offset": 35002,
+   "size": 138,
+   "ptr": [
+    6853
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "謎の女{nl}{pair}「{indent}うふふふふ…{speed:03}{delay}{speed:7F}うふうふふふふふ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}邪魔する人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}みんな{keep:01}死ん{keep:01}じゃえばいいの{keep:01}よ」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_08948",
+   "offset": 35144,
+   "size": 37,
+   "ptr": [
+    7079
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "謎の女{nl}{pair}「{indent}{keep:01}死ん{keep:01}じゃ{keep:01}え！{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_08971",
+   "offset": 35185,
+   "size": 25,
+   "ptr": [
+    7354
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}死ん{keep:01}じゃえ{keep:01}…！{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_0898E",
+   "offset": 35214,
+   "size": 23,
+   "ptr": [
+    7620
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}死ん{keep:01}じゃ{keep:01}え！{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_089A9",
+   "offset": 35241,
+   "size": 40,
+   "ptr": [
+    7886
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "{keep:01}死ん{keep:01}じゃ{keep:04}えぇぇぇっ{keep:02}…！」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_089D5",
+   "offset": 35285,
+   "size": 77,
+   "ptr": [
+    8422
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "北村{nl}{pair}「{indent}…これ{speed:05}{delay}{speed:7F}…だから{speed:05}{delay}{speed:7F}…都会の…{speed:05}{delay}{speed:7F}人間は{keep:01}…」{unindent}{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_08AA2",
+   "offset": 35490,
+   "size": 19,
+   "ptr": [
+    11783
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "SIOS02_08AB9",
+   "offset": 35513,
+   "size": 19,
+   "ptr": [
+    12039
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

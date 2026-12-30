@@ -1,0 +1,50 @@
+{
+ "source": "SYSD.GRP/HY03OKA.DAT",
+ "entries": [
+  {
+   "id": "HY03OKA_02280",
+   "offset": 8832,
+   "size": 1284,
+   "ptr": [
+    67
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "それは風雨が激しく吹き荒れた{nl}夜のことで{keep:01}す。{speed:06}{delay}{speed:7F}{nl}とある高校の宿直教師{keep:01}が、{speed:03}{delay}{speed:7F}{nl}夜{keep:01}中、{speed:03}{delay}{speed:7F}校内の見回りをしていまし{keep:01}た。{page}教師が窓から外の様子をうか{keep:01}がった{keep:01}時、{speed:03}{delay}{speed:7F}{nl}隣の校舎の屋上{keep:01}で、{speed:03}{delay}{speed:7F}何やらボ{keep:01}ウっと{nl}赤い光が輝いているのが見えたので{keep:01}す。{page}目を凝らして見てみる{keep:01}と、{speed:03}{delay}{speed:7F}髪の毛を逆立{keep:01}て、{speed:03}{delay}{speed:7F}{nl}恐ろしい形相をした女の人が{nl}屋上に{keep:01}立っているではありま{keep:01}せん{keep:01}か。{speed:06}{delay}{speed:7F}{nl}{keep:01}こんな嵐{keep:01}の、{speed:03}{delay}{speed:7F}しかも真夜中{keep:01}に。{speed:06}{delay}{speed:7F}{nl}そし{keep:01}て、{speed:03}{delay}{speed:7F}女の周りには赤い光がまるで{nl}{keep:01}オーラのように{keep:01}漂っていまし{keep:01}た。{page}教師は怖くな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}それ以上は確認できないま{keep:01}ま、{speed:03}{delay}{speed:7F}{nl}眠れぬ夜を過ごしまし{keep:01}た。{page}やがて朝を迎{keep:01}え、{speed:03}{delay}{speed:7F}{nl}雨が{keep:01}止んだのを確認する{keep:01}と、{speed:03}{delay}{speed:7F}{nl}教師は出勤してきた同僚と共{keep:01}に、{speed:03}{delay}{speed:7F}{nl}屋上を見に行きまし{keep:01}た。{page}教師が恐る恐{keep:01}る、{speed:03}{delay}{speed:7F}あの女の{keep:01}立っていた{nl}付近を調べてみる{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこには一本のほうきが落ちていまし{keep:01}た。{speed:06}{delay}{speed:7F}{nl}掃除の時に置き忘れられたまま{nl}{keep:01}だったので{keep:01}しょう{keep:01}か。{speed:06}{delay}{speed:7F}{nl}長い間雨風にさらさ{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}ほうきはボロボロに{keep:01}なっていまし{keep:01}た。{page}昨夜の女{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}{nl}放置されたほうきの無念さ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}亡霊と{keep:01}なって現れたもの{nl}{keep:01}だったので{keep:01}しょ{keep:01}う。{page}私の母校に伝わる{nl}七不思議のひとつでし{keep:01}た。{page}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03OKA_02804",
+   "offset": 10244,
+   "size": 19,
+   "ptr": [
+    3314
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "HY03OKA_0281B",
+   "offset": 10267,
+   "size": 19,
+   "ptr": [
+    3570
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

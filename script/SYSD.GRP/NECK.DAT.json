@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/NECK.DAT",
+ "entries": [
+  {
+   "id": "NECK_0270C",
+   "offset": 9996,
+   "size": 19,
+   "ptr": [
+    4402
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "NECK_02723",
+   "offset": 10019,
+   "size": 19,
+   "ptr": [
+    4658
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

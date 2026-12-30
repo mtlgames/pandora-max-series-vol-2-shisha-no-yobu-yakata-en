@@ -1,0 +1,35 @@
+{
+ "source": "SYSD.GRP/DOOR.DAT",
+ "entries": [
+  {
+   "id": "DOOR_02D0C",
+   "offset": 11532,
+   "size": 19,
+   "ptr": [
+    5471
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DOOR_02D23",
+   "offset": 11555,
+   "size": 19,
+   "ptr": [
+    5727
+   ],
+   "codec": "engine",
+   "box": "dialogue",
+   "max": null,
+   "jp": "画像選択エ{keep:01}ラー{wait}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}
