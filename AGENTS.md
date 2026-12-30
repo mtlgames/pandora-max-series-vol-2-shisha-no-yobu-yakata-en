@@ -3,7 +3,8 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: SKILL.md in the folder `python tools/skill.py` prints). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> `build/shisha_en.bin` + `.cue` (checks the dump against `rom.sha1` first; no patches yet)
+- Build:    `python -X utf8 tools/build.py`  -> `build/shisha_en.bin` + `.cue` (identity by default, add `--marker` for Phase 5, see `docs/re/marker.md`)
+- Width:    `python -X utf8 tools/marker_check.py` (rebuild, extract, cold boots, width probes and boxes)
 - Check:    `python -X utf8 tools/check.py`  (every test module in `tests/`, in parallel; the pre-commit hook runs this)
 - Extract:  `python -X utf8 tools/extract.py --audit work/re/data.jsonl` (fills missing script files only; see `docs/re/text.md`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/shisha_en.cue --out work/qa/smoke --frames 2600 --smoke`

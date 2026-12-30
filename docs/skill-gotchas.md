@@ -1,5 +1,8 @@
 # Skill gotchas
 
+- references/platform-ps1.md — Give dumpsxiso both `-x` and `-s` even for a temporary verification dump. Otherwise it writes a layout XML in the repository root.
+- references/emulator-qa.md — Pass an absolute forward-slash path to PCSX-Redux Lua's `io.open` for the viewer TSV. The emulator's working directory differs from the repo root.
+
 One line each: the reference file it belongs in, then the fact.
 
 - references/pipeline.md §Extract — On Windows the template's `*.bin` also ignores directories like `script/LONE.BIN/`. Check the tracked JSON count and unignore the specific directories.

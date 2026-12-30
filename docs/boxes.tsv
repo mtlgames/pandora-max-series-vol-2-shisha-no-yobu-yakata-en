@@ -1,0 +1,99 @@
+group	wrap	line_max	shot	note
+system	px	256	work/qa/diagnostic/final.png	SDK font 16 cells per row, allow two rows
+disc_title	px	240	work/qa/width/disc_title.png	1 row
+item	px	128	work/qa/width/item.png	1 row
+title	px	208	work/qa/width/title.png	1 row
+convert_label	px	112	work/qa/width/convert_label.png	1 row
+convert_choice	px	64	work/qa/width/convert_choice.png	2 rows
+slot_label	px	80	work/qa/width/slot_label.png	1 row
+convert	px	288	work/qa/width/convert.png	3 rows
+convert_help	px	272	work/qa/width/convert_help.png	8 rows
+disc	px	288	work/qa/width/disc.png	2 rows
+save_title	px	230	work/qa/width/save_title.png	Memory card metadata, 23 CP932 cells. In-game preview only.
+card_label	px	64	work/qa/width/card_label.png	1 row
+slot	px	64	work/qa/width/slot.png	2 rows
+card	px	288	work/qa/width/card.png	2 rows
+yesno	px	48	work/qa/width/yesno.png	2 rows
+save_detail	px	288	work/qa/width/save_detail.png	2 rows
+continue	px	240	work/qa/width/continue.png	2 rows
+name	px	64	work/qa/width/name.png	1 row
+answer	px	288	work/qa/width/answer.png	6 rows
+question	px	284	work/qa/width/question.png	1 row
+event	px	264	work/qa/width/event.png	4 rows
+opponent	px	160	work/qa/width/opponent.png	1 row
+challenge	px	160	work/qa/width/challenge.png	3 rows
+result	px	160	work/qa/width/result.png	3 rows
+inventory	px	128	work/qa/width/inventory.png	1 row
+info_header	px	256	work/qa/width/info_header.png	1 row
+info	px	288	work/qa/width/info.png	10 rows
+info_small	px	256	work/qa/width/info_small.png	12 rows
+question_no	px	64	work/qa/width/question_no.png	1 row
+qa_label	px	80	work/qa/width/qa_label.png	1 row
+qa_menu	px	240	work/qa/width/qa_menu.png	1 row
+unlock	px	256	work/qa/width/unlock.png	1 row
+preview	px	234	work/qa/width/preview.png	4 rows
+retire	px	128	work/qa/width/retire.png	3 rows
+king	px	256	work/qa/width/king.png	1 row
+rules	px	264	work/qa/width/rules.png	12 rows
+last_one	px	64	work/qa/width/last_one.png	1 row
+unit	px	20	work/qa/width/unit.png	1 row
+tabs	px	128	work/qa/width/tabs.png	1 row
+keyboard	px	287	work/qa/marker/name_entry/f001120.png	6 rows, fixed 17px cells
+name_help	px	288	work/qa/width/name_help.png	2 rows
+name_confirm	px	272	work/qa/width/name_confirm.png	2 rows
+cards	px	80	work/qa/width/cards.png	1 row
+rank	px	32	work/qa/width/rank.png	1 row
+error	px	240	work/qa/width/error.png	1 row
+debug_menu	px	256	work/qa/width/debug_menu.png	1 row
+dialogue	px	272	work/qa/width/dialogue.png	8 rows
+choice	px	228	work/qa/width/choice.png	1 row
+staff	px	160	work/qa/width/staff.png	13 rows
+staff_wide	px	220	work/qa/width/staff_wide.png	13 rows
+copyright	px	240	work/qa/width/copyright.png	3 rows
+story_help	px	156	work/qa/width/story_help.png	6 rows
+story_no	px	136	work/qa/width/story_no.png	1 row
+hotspot	px	288	work/qa/width/hotspot.png	1 row
+caption	px	244	work/qa/width/caption.png	3 rows
+debug_choice	px	256	work/qa/width/debug_choice.png	1 row
+promo	px	272	work/qa/width/promo.png	8 rows
+spark	px	20	work/qa/width/spark.png	1 row
+speech	px	272	work/qa/width/speech.png	4 rows
+choice_80	px	48	work/qa/width/choice_80.png	80px frame, 32px cursor indent, preserve row count
+choice_90	px	58	work/qa/width/choice_90.png	90px frame, 32px cursor indent, preserve row count
+choice_100	px	68	work/qa/width/choice_100.png	100px frame, 32px cursor indent, preserve row count
+choice_108	px	76	work/qa/width/choice_108.png	108px frame, 32px cursor indent, preserve row count
+choice_120	px	88	work/qa/width/choice_120.png	120px frame, 32px cursor indent, preserve row count
+choice_130	px	98	work/qa/width/choice_130.png	130px frame, 32px cursor indent, preserve row count
+choice_135	px	103	work/qa/width/choice_135.png	135px frame, 32px cursor indent, preserve row count
+choice_136	px	104	work/qa/width/choice_136.png	136px frame, 32px cursor indent, preserve row count
+choice_140	px	108	work/qa/width/choice_140.png	140px frame, 32px cursor indent, preserve row count
+choice_150	px	118	work/qa/width/choice_150.png	150px frame, 32px cursor indent, preserve row count
+choice_152	px	120	work/qa/width/choice_152.png	152px frame, 32px cursor indent, preserve row count
+choice_160	px	128	work/qa/width/choice_160.png	160px frame, 32px cursor indent, preserve row count
+choice_162	px	130	work/qa/width/choice_162.png	162px frame, 32px cursor indent, preserve row count
+choice_165	px	133	work/qa/width/choice_165.png	165px frame, 32px cursor indent, preserve row count
+choice_168	px	136	work/qa/width/choice_168.png	168px frame, 32px cursor indent, preserve row count
+choice_178	px	146	work/qa/width/choice_178.png	178px frame, 32px cursor indent, preserve row count
+choice_180	px	148	work/qa/width/choice_180.png	180px frame, 32px cursor indent, preserve row count
+choice_190	px	158	work/qa/width/choice_190.png	190px frame, 32px cursor indent, preserve row count
+choice_195	px	163	work/qa/width/choice_195.png	195px frame, 32px cursor indent, preserve row count
+choice_200	px	168	work/qa/width/choice_200.png	200px frame, 32px cursor indent, preserve row count
+choice_208	px	176	work/qa/width/choice_208.png	208px frame, 32px cursor indent, preserve row count
+choice_210	px	178	work/qa/width/choice_210.png	210px frame, 32px cursor indent, preserve row count
+choice_218	px	186	work/qa/width/choice_218.png	218px frame, 32px cursor indent, preserve row count
+choice_226	px	194	work/qa/width/choice_226.png	226px frame, 32px cursor indent, preserve row count
+choice_228	px	196	work/qa/width/choice_228.png	228px frame, 32px cursor indent, preserve row count
+choice_230	px	198	work/qa/width/choice_230.png	230px frame, 32px cursor indent, preserve row count
+choice_238	px	206	work/qa/width/choice_238.png	238px frame, 32px cursor indent, preserve row count
+choice_240	px	208	work/qa/width/choice_240.png	240px frame, 32px cursor indent, preserve row count
+choice_243	px	211	work/qa/width/choice_243.png	243px frame, 32px cursor indent, preserve row count
+choice_245	px	213	work/qa/width/choice_245.png	245px frame, 32px cursor indent, preserve row count
+choice_248	px	216	work/qa/width/choice_248.png	248px frame, 32px cursor indent, preserve row count
+choice_250	px	218	work/qa/width/choice_250.png	250px frame, 32px cursor indent, preserve row count
+choice_252	px	220	work/qa/width/choice_252.png	252px frame, 32px cursor indent, preserve row count
+choice_253	px	221	work/qa/width/choice_253.png	253px frame, 32px cursor indent, preserve row count
+choice_260	px	228	work/qa/width/choice_260.png	260px frame, 32px cursor indent, preserve row count
+choice_262	px	230	work/qa/width/choice_262.png	262px frame, 32px cursor indent, preserve row count
+choice_270	px	238	work/qa/width/choice_270.png	270px frame, 32px cursor indent, preserve row count
+choice_274	px	242	work/qa/width/choice_274.png	274px frame, 32px cursor indent, preserve row count
+choice_288	px	256	work/qa/width/choice_288.png	288px frame, 32px cursor indent, preserve row count

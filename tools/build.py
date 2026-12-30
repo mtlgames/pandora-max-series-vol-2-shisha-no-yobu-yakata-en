@@ -2,7 +2,7 @@
 
     python -X utf8 tools/build.py [--out build/shisha_en.bin]
 
-No patches yet: the result is byte-identical to the original (tests/test_identity.py)."""
+Default: identity. --marker stages a separate, fully marked test disc."""
 import argparse
 import subprocess
 import sys
@@ -49,10 +49,15 @@ def pack(layout, out):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", default="build/shisha_en.bin")
+    ap.add_argument("--marker", action="store_true")
     a = ap.parse_args()
     run(sys.executable, "-X", "utf8", "tools/check_rom.py")
     unpack()
-    pack(LAYOUT, a.out)
+    if a.marker:
+        import marker
+        pack(marker.stage(), a.out)
+    else:
+        pack(LAYOUT, a.out)
     print(f"built {a.out}")
 
 
