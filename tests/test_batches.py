@@ -36,6 +36,12 @@ class Fit(unittest.TestCase):
         choice = dict(box="choice_80", jp="はい", max=None)
         self.assertFalse(textform.problems(choice, "Yes"))
         self.assertTrue(textform.problems(choice, "Yes, " * 20))
+        question = dict(box="question", jp="x", max=49, codec="fixed")
+        text = "Can I fight the Three Dragon Knights of Dawn?"
+        self.assertTrue(textform.problems(question, text))
+        self.assertFalse(textform.problems(question, textform.NARROW + text))
+        self.assertEqual("".join(c for c, _ in textform.narrow_cells(text)), text)
+        self.assertLessEqual(max(w for _, w in textform.narrow_cells(text)), 15)
         card = dict(box="card", jp="x", max=10, codec="engine")
         self.assertTrue(textform.problems(card, "Longer than ten"))
 

@@ -132,9 +132,9 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{speed:00}{decimal:03}",
-   "en": "",
-   "status": "todo",
-   "notes": ""
+   "en": "{clear}{speed:00}{decimal:03}",
+   "status": "done",
+   "notes": "codes only: draws the story number; kept exactly"
   },
   {
    "id": "HKBASE_05DE6",

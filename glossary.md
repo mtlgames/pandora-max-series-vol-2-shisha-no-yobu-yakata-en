@@ -141,8 +141,9 @@ In the EN column ` / ` separates accepted forms (the first is preferred).
 | ガベロ | Gabello | | | |
 | バムル | Bamul | | | |
 | フォルキュアス | Forcius | | | |
-| 暁の三竜士 | Three Dragon Knights of Dawn / Knights of Dawn | | short form only in the one-row question list | |
-| 竜士 | dragon knight / dragon knights / Knights of Dawn | | | |
+| 暁の三竜士 | Three Dragon Knights of Dawn | | never shortened; `{narrow}` where the row is too short | |
+| 竜士 | dragon knight / dragon knights | | | |
+| ドラナイ攻略本 / ドラゴンナイツ・攻略本 | Dragon Knights Guidebook | | the item and the book in Day 3 are the same thing | DKG Guidebook |
 | オールマイティ | wild card | | | |
 | 研修生 | trainee / trainees | | | |
 | 詩人館 | Poets' Hall | | | |

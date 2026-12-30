@@ -1050,7 +1050,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう言う{keep:01}と、{speed:03}{delay}{speed:7F}彼らは俺に一冊の本を{nl}差し出し{keep:01}去って{keep:01}いっ{keep:01}た。{speed:05}{delay}{speed:7F}タイトルは…{nl}{pair}『{indent}ドラ{keep:01}ゴンナイツ・攻略本第１巻』{keep:01}{unindent}。{waitline}何々…この本を{keep:01}持っている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}オマケの{keep:01}コー{keep:01}ナーで見ることができる{nl}{pair}『{indent}ドラ{keep:01}ゴンナイツ・グロリア{keep:01}ス』{unindent}の{nl}{keep:01}ヒントの数が増えま{keep:01}す、{speed:03}{delay}{speed:7F}{keep:01}か。{page}…{keep:01}おっ{keep:01}と、{speed:03}{delay}{speed:7F}こうしてはいられな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}そろそ{keep:01}ろ、{speed:03}{delay}{speed:7F}{nl}待ち合わせの場所に急がなけれ{keep:01}ば。{page}",
-   "en": "With that, they handed me a book and left. The title was... 'Dragon Knights Strategy Guide, Volume 1'.{waitline}Let's see... \"Owning this book increases the number of hints for 'Dragon Knights Glorious' you can view in the bonus corner,\" huh?{page}...Whoops, this was no time to be standing around. I had to hurry to the meeting place.{page}",
+   "en": "With that, they handed me a book and left. The title was... 'Dragon Knights Guidebook, Volume 1'.{waitline}Let's see... \"Owning this book increases the number of hints for 'Dragon Knights Glorious' you can view in the bonus corner,\" huh?{page}...Whoops, this was no time to be standing around. I had to hurry to the meeting place.{page}",
    "status": "done",
    "notes": ""
   },

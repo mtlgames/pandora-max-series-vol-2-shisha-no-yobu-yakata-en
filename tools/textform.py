@@ -4,12 +4,19 @@ The disc text carries a kinsoku or pause code after nearly every phrase. compact
 regenerates from English punctuation: {keep} {pair} {indent} {unindent} {nowrap} and the {speed}{delay}{speed:7F}
 pause after punctuation. Longer pauses become {beat:SSN} (speed SS, N delays). wrap() is the one line breaker:
 batches.py checks with it and the build inserts with it.
+
+{narrow} at the start of a one-row line sets it in the narrow lettering: narrow_cells() packs its letters into 15 px
+glyph cells, which the build draws and puts on unused Japanese codes of that archive's font (docs/re/insertion.md).
 """
 import re
 from functools import cache
 from pathlib import Path
 
+from PIL import Image, ImageDraw, ImageFont
+
 ROOT = Path(__file__).resolve().parents[1]
+NARROW = "{narrow}"
+NARROW_FONT = ("fonts/LiberationSansNarrow-Bold.ttf", 12)
 TOKEN = re.compile(r"\{[^{}\n]*\}")
 PAUSE = re.compile(r"\{speed:0[1-9]\}\{delay\}\{speed:7F\}")
 BEAT = re.compile(r"\{speed:(0[0-9])\}((?:\{delay\}){2,})\{speed:7F\}")
@@ -69,8 +76,34 @@ def compact(jp, box):
     return jp.rstrip("　") if box in PADDED else jp
 
 
+@cache
+def narrow_ink(c):
+    """Pixel width of one narrow letter without its rim; a space is 2 px."""
+    font = ImageFont.truetype(str(ROOT / NARROW_FONT[0]), NARROW_FONT[1])
+    img = Image.new("1", (40, 30))
+    draw = ImageDraw.Draw(img)
+    draw.fontmode = "1"
+    draw.text((10, 14), c, font=font, fill=1, anchor="ls")
+    box = img.getbbox()
+    return box[2] - box[0] if box else 2
+
+
+def narrow_cells(text):
+    """[(letters, glyph width)]: letters 2 px apart; the engine's own 1 px between glyphs is half of that gap."""
+    out = []
+    for c in text:
+        w = narrow_ink(c) + 1
+        if out and out[-1][1] + 1 + w <= 15:
+            out[-1] = (out[-1][0] + c, out[-1][1] + 1 + w)
+        else:
+            out.append((c, w))
+    return out
+
+
 def pixels(text, names=None):
     """Width of one line. A name code counts as the default name, or the longest one it may hold."""
+    if text.startswith(NARROW):
+        return sum(w + 1 for _, w in narrow_cells(text[len(NARROW):]))
     total = 0
     for part in re.split(r"(\{[^{}]*\})", text):
         if part.startswith("{") and part.endswith("}"):
@@ -100,7 +133,9 @@ def pages(en, width):
 
 
 def size(en, codec):
-    """Bytes once inserted: one per ASCII character, plus codes."""
+    """Bytes once inserted: one per ASCII character, plus codes. A narrow line is two per glyph cell."""
+    if en.startswith(NARROW):
+        return 2 * len(narrow_cells(en[len(NARROW):]))
     n = 0
     for part in re.split(r"(\{[^{}]*\})", en):
         if part.startswith("{") and part.endswith("}"):

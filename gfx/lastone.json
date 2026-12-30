@@ -1,6 +1,9 @@
 {
  "defaults": {"font": "LilitaOne-Regular.ttf", "fill": [255, 255, 255], "stroke": [0, [0, 0, 0]]},
  "images": {
+  "LONE.BIN/CONTI.FUS#10": {"jp": "ちょっと待ったぁ!!", "font": "PermanentMarker-Regular.ttf", "size": 72, "xscale": 0.8, "fill": [107, 16, 16], "aa": false, "shadow": [3, 3, [181, 181, 181]], "stroke": [1, [107, 16, 16]], "ops": [
+    {"clear": [0, 0, 148, 210]},
+    {"box": [2, 18, 144, 170], "text": "Hold\nit!!"}]},
   "LONE.BIN/AGM.TIM#0": {"jp": "手持ち札 ９", "ops": [
     {"clear": [212, 156, 66, 17], "with": [0, 0, 0]},
     {"box": [212, 157, 62, 16], "text": "Hand", "font": "LiberationSans-Regular.ttf", "size": 14, "align": "r"}]},

@@ -20,9 +20,19 @@ centre it, use the full width. `OP17.TIM#0` is the same as `OPTIM.FUS#17` (`like
 - `#12` 192x24 見間違いなんかじゃないわっ!!確かに人の姿が…見えたんですっ!! **I wasn't seeing things!! / I know I saw... someone there!!**
 - `#13` 216x32 一行は、『迷いの森』の中で、一軒の館を発見する。 **In the "Forest of the Lost," / the party finds a lone mansion.** (the name red)
 - `#14` 144x24 どうしたんだ、可奈？…こんなお家は嫌いかい？ **What's wrong, Kana? / ...Don't you like this house?**
-- `#15` 56x16 …………。 **............** (keep: only dots)
-- `#16` 272x32 その住人らしき老人に促されるまま、館に立ち入った彼らが見たものは… **Urged in by an old man who seems to live there, / they step inside, and what they saw was...** ("saw" red, as 見た)
+- `#15` 56x16 …………。 kept as drawn (only dots)
+- `#16` 272x32 その住人らしき老人に促されるまま、館に立ち入った彼らが見たものは… **Urged in by an old man who seems to live there, / they step inside, and what they see is...** ("see" red, as 見た)
 - `#17` 128x16 どうぞ、ごゆっくり… **Please, make yourselves at home...** (narrow font)
+
+## cards
+- `N018`..`N020` DAY 日目 ONE/TWO/THREE: the 日目 goes, the English and the numeral stay. `N038` 完 **The / End**. `SISHALG` (keep, D5).
+- `N024_01.ANI#0` 百物語 **Hyakumonogatari** in dripping blood. `N024_00` (forms, 6 frames) and `N024_02` (runs off, 9 frames) are made
+  from it (`of`).
+- `WARNING.TIM#0` 画像欠落 **IMAGE MISSING**, with its two causes.
+
+## signs
+Signs in the story's backgrounds.
+- `B007` 小早川駅 **KOBAYAKAWA / STATION**, in the sign's perspective. `B029`, `B066` グロリアス **Glorious** (one shop sign, in sepia and in colour).
 
 ## options
 - `AP_0.TIM#0` 96x96, six rows of 16 px, centred: サウンド **Sound** | 振動設定 **Vibration** | 音量 **Volume** | メッセージ速度 **Text Speed** | ウィンドウ **Window** | 終了 **Exit**
@@ -73,11 +83,13 @@ metal, wood and stone plates: rebuild the texture under the old letters, then th
 - `KAN.TIM#0` 196x64 完成！！ **Done!!** same blue-white gradient and size.
 - `KMICON.TIM#0` 32x64 plates of 16 px: SELECT and GO! stay; １枚 **1 CARD**, ２枚 **2 CARDS** (tiny font, white on the dark red plate).
 - `STOP.TIM#0` 256x128 そこまで！ **Time's Up!** yellow with a dark edge; GAME OVER stays.
+- `15GRA04`..`15GRA07.TIM#0` puzzle pictures: 04, 05 (keep, D5) | 06 ラビッシュブレイズン **Rubbish Blazon** | 07 ごちゃちる **Gochachiru**.
 
 ## lastone
 - `AGM.TIM#0` 320x240 tutorial picture: 手持ち札 ９ (bottom right, white) **Hand  9**; the 9 may stay as drawn.
 - `BTITLE.TIM#0`: 番外編 (orange, rough) under the logo **Side Game**; the tiny black plate reading ドラゴンナイツグロリアス inside the logo
   (also on `LONETIT`): clear the tiny kana to the sword's black.
+- `CONTI.FUS#10` 148x210 ちょっと待ったぁ!! **Hold / it!!** dark red brush.
 - `EFECT.TIM#0` 256x256: ミス **Miss** | 残り **Left** | ゲームクリアー **Game Clear**, slanted, blue-white gradient with a dark edge, each in
   its own spot (left-aligned).
 - `GOFONT.FUS#2` 64x128 再/戦 (two tiles of 64x64, white) **RE-/MATCH**: narrow bold, one word part per 64x64 tile.
@@ -109,6 +121,18 @@ Comic mode with a vampire girl, Chiru.
   inpainting.
 - `N029_0.DIV#n` one picture in 12 pieces (offsets as above): ざく at the right, white with a navy edge → **STAB** down the same column.
   Pieces with no lettering: `keep`, "no text in this piece".
+
+## effects
+The bonus scenario's comic effects (`TI04_00.DAT`), same colours and rims as the Japanese.
+- `KK008` きゃー **EEEK!** | `KK034` よろ **WOB / BLE** | `KK066` どん **BO / OM** | `KK067` べき **KRAK** | `KK068` ぼて **PLOP** | `KK069` でん
+  **TA- / DA!** | `KK070` どてっ **THUD** | `KK071` ぷち **SNAP** | `KK072` びょん **BOING** | `KK073` がくり **SLUMP** | `KK074` ぽい **TOSS** |
+  `KK075` ひょこ **POP** | `KK077`, `KK081` ぶん **SWISH** | `KK078`, `KK082` ざく **STAB** | `KK079` べしっ **SMACK** | `KK080` さっ **ZIP** |
+  `KK083` おねがい **PLEASE!** | `KK084` はい **OK!** | `BU075` ごそがさ **RUSTLE** | `BU084` ぷる **BRR** | `TT007` ごめんなさい **SORRY!**
+- `KK035`, `KK076` おしまい **The End**; it takes a bow (ぺこ **BOW**).
+
+## movies
+`gfx/movies.json`: `DKG.STR` and `RISUTORA.STR`, every frame range with its Japanese and its caption. `like` names the still picture or
+script line whose reviewed English it repeats; `new` says why a caption has its own.
 
 ## shisha
 Trailer captions, brush-written serif italics on see-through. Same colour as each original (white, pale green, red, dark green,
@@ -180,7 +204,7 @@ Trailer for the love comedy "Catch!".
 - `CYOKOKUA` ラ…ラッキ～～～～!! **L-Luckyyyyyy!!** | `CYOKOKUB` と、思ったのもつかの間… **...Or so I thought, for a moment...**
 - `CYOKOKUC` なんなんだこの学校は？あゆりちゃんとのバラ色の学園生活どうなっちゃうんだ～!? **What is WITH this school? / What about my rosy / school life with / Ayuri-chan~!?** ("Ayuri-chan" red)
 - `CYOKOKUD` 女の子に追っかけられるのはいいけどなんで勝負しなくちゃいけないわけ!? **Girls chasing me is fine, / but why do I have to fight them!?**
-- `CYOKOKUE` ……オレ、女難の気があるのかも…… **......Maybe I'm just cursed with women......**
+- `CYOKOKUE` ……オレ、女難の気があるのかも…… **...Maybe I'm just cursed with women...**
 - `CYOKOKUF` キャラクターデザインに、あの人気漫画家『瀬口たかひろ』を迎えて送る、シリーズ最強のラブコメディ、満を持して登場！ **With characters by popular / manga artist "Takahiro Seguchi," / the series' mightiest love comedy / is ready to make its entrance!**
 - `CYOKOKUG` ギクッ!! **Gulp!!** | `CATCH.TIM` "Catch!" stays, 〜気持ちセンセーション〜 **~Heart Sensation~** same light blue
 - `LO000.TIM` 320x240 photo-like art of a pass-list board; its header 紫明院学園入学試験合格者 **Shimeiin Academy: Passed** in the same perspective and grey, or a plain small line there

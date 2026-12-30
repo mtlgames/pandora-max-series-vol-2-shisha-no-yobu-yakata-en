@@ -3,27 +3,39 @@
     python -X utf8 tools/gfx.py dump GROUP ...     Japanese PNGs to work/gfx/jp/ and a sheet to work/gfx/GROUP_jp.png
     python -X utf8 tools/gfx.py make GROUP ...     gfx/GROUP.json -> gfx/out/GROUP/*.png, a JP|EN sheet to work/gfx/GROUP.png
     python -X utf8 tools/gfx.py check [GROUP ..]   every survey picture has a redraw or a reason; every redraw encodes in
-                                                   the original's palette and changes nothing outside its boxes
+                                                   the original's palette and changes nothing outside its boxes. Without
+                                                   GROUP also: every picture on the disc is in gfx/survey.json or
+                                                   gfx/clean.json, both agree with docs/re/graphics.md, and every
+                                                   frame of the two trailer movies is covered (tools/movies.py)
 
-A picture id is ARCHIVE/MEMBER#N: N is the TIM in a .TIM/.FUS/.SFS or the frame in a .DIV/.ANI.
+A picture id is ARCHIVE/MEMBER#N: N is the TIM in a .TIM/.FUS/.SFS or the frame in a .DIV/.ANI. A .DIV that is one
+picture cut into pieces may have one row for the whole, ARCHIVE/MEMBER without #N, with ops in whole-picture coordinates.
 gfx/GROUP.json: {"defaults": {STYLE}, "images": {ID: {"jp": text, "keep": reason} or {"jp": text, "like": ID} or
 {"jp": text, STYLE.., "ops": [{OP} ..]}}}. An OP is {"clear": [x,y,w,h], "with": "transparent"|"bg"|"inpaint"|[r,g,b]}
 or {"box": [x,y,w,h], "text": "..", STYLE..} or {"copy": [x,y,w,h], "to": [x,y], "from": ID, "scale": 1.5} (a piece of
-the original picture, or of another original picture ID). "clear" also takes "rows" and "columns" (see paint).
+the original picture, or of another original picture ID) or {"poly": [[x,y] ..], "fill": [r,g,b], "edge": [r,g,b]}.
+"clear" also takes "rows" and "columns" (see paint). "ink": [[r,g,b,tolerance] ..] limits a clear (transparent, a
+colour or inpaint) or a copy to the pixels near those colours.
 STYLE: font, size (omit to fit), max, fill, stroke [width, [r,g,b]], shadow [dx,dy,[r,g,b]], xscale, align l|c|r,
 valign t|m|b, spacing, tracking, aa (false for 1-bit edges), gradient [[r,g,b],[r,g,b]], skew (0.2 = italic),
 rotate (degrees anticlockwise; then "inner": [w,h] is the box before turning), knockout (cut the letters out).
-An animation frame of a finished picture is {"jp": text, "of": ID, "key": [r,g,b], "swirl"|"scatter"|"fade": n}.
+An animation frame of a finished picture is {"jp": text, "of": ID, "key": [r,g,b], "swirl"|"scatter"|"fade": n} or
+{"jp": text, "of": ID, "melt": [blur, drip, eaten], "move": [dx,dy]} (red letters forming from blood or running off) or
+{"jp": text, "of": ID, "bow": [fold y, squash, lean, shade]} (the part above the fold leans forward); it may add "ops",
+which then draw on the frame and copy from the original one.
 """
+import fnmatch
 import json
 import math
 import random
+import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from functools import cache
 from pathlib import Path
 from struct import pack, pack_into, unpack_from
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import disc
 
@@ -165,6 +177,24 @@ def picture(uid):
     return load(member)[int(n)]
 
 
+class Canvas:
+    """A .DIV that is one picture in pieces, whole: each frame pasted at the offset in its descriptor."""
+
+    def __init__(self, member):
+        archive, name = member.split("/")
+        raw = members(archive)[name]
+        self.pics = load(member)
+        self.at = [unpack_from("<hh", raw, 20 + 16 * n) for n in range(len(self.pics))]
+        self.w = max(x + p.w for (x, _), p in zip(self.at, self.pics))
+        self.h = max(y + p.h for (_, y), p in zip(self.at, self.pics))
+
+    def image(self, clut=0):
+        img = Image.new("RGBA", (self.w, self.h))
+        for at, pic in zip(self.at, self.pics):
+            img.paste(pic.image(clut), at)
+        return img
+
+
 def replace(member, images):
     """The member's bytes with {n: PNG image} drawn in. Unpacked sprites are stored plain (the loader takes both)."""
     archive, name = member.split("/")
@@ -254,15 +284,20 @@ def lettering(text, style, w, h):
     return page.crop((4, 4, 4 + w, 4 + h))
 
 
-def paint(pic, style, clut=0):
-    """Apply a picture's ops to its Japanese original."""
+def paint(pic, style, clut=0, base=None):
+    """Apply a picture's ops to its Japanese original, or to base (an animation frame already made)."""
     original = pic.image(clut)
-    img = original.copy()
+    img = base or original.copy()
     for op in style["ops"]:
         if "clear" in op:
             x, y, w, h = op["clear"]
             how = op.get("with", "transparent")
-            if how == "transparent":
+            if op.get("ink") and how != "inpaint":
+                new = (0, 0, 0, 0) if how == "transparent" else tuple(how) + (255,)
+                for at in [(i, j) for j in range(y, y + h) for i in range(x, x + w)]:
+                    if inky(img.getpixel(at), op["ink"]):
+                        img.putpixel(at, new)
+            elif how == "transparent":
                 img.paste((0, 0, 0, 0), (x, y, x + w, y + h))
             elif how == "bg":  # the colour of the box's rim
                 rim = [original.getpixel((min(pic.w - 1, i), j)) for i in (x, x + w - 1) for j in range(y, min(pic.h, y + h))]
@@ -282,7 +317,15 @@ def paint(pic, style, clut=0):
             piece = (picture(op["from"]).image() if "from" in op else original).crop((x, y, x + w, y + h))
             if op.get("scale"):
                 piece = piece.resize((round(w * op["scale"]), round(h * op["scale"])), Image.LANCZOS)
-            img.paste(piece, tuple(op["to"]))
+            if op.get("ink"):
+                mask = Image.new("L", piece.size)
+                mask.putdata([255 * inky(c, op["ink"]) for c in piece.getdata()])
+                img.paste(piece, tuple(op["to"]), mask)
+            else:
+                img.paste(piece, tuple(op["to"]))
+        elif "poly" in op:
+            edge = tuple(op.get("edge", op["fill"])) + (255,)
+            ImageDraw.Draw(img).polygon([tuple(p) for p in op["poly"]], tuple(op["fill"]) + (255,), edge)
         else:
             x, y, w, h = op["box"]
             full = {**style, **op}
@@ -292,6 +335,20 @@ def paint(pic, style, clut=0):
             else:
                 img.alpha_composite(layer, (x, y))
     return img
+
+
+def inky(c, ink):
+    return c[3] >= 128 and any(max(abs(c[k] - i[k]) for k in range(3)) <= i[3] for i in ink)
+
+
+def area(op):
+    """The box an op may change."""
+    if "copy" in op:
+        return op["to"] + [math.ceil(n * (op.get("scale") or 1)) for n in op["copy"][2:]]
+    if "poly" in op:
+        xs, ys = zip(*op["poly"])
+        return [min(xs), min(ys), max(xs) - min(xs) + 1, max(ys) - min(ys) + 1]
+    return op.get("clear") or op["box"]
 
 
 def slanted(text, style, w, h):
@@ -318,8 +375,23 @@ def slanted(text, style, w, h):
 def effect(img, row):
     """An animation frame made from the finished picture row["of"]: swirl (degrees at the centre), scatter (pixels) or
     fade (0..1, how much is still hidden). key: colour that becomes see-through first."""
+    if "melt" in row:
+        return melt(img, *row["melt"], *row["move"])
     img = img.convert("RGBA")
     w, h = img.size
+    if "bow" in row:
+        fold, squash, lean, shade = row["bow"]
+        out = img.copy()
+        out.paste((0, 0, 0, 0), (0, 0, w, fold))
+        for y in range(fold):
+            up = fold - y
+            source = round(fold - up / squash)
+            for x in range(w):
+                i = round(x - lean * up)
+                if 0 <= i < w and 0 <= source and img.getpixel((i, source))[3]:
+                    c = img.getpixel((i, source))
+                    out.putpixel((x, y), tuple(round(v * shade) for v in c[:3]) + (255,))
+        return out
     rnd = random.Random(7)
     src = img.load()
     if "key" in row:
@@ -356,6 +428,41 @@ def effect(img, row):
     return out
 
 
+def melt(img, blur, drip, eaten, dx, dy):
+    """Red letters as wet blood: blur runs the strokes together, drip (pixels) hangs streaks below them, eaten (0..1)
+    takes that part of the lettering's height away from the top, more in some columns than in others."""
+    w, h = img.size
+    red = Image.new("L", (w, h))
+    red.putdata([255 if c[3] and c[0] > 100 else 0 for c in img.convert("RGBA").getdata()])
+    x0, y0, x1, y1 = red.getbbox()
+    if blur:
+        red = red.filter(ImageFilter.GaussianBlur(blur)).point(lambda v: 255 if v >= 105 else 0)
+    rnd = random.Random(24)
+    knots = [rnd.random() for _ in range(w // 5 + 3)]  # one streak every 10 px or so
+    run = [(knots[x // 5] * (5 - x % 5) + knots[x // 5 + 1] * (x % 5)) / 5 for x in range(w)]
+    px, blood = red.load(), set()
+    for x in range(w):
+        column = [y for y in range(h) if px[x, y]]
+        if not column:
+            continue
+        column += range(column[-1] + 1, column[-1] + 1 + round(drip * max(0, run[x] - 0.35) / 0.65))
+        cut = y0 + (y1 - y0) * eaten * (1.5 - run[x])
+        if eaten and run[x] < eaten * 0.55:  # dried up between the streaks
+            continue
+        blood |= {(x + dx, y + dy) for y in column if y >= cut}
+    out = Image.new("RGBA", (w, h))
+    for x, y in blood:
+        for i in (x - 1, x, x + 1):
+            for j in (y - 1, y, y + 1):
+                if 0 <= i < w and 0 <= j < h and (i, j) not in blood:
+                    out.putpixel((i, j), (0, 0, 0, 255))
+    for x, y in blood:
+        if 0 <= x < w and 0 <= y < h:
+            rim = any(p not in blood for p in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)))
+            out.putpixel((x, y), (156 if rim else 255, 0, 0, 255))
+    return out
+
+
 def inpaint(img, box, ink, grow):
     """Fill pixels near the ink colours ([r,g,b,tolerance] each; all pixels when None) from their surroundings."""
     x0, y0, w, h = box
@@ -384,7 +491,15 @@ def inpaint(img, box, ink, grow):
 # ---- commands ----
 
 def spec(group):
-    return json.loads((SPEC / f"{group}.json").read_text(encoding="utf-8"))
+    """gfx/GROUP.json with each whole-picture row spread over its pieces: "whole" names the member, "at" the offset."""
+    doc = json.loads((SPEC / f"{group}.json").read_text(encoding="utf-8"))
+    rows = {}
+    for uid, row in doc["images"].items():
+        if "#" in uid:
+            rows[uid] = row
+        else:
+            rows.update({f"{uid}#{n}": {**row, "whole": uid, "at": at} for n, at in enumerate(Canvas(uid).at)})
+    return {**doc, "images": rows}
 
 
 def listing(group):
@@ -443,14 +558,22 @@ def dump(group):
 
 def make(group):
     doc = spec(group)
-    done, rows = {}, []
+    done, rows, wholes = {}, [], {}
     (OUT / group).mkdir(parents=True, exist_ok=True)
     for uid, row in doc["images"].items():
         if "keep" in row or "like" in row:
             continue
         pic = picture(uid)
         try:  # list a frame's "of" picture above it
-            img = effect(done[row["of"]], row) if "of" in row else paint(pic, {**doc["defaults"], **row})
+            if "whole" in row:
+                whole = row["whole"]
+                if whole not in wholes:
+                    wholes[whole] = paint(Canvas(whole), {**doc["defaults"], **row})
+                x, y = row["at"]
+                img = wholes[whole].crop((x, y, x + pic.w, y + pic.h))
+            else:
+                base = effect(done[row["of"]], row) if "of" in row else None
+                img = paint(pic, {**doc["defaults"], "ops": [], **row}, base=base)
         except ValueError as err:
             sys.exit(f"{uid}: {err}")
         fixed = Picture(uid, pic.w, pic.h, pic.bpp, pic.encode(img), pic.cluts, None).image()  # as the palette shows it
@@ -460,7 +583,14 @@ def make(group):
             done[uid] = done[row["like"]]
     for uid, img in done.items():
         img.save(OUT / group / filename(uid))
-        rows.append((uid.split("/")[1], [picture(uid).image(), img]))
+        if "whole" not in doc["images"][uid]:
+            rows.append((uid.split("/")[1], [picture(uid).image(), img]))
+    for whole in wholes:
+        joined = Canvas(whole)
+        old = joined.image()
+        for n, at in enumerate(joined.at):
+            wholes[whole].paste(done[f"{whole}#{n}"], at)
+        rows.append((whole.split("/")[1], [old, wholes[whole]]))
     sheet(rows, WORK / f"{group}.png")
 
 
@@ -476,7 +606,7 @@ def redraws():
 
 
 def problems(group):
-    bad = []
+    bad, changed = [], {}
     if not (SPEC / f"{group}.json").exists():
         return [f"{group}: no gfx/{group}.json"]
     doc = spec(group)
@@ -487,6 +617,8 @@ def problems(group):
             if not row["keep"].strip():
                 bad.append(f"{uid}: kept without a reason")
             continue
+        if any("...." in op.get("text", "") for op in row.get("ops", [])):
+            bad.append(f"{uid}: over three dots in a row (glossary.md: always three)")
         path = OUT / group / filename(uid)
         if not path.exists():
             bad.append(f"{uid}: no redraw in gfx/out/{group}")
@@ -505,15 +637,73 @@ def problems(group):
         if "of" in row:
             continue
         old = pic.image()
-        boxes = [op.get("clear") or op.get("box") or op["to"] + [math.ceil(n * (op.get("scale") or 1)) for n in op["copy"][2:]]
-                 for op in row["ops"]]
+        left, top = row.get("at", (0, 0))
+        boxes = [(x - left, y - top, w, h) for x, y, w, h in map(area, row["ops"])]
         a, b = old.load(), new.load()
         stray = sum(a[x, y] != b[x, y] and not any(i <= x < i + w and j <= y < j + h for i, j, w, h in boxes)
                     for y in range(pic.h) for x in range(pic.w))
         if stray:
             bad.append(f"{uid}: {stray} pixels changed outside its boxes")
-        if old.tobytes() == new.tobytes():
-            bad.append(f"{uid}: unchanged")
+        changed[row.get("whole", uid)] = changed.get(row.get("whole", uid)) or old.tobytes() != new.tobytes()
+    return bad + [f"{uid}: unchanged" for uid, now in changed.items() if not now]
+
+
+def disc_pictures():
+    """Every ARCHIVE/MEMBER on the disc that holds pictures. The two movies' pictures are gfx/movies.json's."""
+    out = []
+    for path in sorted(TREE.iterdir()):
+        if path.suffix.upper() in (".GRP", ".BIN") and path.name != "ROTENTRY.BIN" and any(path.open("rb").read(64)):
+            out += [f"{path.name}/{n}" for n in members(path.name) if n.endswith((".TIM", ".FUS", ".SFS", ".DIV", ".ANI", ".PCK"))]
+    return out
+
+
+def survey_rows():
+    """{row: (archives, members)} of docs/re/graphics.md. `A.TIM`..`C.TIM` is every member from A to C in name order."""
+    out = {}
+    for line in (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8").splitlines():
+        if cells := re.match(r"\| (G\d\d) \|([^|]*)\|([^|]*)\|", line):
+            names = re.findall(r"`([^`]+)`(\.\.)?", re.sub(r"\([^)]*\)", "", cells[3]))
+            out[cells[1]] = re.findall(r"`([^`]+)`", cells[2]), names
+    return out
+
+
+def coverage():
+    """The survey against the disc and against docs/re/graphics.md, both ways."""
+    survey = json.loads((SPEC / "survey.json").read_text(encoding="utf-8"))
+    listed = {item.split("#")[0] for items in survey.values() for item in items}
+    clean = [(pattern, reason) for reason, patterns in
+             json.loads((SPEC / "clean.json").read_text(encoding="utf-8")).items() for pattern in patterns]
+    disc_has, used, bad = disc_pictures(), set(), []
+    for uid in disc_has:
+        hits = {p for p, _ in clean if fnmatch.fnmatchcase(uid, p)}
+        used |= hits
+        if uid not in listed and not hits:
+            bad.append(f"{uid}: on the disc, but in neither survey.json nor clean.json")
+        if uid in listed and hits:
+            bad.append(f"{uid}: in survey.json and in clean.json {sorted(hits)}")
+    bad += [f"clean.json: {p} matches nothing" for p, _ in clean if p not in used]
+    bad += [f"{uid}: in survey.json, not on the disc" for uid in sorted(listed - set(disc_has))]
+    in_doc = set()
+    for row, (archives, names) in survey_rows().items():
+        here = [uid for uid in disc_has if uid.split("/")[0] in archives]
+        found, start = set(), None
+        for name, dots in names:
+            if name.endswith(".STR"):
+                continue
+            if start:
+                span = {u for u in here if start <= u.split("/")[1] <= name and len(u.split("/")[1]) == len(name)
+                        and u[-4:] == name[-4:]}
+                found, start = found | span, None
+                continue
+            hit = {u for u in here if u.split("/")[1] == name}
+            if not hit:
+                bad.append(f"graphics.md {row}: {name} is not in {archives}")
+            found |= hit
+            start = name if dots else None
+        bad += [f"graphics.md {row}: {uid} is not in survey.json" for uid in sorted(found - listed)]
+        in_doc |= found
+    bad += [f"{uid}: in survey.json, in no row of graphics.md" for uid in sorted(listed - in_doc)]
+    print(f"{len(disc_has)} members with pictures on the disc: {len(listed)} surveyed, {len(disc_has) - len(listed)} clean")
     return bad
 
 
@@ -522,7 +712,10 @@ def main(argv):
         sys.exit(__doc__)
     groups = argv[1:] or list(json.loads((SPEC / "survey.json").read_text(encoding="utf-8")))
     if argv[0] == "check":
-        bad = [line for g in groups for line in problems(g)]
+        import movies  # it draws with this module
+        bad = [] if argv[1:] else coverage() + movies.problems()
+        with ProcessPoolExecutor(4) as pool:
+            bad += [line for lines in pool.map(problems, groups) for line in lines]
         print(f"{len(groups)} graphics groups, {len(bad)} problems")
         print("\n".join(bad[:60]))
         return 1 if bad else 0

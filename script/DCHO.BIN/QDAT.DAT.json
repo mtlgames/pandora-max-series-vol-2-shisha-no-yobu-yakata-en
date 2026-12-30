@@ -244,7 +244,7 @@
    "box": "question",
    "max": 49,
    "jp": "『暁の三竜士』とは闘えるの？",
-   "en": "Can I fight the Knights of Dawn?",
+   "en": "{narrow}Can I fight the Three Dragon Knights of Dawn?",
    "status": "done",
    "notes": ""
   },

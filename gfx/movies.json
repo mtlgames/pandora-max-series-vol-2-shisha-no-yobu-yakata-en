@@ -1,0 +1,225 @@
+{
+ "defaults": {"font": "LiberationSerif-Bold.ttf", "max": 22, "fill": [240, 240, 236]},
+ "movies": {
+  "DKG.STR": {"frames": 3656, "rows": [
+   {"frames": [0, 10], "clean": "fade-in, no text yet"},
+   {"frames": [11, 180], "jp": "竜を駆り、男は初めて己の中に漢を宿す", "like": ["DKGD.BIN/0007.TIM#0", "DKGD.BIN/0008.TIM#0", "DKGD.BIN/0009.TIM#0"], "ops": [
+    {"clear": [0, 204, 320, 36], "with": [0, 0, 0]},
+    {"box": [6, 206, 308, 30], "text": "Riding dragons, a man first\nfinds the true man within", "size": 15, "fill": [230, 40, 30]}]},
+   {"frames": [181, 239], "clean": "art fading to black"},
+   {"frames": [240, 407], "jp": "ゲーム業界屈指のシナリオライター飯島健男が『ブライ』『藤丸地獄変』に続き3年の歳月を費やし書き上げた最高傑作、ここに完成！", "like": "DKGD.BIN/Y001.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 64, 304, 112], "text": "After \"Burai\" and \"Fujimaru Jigokuhen,\"\ntop game writer Takeo Iijima\nspent three years on his masterpiece.\nNow it is complete!", "size": 16, "spacing": 6}]},
+   {"frames": [408, 543], "jp": "60万文字を超える膨大なシナリオ・データでおくる空前のファンタジーロマン。その名は―", "like": "DKGD.BIN/Y001.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 74, 304, 92], "text": "An unprecedented fantasy romance\nin over 600,000 characters of script.\nIts name...", "size": 17, "spacing": 6}]},
+   {"frames": [544, 593], "jp": "ドラゴンナイツ グロリアス (5 px high, inside the English logo)", "new": "the logo is English: only its reading goes, as in Y002", "ops": [
+    {"clear": [136, 116, 72, 9], "with": [14, 14, 12]}]},
+   {"frames": [594, 702], "jp": "大国カグランテスの最強部隊『ドラゴンナイツ』平和を守り、弱きを助け強きを挫く彼らは、住民の憧れのまとであり、希望そのものであった。", "like": "DKGD.BIN/Y003.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [6, 40, 308, 24], "text": "The strongest force of the great land of Kagrantes:", "size": 14},
+    {"box": [6, 74, 308, 36], "text": "the \"Dragon Knights\"", "size": 24, "fill": [214, 24, 24]},
+    {"box": [6, 122, 308, 84], "text": "Keepers of the peace, helping the weak and\nhumbling the strong, they were the people's idols,\nand hope itself.", "size": 14, "spacing": 5}]},
+   {"frames": [703, 737], "clean": "art fading in"},
+   {"frames": [738, 835], "jp": "父さん。僕はドラゴンナイツになりたい。そして本物の男になるんだ！", "like": "DKGD.BIN/S009.TIM#0", "ops": [
+    {"clear": [0, 196, 320, 44], "with": [0, 0, 0]},
+    {"box": [6, 199, 308, 38], "text": "Father, I want to be a Dragon Knight.\nI'm going to be a real man!", "size": 16, "fill": [206, 165, 255]}]},
+   {"frames": [836, 838], "clean": "black"},
+   {"frames": [839, 910], "jp": "ドラゴンナイツを目指し、首都ハルキリアスに集まってくる少年たち。", "new": "the still (S010) names Kagrantes here, the movie Harkirias", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 76, 304, 80], "text": "Boys who dream of the Dragon Knights\ngather in Harkirias, the capital.", "size": 17, "spacing": 6, "font": "LiberationSerif-BoldItalic.ttf"}]},
+   {"frames": [911, 929], "clean": "black, then art and an empty window"},
+   {"frames": [930, 1032], "jp": "チコ「おう、ドラゴンナイツってなぁ誰でも受けられるんと違うんかい！金さえ払えば、試験は受けられんだろうがよっ！」", "new": "only in the movie", "ops": [
+    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"box": [16, 155, 288, 72], "text": "Chico: \"Hey, can't anybody try out for the\nDragon Knights!? Long as I pay the fee,\nI can take the exam, can't I!?\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [1033, 1070], "clean": "window closing, art, black"},
+   {"frames": [1071, 1141], "jp": "監獄行きを逃れる理由に、ドラゴンナイツに潜り込もうとするスラムの暴れん坊／チコ・ナバント", "like": "DKGD.BIN/S099.TIM#0", "ops": [
+    {"clear": [0, 8, 230, 23], "with": [14, 14, 12]}, {"clear": [0, 31, 180, 72], "with": [14, 14, 12]}, {"clear": [0, 188, 198, 38], "with": [14, 14, 12]},
+    {"box": [10, 10, 168, 90], "text": "A slum hothead\nsneaking into the\nDragon Knights\nto stay out of jail", "size": 17, "align": "l", "valign": "t"},
+    {"box": [10, 190, 184, 34], "text": "Chico Navant", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "l", "fill": [231, 90, 33]}]},
+   {"frames": [1142, 1163], "clean": "black, then art and an empty window"},
+   {"frames": [1164, 1293], "jp": "パット「カグランテスの住人でないとドラゴンナイツになれない…そんな規則はないはずだ。ドラゴンナイツの知識は誰にも負けない。何なら、試してみるかい？」", "new": "only in the movie", "ops": [
+    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"box": [16, 155, 288, 72], "text": "Pat: \"Only people from Kagrantes can be\nDragon Knights...? There's no such rule.\nNo one knows more about the Dragon\nKnights than I do. Care to test me?\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [1294, 1328], "clean": "art fading to black"},
+   {"frames": [1329, 1400], "jp": "すべてが謎に包まれた美少年／パット・デュケン", "like": "DKGD.BIN/S100.TIM#0", "ops": [
+    {"clear": [150, 12, 170, 58], "with": [14, 14, 12]}, {"clear": [112, 190, 208, 36], "with": [14, 14, 12]},
+    {"box": [152, 14, 164, 52], "text": "A beautiful boy\nwrapped in mystery", "size": 18, "xscale": 0.95, "align": "r", "valign": "t"},
+    {"box": [116, 191, 198, 34], "text": "Pat Duken", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "r", "fill": [198, 57, 66]}]},
+   {"frames": [1401, 1421], "clean": "black, then art and an empty window"},
+   {"frames": [1422, 1524], "jp": "ボーボ「どうせ、私はオジンだ。しかし、オジンのパワーだって若者に負けないということを見せてやりたいのに…」", "new": "only in the movie", "ops": [
+    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"box": [16, 155, 288, 72], "text": "Bobo: \"Fine, so I'm an old geezer. But I want\nto show them an old geezer has as much\npower as any youngster...\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [1525, 1562], "clean": "window closing, art, black"},
+   {"frames": [1563, 1634], "jp": "長年の夢を捨て切れず漁師を止めてドラゴンナイツの難関に挑む海の男・36歳／ボーボ・ゲンタツ", "like": "DKGD.BIN/S101.TIM#0", "ops": [
+    {"clear": [0, 8, 204, 24], "with": [14, 14, 12]}, {"clear": [164, 32, 31, 5], "with": [14, 14, 12]},{"clear": [0, 32, 164, 92], "with": [14, 14, 12]}, {"clear": [0, 192, 218, 36], "with": [14, 14, 12]},
+    {"box": [10, 10, 153, 112], "text": "A man of the sea,\n36, who quit fishing\nto chase an old dream:\nthe Dragon Knights", "size": 17, "xscale": 0.9, "align": "l", "valign": "t"},
+    {"box": [10, 193, 204, 34], "text": "Bobo Gentatsu", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "l", "fill": [41, 132, 66]}]},
+   {"frames": [1635, 1654], "clean": "black, then art and an empty window"},
+   {"frames": [1655, 1827], "jp": "リリス「どうしてよ！どうして、女の子はドラゴンナイツを受けることができないのよ。そんなの差別よ。リリスちゃんは世界最強なんだから。私、入るからね。じゃ、そゆことで」", "new": "only in the movie", "ops": [
+    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"box": [16, 155, 288, 72], "text": "Lilith: \"But why!? Why can't girls try out for the\nDragon Knights? That's discrimination!\nLilith-chan is the strongest in the world,\nyou know. I'm joining, so that's that. Bye!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "xscale": 0.95, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [1828, 1867], "clean": "art fading to black"},
+   {"frames": [1868, 1932], "jp": "武闘大会最年少優勝の肩書きを引っさげドラゴンナイツの規律に挑戦する世界最強少女／リリス・ランバルディ", "like": "DKGD.BIN/S102.TIM#0", "ops": [
+    {"clear": [162, 8, 158, 132], "with": [14, 14, 12]}, {"clear": [118, 186, 202, 44], "with": [14, 14, 12]},
+    {"box": [166, 10, 150, 128], "text": "The world's\nstrongest girl:\nyoungest ever\ntournament champ,\nout to defy the\nKnights' rules", "size": 17, "align": "l", "valign": "t"},
+    {"box": [120, 190, 196, 36], "text": "Lilith Lambardi", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "r", "fill": [231, 66, 41]}]},
+   {"frames": [1933, 1953], "clean": "black, then art and an empty window"},
+   {"frames": [1954, 2070], "jp": "ビリー「はっはっは、僕はあの名門シュワンツ家のビリーだよ。父さんも兄さんもみんなドラゴンナイツだ。僕が落ちるわけないじゃないか。あーっはっはっはっはっは」", "new": "only in the movie", "ops": [
+    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"box": [16, 155, 288, 72], "text": "Billy: \"Ha ha ha! I'm Billy, of the noble\nSchwantz family. My father, my brother, all\nDragon Knights. As if I could ever fail!\nAaah ha ha ha ha ha!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [2071, 2108], "clean": "window closing, art, black"},
+   {"frames": [2109, 2180], "jp": "空竜隊のエースマイケルを兄に持つ名門シュワンツ家出身のサラブレッド／ビリー・シュワンツ", "like": "DKGD.BIN/S103.TIM#0", "ops": [
+    {"clear": [0, 8, 198, 116], "with": [14, 14, 12]}, {"clear": [0, 178, 204, 50], "with": [14, 14, 12]},
+    {"box": [10, 10, 186, 112], "text": "A thoroughbred of\nthe noble Schwantz\nfamily, brother to\nMichael, ace of the\nSky Dragon Corps", "size": 17, "align": "l", "valign": "t"},
+    {"box": [10, 184, 190, 38], "text": "Billy Schwantz", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "l", "fill": [173, 173, 173]}]},
+   {"frames": [2181, 2201], "clean": "black, then art and an empty window"},
+   {"frames": [2202, 2319], "jp": "ダイク「僕は…僕は何の取り柄もないし、家柄があるわけでもない。でも、ドラゴンナイツになりたいという気持ちは誰にも負けない！」", "new": "only in the movie", "ops": [
+    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"box": [16, 155, 288, 72], "text": "Daiku: \"I... I'm not good at anything, and I'm\nnot from some great family. But nobody\nwants to be a Dragon Knight more than I do!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [2320, 2357], "clean": "window closing, art, black"},
+   {"frames": [2358, 2429], "jp": "辺境の村ボーヘイムから、夢を抱いて旅立つ少年／ダイク・トンプソン", "like": "DKGD.BIN/S104.TIM#0", "ops": [
+    {"clear": [6, 16, 268, 30], "with": [14, 14, 12]}, {"clear": [6, 46, 172, 52], "with": [14, 14, 12]}, {"clear": [0, 176, 194, 52], "with": [14, 14, 12]},
+    {"box": [12, 16, 164, 80], "text": "A boy who leaves\nthe far village\nof Boheim with\na dream", "size": 17, "align": "l", "valign": "t"},
+    {"box": [8, 184, 184, 38], "text": "Daiku Thompson", "size": 25, "font": "LiberationSerif-BoldItalic.ttf", "xscale": 0.95, "align": "l", "fill": [206, 140, 82]}]},
+   {"frames": [2430, 2601], "jp": "今、少年たちが合格率0.3パーセントの狭き門、ドラゴンナイツに挑む!!", "like": "DKGD.BIN/S106.TIM#0", "ops": [
+    {"clear": [0, 196, 320, 44], "with": [0, 0, 0]},
+    {"box": [6, 199, 308, 38], "text": "Now the boys take on the narrow gate\nto the Dragon Knights: a 0.3% pass rate!!", "size": 16, "font": "LiberationSerif-BoldItalic.ttf"}]},
+   {"frames": [2602, 2651], "clean": "Prill fading into white"},
+   {"frames": [2652, 2774], "jp": "私は、プリル。会えるよ。あんたが本物の男なら…絶対に会えるから", "like": "DKGD.BIN/S107.TIM#0", "ops": [
+    {"clear": [0, 72, 320, 92], "with": [231, 231, 226]},
+    {"box": [20, 78, 280, 24], "text": "I'm Prill. We'll meet.", "size": 19, "fill": [24, 24, 24]},
+    {"box": [60, 104, 94, 24], "text": "If you're a", "size": 19, "fill": [24, 24, 24], "align": "r"},
+    {"box": [159, 104, 40, 24], "text": "real", "size": 19, "fill": [206, 24, 24], "align": "l"},
+    {"box": [199, 104, 80, 24], "text": "man...", "size": 19, "fill": [24, 24, 24], "align": "l"},
+    {"box": [20, 130, 280, 24], "text": "I know we'll meet.", "size": 19, "fill": [24, 24, 24]}]},
+   {"frames": [2775, 2827], "clean": "white fading to black, then art and an empty window"},
+   {"frames": [2828, 2901], "jp": "ダイク「僕が…僕がドラゴンと話ができる？そんな、まさか…ははは、冗談だろ？」", "new": "only in the movie", "ops": [
+    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"box": [16, 155, 288, 72], "text": "Daiku: \"Me...? I can talk to dragons?\nNo, that can't be... Ha ha ha,\nyou're joking, right?\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [2902, 2935], "clean": "window closing, art, black"},
+   {"frames": [2936, 2996], "jp": "夢を抱いた少年たちが、未来を変えていく。（戦闘画面：ダイク、チコ、パット、ボーボ）", "like": "DKGD.BIN/S108.TIM#0", "ops": [
+    {"clear": [0, 204, 320, 36], "with": [0, 0, 0]},
+    {"box": [6, 208, 308, 28], "text": "Boys with a dream will change the future.", "size": 16, "fill": [198, 231, 206]}]},
+   {"frames": [2997, 3008], "clean": "art, no text"},
+   {"frames": [3009, 3076], "jp": "そしてドラゴンナイツ誕生の秘密を知ったとき", "like": "DKGD.BIN/S108.TIM#0", "ops": [
+    {"clear": [0, 200, 320, 40], "with": [0, 0, 0]},
+    {"box": [6, 202, 308, 36], "text": "And when he learns how\nthe Dragon Knights were born,", "size": 15, "fill": [198, 231, 206]}]},
+   {"frames": [3077, 3138], "jp": "少年は本当の自分に気づく。", "like": "DKGD.BIN/S108.TIM#0", "ops": [
+    {"clear": [0, 204, 320, 36], "with": [0, 0, 0]},
+    {"box": [6, 208, 308, 28], "text": "a boy will find his true self.", "size": 16, "fill": [198, 231, 206]}]},
+   {"frames": [3139, 3276], "clean": "stone dragon, sky, white; no text"},
+   {"frames": [3277, 3410], "jp": "少年よ、勇気をもって旅にでよ", "like": "DKGD.BIN/S109.TIM#0", "ops": [
+    {"clear": [0, 96, 320, 44], "with": [231, 231, 226]},
+    {"box": [6, 100, 308, 36], "text": "Boy, take courage and set out!", "size": 21, "font": "LiberationSerif-BoldItalic.ttf", "fill": [190, 16, 16]}]},
+   {"frames": [3411, 3453], "jp": "パンドラボックスが総力を結集して描いたファンタジーロマン", "like": "DKGD.BIN/F000.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 66, 304, 108], "text": "A fantasy romance\nfrom the combined might\nof Pandora Box", "size": 24, "max": 24}]},
+   {"frames": [3454, 3496], "jp": "自社発売第一弾 堂々登場", "like": "DKGD.BIN/F001.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 66, 304, 108], "text": "Our first\nself-published title\nis here!", "size": 26, "max": 26}]},
+   {"frames": [3497, 3538], "jp": "好評発売中!!", "new": "the still (F002) gives the release date, the movie is from after it", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 90, 304, 60], "text": "On sale now!!", "size": 32, "max": 32}]},
+   {"frames": [3539, 3581], "jp": "1,980円", "like": "DKGD.BIN/F004.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 90, 304, 60], "text": "1,980 yen", "size": 36, "max": 36}]},
+   {"frames": [3582, 3655], "jp": "好評発売中 価格 1,980円 制作・著作 （株）パンドラボックス", "new": "as F004, with \"on sale now\" for the date", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 40, 304, 70], "text": "On sale now\nPrice: 1,980 yen", "size": 24, "max": 24, "spacing": 6},
+    {"box": [8, 136, 304, 60], "text": "Produced and © by\nPandora Box Co., Ltd.", "size": 17, "spacing": 5}]}
+  ]},
+  "RISUTORA.STR": {"frames": 2887, "rows": [
+   {"frames": [0, 69], "clean": "black"},
+   {"frames": [70, 123], "jp": "平成不況、大ニッポン", "like": "DKGD.BIN/LI001.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 70, 304, 100], "text": "Heisei recession,\ngreat Nippon", "font": "LiberationSans-Bold.ttf", "size": 34, "max": 34, "xscale": 0.8}]},
+   {"frames": [124, 187], "jp": "バブルがはじけお先真っ暗の今", "like": "DKGD.BIN/LI002.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 70, 304, 100], "text": "The bubble has burst,\nthe future is black", "font": "LiberationSans-Bold.ttf", "size": 34, "max": 34, "xscale": 0.8}]},
+   {"frames": [188, 251], "jp": "サラリーマンが危ない！！", "like": "DKGD.BIN/LI003.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 90, 304, 60], "text": "Salarymen in danger!!", "font": "LiberationSans-Bold.ttf", "size": 34, "max": 34, "xscale": 0.8}]},
+   {"frames": [252, 279], "clean": "black"},
+   {"frames": [280, 339], "jp": "リストラの朝", "like": "DKGD.BIN/TITL.TIM#0", "ops": [
+    {"clear": [0, 176, 320, 40], "with": [247, 247, 247]},
+    {"box": [8, 178, 304, 36], "text": "Morning of the Layoff", "font": "LiberationSans-BoldItalic.ttf", "size": 25, "max": 25, "fill": [48, 48, 48]}]},
+   {"frames": [340, 341], "clean": "black"},
+   {"frames": [342, 405], "jp": "ある朝、大河原泰造は突然、肩をたたかれた。", "like": "DKGD.BIN/LI004.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [6, 78, 308, 84], "text": "One morning, out of the blue,\nTaizo Okawara got a tap on the shoulder.", "font": "LiberationSans-Bold.ttf", "size": 24, "max": 24, "xscale": 0.64, "spacing": 6}]},
+   {"frames": [406, 449], "jp": "ぽん", "like": "DKGD.BIN/DR00_0.TIM#0", "ops": [
+    {"box": [106, 2, 70, 34], "text": "TAP", "font": "Bangers-Regular.ttf", "size": 32, "max": 32, "fill": [198, 206, 33], "stroke": [2, [24, 66, 24]], "aa": false}]},
+   {"frames": [450, 535], "jp": "大河原泰造４６歳。世間の風は冷たかった。", "like": "DKGD.BIN/LI005.TIM#0", "ops": [
+    {"clear": [0, 76, 320, 88], "with": [0, 0, 0]},
+    {"box": [6, 80, 308, 80], "text": "Taizo Okawara, age 46.\nIt was a cold, cold world.", "font": "LiberationSans-Bold.ttf", "size": 28, "max": 28, "xscale": 0.76, "spacing": 6}]},
+   {"frames": [536, 545], "clean": "art, no text"},
+   {"frames": [546, 829], "jp": "車田「やあ、新入りだね。大丈夫、つらいのは最初の一週間ぐらいだよ。すぐなれるから。子供は家に帰ってこないし、奥さんは男つくって逃げるし、気楽なもんだよ、わっはっは」", "like": "DKGD_0_00604", "ops": [
+    {"clear": [0, 152, 320, 88], "with": [0, 0, 0]},
+    {"box": [16, 156, 288, 80], "text": "Kurumada: \"Hey, new guy. Only the first week\nis hard. You'll soon get used to it. The kids\ndon't come home, and the wife runs off with\na man. It's an easy life, wahaha!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [830, 1053], "jp": "染山「私なんか、もう家ないもんね。公園にテント張って、楽しく暮らすのさ。さあ、あんたも仲間だ。リストラ・ライフを楽しもうよ」", "like": "DKGD_0_006D8", "ops": [
+    {"clear": [0, 152, 320, 88], "with": [0, 0, 0]},
+    {"box": [16, 156, 288, 80], "text": "Someyama: \"I've lost my home. I'm living\nit up in a tent in the park. You're one of us\nnow. Let's enjoy layoff life!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [1054, 1117], "clean": "art fading to black"},
+   {"frames": [1118, 1139], "jp": "いやだ", "like": "DKGD.BIN/LI006.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [110, 100, 100, 40], "text": "No", "font": "LiberationSans-Bold.ttf", "size": 24, "max": 24}]},
+   {"frames": [1140, 1159], "jp": "いやだ", "like": "DKGD.BIN/LI007.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [90, 90, 140, 60], "text": "No", "font": "LiberationSans-Bold.ttf", "size": 44, "max": 44}]},
+   {"frames": [1160, 1185], "jp": "いやだ", "like": "DKGD.BIN/LI008.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [40, 70, 240, 100], "text": "NO", "font": "LiberationSans-Bold.ttf", "size": 84, "max": 84}]},
+   {"frames": [1186, 1209], "jp": "リストラなんていやだ！！", "like": "DKGD.BIN/LI009.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 60, 304, 120], "text": "I don't want\nto be laid off!!", "font": "LiberationSans-Bold.ttf", "size": 44, "max": 44, "xscale": 0.8}]},
+   {"frames": [1210, 1265], "clean": "art, no text"},
+   {"frames": [1266, 1357], "jp": "…そうだ。爆弾を作ってしまおう。そして、会社を爆破するのだ。", "like": "DKGD.BIN/LI010.TIM#0", "ops": [
+    {"clear": [0, 188, 320, 52], "with": [0, 0, 0]},
+    {"box": [6, 191, 308, 46], "text": "...I know. I'll build a bomb.\nAnd I'll blow up the company.", "font": "LiberationSans-Bold.ttf", "size": 18}]},
+   {"frames": [1358, 1365], "clean": "black"},
+   {"frames": [1366, 1427], "jp": "会社が悪い", "like": "DKGD.BIN/LI011.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 70, 304, 100], "text": "Blame\nthe company", "font": "LiberationSans-Bold.ttf", "size": 38, "max": 38}]},
+   {"frames": [1428, 1441], "clean": "black"},
+   {"frames": [1442, 1505], "jp": "政治が悪い", "like": "DKGD.BIN/LI012.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 70, 304, 100], "text": "Blame\npolitics", "font": "LiberationSans-Bold.ttf", "size": 38, "max": 38}]},
+   {"frames": [1506, 1519], "clean": "black"},
+   {"frames": [1520, 1581], "jp": "ニッポンが悪い", "like": "DKGD.BIN/LI013.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 70, 304, 100], "text": "Blame\nNippon", "font": "LiberationSans-Bold.ttf", "size": 38, "max": 38}]},
+   {"frames": [1582, 1655], "clean": "black, then the bomb, no text"},
+   {"frames": [1656, 1715], "jp": "会社爆破計画を実行に移す「太陽を盗んだ男」大河原泰造。", "like": "DKGD.BIN/LI014.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [247, 247, 247]},
+    {"box": [8, 12, 304, 216], "text": "He sets his plan\nto bomb the company\nin motion:\n\"The Man Who\nStole the Sun,\"\nTaizo Okawara.", "font": "LiberationSans-Bold.ttf", "size": 28, "max": 28, "fill": [8, 8, 8]}]},
+   {"frames": [1716, 1775], "jp": "が、しかし…", "like": "DKGD.BIN/LI015.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 70, 304, 100], "text": "But then...", "font": "LiberationSans-Bold.ttf", "size": 56, "max": 56, "xscale": 0.9}]},
+   {"frames": [1776, 1821], "jp": "バーン", "like": "DKGD.BIN/DR04_0.TIM#0", "ops": [
+    {"box": [60, 198, 200, 40], "text": "TA-DAAA!", "font": "Bangers-Regular.ttf", "size": 38, "max": 38, "fill": [66, 165, 82], "stroke": [3, [24, 33, 107]], "aa": false}]},
+   {"frames": [1822, 1943], "jp": "会社には先客がいた。会社を占拠したテロリスト軍団と、いやがおうにも戦うことになってしまったリストラ男のダイ・ハード。", "like": "DKGD.BIN/LI016.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 20, 304, 200], "text": "Someone got there first.\nTerrorists had seized the\ncompany, and like it or not,\nhe had to fight them:\na laid-off man's Die Hard.", "font": "LiberationSans-Bold.ttf", "size": 26, "max": 26, "xscale": 0.86, "spacing": 6}]},
+   {"frames": [1944, 1971], "clean": "art sliding in, no text"},
+   {"frames": [1972, 2181], "jp": "泰造「…な、なんてことだ。どうして私をクビにした部長のバカヤロウを助けにゃあならんのだ」", "like": "DKGD_0_00830", "ops": [
+    {"clear": [0, 152, 320, 88], "with": [0, 0, 0]},
+    {"box": [16, 156, 288, 80], "text": "Taizo: \"...Oh, n-no. Why must I save\nthat idiot manager who fired me?\"", "font": "LiberationSans-Bold.ttf", "size": 14, "align": "l", "valign": "t", "spacing": 4}]},
+   {"frames": [2182, 2203], "clean": "art sliding out, black"},
+   {"frames": [2204, 2325], "jp": "男泰造４６歳 果たして自分を捨てた会社を救うことはできるのか！？", "like": "DKGD.BIN/LI017.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 44, 304, 56], "text": "Taizo, age 46", "font": "LiberationSans-Bold.ttf", "size": 42, "max": 42},
+    {"box": [8, 126, 304, 72], "text": "Can he save the company\nthat threw him away!?", "font": "LiberationSans-Bold.ttf", "size": 26, "max": 26, "xscale": 0.9, "spacing": 5}]},
+   {"frames": [2326, 2535], "jp": "「ドラゴンナイツ・グロリアス」に続き、飯島健男が送る全サラリーマン待望のココロの癒しゲーム、ついに登場！！", "like": "DKGD.BIN/LI018.TIM#0", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 40, 304, 160], "text": "After \"Dragon Knights Glorious,\"\nTakeo Iijima brings every\nsalaryman the soul-soothing\ngame they've waited for!!", "font": "LiberationSans-Bold.ttf", "size": 25, "max": 25, "xscale": 0.76, "spacing": 8}]},
+   {"frames": [2536, 2539], "clean": "art, no text"},
+   {"frames": [2540, 2609], "jp": "泰造「みなさん…、一緒に幸せになりましょう」", "like": "DKGD_0_008C0", "ops": [
+    {"clear": [0, 152, 320, 88], "with": [0, 0, 0]},
+    {"box": [16, 156, 288, 80], "text": "Taizo: \"Everyone... let's be happy together.\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l"}]},
+   {"frames": [2610, 2886], "jp": "ニッポンのサラリーマンの幸せを考え、近日公開。", "new": "the still (LI019) ends in \"spring 2000\", the movie in \"coming soon\"", "ops": [
+    {"clear": [0, 0, 320, 240], "with": [0, 0, 0]},
+    {"box": [8, 80, 304, 80], "text": "For the happiness of Nippon's\nsalarymen, coming soon.", "font": "LiberationSans-Bold.ttf", "size": 25, "max": 25, "xscale": 0.84, "spacing": 6}]}
+  ]}
+ }
+}

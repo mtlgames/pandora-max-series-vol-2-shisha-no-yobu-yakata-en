@@ -1,6 +1,15 @@
 {
  "defaults": {"font": "LiberationSans-Bold.ttf", "fill": [255, 255, 255]},
  "images": {
+  "KINGM.BIN/15GRA04.TIM#0": {"jp": "死者の呼ぶ館", "keep": "game logo; no official English version (decision D5)"},
+  "KINGM.BIN/15GRA05.TIM#0": {"jp": "死者の呼ぶ館", "keep": "game logo; no official English version (decision D5)"},
+  "KINGM.BIN/15GRA06.TIM#0": {"jp": "FantasyComedyRPG ラビッシュブレイズン", "font": "RacingSansOne-Regular.ttf", "size": 18, "xscale": 0.86, "fill": [0, 90, 115], "ops": [
+    {"clear": [83, 27, 112, 14], "with": [255, 222, 0]},
+    {"box": [83, 26, 112, 16], "text": "Rubbish Blazon"}]},
+  "KINGM.BIN/15GRA07.TIM#0": {"jp": "ごちゃちる", "font": "LilitaOne-Regular.ttf", "size": 24, "xscale": 0.94, "ops": [
+    {"clear": [45, 155, 108, 40], "with": "inpaint", "ink": [[247, 115, 0, 40], [255, 255, 255, 14], [222, 57, 0, 30]], "grow": 1},
+    {"box": [40, 160, 116, 34], "text": "Gochachiru", "fill": [255, 255, 255], "stroke": [4, [255, 255, 255]]},
+    {"box": [40, 160, 116, 34], "text": "Gochachiru", "fill": [247, 115, 0], "stroke": [1, [222, 57, 0]]}]},
   "DIKE.BIN/EFECT.TIM#0": {"jp": "ミス 残り", "size": 16, "align": "l", "stroke": [2, [255, 255, 255]], "ops": [
     {"clear": [0, 0, 60, 45]},
     {"box": [3, 1, 56, 21], "text": "Miss", "fill": [90, 0, 16]},

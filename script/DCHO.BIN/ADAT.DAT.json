@@ -413,7 +413,7 @@
    "box": "answer",
    "max": 229,
    "jp": "１：重なった敵キャラと逆方向へ行くと、ダメージを軽減できます。２：ダイクをあまり移動させず、敵の移動速度に合わせて攻撃します。３：それでも勝てないという人は、レベルをあげて再チャレンジという手もあります。",
-   "en": "1: Move away from overlapping enemies to cut damage. 2: Keep Daiku fairly still and attack at the enemies' pace. 3: If you still can't win, level up and retry.",
+   "en": "1: When you overlap an enemy, move the opposite way to cut the damage. 2: Keep Daiku fairly still and attack at the enemies' pace. 3: If you still can't win, level up and retry.",
    "status": "done",
    "notes": ""
   },

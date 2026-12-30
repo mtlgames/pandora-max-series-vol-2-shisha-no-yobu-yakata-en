@@ -17,4 +17,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `text.md` | shared VWF text engine (`0x800164AC`), encoding, 37 control codes, `FONT.GRP` (19 copies), full text inventory | verified (disassembly + 6,579 glyphs decoded + live shot match) |
 | `marker.md` | Phase 5 Latin patch, display groups, marker IDs, keyboard and pixel budgets | checked with `tools/marker_check.py` |
 | `scripts.md` | `SYSD.GRP` `.DAT` 3-section layout, VM opcodes & `0x03 <u32>` pointers, `DBGMENU.DAT` Phase 2 lead | verified (disassembly + 157/157 `.DAT` scan) |
-| `graphics.md` | `.TIM`, `.FUS`/`.SFS`, `.DIV`/`.ANI` specs and full Phase 1 graphics-text survey (`G01`..`G23`) | verified (1,584 PNGs decoded + visually inspected + STR OCR) |
+| `graphics.md` | `.TIM`, `.FUS`/`.SFS`, `.DIV`/`.ANI` specs and full Phase 1 graphics-text survey (`G01`..`G25`) | verified (1,584 PNGs decoded + visually inspected + STR OCR) |

@@ -34,9 +34,9 @@
     "DCHD.BIN/OPTIM.FUS#16": {"jp": "その住人らしき老人に促されるまま、館に立ち入った彼らが見たものは…", "ops": [
       {"clear": [0, 0, 272, 32]},
       {"box": [0, 0, 272, 16], "text": "Urged in by an old man who seems to live there,", "valign": "t"},
-      {"box": [22, 16, 175, 16], "text": "they step inside, and what they ", "align": "l", "valign": "t"},
-      {"box": [194, 16, 24, 16], "text": "saw", "align": "l", "valign": "t", "fill": [173, 0, 90], "stroke": [1, [33, 0, 16]], "gradient": [[173, 0, 90], [107, 0, 57]]},
-      {"box": [215, 16, 36, 16], "text": " was...", "align": "l", "valign": "t"}]},
+      {"box": [30, 16, 175, 16], "text": "they step inside, and what they ", "align": "l", "valign": "t"},
+      {"box": [202, 16, 24, 16], "text": "see", "align": "l", "valign": "t", "fill": [173, 0, 90], "stroke": [1, [33, 0, 16]], "gradient": [[173, 0, 90], [107, 0, 57]]},
+      {"box": [219, 16, 36, 16], "text": " is...", "align": "l", "valign": "t"}]},
     "DCHD.BIN/OPTIM.FUS#17": {"jp": "どうぞ、ごゆっくり…", "ops": [
       {"clear": [0, 0, 128, 16]},
       {"box": [1, 0, 116, 16], "text": "Please, make yourselves at home", "size": 11, "xscale": 0.73, "align": "l"},

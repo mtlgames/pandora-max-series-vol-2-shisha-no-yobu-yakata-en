@@ -17,6 +17,9 @@ build of phase 5 did, phase 7 has to provide it. Nothing here is built yet.
 | Symbols `＠` (heart) `○×△□☆★♪◎●※` | original 0x81xx glyphs | Encode as in `tbl/symbols.tbl`; every English font copy keeps them |
 | `{nl}`-hidden kinsoku and pause codes | regenerated from English punctuation | `textform.compact()` hides them; the encoder adds pauses after `. , ! ? ...` like the Japanese |
 | Leading and trailing spaces | kept exactly | Several ids join on one line (`HY04TAKA_02904`, `SI02_00_124F1`, `SI04_09_0942D`, `SI01_03_1A73D`): never strip |
+| `{narrow}` at the start of a line (`QDAT_00384`) | the whole line in a narrow face, its letters packed into 15 px glyph cells | Draw each cell of `textform.narrow_cells()` into a spare glyph and write the line as those two-byte characters |
+| Control-only record `HKBASE_05D5E` | English equals the Japanese codes | Write `{clear}{speed:00}{decimal:03}` through unchanged; it draws the story number |
+| Trailer movies | `gfx/out/movies/<movie>_<first frame>.png`, frame ranges in `gfx/movies.json` | Hook the player (`0x80017BC8`): after each decoded frame, draw the overlay for that frame number. The `.STR` files stay as they are |
 | Pictures | `gfx/out/<group>/*.png` | `gfx.redraws()` gives every changed member; replace all copies of a member name in an archive (`SISHALG.DIV` occurs twice) |
 
 ## Pictures to look at in the game
