@@ -12,7 +12,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{font:01}……お待ちしております………{keep:01}…。{page}",
-   "en": "{font:01}...I shall be waiting for you......{page}",
+   "en": "{font:01}...I shall be waiting for you...{page}",
    "status": "done",
    "notes": ""
   },
@@ -327,7 +327,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "それにして{keep:01}も、一番近い村か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}３里も歩かなければ{speed:03}{delay}{speed:7F}{nl}いけない{keep:01}なんて…{speed:03}{delay}{speed:7F}{nl}想像していた以上に不便な所{keep:01}だ。{waitline}{speed:06}{delay}{delay}{speed:7F}…………{speed:03}{delay}{delay}{speed:7F}フ{keep:01}ワァ～{keep:01}ア。{speed:03}{delay}{speed:7F}{nl}{keep:01}なんだか眠く{keep:01}なってきた{keep:01}…。{speed:03}{delay}{speed:7F}{nl}朝早くに宿を出てか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}ずっと歩{keep:01}きっぱなし{keep:01}だったからな{keep:01}…。{page}",
-   "en": "Still, having to walk more than seven miles from the nearest village... This place was even more remote than I'd imagined.{waitline}{beat:062}......{beat:032}*Yaaawn*. I was starting to feel sleepy... I'd been walking without a stop ever since I left the inn early that morning, after all...{page}",
+   "en": "Still, having to walk more than seven miles from the nearest village... This place was even more remote than I'd imagined.{waitline}{beat:062}...{beat:032}*Yaaawn*. I was starting to feel sleepy... I'd been walking without a stop ever since I left the inn early that morning, after all...{page}",
    "status": "done",
    "notes": ""
   },
@@ -372,7 +372,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………{keep:01}…。{speed:03}{delay}{speed:7F}{nl}ま{keep:01}だ、歩けそう{keep:01}だ。{speed:03}{delay}{speed:7F}{nl}日が暮れるまでに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}出口を見つけておかなけれ{keep:01}ば。{speed:03}{delay}{speed:7F}{nl}夜の森で１人…と{keep:01}は、{speed:03}{delay}{speed:7F}{nl}気味が悪いから{keep:01}な。{speed:03}{delay}{speed:7F}{nl}僕は再び歩き出し{keep:01}た。{page}",
-   "en": "......{nl}I could still walk, it seemed. I had to find the way out before the sun went down. The thought of being alone in the forest at night was an eerie one. I set off walking again.{page}",
+   "en": "...{nl}I could still walk, it seemed. I had to find the way out before the sun went down. The thought of being alone in the forest at night was an eerie one. I set off walking again.{page}",
    "status": "done",
    "notes": ""
   },
@@ -447,7 +447,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{speed:03}{delay}{speed:7F}{nl}……………………………………………{speed:03}{delay}{speed:7F}{nl}……………………{keep:01}なん{keep:01}だ、今の{keep:01}は？{speed:03}{delay}{delay}{speed:7F}{nl}今…何か聞こえた{keep:01}か？{page}",
-   "en": "...............{nl}...............{nl}.........What was that?{beat:032}{nl}Did I... hear something just now?{page}",
+   "en": "...{nl}...{nl}...What was that?{beat:032}{nl}Did I... hear something just now?{page}",
    "status": "done",
    "notes": ""
   },
@@ -492,7 +492,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{speed:03}{delay}{speed:7F}{nl}……………………………………………{speed:03}{delay}{speed:7F}{nl}……………………………………………{speed:03}{delay}{speed:7F}{nl}……………………………………………{speed:03}{delay}{speed:7F}{nl}……………………………………………{speed:03}{delay}{speed:7F}{nl}………………もう何も聞こえな{keep:01}い。{speed:03}{delay}{speed:7F}{nl}{keep:01}さっきのも空耳だろ{keep:01}う。{page}",
-   "en": "...............{nl}...............{nl}...............{nl}...............{nl}...............{nl}............I couldn't hear anything anymore. I must have imagined it before, too.{page}",
+   "en": "...{nl}...{nl}...{nl}...{nl}...{nl}...I couldn't hear anything anymore. I must have imagined it before, too.{page}",
    "status": "done",
    "notes": ""
   },
@@ -537,7 +537,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………………{speed:03}{delay}{speed:7F}{wait}誰{keep:01}だ？{speed:03}{delay}{speed:7F}{nl}…誰かが…僕を…{keep:01}じっと見てい{keep:01}る。{speed:03}{delay}{speed:7F}{nl}…………{keep:01}なん{keep:01}て、美しい人{keep:01}なん{keep:01}だ。{speed:03}{delay}{speed:7F}{nl}…まるで………{speed:03}{delay}{speed:7F}{wait}そ{keep:01}う、天女のよう{keep:01}だ。{speed:03}{delay}{speed:7F}{nl}………………僕{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}死んだのか……{keep:01}…？{speed:03}{delay}{speed:7F}{page}",
-   "en": "......{wait}Who's there? ...Someone is... staring... at me...{nl}......What a beautiful person. ...It's as if she were...{wait} Yes, like a celestial maiden.{nl}......Did I... die......?{page}",
+   "en": "...{wait}Who's there? ...Someone is... staring... at me...{nl}...What a beautiful person. ...It's as if she were...{wait} Yes, like a celestial maiden.{nl}...Did I... die...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -687,7 +687,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…………{keep:01}けっ{keep:01}きょ{keep:01}く、{speed:03}{delay}{speed:7F}{nl}聡の{keep:01}奴、{keep:01}戻って来な{keep:01}かった{keep:01}な」{unindent}{page}",
-   "en": "\"......So in the end, Satoshi never came back, huh?\"{page}",
+   "en": "\"...So in the end, Satoshi never came back, huh?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -822,7 +822,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "いくら疲れているからと{keep:01}いっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:01}こんな場所{keep:01}で、{speed:03}{delay}{speed:7F}{nl}眠るわけにはいかな{keep:01}い。{speed:03}{delay}{speed:7F}{nl}僕は少しだけ休憩を取ることにし{keep:01}た。{page}……………も{keep:01}う、いいだろ{keep:01}う。{speed:03}{delay}{speed:7F}{nl}足もかなり休{keep:01}まった{keep:01}し、{speed:03}{delay}{speed:7F}{nl}気分的にも楽に{keep:01}なっ{keep:01}た。{speed:03}{delay}{speed:7F}{nl}もう１{keep:01}度、出口を探しに行こ{keep:01}う。{page}",
-   "en": "However tired I was, I couldn't fall asleep in a place like this. I decided to rest for just a little while.{page}......That was probably long enough. My legs were much better, and my spirits had lifted, too. Time to go and look for the way out again.{page}",
+   "en": "However tired I was, I couldn't fall asleep in a place like this. I decided to rest for just a little while.{page}...That was probably long enough. My legs were much better, and my spirits had lifted, too. Time to go and look for the way out again.{page}",
    "status": "done",
    "notes": ""
   },
@@ -942,7 +942,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…{keep:01}こんな森の中{keep:01}に、{speed:03}{delay}{speed:7F}{nl}洋館が{keep:01}建っている{keep:01}なんて怪し{keep:01}い。{speed:03}{delay}{speed:7F}{nl}だいたいここ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{color:04}迷いの森{color:7F}{speed:03}{delay}{speed:7F}{nl}{color:04}人食いの森{color:7F}{speed:03}{delay}{speed:7F}{nl}{color:04}帰らずの森{color:7F}{speed:03}{delay}{speed:7F}{nl}{keep:01}と、呼ばれているようなところ{keep:01}だ。{color:7F}{speed:03}{delay}{speed:7F}{page}おかしなところに{keep:01}は、{speed:03}{delay}{speed:7F}{nl}近づかない方がい{keep:01}い。{speed:03}{delay}{speed:7F}{nl}僕は洋館を無視し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}別の方向へ歩き始めた………{keep:01}…。{page}",
-   "en": "...A Western-style mansion in the middle of a forest like this was suspicious. This was, after all, a place that people called the{nl}{color:04}Forest of the Lost{color:7F},{nl}{color:04}Man-Eating Forest{color:7F},{nl}{color:04}Forest of No Return{color:7F}.{color:7F}{page}It was best to stay away from anything strange. I ignored the mansion and started walking in another direction......{page}",
+   "en": "...A Western-style mansion in the middle of a forest like this was suspicious. This was, after all, a place that people called the{nl}{color:04}Forest of the Lost{color:7F},{nl}{color:04}Man-Eating Forest{color:7F},{nl}{color:04}Forest of No Return{color:7F}.{color:7F}{page}It was best to stay away from anything strange. I ignored the mansion and started walking in another direction...{page}",
    "status": "done",
    "notes": ""
   },
@@ -957,7 +957,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…………{keep:01}けっ{keep:01}きょ{keep:01}く、{speed:03}{delay}{speed:7F}{nl}聡の{keep:01}奴、{keep:01}戻って来な{keep:01}かった{keep:01}な」{unindent}{page}",
-   "en": "\"......So in the end, Satoshi never came back, huh?\"{page}",
+   "en": "\"...So in the end, Satoshi never came back, huh?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1122,7 +1122,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…………どちら様で{keep:01}しょ{keep:02}う？」{unindent}{page}",
-   "en": "\"......Who is it, please?\"{page}",
+   "en": "\"...Who is it, please?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1257,7 +1257,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{nl}{pair}「{indent}短歌{speed:03}{delay}…{delay}…{delay}…{delay}…{delay}{speed:7F}です{keep:02}か？」{unindent}{page}",
-   "en": "Aoi{nl}\"Tanka{speed:03}......{speed:7F} you say?\"{page}",
+   "en": "Aoi{nl}\"Tanka{speed:03}...{speed:7F} you say?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1332,7 +1332,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}{font:7F}………これ{keep:01}は、平安時代に詠まれた{speed:03}{delay}{speed:7F}{nl}短歌{keep:01}なんです{keep:01}よ」{unindent}{page}",
-   "en": "\"{font:7F}......This is a tanka that was composed in the Heian period.\"{page}",
+   "en": "\"{font:7F}...This is a tanka that was composed in the Heian period.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1347,7 +1347,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{nl}{pair}「{indent}…………{keep:01}…」{unindent}{page}",
-   "en": "Aoi{nl}\"......\"{page}",
+   "en": "Aoi{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1407,7 +1407,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{nl}{pair}「{indent}{speed:03}{delay}…{delay}…{delay}…{delay}…{delay}…{delay}{speed:7F}あなた{keep:01}は、もしも{speed:03}{delay}{speed:7F}{nl}自分の愛しい人が死にゆくとき{keep:01}に、{waitline}{pair}『{indent}来世で会えるときまで{speed:03}{delay}{speed:7F}{nl}お待ちしておりま{keep:01}す』{unindent}{speed:03}{delay}{speed:7F}{waitline}と言われた{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}信じますで{keep:01}しょう{keep:02}か？」{unindent}{page}",
-   "en": "Aoi{nl}\"{speed:03}......{speed:7F}If the one you loved were dying, and said to you,{waitline}'I shall be waiting for you until we can meet in the next life,'{waitline}would you believe those words?\"{page}",
+   "en": "Aoi{nl}\"{speed:03}...{speed:7F}If the one you loved were dying, and said to you,{waitline}'I shall be waiting for you until we can meet in the next life,'{waitline}would you believe those words?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1482,7 +1482,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…………{keep:02}え？」{unindent}{page}",
-   "en": "\"......Pardon?\"{page}",
+   "en": "\"...Pardon?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1542,7 +1542,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "僕は彼女に見送ら{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}館をあとにし{keep:01}た。{speed:03}{delay}{speed:7F}{nl}…疲れはとれ{keep:01}た。{speed:03}{delay}{speed:7F}{nl}あとは出口を探さなければ………{keep:01}…。{page}",
-   "en": "She saw me off, and I left the mansion behind me. ...My fatigue was gone. Now I just had to find the way out......{page}",
+   "en": "She saw me off, and I left the mansion behind me. ...My fatigue was gone. Now I just had to find the way out...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1557,7 +1557,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…………これは遠藤{keep:02}くん、{speed:03}{delay}{speed:7F}{nl}この学校へ来るのも{speed:03}{delay}{speed:7F}{nl}久しぶりだ{keep:01}な」{unindent}{page}",
-   "en": "\"......Well, if it isn't Endo-kun. It's been a while since you last came to this school.\"{page}",
+   "en": "\"...Well, if it isn't Endo-kun. It's been a while since you last came to this school.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1602,7 +1602,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "遠藤　直樹{nl}{pair}「{indent}………{keep:01}…」{unindent}{page}",
-   "en": "Naoki Endo{nl}\"......\"{page}",
+   "en": "Naoki Endo{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1722,7 +1722,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…………{keep:02}え？」{unindent}{page}",
-   "en": "\"......Pardon?\"{page}",
+   "en": "\"...Pardon?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1782,7 +1782,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}………その歌は……{keep:02}…{bang}」{unindent}{page}",
-   "en": "\"......That poem......!!\"{page}",
+   "en": "\"...That poem...!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1902,7 +1902,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…………{keep:02}え？」{unindent}{page}",
-   "en": "\"......Pardon?\"{page}",
+   "en": "\"...Pardon?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1962,7 +1962,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "僕は彼女に見送ら{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}館をあとにし{keep:01}た。{speed:03}{delay}{speed:7F}{nl}…疲れはとれ{keep:01}た。{speed:03}{delay}{speed:7F}{nl}あとは出口を探さなければ………{keep:01}…。{page}",
-   "en": "She saw me off, and I left the mansion behind me. ...My fatigue was gone. Now I just had to find the way out......{page}",
+   "en": "She saw me off, and I left the mansion behind me. ...My fatigue was gone. Now I just had to find the way out...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1977,7 +1977,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…………{keep:01}けっ{keep:01}きょ{keep:01}く、{speed:03}{delay}{speed:7F}{nl}聡の{keep:01}奴、{keep:01}戻って来な{keep:01}かった{keep:01}な」{unindent}{page}",
-   "en": "\"......So in the end, Satoshi never came back, huh?\"{page}",
+   "en": "\"...So in the end, Satoshi never came back, huh?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2082,7 +2082,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}はい…………{keep:01}…」{unindent}{page}",
-   "en": "\"Yes......\"{page}",
+   "en": "\"Yes...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2097,7 +2097,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}ありがとうございま{keep:01}す。{waitline}…そういえ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}ま{keep:01}だ、あなたのお名前{keep:01}を、{speed:03}{delay}{speed:7F}{nl}{keep:01}伺っておりま{keep:01}せんでしたわ{keep:01}ね」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"Thank you.{waitline}...Now that I think of it, I have not yet asked you your name.\"{page}",
+   "en": "Aoi Sakura{nl}\"Thank you.{waitline}...Now that I think of it, I have not yet asked you your given name.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2112,7 +2112,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}僕の名は…………さと{keep:01}し。{speed:03}{delay}{speed:7F}{nl}聡といいま{keep:01}す」{unindent}{page}",
-   "en": "\"My name is...... Satoshi. I'm called Satoshi.\"{page}",
+   "en": "\"My name is... Satoshi. I'm called Satoshi.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2217,7 +2217,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}{speed:03}………………{speed:7F}そうです{keep:01}ね」{unindent}{page}",
-   "en": "\"{speed:03}......{speed:7F}You're right.\"{page}",
+   "en": "\"{speed:03}...{speed:7F}You're right.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2232,7 +2232,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……………{keep:01}…。{speed:03}{delay}{speed:7F}{nl}聡{keep:01}さん…申し訳ないですけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}片づけていただけますか{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...... Satoshi-san... I am sorry to ask it of you, but would you dispose of it for me...?\"{page}",
+   "en": "Aoi Sakura{nl}\"... Satoshi-san... I am sorry to ask it of you, but would you dispose of it for me...?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2247,7 +2247,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}はい…あなたのためならば{speed:03}{delay}{speed:7F}{nl}よろ{keep:01}こんで………{keep:01}…」{unindent}{page}",
-   "en": "\"Yes... For you, I'd be glad to......\"{page}",
+   "en": "\"Yes... For you, I'd be glad to...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2262,7 +2262,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{font:01}……お待ちしております………{keep:01}…。{page}この地で………{keep:01}…。{speed:03}{delay}{speed:7F}{nl}……あなた様{keep:01}を、{keep:01}ずっと………{keep:01}…。{speed:03}{delay}{speed:7F}{nl}されば……早{keep:01}く、{speed:03}{delay}{speed:7F}{nl}ここへ来てくださいませ…{keep:01}…。{speed:03}{delay}{speed:7F}{nl}……我の……そばへ………{keep:01}…。",
-   "en": "{font:01}...I shall be waiting for you......{page}In this place......{nl}...For you, for all time......{nl}And so... make haste, and come here to me......{nl}...To... my side......",
+   "en": "{font:01}...I shall be waiting for you...{page}In this place...{nl}...For you, for all time...{nl}And so... make haste, and come here to me...{nl}...To... my side...",
    "status": "done",
    "notes": ""
   },

@@ -134,6 +134,8 @@ def problems(entry, en):
     if not width:
         return []
     bad = []
+    if "...." in en:
+        bad.append("over three dots in a row (glossary.md: always three)")
     shown = pages(en, width)
     if long := [line for page in shown for line in page if pixels(line) > width]:
         bad.append(f"a line is over {width} px: {long[0]!r} is {pixels(long[0])}")

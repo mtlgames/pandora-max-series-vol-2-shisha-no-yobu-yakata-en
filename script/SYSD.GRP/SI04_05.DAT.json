@@ -27,7 +27,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"...............\"{page}",
+   "en": "Shogo Ichijo{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -102,7 +102,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}マイ………もう離れない{keep:01}よ」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"Mai...... I ain't ever leavin' you again.\"{page}",
+   "en": "Shogo Ichijo{nl}\"Mai... I ain't ever leavin' you again.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -132,7 +132,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "あなたは今日か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}あたしのために生きるのよ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}うふふうふうふうふふふ……{keep:01}…」{unindent}{page}",
-   "en": "From today on, you're gonna live for me... Heeheehee, hee, heeheehee......\"{page}",
+   "en": "From today on, you're gonna live for me... Heeheehee, hee, heeheehee...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -207,7 +207,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}うふふふふふ……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}さぁ……燃え{keep:01}て、{speed:03}{delay}{speed:7F}{nl}燃え{keep:01}て、{speed:03}{delay}{speed:7F}燃え尽きるの{keep:01}よ。{waitline}もう…私に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}な{keep:01}～んにも{keep:01}残ってな{keep:01}いんですも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}夢{keep:01}も、{speed:03}{delay}{speed:7F}希望{keep:01}も、{speed:03}{delay}{speed:7F}喜びも……{keep:01}…。{waitline}{keep:01}そんなも{keep:01}の、{speed:03}{delay}{speed:7F}{nl}生まれた時から{keep:01}持ってない{keep:01}の。{waitline}でもね……{keep:01}私、{speed:03}{delay}{speed:7F}{keep:01}知ってる{keep:01}の。{speed:05}{delay}{speed:7F}{nl}こういう時{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}マッチを擦れば願いが叶{keep:01}うっ{keep:01}て」{unindent}{page}",
-   "en": "???{nl}\"Heeheeheeheehee...... Come now... burn, burn, burn to ashes.{waitline}After all, I... haven't a single thing left anymore. No dreams, no hope, no joy......{waitline}I've never had such things, not since the day I was born.{waitline}But you see... I know something. At times like this, if you strike a match, your wish will come true.\"{page}",
+   "en": "???{nl}\"Heeheeheeheehee... Come now... burn, burn, burn to ashes.{waitline}After all, I... haven't a single thing left anymore. No dreams, no hope, no joy...{waitline}I've never had such things, not since the day I was born.{waitline}But you see... I know something. At times like this, if you strike a match, your wish will come true.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -222,7 +222,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}なんだ{keep:01}…？{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}何かが見えた……{keep:01}…？{speed:05}{delay}{speed:7F}{nl}あれは……神田{keep:02}さん{interrobang}{page}",
-   "en": "What...? Had I just seen something......? Was that... Kanda-san!?{page}",
+   "en": "What...? Had I just seen something...? Was that... Kanda-san!?{page}",
    "status": "done",
    "notes": ""
   },
@@ -312,7 +312,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}………………あなた{keep:01}も、{speed:03}{delay}{speed:7F}{nl}かわいそうな人……{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"............You, too... You poor thing......\"{page}",
+   "en": "Aoi Sakura{nl}\"...You, too... You poor thing...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -342,7 +342,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……あなたの望むもの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}もう手に入らない……{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...What you wish for... can never be yours now......\"{page}",
+   "en": "Aoi Sakura{nl}\"...What you wish for... can never be yours now...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -357,7 +357,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}ほ{keep:01}ら、{speed:03}{delay}{speed:7F}{keep:01}とってもキレイ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}火の粉が{keep:01}ダンスを{keep:01}踊っている{keep:01}の。{speed:05}{delay}{speed:7F}{nl}私の髪{keep:01}や、{speed:03}{delay}{speed:7F}服の上で{keep:01}ダンスして{keep:01}る。{waitline}{keep:01}こんなに楽しそうな{keep:01}ダン{keep:01}ス、{speed:03}{delay}{speed:7F}{nl}見たことない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}私も仲間に入れてもらいま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}仲間に入れてもらえるわよ{keep:01}ね？{waitline}……{keep:01}だっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:02}ちゃんと{keep:01}マッチを{keep:01}擦ったも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}{keep:01}いっぱ{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}いっぱい………{keep:01}…」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"Look, it's so very pretty. The sparks are dancing. They're dancing in my hair and on my clothes.{waitline}I've never seen such a merry dance. I'll ask them to let me join in, too. They will let me join in, won't they?{waitline}...After all, I did strike the matches, just as I should. So many, so many of them......\"{page}",
+   "en": "Misa Kanda{nl}\"Look, it's so very pretty. The sparks are dancing. They're dancing in my hair and on my clothes.{waitline}I've never seen such a merry dance. I'll ask them to let me join in, too. They will let me join in, won't they?{waitline}...After all, I did strike the matches, just as I should. So many, so many of them...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -477,7 +477,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}マイ……{keep:01}…」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"Mai......\"{page}",
+   "en": "Shogo Ichijo{nl}\"Mai...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -492,7 +492,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}そう{keep:01}よ、{speed:03}{delay}{speed:7F}{keep:02}ショー{keep:01}ゴ。{speed:05}{delay}{speed:7F}{nl}それでいい{keep:01}の。{waitline}あなたは今日か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}あたしのために生きるのよ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}うふふうふうふうふふふ……{keep:01}…」{unindent}{page}",
-   "en": "Maiko Ueda{nl}\"That's right, Shogo. That's just fine.{waitline}From today on, you're gonna live for me... Heeheehee, hee, heeheehee......\"{page}",
+   "en": "Maiko Ueda{nl}\"That's right, Shogo. That's just fine.{waitline}From today on, you're gonna live for me... Heeheehee, hee, heeheehee...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -537,7 +537,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう{keep:01}言って葵{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}俺の手{keep:01}に、{speed:03}{delay}{speed:7F}自分の手を{keep:01}そっと重ね{keep:01}た。{waitline}何を…する気………{keep:01}なん{keep:01}だ？{page}",
-   "en": "With those words, Aoi-san gently laid her hand over mine.{waitline}What... was she going to...... do?{page}",
+   "en": "With those words, Aoi-san gently laid her hand over mine.{waitline}What... was she going to... do?{page}",
    "status": "done",
    "notes": ""
   },
@@ -552,7 +552,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}うふふふふふ……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}さぁ……燃え{keep:01}て、{speed:03}{delay}{speed:7F}{nl}燃え{keep:01}て、{speed:03}{delay}{speed:7F}燃え尽きるの{keep:01}よ。{waitline}もう…私に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}な{keep:01}～んにも{keep:01}残ってな{keep:01}いんですも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}夢{keep:01}も、{speed:03}{delay}{speed:7F}希望{keep:01}も、{speed:03}{delay}{speed:7F}喜びも……{keep:01}…。{waitline}{keep:01}そんなも{keep:01}の、{speed:03}{delay}{speed:7F}{nl}生まれた時から{keep:01}持ってない{keep:01}の。{speed:05}{delay}{speed:7F}{nl}でもね……{keep:01}私、{speed:03}{delay}{speed:7F}{keep:01}知ってる{keep:01}の。{waitline}こういう時{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}マッチを擦れば願いが叶{keep:01}うっ{keep:01}て」{unindent}{page}",
-   "en": "???{nl}\"Heeheeheeheehee...... Come now... burn, burn, burn to ashes.{waitline}After all, I... haven't a single thing left anymore. No dreams, no hope, no joy......{waitline}I've never had such things, not since the day I was born. But you see... I know something.{waitline}At times like this, if you strike a match, your wish will come true.\"{page}",
+   "en": "???{nl}\"Heeheeheeheehee... Come now... burn, burn, burn to ashes.{waitline}After all, I... haven't a single thing left anymore. No dreams, no hope, no joy...{waitline}I've never had such things, not since the day I was born. But you see... I know something.{waitline}At times like this, if you strike a match, your wish will come true.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -567,7 +567,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}なんだ{keep:01}…？{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}何かが見えた……{keep:01}…？{speed:05}{delay}{speed:7F}{nl}あれは……神田{keep:02}さん{interrobang}{page}",
-   "en": "What...? Had I just seen something......? Was that... Kanda-san!?{page}",
+   "en": "What...? Had I just seen something...? Was that... Kanda-san!?{page}",
    "status": "done",
    "notes": ""
   },
@@ -657,7 +657,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}………………あなた{keep:01}も、{speed:03}{delay}{speed:7F}{nl}かわいそうな人……{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"............You, too... You poor thing......\"{page}",
+   "en": "Aoi Sakura{nl}\"...You, too... You poor thing...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -687,7 +687,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……あなたの望むもの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}もう手に入らない……{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...What you wish for... can never be yours now......\"{page}",
+   "en": "Aoi Sakura{nl}\"...What you wish for... can never be yours now...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -702,7 +702,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}ほ{keep:01}ら、{speed:03}{delay}{speed:7F}{keep:01}とってもキレイ{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}火の粉が{keep:01}ダンスを{keep:01}踊っている{keep:01}の。{speed:05}{delay}{speed:7F}{nl}私の髪{keep:01}や、{speed:03}{delay}{speed:7F}服の上で{keep:01}ダンスして{keep:01}る。{waitline}{keep:01}こんなに楽しそうな{keep:01}ダン{keep:01}ス、{speed:03}{delay}{speed:7F}{nl}見たことない{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}私も仲間に入れてもらいま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}仲間に入れてもらえるわよ{keep:01}ね？{waitline}……{keep:01}だっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:02}ちゃんと{keep:01}マッチを{keep:01}擦ったも{keep:01}の。{speed:05}{delay}{speed:7F}{nl}{keep:01}いっぱ{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}いっぱい………{keep:01}…」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"Look, it's so very pretty. The sparks are dancing. They're dancing in my hair and on my clothes.{waitline}I've never seen such a merry dance. I'll ask them to let me join in, too. They will let me join in, won't they?{waitline}...After all, I did strike the matches, just as I should. So many, so many of them......\"{page}",
+   "en": "Misa Kanda{nl}\"Look, it's so very pretty. The sparks are dancing. They're dancing in my hair and on my clothes.{waitline}I've never seen such a merry dance. I'll ask them to let me join in, too. They will let me join in, won't they?{waitline}...After all, I did strike the matches, just as I should. So many, so many of them...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -717,7 +717,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}すごい……すごいわ……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}とても強大な霊力を感じ{keep:01}る。{waitline}{keep:01}今、{speed:03}{delay}{speed:7F}あたしとこの家の心{keep:01}は、{speed:03}{delay}{speed:7F}{nl}完全にひとつに{keep:01}なっ{keep:01}たんだ{keep:02}わ！」{unindent}{page}",
-   "en": "Maiko Ueda{nl}\"Wow... This is amazing...... I can feel this incredibly strong spiritual power.{waitline}My heart and the heart of this house have totally become one now!\"{page}",
+   "en": "Maiko Ueda{nl}\"Wow... This is amazing... I can feel this incredibly strong spiritual power.{waitline}My heart and the heart of this house have totally become one now!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -807,7 +807,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}いいえ…私は………{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"No... I......\"{page}",
+   "en": "Aoi Sakura{nl}\"No... I...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1017,7 +1017,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……俺の視界{keep:01}は、{speed:03}{delay}{speed:7F}{nl}崩れ落ちてきた天井{keep:01}に、{speed:03}{delay}{speed:7F}{nl}遮られてし{keep:01}まっ{keep:01}た。{waitline}…………{keep:02}グッ！{speed:05}{delay}{speed:7F}{nl}{speed:03}埃と煙で{speed:7F}目が見えない…{keep:02}…！！{nl}俺の命運{keep:01}も、{speed:03}{delay}{speed:7F}{nl}{speed:03}ここまで……な…のか…{keep:01}…。{speed:7F}{page}",
-   "en": "...The ceiling came crashing down and blocked my view.{waitline}......Ngh! {speed:03}The dust and smoke{speed:7F} had blinded me...!! Was this where {speed:03}my luck... ran... out......{speed:7F}{page}",
+   "en": "...The ceiling came crashing down and blocked my view.{waitline}...Ngh! {speed:03}The dust and smoke{speed:7F} had blinded me...!! Was this where {speed:03}my luck... ran... out...{speed:7F}{page}",
    "status": "done",
    "notes": ""
   },
@@ -1032,7 +1032,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}…………………{keep:02}…ん？{speed:05}{delay}{speed:7F}　ここは…{keep:01}…？{waitline}気がつくと…俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}１本の巨大な木の前に{keep:01}立ってい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}巨大な…桜の木の前に…{keep:01}…。{page}…あの{keep:01}後、{speed:03}{delay}{speed:7F}どう{keep:01}やってここへ来たのか{nl}{keep:01}さっぱりわからな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}何も…覚えていな{keep:01}い。{waitline}埃と煙と{keep:01}で、{speed:03}{delay}{speed:7F}目が見えなく{keep:01}なった{keep:01}時、{speed:03}{delay}{speed:7F}{nl}俺は無我夢中で{keep:01}走っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}ここが森ということ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}なんとか館を脱出できたらし{keep:01}い。{page}見上げる{keep:01}と、{speed:03}{delay}{speed:7F}木々の合間か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}わずかながら空が見え{keep:01}る。{speed:05}{delay}{speed:7F}{nl}遠くの空が…赤{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ま{keep:01}だ、{speed:03}{delay}{speed:7F}館が燃えているのだろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}脱出できたの{keep:01}は、{speed:03}{delay}{speed:7F}俺だけなのか{keep:01}…？{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さん{keep:01}や、{speed:03}{delay}{speed:7F}他の{keep:01}みんなは……{keep:01}…？{speed:05}{delay}{speed:7F}{nl}…{keep:01}そんなこと考えている{keep:01}と、{page}",
-   "en": "...............................................{page}...............................................{page}...............................................{page}...............................................{page}.....................Huh? Where was I...?{waitline}When I came to my senses... I was standing in front of a single gigantic tree. A gigantic... cherry tree...{page}...I had no idea how I'd gotten here after that. I couldn't remember... anything.{waitline}When the dust and smoke had blinded me, I'd run for my life. If this was the forest, then I must have managed to escape from the mansion somehow.{page}When I looked up, I could see a little of the sky between the trees. The sky in the distance... was red. Was the mansion still burning? Was I the only one who'd escaped...? What about Aoi-san, and all the others......? ...As I was thinking about this...{page}",
+   "en": "...{page}...{page}...{page}...{page}...Huh? Where was I...?{waitline}When I came to my senses... I was standing in front of a single gigantic tree. A gigantic... cherry tree...{page}...I had no idea how I'd gotten here after that. I couldn't remember... anything.{waitline}When the dust and smoke had blinded me, I'd run for my life. If this was the forest, then I must have managed to escape from the mansion somehow.{page}When I looked up, I could see a little of the sky between the trees. The sky in the distance... was red. Was the mansion still burning? Was I the only one who'd escaped...? What about Aoi-san, and all the others...? ...As I was thinking about this...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1227,7 +1227,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　可奈{nl}{pair}「{indent}…………{keep:01}…」{unindent}{page}",
-   "en": "Kana Ogata{nl}\"...............\"{page}",
+   "en": "Kana Ogata{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1242,7 +1242,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "すると可奈{keep:02}ちゃん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}小さな右手{keep:01}を、{speed:03}{delay}{speed:7F}{keep:02}すぅっとあ{keep:01}げ、{speed:03}{delay}{speed:7F}{nl}巨木の根本を指差し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}…？{waitline}何があ{keep:01}るってい{keep:01}うん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}可奈{keep:02}ちゃんの{nl}指先を目で{keep:01}追っ{keep:01}た。{page}…………緒方{keep:05}さん！！！！{nl}可奈{keep:02}ちゃんの指差した先に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}緒方{keep:01}さんがい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}巨木の太い根に絡みつか{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}地面に捕らわれてい{keep:01}る。{waitline}まる{keep:01}で、{speed:03}{delay}{speed:7F}木が生えた時か{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}緒方{keep:01}さんがそこにいたかのよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}隙間なく絡みついてい{keep:01}る。{page}…その{keep:01}時、{speed:03}{delay}{speed:7F}俺は{nl}館の{color:04}開かずの間{color:7F}{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}びっしりと生えていた{nl}根のことを思い出し{keep:01}た。{page}",
-   "en": "Then Kana-chan slowly raised her small right hand and pointed to the base of the giant tree. ...?{waitline}What was supposed to be there? My eyes followed the tip of her finger.{page}......Ogata-san!!!! There, where Kana-chan was pointing, was Ogata-san. The thick roots of the giant tree were coiled around him, holding him captive against the ground.{waitline}They were wrapped around him without the slightest gap, as if Ogata-san had been there ever since the tree first grew.{page}...At that moment, I remembered the roots that had grown so thickly in the mansion's {color:04}Sealed Room{color:7F}.{page}",
+   "en": "Then Kana-chan slowly raised her small right hand and pointed to the base of the giant tree. ...?{waitline}What was supposed to be there? My eyes followed the tip of her finger.{page}...Ogata-san!!!! There, where Kana-chan was pointing, was Ogata-san. The thick roots of the giant tree were coiled around him, holding him captive against the ground.{waitline}They were wrapped around him without the slightest gap, as if Ogata-san had been there ever since the tree first grew.{page}...At that moment, I remembered the roots that had grown so thickly in the mansion's {color:04}Sealed Room{color:7F}.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1587,7 +1587,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　可奈{nl}{pair}「{indent}…………{keep:01}…」{unindent}{page}",
-   "en": "Kana Ogata{nl}\"...............\"{page}",
+   "en": "Kana Ogata{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },

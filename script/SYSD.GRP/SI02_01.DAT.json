@@ -465,7 +465,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "妖怪……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}バカバカしいとは思うものの{nl}この森を見ている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}確かに異形の者が棲みついていても{nl}おかしくないように思えてくる{keep:01}…。{page}",
-   "en": "Yokai... It was ridiculous, I knew, but looking at this forest, it really didn't seem so strange that something inhuman might be living here...{page}",
+   "en": "Yokai... It was ridiculous, I knew, but as I looked at this forest, it really didn't seem so strange that something inhuman might be living here...{page}",
    "status": "done",
    "notes": ""
   },

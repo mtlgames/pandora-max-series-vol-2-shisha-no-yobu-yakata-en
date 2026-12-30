@@ -222,7 +222,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}……{speed:03}{delay}{speed:7F}……{speed:03}{delay}{speed:7F}……{keep:01}…{speed:03}{delay}{speed:7F}」{unindent}{page}",
-   "en": "Kitamura{nl}\"......\"{page}",
+   "en": "Kitamura{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -507,7 +507,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}………………{keep:02}はぁ」{unindent}{waitline}北村は深くため息をつきなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}また胸ポ{keep:01}ケットにチラシをし{keep:01}まっ{keep:01}た。{page}",
-   "en": "\"......Haah.\"{waitline}With a deep sigh, Kitamura put the flyer back in his breast pocket.{page}",
+   "en": "\"...Haah.\"{waitline}With a deep sigh, Kitamura put the flyer back in his breast pocket.{page}",
    "status": "done",
    "notes": ""
   },
@@ -597,7 +597,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "工藤{nl}{pair}「{indent}もしもし…{speed:03}{delay}{speed:7F}北村{keep:02}さん{interrobang}{speed:03}{delay}{speed:7F}{nl}私で{keep:01}す、{speed:03}{delay}{speed:7F}工藤で{keep:01}す！{waitline}どうです{keep:01}…？{speed:03}{delay}{speed:7F}{nl}何か進展はありました{keep:01}か？{waitline}{speed:03}…{delay}…{delay}…{delay}{speed:7F}そうです{keep:01}か。{speed:05}{delay}{speed:7F}{nl}こちらも電車の切符が{nl}取れまし{keep:01}た。{waitline}今日の午後一番{keep:01}で、{speed:03}{delay}{speed:7F}{nl}そちらに向かいますから{keep:01}…。{speed:05}{delay}{speed:7F}{nl}はい…お願いします…では{keep:01}…」{unindent}{page}",
-   "en": "Kudo{nl}\"Hello... Kitamura-san!? It's me, Kudo!{waitline}Well...? Has there been any progress?{waitline}{speed:03}......{speed:7F}I see. I've managed to get a train ticket.{waitline}I'll be heading out there first thing this afternoon... Yes... Thank you... Goodbye...\"{page}",
+   "en": "Kudo{nl}\"Hello... Kitamura-san!? It's me, Kudo!{waitline}Well...? Has there been any progress?{waitline}{speed:03}...{speed:7F}I see. I've managed to get a train ticket.{waitline}I'll be heading out there first thing this afternoon... Yes... Thank you... Goodbye...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -747,7 +747,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}……{keep:01}…」{unindent}{page}",
-   "en": "Kitamura{nl}\"......\"{page}",
+   "en": "Kitamura{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -912,7 +912,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "北村{nl}{pair}「{indent}………………{keep:02}はぁ」{unindent}{page}",
-   "en": "Kitamura{nl}\"......Haah.\"{page}",
+   "en": "Kitamura{nl}\"...Haah.\"{page}",
    "status": "done",
    "notes": ""
   },

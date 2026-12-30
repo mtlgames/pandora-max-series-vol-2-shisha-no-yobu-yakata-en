@@ -946,7 +946,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……………………え{keep:01}え」{unindent}{page}",
-   "en": "???{nl}\"......All right.\"{page}",
+   "en": "???{nl}\"...All right.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -976,7 +976,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………よ{keep:01}し、{speed:03}{delay}{speed:7F}大丈夫{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}それらしい二人連れの姿{keep:01}は、{speed:03}{delay}{speed:7F}な{keep:01}い。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}{keep:01}こんな{keep:01}真っ昼間の公園{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}ケンカを始める{keep:01}なんて{keep:01}どんな人達{keep:01}だっ{nl}たのだろう{keep:01}…？{page}そういえば……あの人{keep:01}達、{speed:03}{delay}{speed:7F}{nl}待ち合わせがどう…とか{keep:01}言っていたが{nl}{speed:03}…………………{speed:7F}いや……まさか…{keep:01}な。{page}",
-   "en": "...Good, the coast was clear. There was no sign of any couple. Still, what sort of people would start a fight in a park in broad daylight...?{page}Come to think of it... they'd said something about meeting up...{nl}{speed:03}......{speed:7F}No... it couldn't be.{page}",
+   "en": "...Good, the coast was clear. There was no sign of any couple. Still, what sort of people would start a fight in a park in broad daylight...?{page}Come to think of it... they'd said something about meeting up...{nl}{speed:03}...{speed:7F}No... it couldn't be.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1096,7 +1096,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}……………………え{keep:01}え」{unindent}{page}",
-   "en": "???{nl}\"......All right.\"{page}",
+   "en": "???{nl}\"...All right.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1126,7 +1126,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………………大丈夫{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}２人の姿{keep:01}は、{speed:03}{delay}{speed:7F}もうどこにもな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}{keep:01}こんな{keep:01}真っ昼間の公園{keep:01}で、{speed:03}{delay}{speed:7F}{nl}{keep:01}ケンカを始める{keep:01}なんて…{keep:01}そんな大胆な{nl}人達には見えな{keep:01}かったが{keep:01}…。{speed:05}{delay}{speed:7F}{nl}特に彼女の方{keep:01}は、{speed:03}{delay}{speed:7F}清楚{keep:01}で、{speed:03}{delay}{speed:7F}{nl}おとなしそうな感じの美人{keep:01}だった{keep:01}し。{page}そういえば……あの人{keep:01}達、{speed:03}{delay}{speed:7F}{nl}待ち合わせがどう…とか{keep:01}言っていたが{nl}{speed:03}…………………{speed:7F}いや……まさか…{keep:01}な。{page}",
-   "en": "...The coast was clear. The two of them were nowhere to be seen. Still, starting a fight in a park in broad daylight... They hadn't looked like people who'd be so bold... Especially her. She was a beauty, the neat and quiet type.{page}Come to think of it... they'd said something about meeting up...{nl}{speed:03}......{speed:7F}No... it couldn't be.{page}",
+   "en": "...The coast was clear. The two of them were nowhere to be seen. Still, starting a fight in a park in broad daylight... They hadn't looked like people who'd be so bold... Especially her. She was a beauty, the neat and quiet type.{page}Come to think of it... they'd said something about meeting up...{nl}{speed:03}...{speed:7F}No... it couldn't be.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1186,7 +1186,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"......\"{page}",
+   "en": "???{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1291,7 +1291,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺に用事があるのだろう{keep:01}か？{speed:05}{delay}{speed:7F}{nl}……で{keep:01}も、{speed:03}{delay}{speed:7F}小学生の女の子{keep:01}が、{speed:03}{delay}{speed:7F}{nl}俺に何の用があ{keep:01}るって言{keep:01}うん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}それに…小さな女の子に向{keep:01}かっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}何て声をかければいいのかも{keep:01}さっぱり{nl}わからな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}仕方なく俺は様子を見ることにし{keep:01}た。{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}…どのくらいの時間が{keep:01}たっただろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}あいかわらず女の子{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}ちっとも動こうとしな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}俺の顔{keep:01}を、{speed:03}{delay}{speed:7F}{keep:02}じーっと見つめたまま{keep:01}だ。{page}{keep:01}あんなに真剣{keep:01}に、{speed:03}{delay}{speed:7F}{nl}俺のことを見ている{keep:01}なんて{keep:01}…。{speed:05}{delay}{speed:7F}{nl}やはりここ{keep:01}は、{speed:03}{delay}{speed:7F}こちらから声をかける{nl}しかない{keep:01}か。{page}",
-   "en": "Did she need something from me? ...But what could a grade-school girl possibly want with me? And besides... I had absolutely no idea what to say to a little girl. For lack of a better idea, I decided to wait and see.{page}......{page}......{page}......{page}......{page}......{page}...How much time had gone by? The girl still wasn't showing the slightest sign of moving. She just kept staring straight at my face.{page}For her to be looking at me so earnestly... I supposed I had no choice but to say something first.{page}",
+   "en": "Did she need something from me? ...But what could a grade-school girl possibly want with me? And besides... I had absolutely no idea what to say to a little girl. For lack of a better idea, I decided to wait and see.{page}...{page}...{page}...{page}...{page}...{page}...How much time had gone by? The girl still wasn't showing the slightest sign of moving. She just kept staring straight at my face.{page}For her to be looking at me so earnestly... I supposed I had no choice but to say something first.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1381,7 +1381,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}…………………………反応がな{keep:01}い。{page}俺の声が聞こえな{keep:01}かったの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}それとも話題が気に入らな{keep:01}かった{keep:01}か？{speed:05}{delay}{speed:7F}{nl}…仕方がな{keep:01}い、{speed:03}{delay}{speed:7F}こう{keep:01}なったら単刀直入{nl}に話してみる{keep:01}か。{page}",
-   "en": "......{page}......{page}......{page}......{page}......{page}......{page}...No response.{page}Hadn't she heard me? Or did she not care for the topic? ...Oh, well. In that case, I'd get straight to the point.{page}",
+   "en": "...{page}...{page}...{page}...{page}...{page}...{page}...No response.{page}Hadn't she heard me? Or did she not care for the topic? ...Oh, well. In that case, I'd get straight to the point.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1411,7 +1411,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"......\"{page}",
+   "en": "???{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1441,7 +1441,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"......\"{page}",
+   "en": "???{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1486,7 +1486,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}……………………………………………{page}…………………………反応がな{keep:01}い。{speed:05}{delay}{speed:7F}{page}俺の声{keep:01}が、{speed:03}{delay}{speed:7F}聞こえな{keep:01}かったの{keep:01}か？{speed:05}{delay}{speed:7F}{nl}よ{keep:01}し、{speed:03}{delay}{speed:7F}もう一度声をかけてみよ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}今度{keep:01}は、{speed:03}{delay}{speed:7F}もう少し大きな声で…{keep:01}…。{page}",
-   "en": "......{page}......{page}......{page}......{page}......{page}......{page}...No response.{page}Hadn't she heard me? All right, I'd try speaking to her once more. A little louder this time...{page}",
+   "en": "...{page}...{page}...{page}...{page}...{page}...{page}...No response.{page}Hadn't she heard me? All right, I'd try speaking to her once more. A little louder this time...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1516,7 +1516,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"......\"{page}",
+   "en": "???{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1546,7 +1546,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"......\"{page}",
+   "en": "???{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1651,7 +1651,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"......\"{page}",
+   "en": "???{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1681,7 +1681,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"......\"{page}",
+   "en": "???{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1711,7 +1711,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"......\"{page}",
+   "en": "???{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2251,7 +2251,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "可奈{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "Kana{nl}\"......\"{page}",
+   "en": "Kana{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2311,7 +2311,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "それにあの女の子{keep:01}…。{speed:05}{delay}{speed:7F}{nl}かわいい子{keep:01}だったけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}とうとう一言も{keep:01}しゃべらな{keep:01}かった{keep:01}な。{speed:05}{delay}{speed:7F}{nl}…もしかした{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}何か事情があるのかもしれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}最近の子供は難しいというし{keep:01}…。{page}そういえば…あの父{keep:01}親、{speed:03}{delay}{speed:7F}{nl}待ち合わせがどうとか{keep:01}言っていた{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{speed:03}…………………{speed:7F}いや……まさか…{keep:01}な。{page}",
-   "en": "And that girl... She was a cute kid, but in the end she never said a single word. ...Maybe there was some reason for it. They do say children are difficult these days...{page}Come to think of it... that father had said something about meeting up...{nl}{speed:03}......{speed:7F}No... it couldn't be.{page}",
+   "en": "And that girl... She was a cute kid, but in the end she never said a single word. ...Maybe there was some reason for it. They do say children are difficult these days...{page}Come to think of it... that father had said something about meeting up...{nl}{speed:03}...{speed:7F}No... it couldn't be.{page}",
    "status": "done",
    "notes": ""
   },
@@ -2326,7 +2326,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "それにあの女の子{keep:01}…。{speed:05}{delay}{speed:7F}{nl}かわいい子{keep:01}だったけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}何か違和感を感じる{keep:01}…。{speed:05}{delay}{speed:7F}{nl}父親の過保護ぶりとい{keep:01}い、{speed:03}{delay}{speed:7F}何か事情が{nl}あるのかもしれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}最近の子供は難しいというし{keep:01}…。{speed:05}{delay}{speed:7F}{page}そういえば…あの父{keep:01}親、{speed:03}{delay}{speed:7F}{nl}待ち合わせがどうとか{keep:01}言っていた{keep:01}が、{speed:03}{delay}{speed:7F}{nl}{speed:03}…………………{speed:7F}いや……まさか…{keep:01}な。{page}",
-   "en": "And that girl... She was a cute kid, but something about her felt off... What with her father being so overprotective, maybe there was some reason for it. They do say children are difficult these days...{page}Come to think of it... that father had said something about meeting up...{nl}{speed:03}......{speed:7F}No... it couldn't be.{page}",
+   "en": "And that girl... She was a cute kid, but something about her felt off... What with her father being so overprotective, maybe there was some reason for it. They do say children are difficult these days...{page}Come to think of it... that father had said something about meeting up...{nl}{speed:03}...{speed:7F}No... it couldn't be.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3901,7 +3901,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　可奈{nl}{pair}「{indent}………………………{keep:01}…」{unindent}{page}",
-   "en": "Kana Ogata{nl}\"......\"{page}",
+   "en": "Kana Ogata{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },

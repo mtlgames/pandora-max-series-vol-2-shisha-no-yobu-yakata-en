@@ -1994,7 +1994,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}お客様方のお部屋{keep:01}は、{speed:03}{delay}{speed:7F}{nl}全部で４部屋ございま{keep:01}す。{waitline}ひとつの部屋{keep:01}を、{speed:03}{delay}{speed:7F}{nl}お２人で{keep:01}使っていただきま{keep:01}す。{waitline}お好きなよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}使ってくだ{keep:01}さってかまいま{keep:01}せん{keep:01}が、{speed:03}{delay}{speed:7F}{nl}部屋割り{keep:01}は、{speed:03}{delay}{speed:7F}私の方{keep:01}で、{speed:03}{delay}{speed:7F}{nl}決めさせていただきまし{keep:01}た」{unindent}{page}",
-   "en": "Old Man Sakura{nl}\"There are four rooms in all for our guests.{waitline}Each room is to be shared by two people.{waitline}You are welcome to use them as you please, but I have taken the liberty of deciding who will sleep where.\"{page}",
+   "en": "Old Man Sakura{nl}\"There are four rooms in all for our guests.{waitline}I shall ask you to share, two to a room.{waitline}You are welcome to use them as you please, but I have taken the liberty of deciding who will sleep where.\"{page}",
    "status": "done",
    "notes": ""
   },

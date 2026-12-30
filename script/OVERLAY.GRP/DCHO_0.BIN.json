@@ -192,7 +192,7 @@
    "box": "info",
    "max": 222,
    "jp": "はがきか封書での応募：{nl}あなたの住所、氏名、年齢、電話番号{nl}（必要ならペンネーム８文字以内）を{nl}忘れずに！{nl}　{nl}お便り１通につき、ネタは１個で！{nl}内容がはっきりわかるように記入して{nl}くださいね！{nl}　{nl}ご応募まってま～す！{nl}",
-   "en": "To enter by postcard or letter:{nl}Include your address, name, age and phone number (and a pen name of up to 8 letters if needed)!{nl}{nl}One idea per letter, and make it clear!{nl}{nl}We await your entries!{nl}",
+   "en": "To enter by postcard or letter:{nl}Include your address, name, age and phone number (and a pen name of up to 8 characters if needed)!{nl}{nl}One idea per letter, and make it clear!{nl}{nl}We await your entries!{nl}",
    "status": "done",
    "notes": ""
   },

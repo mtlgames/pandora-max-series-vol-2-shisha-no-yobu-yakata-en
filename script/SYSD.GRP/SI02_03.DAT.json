@@ -583,7 +583,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}………{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......!?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...!?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1033,7 +1033,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}……思い起こせ{keep:01}ば、{waitline}私{keep:01}も、{speed:03}{delay}{speed:7F}あなた方と同じよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}森で{keep:01}迷っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}この館にたどり着い{keep:01}たんで{keep:01}す」{unindent}{page}",
-   "en": "Old Man Sakura{nl}\"......Now that I think back,{waitline}I too lost my way in the forest and came upon this mansion, just as all of you did.\"{page}",
+   "en": "Old Man Sakura{nl}\"...Now that I think back,{waitline}I too lost my way in the forest and came upon this mansion, just as all of you did.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1198,7 +1198,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……だか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}頑{keep:01}張って助けを{keep:01}呼んできて{keep:01}ね」{unindent}{page}",
-   "en": "......So do your best and bring back help, all right?\"{page}",
+   "en": "...So do your best and bring back help, all right?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1408,7 +1408,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}………{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......!?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...!?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1483,7 +1483,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}………{keep:02}…{interrobang}」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......!?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...!?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1558,7 +1558,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{speed:03}………{speed:7F}また{keep:01}だ、{speed:03}{delay}{speed:7F}チク{keep:01}ショ{keep:02}ウ！」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"{speed:03}.........{speed:7F}Not again, damn it!\"{page}",
+   "en": "{given:00} {family:00}{nl}\"{speed:03}...{speed:7F}Not again, damn it!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1813,7 +1813,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{nl}{pair}「{indent}……思い起こせ{keep:01}ば、{waitline}私{keep:01}も、{speed:03}{delay}{speed:7F}あなた方と同じよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}森で{keep:01}迷っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}この館にたどり着い{keep:01}たんで{keep:01}す」{unindent}{page}",
-   "en": "Old Man Sakura{nl}\"......Now that I think back,{waitline}I too lost my way in the forest and came upon this mansion, just as all of you did.\"{page}",
+   "en": "Old Man Sakura{nl}\"...Now that I think back,{waitline}I too lost my way in the forest and came upon this mansion, just as all of you did.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1918,7 +1918,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人は軽く会釈をする{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{keep:01}キッ{keep:01}チンの方へと{keep:01}去って{keep:01}いっ{keep:01}た。{page}………一条{keep:01}さん達{keep:01}に、{speed:03}{delay}{speed:7F}{nl}計画が失敗したこと{keep:01}を、{speed:03}{delay}{speed:7F}{nl}話しておかないといけな{keep:01}い。{page}救助が来ないと{keep:01}知った{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}{keep:01}どんなに{keep:01}がっかりするだろ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}{pair}『{indent}営業失格だ！』{keep:01}{unindent}っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}怒鳴られるかもしれないな{keep:01}…。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}そんなことを考えていると…{page}",
-   "en": "Old Man Sakura gave a slight bow and went off toward the kitchen.{page}......I had to tell Ichijo-san and the others that the plan had failed.{page}How disappointed would they be when they found out no rescue was coming? They might yell at me, 'You're a failure as a salesman!' ...I was just thinking that when...{page}",
+   "en": "Old Man Sakura gave a slight bow and went off toward the kitchen.{page}...I had to tell Ichijo-san and the others that the plan had failed.{page}How disappointed would they be when they found out no rescue was coming? They might yell at me, 'You're a failure as a salesman!' ...I was just thinking that when...{page}",
    "status": "done",
    "notes": ""
   },
@@ -2023,7 +2023,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……{keep:02}チッ！　使え{keep:01}ねぇ奴だ{keep:01}な」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"......Tch! Useless.\"{page}",
+   "en": "Shogo Ichijo{nl}\"...Tch! Useless.\"{page}",
    "status": "done",
    "notes": ""
   },

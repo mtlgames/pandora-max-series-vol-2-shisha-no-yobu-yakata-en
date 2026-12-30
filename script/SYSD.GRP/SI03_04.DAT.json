@@ -255,7 +255,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………{keep:01}…？{speed:05}{delay}{speed:7F}{nl}何か…聞こえ{keep:01}る。{waitline}",
-   "en": "......? I could hear... something.{waitline}",
+   "en": "...? I could hear... something.{waitline}",
    "status": "done",
    "notes": ""
   },
@@ -375,7 +375,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}…………だめ{keep:01}だ、{speed:03}{delay}{speed:7F}開かな{keep:01}い。{waitline}今{keep:01}は、{speed:03}{delay}{speed:7F}あきらめるか…{keep:01}…。{page}",
-   "en": "............{page}............{page}...It was no use. It wouldn't open.{waitline}I'd have to give up for now...{page}",
+   "en": "...{page}...{page}...It was no use. It wouldn't open.{waitline}I'd have to give up for now...{page}",
    "status": "done",
    "notes": ""
   },
@@ -885,7 +885,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…………それは…{nl}あなた{keep:01}が、{speed:03}{delay}{speed:7F}私の大事な……{nl}………運命の人だから{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......That is... because you are my precious...{nl}...because you are the one I am destined for...\"{page}",
+   "en": "Aoi Sakura{nl}\"...That is... because you are my precious...{nl}...because you are the one I am destined for...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -945,7 +945,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……………早{keep:03}く！！」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......Quickly!!\"{page}",
+   "en": "Aoi Sakura{nl}\"...Quickly!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1260,7 +1260,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……………………{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\".........\"{page}",
+   "en": "Aoi Sakura{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1890,7 +1890,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……………は{keep:01}い」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......Yes.\"{page}",
+   "en": "Aoi Sakura{nl}\"...Yes.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2175,7 +2175,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……だめ{keep:01}だ！{speed:05}{delay}{speed:7F}{nl}一条の目を見ればわかる……{keep:01}…。{waitline}{keep:01}きっ{keep:01}と、{speed:03}{delay}{speed:7F}{keep:01}今、{speed:03}{delay}{speed:7F}俺が何を{keep:01}言っても{nl}聞き入れてくれな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}このまま{keep:01}じゃ…葵{keep:01}さん{keep:03}がっ！！{nl}{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}どうすればい{keep:01}いんだ{keep:01}…{interrobang}{waitline}…………………………そう{keep:01}だ！{page}",
-   "en": "...It was no good! One look at Ichijo's eyes told me that...{waitline}Whatever I said now, he wouldn't listen. At this rate, Aoi-san would be...! What on earth was I supposed to do...!?{waitline}......I've got it!{page}",
+   "en": "...It was no good! One look at Ichijo's eyes told me that...{waitline}Whatever I said now, he wouldn't listen. At this rate, Aoi-san would be...! What on earth was I supposed to do...!?{waitline}...I've got it!{page}",
    "status": "done",
    "notes": ""
   },
@@ -2520,7 +2520,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…………{keep:03}…っ！」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......Ngh!\"{page}",
+   "en": "Aoi Sakura{nl}\"...Ngh!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2535,7 +2535,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}さんが危な{keep:01}い。{speed:05}{delay}{speed:7F}{nl}どうしたらい{keep:01}いん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}どこにい{keep:01}るん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}考え{keep:01}ろ！{speed:05}{delay}{speed:7F}　考え{keep:01}るんだ{keep:02}…！！{page}…………{keep:02}…！！{nl}一条は{nl}{pair}「{indent}そこは{keep:01}さっき探し{keep:01}た」{unindent}と{keep:01}言っ{keep:01}た。{waitline}……ということ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}館の中の行ける場所{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すべて探したに違いな{keep:01}い。{waitline}…この館の中で{nl}俺達が行けな{keep:01}かった場所といえば…{page}",
-   "en": "Aoi-san was in danger. What should I do? Where was Ueda-san? Think! Think...!!{page}......!! Ichijo had said, \"I already looked there.\"{waitline}...Which meant he must have searched every place in the mansion he could get into.{waitline}...And if there was one place in this mansion we hadn't been able to enter...{page}",
+   "en": "Aoi-san was in danger. What should I do? Where was Ueda-san? Think! Think...!!{page}...!! Ichijo had said, \"I already looked there.\"{waitline}...Which meant he must have searched every place in the mansion he could get into.{waitline}...And if there was one place in this mansion we hadn't been able to enter...{page}",
    "status": "done",
    "notes": ""
   },
@@ -2895,7 +2895,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}{keep:01}あっ…………{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"Ah......\"{page}",
+   "en": "Aoi Sakura{nl}\"Ah...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2925,7 +2925,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条は血を払うため{keep:01}に、{speed:03}{delay}{speed:7F}{nl}床に向けて刃物を{keep:01}振っ{keep:01}た。{waitline}赤いシミが……………{keep:01}…{interrobang}{speed:05}{delay}{speed:7F}{nl}床に吸い込まれて消え{keep:01}た{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}なん{keep:01}だ、{speed:03}{delay}{speed:7F}今の{keep:01}は？{page}",
-   "en": "Ichijo flicked the blade toward the floor to shake off the blood.{waitline}The red stain......!? It sank into the floor and vanished!? What was that just now?{page}",
+   "en": "Ichijo flicked the blade toward the floor to shake off the blood.{waitline}The red stain...!? It sank into the floor and vanished!? What was that just now?{page}",
    "status": "done",
    "notes": ""
   },
@@ -3375,7 +3375,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…{keep:01}ぐっ…………{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"...Guh......\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Guh...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3555,7 +3555,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}何{keep:01}だっ{keep:01}てんだ{keep:01}よ{interrobang}{speed:05}{delay}{speed:7F}　この扉{keep:01}は{interrobang}{speed:05}{delay}{speed:7F}{nl}………………まあい{keep:01}い。{speed:05}{delay}{speed:7F}{nl}この先にマイ{keep:01}が、{speed:03}{delay}{speed:7F}い{keep:01}るんだ{keep:02}な？」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"What the hell!? What's with this door!? ......Ah, whatever. Mai's down there, right?\"{page}",
+   "en": "Shogo Ichijo{nl}\"What the hell!? What's with this door!? ...Ah, whatever. Mai's down there, right?\"{page}",
    "status": "done",
    "notes": ""
   },

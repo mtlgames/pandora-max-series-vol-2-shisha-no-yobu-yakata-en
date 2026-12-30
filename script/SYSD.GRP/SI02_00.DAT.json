@@ -2101,7 +2101,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "妖怪……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}バカバカしいとは思うものの{nl}この森を見ている{keep:01}と、{speed:03}{delay}{speed:7F}{nl}確かに異形の者が棲みついていても{nl}おかしくないように思えてくる{keep:01}…。{page}",
-   "en": "Yokai... It was ridiculous, I knew, but looking at this forest, it really didn't seem so strange that something inhuman might be living here...{page}",
+   "en": "Yokai... It was ridiculous, I knew, but as I looked at this forest, it really didn't seem so strange that something inhuman might be living here...{page}",
    "status": "done",
    "notes": ""
   },
@@ -2206,7 +2206,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は緒方{keep:01}さんと一緒{keep:01}に、{speed:03}{delay}{speed:7F}{nl}森の中を歩いてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}緒方{keep:01}さんは可奈{keep:02}ちゃんが突然いなく{nl}{keep:01}なったために神経が高{keep:01}ぶっている{nl}よう{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}しか{keep:01}し、{speed:03}{delay}{speed:7F}確かに誰も見あたらな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}植田{keep:01}さん達{keep:01}は、{speed:03}{delay}{speed:7F}森のどの辺を{nl}探して{keep:01}るんだろ{keep:01}う。{page}それにして{keep:01}も、{speed:03}{delay}{speed:7F}遠藤{keep:01}さんに続いて{nl}可奈{keep:02}ちゃんまで{nl}いなく{keep:01}なってしまうとは{keep:01}…。{speed:05}{delay}{speed:7F}{nl}短時間の間{keep:01}に、{speed:03}{delay}{speed:7F}２人も{nl}人が行方不明になること{nl}{keep:01}なんてあるのだろう{keep:01}か。{speed:05}{delay}{speed:7F}{nl}………もしかし{keep:01}て、{speed:03}{delay}{speed:7F}植田{keep:01}さん達も{nl}いなく{keep:01}なってし{keep:01}まったとしたら…{page}{keep:01}そんなことを考えながら歩いてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}すると………{keep:01}…{interrobang}{page}",
-   "en": "I was walking through the forest with Ogata-san. Kana-chan's sudden disappearance seemed to have set his nerves on edge. But he was right, there was nobody to be seen. I wondered what part of the forest Ueda-san and Kanda-san were searching.{page}Even so, for Kana-chan to go missing right after Endo-san... Could two people really disappear in such a short space of time? ...And what if Ueda-san and Kanda-san had vanished, too...?{page}Such were my thoughts as I walked along. And then...!?{page}",
+   "en": "I was walking through the forest with Ogata-san. Kana-chan's sudden disappearance seemed to have set his nerves on edge. But he was right. There was nobody to be seen. I wondered what part of the forest Ueda-san and Kanda-san were searching.{page}Even so, for Kana-chan to go missing right after Endo-san... Could two people really disappear in such a short space of time? ...And what if Ueda-san and Kanda-san had vanished, too...?{page}Such were my thoughts as I walked along. And then...!?{page}",
    "status": "done",
    "notes": ""
   },
@@ -3976,7 +3976,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "館の中か{keep:01}…？{speed:05}{delay}{speed:7F}{nl}館の外か{keep:01}…？{speed:05}{delay}{speed:7F}{nl}…いい{keep:01}や、{speed:03}{delay}{speed:7F}違{keep:01}う。{speed:05}{delay}{speed:7F}{nl}この館には{keep:01}もっと疑わしい場所が{nl}あ{keep:01}る。{page}",
-   "en": "Inside the mansion...? Outside the mansion...? ...No, neither. There was a far more suspicious place in this mansion.{page}",
+   "en": "Inside the mansion...? Outside the mansion...? ...No, that wasn't the question. There was a far more suspicious place in this mansion.{page}",
    "status": "done",
    "notes": ""
   },
@@ -4171,7 +4171,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺はもう１度辺りを見渡し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}大丈{keep:01}夫、{speed:03}{delay}{speed:7F}佐倉老人はいな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}開けるなら今{keep:01}だ！{page}",
-   "en": "I looked around one more time. It was all right, Old Man Sakura wasn't there. If I was going to open it, it had to be now!{page}",
+   "en": "I looked around one more time. It was all right. Old Man Sakura wasn't there. If I was going to open it, it had to be now!{page}",
    "status": "done",
    "notes": ""
   },

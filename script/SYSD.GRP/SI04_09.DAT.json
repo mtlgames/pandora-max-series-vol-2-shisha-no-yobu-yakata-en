@@ -1843,7 +1843,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "女の子{nl}{pair}「{indent}…………………{keep:01}…」{unindent}{page}",
-   "en": "Girl{nl}\"............\"{page}",
+   "en": "Girl{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2143,7 +2143,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "坂上{nl}{pair}「{indent}………{keep:01}…」{unindent}{page}",
-   "en": "Sakagami{nl}\"......\"{page}",
+   "en": "Sakagami{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2773,7 +2773,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…あ{keep:01}あ、{speed:03}{delay}{speed:7F}意識が遠のいてい{keep:01}く。{speed:05}{delay}{speed:7F}{nl}俺はこのまま{keep:01}死んでしまうの{keep:01}か。{waitline}{keep:01}あ、{speed:03}{delay}{speed:7F}そう言え{keep:01}ば、{speed:03}{delay}{speed:7F}あの手紙{nl}何{keep:01}だったのだろ{keep:01}う？{speed:05}{delay}{speed:7F}{nl}今さらだ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}手紙の内容が気に{keep:01}なってしまう…{keep:01}…。{waitline}さ…よう…な…ら……{keep:01}…。{page}",
-   "en": "...Ahh, I was slipping away. Was I going to die like this?{waitline}Oh, come to think of it, what was that letter? It was a bit late for it now, but I couldn't help wondering what it said...{waitline}Fare... thee... well......{page}",
+   "en": "...Ahh, I was slipping away. Was I going to die like this?{waitline}Oh, come to think of it, what was that letter? It was a bit late for it now, but I couldn't help wondering what it said...{waitline}Fare... thee... well...{page}",
    "status": "done",
    "notes": ""
   },
@@ -4408,7 +4408,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}カップルの痴話{keep:01}げんか{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}{nl}興味な{keep:01}い。{speed:05}{delay}{speed:7F}聞かな{keep:01}い、{speed:03}{delay}{speed:7F}聞かな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}{keep:01}さ、{speed:03}{delay}{speed:7F}昼寝を続けよ{keep:01}う。{waitline}…………………{keep:02}…ん？{speed:05}{delay}{speed:7F}{nl}あの{keep:01}カップルはいなく{keep:01}なって{nl}いるようだけれ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}どれくらい寝たのか{keep:01}な？{page}",
-   "en": "I had no interest in listening to some couple squabble. Not listening, not listening. Right, back to my nap.{waitline}............Hm? The couple seemed to be gone. How long had I been asleep?{page}",
+   "en": "I had no interest in listening to some couple squabble. Not listening, not listening. Right, back to my nap.{waitline}...Hm? The couple seemed to be gone. How long had I been asleep?{page}",
    "status": "done",
    "notes": ""
   },

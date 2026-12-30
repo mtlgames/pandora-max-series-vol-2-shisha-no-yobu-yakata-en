@@ -164,7 +164,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……あ{keep:01}れ？{speed:05}{delay}{speed:7F}{nl}{keep:01}なんだ…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}{keep:01}今、{speed:03}{delay}{speed:7F}頭の片隅で何かが{keep:01}光った{keep:01}…？{page}",
-   "en": "......Huh? What was that...? Had something just flashed in a corner of my mind...?{page}",
+   "en": "...Huh? What was that...? Had something just flashed in a corner of my mind...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -284,7 +284,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……実{keep:01}は、{speed:03}{delay}{speed:7F}一緒にこちらへ泊らせて{nl}いただいてい{keep:01}た、{speed:03}{delay}{speed:7F}私のお客様のひとり{keep:01}が、{speed:03}{delay}{speed:7F}{nl}急に亡く{keep:01}なってし{keep:01}まって…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......The truth is, one of my clients who was staying here with us has suddenly passed away...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...The truth is, one of my clients who was staying here with us has suddenly passed away...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -794,7 +794,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}………{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......\"{page}",
+   "en": "Aoi Sakura{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -809,7 +809,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……葵{keep:03}さん？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......Aoi-san?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Aoi-san?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -839,7 +839,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…すみま{keep:02}せん！{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}なんの考えもなし{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}こんな話をしたから…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"...I'm sorry! I didn't even think, I just went and told you a thing like that...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...I'm sorry! I didn't even think--I just went and told you a thing like that...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -854,7 +854,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……いい{keep:01}え、{speed:03}{delay}{speed:7F}違{keep:01}うんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{family:00}{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}少しも悪くありま{keep:02}せん。{waitline}いつものことで{keep:01}す。{waitline}…ですか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}どうか気になさらないでくださ{keep:01}い」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......No, that is not it. You are not to blame in the least, {family:00}-san.{waitline}This happens to me all the time.{waitline}...So please, do not let it trouble you.\"{page}",
+   "en": "Aoi Sakura{nl}\"...No, that is not it. You are not to blame in the least, {family:00}-san.{waitline}This happens to me all the time.{waitline}...So please, do not let it trouble you.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1154,7 +1154,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}………{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......\"{page}",
+   "en": "Aoi Sakura{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1169,7 +1169,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……葵{keep:03}さん？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......Aoi-san?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Aoi-san?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1199,7 +1199,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…すみま{keep:02}せん！{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}なんの考えもなし{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}こんな話をしたから…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"...I'm sorry! I didn't even think, I just went and told you a thing like that...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...I'm sorry! I didn't even think--I just went and told you a thing like that...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1214,7 +1214,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……いい{keep:01}え、{speed:03}{delay}{speed:7F}違{keep:01}うんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{family:00}{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}少しも悪くありま{keep:02}せん。{waitline}いつものことで{keep:01}す。{waitline}…ですか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}どうか気になさらないでくださ{keep:01}い」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......No, that is not it. You are not to blame in the least, {family:00}-san.{waitline}This happens to me all the time.{waitline}...So please, do not let it trouble you.\"{page}",
+   "en": "Aoi Sakura{nl}\"...No, that is not it. You are not to blame in the least, {family:00}-san.{waitline}This happens to me all the time.{waitline}...So please, do not let it trouble you.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1289,7 +1289,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……実{keep:01}は、{speed:03}{delay}{speed:7F}{nl}今{keep:01}日、{speed:03}{delay}{speed:7F}森の中で信じられないものを{nl}見つけてし{keep:01}まって…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......The truth is, I found something unbelievable in the forest today...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...The truth is, I found something unbelievable in the forest today...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1394,7 +1394,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……葵{keep:03}さん？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......Aoi-san?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Aoi-san?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1424,7 +1424,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…すみま{keep:02}せん！{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}{keep:01}なんの考えもなし{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}こんな話をしたから…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"...I'm sorry! I didn't even think, I just went and told you a thing like that...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...I'm sorry! I didn't even think--I just went and told you a thing like that...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1439,7 +1439,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……いい{keep:01}え、{speed:03}{delay}{speed:7F}違{keep:01}うんで{keep:01}す。{speed:05}{delay}{speed:7F}{nl}{family:00}{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}少しも悪くありま{keep:02}せん。{waitline}いつものことで{keep:01}す。{waitline}…ですか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}どうか気になさらないでくださ{keep:01}い」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......No, that is not it. You are not to blame in the least, {family:00}-san.{waitline}This happens to me all the time.{waitline}...So please, do not let it trouble you.\"{page}",
+   "en": "Aoi Sakura{nl}\"...No, that is not it. You are not to blame in the least, {family:00}-san.{waitline}This happens to me all the time.{waitline}...So please, do not let it trouble you.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2069,7 +2069,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…………あ{keep:01}あ」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"......Yeah.\"{page}",
+   "en": "Shogo Ichijo{nl}\"...Yeah.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2219,7 +2219,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}{keep:01}えっ{keep:01}…？{speed:05}{delay}{speed:7F}{nl}俺の部屋の隣りに…{keep:02}…？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Huh...? Right next to my room......?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Huh...? Right next to my room...?\"{page}",
    "status": "done",
    "notes": ""
   },

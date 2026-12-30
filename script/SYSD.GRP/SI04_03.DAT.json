@@ -12,7 +12,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{family:00}　{given:00}{nl}{pair}「{indent}………………{keep:01}…」{unindent}{page}",
-   "en": "{clear}{given:00} {family:00}{nl}\"...................\"{page}",
+   "en": "{clear}{given:00} {family:00}{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -132,7 +132,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{family:00}　{given:00}{nl}{pair}「{indent}…………耐えられ{keep:01}る」{unindent}{page}",
-   "en": "{clear}{given:00} {family:00}{nl}\"......I can bear it.\"{page}",
+   "en": "{clear}{given:00} {family:00}{nl}\"...I can bear it.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -207,7 +207,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…なら{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}もう引き止めたりしま{keep:02}せん。{waitline}私にできるの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}あなた{keep:01}が、{speed:03}{delay}{speed:7F}すべてを{keep:01}知った後で{keep:01}も、{speed:03}{delay}{speed:7F}{nl}私{keep:01}を、{speed:03}{delay}{speed:7F}恐れず…嫌わずにいてくれる{nl}ことを願うのみ……{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...In that case, I will not try to stop you any longer.{waitline}All I can do is pray that, even after you have learned everything, you will not fear me... and will not hate me......\"{page}",
+   "en": "Aoi Sakura{nl}\"...In that case, I will not try to stop you any longer.{waitline}All I can do is pray that, even after you have learned everything, you will not fear me... and will not hate me...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -477,7 +477,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "その中のひとつを見{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺は{keep:02}ギョッと{keep:01}なっ{keep:01}た。{speed:05}{delay}{speed:7F}{waitline}{speed:03}{keep:01}あ、{speed:03}{delay}{speed:7F}あの顔は……{keep:01}…。{speed:7F}{waitline}壁の一角{keep:01}に、{speed:03}{delay}{speed:7F}{nl}見覚えのある顔が埋{keep:01}まってい{keep:01}た。{page}",
-   "en": "When I saw one of them, I froze.{waitline}{speed:03}Th-That face......{speed:7F}{waitline}Buried in one corner of the wall was a face I recognized.{page}",
+   "en": "When I saw one of them, I froze.{waitline}{speed:03}Th-That face...{speed:7F}{waitline}Buried in one corner of the wall was a face I recognized.{page}",
    "status": "done",
    "notes": ""
   },
@@ -507,7 +507,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…聡{keep:01}さん{keep:01}は、{speed:03}{delay}{speed:7F}{nl}巫女である私の世話をするため{keep:01}に、{speed:03}{delay}{speed:7F}{nl}この木が{keep:01}選んだ{pair}『{indent}{keep:01}夫』{unindent}という存{keep:01}在。{waitline}{pair}『{indent}{keep:01}夫』{unindent}{keep:01}も、{speed:03}{delay}{speed:7F}また供物の一{keep:01}部。{speed:05}{delay}{speed:7F}{nl}次の{pair}『{indent}{keep:01}夫』{unindent}が選ばれると同時{keep:01}に、{speed:03}{delay}{speed:7F}{nl}その生命{keep:01}を、{speed:03}{delay}{speed:7F}{nl}この木に捧げなければならな{keep:01}い。{waitline}１０００年の昔から変わることな{keep:01}き、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}巫{keep:01}女』{unindent}と{pair}『{indent}{keep:01}夫』{unindent}{keep:01}の、{speed:03}{delay}{speed:7F}{nl}それぞれの…役目……{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...Satoshi-san was the 'husband,' the one this tree chose to look after me, its shrine maiden.{waitline}The 'husband,' too, is one of the offerings. The moment the next 'husband' is chosen, he must give up his life to this tree.{waitline}The 'shrine maiden' and the 'husband'... Each has a role... and those roles have not changed in a thousand years......\"{page}",
+   "en": "Aoi Sakura{nl}\"...Satoshi-san was the 'husband,' the one this tree chose to look after me, its shrine maiden.{waitline}The 'husband,' too, is one of the offerings. The moment the next 'husband' is chosen, he must give up his life to this tree.{waitline}The 'shrine maiden' and the 'husband'... Each has a role... and those roles have not changed in a thousand years...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -537,7 +537,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}１０００年前の…あの{keep:01}時、{speed:03}{delay}{speed:7F}{nl}私{keep:01}は、{speed:03}{delay}{speed:7F}死ぬ運命にありまし{keep:01}た。{waitline}………です{keep:01}が、{speed:03}{delay}{speed:7F}{nl}死の間際に恋人と{keep:01}誓った約束{keep:01}を、{speed:03}{delay}{speed:7F}{nl}どうしても守らなければ……という{nl}強い念が残りまし{keep:01}た。{waitline}その念{keep:01}は、{speed:03}{delay}{speed:7F}すぐに願いとな{keep:01}り、{speed:03}{delay}{speed:7F}{nl}その願い{keep:01}を、{speed:03}{delay}{speed:7F}{nl}迷いの森の主であ{keep:01}る、{speed:03}{delay}{speed:7F}桜の古木{keep:01}が、{speed:03}{delay}{speed:7F}{nl}聞き入れたので{keep:01}す」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"That day... a thousand years ago, I was fated to die.{waitline}......But one powerful thought remained in me: that whatever happened, I had to keep the promise I made to my beloved on the verge of death.{waitline}That thought soon became a wish, and the ancient cherry tree, the master of the Forest of the Lost, granted it.\"{page}",
+   "en": "Aoi Sakura{nl}\"That day... a thousand years ago, I was fated to die.{waitline}...But one powerful thought remained in me: that whatever happened, I had to keep the promise I made to my beloved on the verge of death.{waitline}That thought soon became a wish, and the ancient cherry tree, the master of the Forest of the Lost, granted it.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -552,7 +552,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}約束{keep:01}…？{speed:05}{delay}{speed:7F}{nl}その約束を守るためだけ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}ず{keep:01}うっと……{keep:01}…。{waitline}{keep:01}そんなに大切な約束{keep:01}だった{nl}のですか{keep:02}…？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"A promise...? All this time, just to keep that promise......{waitline}Was it really such an important promise...?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"A promise...? All this time, just to keep that promise...{waitline}Was it really such an important promise...?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -567,7 +567,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}ええ…とても……{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"Yes... Very......\"{page}",
+   "en": "Aoi Sakura{nl}\"Yes... Very...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -597,7 +597,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "女{nl}{pair}「{indent}{keep:01}ま、{speed:03}{delay}{speed:7F}まさ…つね様…{keep:01}…、{speed:03}{delay}{speed:7F}{nl}我は……あなた様を………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}ずっと…お待ちしています……{keep:01}…。{waitline}この地{keep:01}で、{speed:03}{delay}{speed:7F}あなた様を{keep:01}ずっと…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}あなた{keep:01}に、{speed:03}{delay}{speed:7F}再び会える時まで…{keep:01}…」{unindent}{page}",
-   "en": "Woman{nl}\"M-Masa...tsune-sama... I... for you...... I shall be waiting, always.........{waitline}In this place, always, for you...... Until the time when I may meet you again......\"{page}",
+   "en": "Woman{nl}\"M-Masa...tsune-sama... I... for you... I shall be waiting, always...{waitline}In this place, always, for you... Until the time when I may meet you again...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -672,7 +672,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}佐倉　葵{nl}{pair}「{indent}……私{keep:01}は、{speed:03}{delay}{speed:7F}わがままな女で{keep:01}す。{waitline}自分の望みを叶えるためだけ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}他の者の生命を踏みにじ{keep:01}り、{speed:03}{delay}{speed:7F}{nl}その者達の流した血の上{keep:01}に、{speed:03}{delay}{speed:7F}{nl}生きておりまし{keep:01}た。{waitline}……{keep:01}こんな私で{keep:01}も、{speed:03}{delay}{speed:7F}あなた{keep:01}は、{speed:03}{delay}{speed:7F}{nl}嫌わずにいてくださいます{keep:02}か？」{unindent}",
-   "en": "{clear}Aoi Sakura{nl}\"......I am a selfish woman.{waitline}Only to grant my own wish, I trampled on the lives of others, and I have lived upon the blood they shed.{waitline}...Even so, can you look upon me without hatred?\"",
+   "en": "{clear}Aoi Sakura{nl}\"...I am a selfish woman.{waitline}Only to grant my own wish, I trampled on the lives of others, and I have lived upon the blood they shed.{waitline}...Even so, can you look upon me without hatred?\"",
    "status": "done",
    "notes": ""
   },
@@ -717,7 +717,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{family:00}　{given:00}{nl}{pair}「{indent}……………{keep:01}…」{unindent}{page}",
-   "en": "{clear}{given:00} {family:00}{nl}\"................\"{page}",
+   "en": "{clear}{given:00} {family:00}{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -732,7 +732,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "葵{keep:01}さんの言葉{keep:01}に、{speed:03}{delay}{speed:7F}俺は{keep:01}黙ってうなずい{keep:01}た。{waitline}……ようや{keep:01}く、{speed:03}{delay}{speed:7F}わ{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さんの…あの青白い顔{keep:01}と、{speed:03}{delay}{speed:7F}{nl}小刻みに震える身体…{keep:01}…。{waitline}葵{keep:01}さんは{color:06}{pair}『{indent}愛する者を失うこ{keep:01}と』{unindent}{color:7F}{keep:01}を、{speed:03}{delay}{speed:7F}{nl}恐れてい{keep:01}たんだ……{keep:01}…。{page}",
-   "en": "I answered Aoi-san's words with a silent nod.{waitline}...At last, I understood. That pale face of hers... that faint trembling in her body......{waitline}What Aoi-san feared was {color:06}'losing the one she loved'{color:7F}......{page}",
+   "en": "I answered Aoi-san's words with a silent nod.{waitline}...At last, I understood. That pale face of hers... that faint trembling in her body...{waitline}What Aoi-san feared was {color:06}'losing the one she loved'{color:7F}...{page}",
    "status": "done",
    "notes": ""
   },
@@ -747,7 +747,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}うれしい…私…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}これ{keep:01}で、{speed:03}{delay}{speed:7F}ようやく………{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"I am so happy... I... Now, at long last......\"{page}",
+   "en": "Aoi Sakura{nl}\"I am so happy... I... Now, at long last...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -852,7 +852,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…………い{keep:01}いんで{keep:01}す。{waitline}私は…自分{keep:01}が、{speed:03}{delay}{speed:7F}{nl}どれだけの罪を犯した{keep:01}か、{speed:03}{delay}{speed:7F}{nl}わ{keep:01}かっています{keep:01}…。{waitline}…ただ…それで{keep:01}も、{speed:03}{delay}{speed:7F}{nl}あなた{keep:01}に、{speed:03}{delay}{speed:7F}そう言われるの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}身を切られるよりも辛いです{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......It is all right.{waitline}I... know how terrible are the sins that I have committed...{waitline}...But... even so, to hear you say that hurts me more than being cut to pieces...\"{page}",
+   "en": "Aoi Sakura{nl}\"...It is all right.{waitline}I... know how terrible are the sins that I have committed...{waitline}...But... even so, to hear you say that hurts me more than being cut to pieces...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -867,7 +867,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵{keep:01}さん……………{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Aoi-san............\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Aoi-san...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1032,7 +1032,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…………{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...............\"{page}",
+   "en": "Aoi Sakura{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1137,7 +1137,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そう{keep:01}だったの{keep:01}か。{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さん…{nl}最初から人の命を犠牲にし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}生きるつもり{keep:01}だったわけでは{nl}な{keep:01}かっ{keep:01}たん{keep:01}だ。{waitline}…それなの{keep:01}に、{speed:03}{delay}{speed:7F}俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}葵{keep:01}さんに酷いことを…{keep:01}…。{page}",
-   "en": "...So that was it. Aoi-san... She'd never meant to live by sacrificing human lives, not at the start.{waitline}...And yet I'd said such cruel things to her......{page}",
+   "en": "...So that was it. Aoi-san... She'd never meant to live by sacrificing human lives, not at the start.{waitline}...And yet I'd said such cruel things to her...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1197,7 +1197,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……{keep:01}あっ…………{keep:02}…んん{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...Ah......... Nngh...\"{page}",
+   "en": "Aoi Sakura{nl}\"...Ah... Nngh...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1257,7 +1257,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "しか{keep:01}し、{speed:03}{delay}{speed:7F}俺は彼女の身体に{nl}触れることさえ出来ず{keep:01}に、{speed:03}{delay}{speed:7F}{nl}根にからめ取られてし{keep:01}まっ{keep:01}た。{waitline}もう…どうすることもできないの{keep:01}か{interrobang}{speed:05}{delay}{speed:7F}{nl}………葵{keep:03}さん！！{page}",
-   "en": "But before I could so much as touch her, the roots had me tangled fast.{waitline}Was there really... nothing more I could do!? ......Aoi-san!!{page}",
+   "en": "But before I could so much as touch her, the roots had me tangled fast.{waitline}Was there really... nothing more I could do!? ...Aoi-san!!{page}",
    "status": "done",
    "notes": ""
   },
@@ -1287,7 +1287,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}違う…あれは…あれは………{nl}…………俺の誤解{keep:01}だっ{keep:01}たん{keep:03}だ！！」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"No... That was... That was...... I had it all wrong!!\"{page}",
+   "en": "{given:00} {family:00}{nl}\"No... That was... That was... I had it all wrong!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1302,7 +1302,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…{family:00}……さ{keep:01}…ん…{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...{family:00}... sa...n......\"{page}",
+   "en": "Aoi Sakura{nl}\"...{family:00}... sa...n...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1362,7 +1362,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………ぐ…ぐ{keep:01}ぐっ…{nl}……………………………………………{page}……と……とれ…た…………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}…今{keep:01}だ！{page}",
-   "en": "......Ngh... Nnngh...{nl}...............................................{page}...I'm... I'm... loose............{nl}...Now!{page}",
+   "en": "...Ngh... Nnngh...{nl}...{page}...I'm... I'm... loose...{nl}...Now!{page}",
    "status": "done",
    "notes": ""
   },
@@ -1542,7 +1542,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺達の背後で柱が倒{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}天井が崩れ落ち{keep:01}た。{page}",
-   "en": "Behind us a pillar toppled, and the ceiling came crashing down.{page}",
+   "en": "A pillar toppled behind us, and the ceiling came crashing down.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1557,7 +1557,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "急げ{keep:01}…！{speed:05}{delay}{speed:7F}　急{keep:01}ぐんだ…{keep:02}…！！{nl}このままで{keep:01}は、{speed:03}{delay}{speed:7F}{nl}炎に巻かれて焼け死ぬ{keep:01}か、{speed:03}{delay}{speed:7F}{nl}瓦礫に潰されて圧死してしまう{keep:02}…！！{page}火の粉を払い{keep:01}…、{speed:03}{delay}{speed:7F}{wait}柱を避け{keep:01}…、{waitline}とにかく俺は{keep:01}走った…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}葵{keep:01}さんを腕に抱いて……{keep:01}…。{page}",
-   "en": "Hurry...! I had to hurry...!! At this rate, we'd either be swallowed by the flames and burn to death, or be crushed to death under the rubble...!!{page}Brushing off the sparks...{wait} dodging the pillars...{waitline}I just ran and ran... With Aoi-san in my arms......{page}",
+   "en": "Hurry...! I had to hurry...!! At this rate, we'd either be swallowed by the flames and burn to death, or be crushed to death under the rubble...!!{page}Brushing off the sparks...{wait} dodging the pillars...{waitline}I just ran and ran... With Aoi-san in my arms...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1587,7 +1587,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}葵{keep:01}さん………{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Aoi-san.........\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Aoi-san...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1617,7 +1617,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}{family:00}さ{keep:02}…ん？{speed:05}{delay}{speed:7F}{nl}ここは………{keep:02}…？」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"{family:00}-sa...n? Where... am I......?\"{page}",
+   "en": "Aoi Sakura{nl}\"{family:00}-sa...n? Where... am I...?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1647,7 +1647,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}館の……そ…と{keep:01}…？{speed:05}{delay}{speed:7F}{nl}それでは…それでは……{nl}……館は……も…う…{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"Out...side... the mansion...? Then... Then that means...... ...the mansion... is al...ready......\"{page}",
+   "en": "Aoi Sakura{nl}\"Out...side... the mansion...? Then... Then that means... ...the mansion... is al...ready...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1692,7 +1692,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……………葵{keep:03}さん？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......Aoi-san?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Aoi-san?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1707,7 +1707,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}…………せ{keep:01}…っ……か…く…{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......When... at...... la...st......\"{page}",
+   "en": "Aoi Sakura{nl}\"...When... at... la...st...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1752,7 +1752,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……その瞬{keep:01}間！{page}",
-   "en": "......And in that instant!{page}",
+   "en": "...And in that instant!{page}",
    "status": "done",
    "notes": ""
   },
@@ -1827,7 +1827,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "夜が明けた時に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}館は{keep:01}すっかり燃え尽きてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}赤々と燃え上{keep:01}がっていた炎は身を隠し{nl}今{keep:01}は、{speed:03}{delay}{speed:7F}所々で白煙がくす{keep:01}ぶってい{keep:01}る。{page}…結{keep:01}局、{speed:03}{delay}{speed:7F}{nl}あの炎の中から無事に脱出できたのは{nl}俺だけ{keep:01}だったのだ…{keep:01}…。{page}",
-   "en": "By the time dawn broke, the mansion had burned completely to the ground. The flames that had blazed so red were gone, and now only wisps of white smoke rose here and there.{page}...In the end, I was the only one who survived that fire......{page}",
+   "en": "By the time dawn broke, the mansion had burned completely to the ground. The flames that had blazed so red were gone, and now only wisps of white smoke rose here and there.{page}...In the end, I was the only one who survived that fire...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1842,7 +1842,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…葵{keep:01}さん……{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"...Aoi-san......\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Aoi-san...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1872,7 +1872,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "………ぐ…ぐ{keep:01}ぐっ…{nl}…………………………{nl}……ダ……ダメ…だ…………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}固く絡みついてい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}解くことができな{keep:01}い。{page}",
-   "en": "......Ngh... Nnngh...{nl}...........................{nl}...It's... It's no... good............ They were wound so tightly around me that I couldn't work them loose.{page}",
+   "en": "...Ngh... Nnngh...{nl}...{nl}...It's... It's no... good... They were wound so tightly around me that I couldn't work them loose.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1887,7 +1887,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……舞子……さ…{keep:01}…ん……{nl}…ダ………メ…{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"...Maiko...... sa...n...... ...You... mustn't......\"{page}",
+   "en": "Aoi Sakura{nl}\"...Maiko... sa...n... ...You... mustn't...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1947,7 +1947,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…く…………く…{keep:01}そっ……{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"...Da......... Damn... it......\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Da... Damn... it...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1962,7 +1962,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…何か…何{keep:01}か、{speed:03}{delay}{speed:7F}{nl}この根をどうにかする{nl}方法はないの{keep:01}か{interrobang}{page}その{keep:01}時、{speed:03}{delay}{speed:7F}{nl}俺はポ{keep:01}ケットの膨らみに気がつい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}…一条のライ{keep:02}ター！{speed:05}{delay}{speed:7F}{nl}これをつかえ{keep:02}ば！！{page}俺は根の力と戦いなが{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}必死に手を動かし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}あと…あと少し{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……あと………………………届い{keep:02}た！！{page}",
-   "en": "...Wasn't there something... anything I could do about these roots!?{page}That was when I noticed the bulge in my pocket. ...Ichijo's lighter! If I used that!!{page}I fought against the strength of the roots, desperately working my hand. Just... Just a little more... ...Just............... Got it!!{page}",
+   "en": "...Wasn't there something... anything I could do about these roots!?{page}That was when I noticed the bulge in my pocket. ...Ichijo's lighter! If I used that!!{page}I fought against the strength of the roots, desperately working my hand. Just... Just a little more... ...Just... Got it!!{page}",
    "status": "done",
    "notes": ""
   },
@@ -2007,7 +2007,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}館が…あたしの館が{keep:01}…。{speed:05}{delay}{speed:7F}{nl}……{keep:01}せっか{keep:01}く、{speed:03}{delay}{speed:7F}{nl}願いがか{keep:01}なったと{keep:01}思ったの{keep:01}に！{waitline}{keep:01}ずっ{keep:01}と、{speed:03}{delay}{speed:7F}若くてきれいなままで……{nl}{keep:02}ショーゴと一緒に…暮らせ{keep:01}るって…{nl}{keep:01}思ったのに…………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}い、{speed:03}{delay}{speed:7F}いや{keep:01}あぁ{keep:01}あぁ{keep:04}～っ！！」{unindent}{page}",
-   "en": "Maiko Ueda{nl}\"The mansion... My mansion... ...And I thought my wish had finally come true!{waitline}I thought I'd get to stay young and pretty forever...... and live together... with Shogo............ N-Noooooooo!!\"{page}",
+   "en": "Maiko Ueda{nl}\"The mansion... My mansion... ...And I thought my wish had finally come true!{waitline}I thought I'd get to stay young and pretty forever... and live together... with Shogo... N-Noooooooo!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2082,7 +2082,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ホールに出る{keep:01}と、{speed:03}{delay}{speed:7F}{nl}そこは火の海と化してい{keep:01}た。{page}幸い……玄関の扉まで{keep:01}は、{speed:03}{delay}{speed:7F}{nl}そう遠い距離{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}走り抜けれ{keep:01}ば、{speed:03}{delay}{speed:7F}助か{keep:01}る！{page}……そう{keep:01}思った瞬{keep:01}間！{page}",
-   "en": "When I came out into the hall, it had already become a sea of fire.{page}Luckily... it wasn't all that far to the front door. If I ran straight through, I'd be safe!{page}......But just as I thought that...!{page}",
+   "en": "When I came out into the hall, it had already become a sea of fire.{page}Luckily... it wasn't all that far to the front door. If I ran straight through, I'd be safe!{page}...But just as I thought that...!{page}",
    "status": "done",
    "notes": ""
   },
@@ -2097,7 +2097,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺達の背後で柱が倒{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}天井が崩れ落ち{keep:01}た。{page}",
-   "en": "Behind us a pillar toppled, and the ceiling came crashing down.{page}",
+   "en": "A pillar toppled behind me, and the ceiling came crashing down.{page}",
    "status": "done",
    "notes": ""
   },
@@ -2127,7 +2127,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "気がついた{keep:01}時、{speed:03}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}館の外にい{keep:01}た。{page}……そし{keep:01}て、{page}",
-   "en": "When I came to my senses, I was outside the mansion.{page}......And then...{page}",
+   "en": "When I came to my senses, I was outside the mansion.{page}...And then...{page}",
    "status": "done",
    "notes": ""
   },
@@ -2172,7 +2172,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………数日後……………{page}",
-   "en": "............A few days later............{page}",
+   "en": "...A few days later...{page}",
    "status": "done",
    "notes": ""
   },

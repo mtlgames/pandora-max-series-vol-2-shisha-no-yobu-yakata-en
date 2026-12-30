@@ -192,7 +192,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……そう………そう…だ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}…………ようやく……{keep:01}…」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"...Yes... Yes... that is it...{nl}......At last...\"{page}",
+   "en": "Shogo Ichijo{nl}\"...Yes... Yes... that is it...{nl}...At last...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -567,7 +567,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}………………………{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\".........\"{page}",
+   "en": "Aoi Sakura{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -702,7 +702,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}……………{keep:01}…」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"......\"{page}",
+   "en": "Shogo Ichijo{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -822,7 +822,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "植田　舞子{nl}{pair}「{indent}……………そう{keep:01}…」{unindent}{page}",
-   "en": "Maiko Ueda{nl}\"......I see...\"{page}",
+   "en": "Maiko Ueda{nl}\"...I see...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1077,7 +1077,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………{keep:04}…！！！！{nl}縦横無尽に伸びる根{keep:01}が、{speed:03}{delay}{speed:7F}{nl}鞭のようにしな{keep:01}る！{page}…このままではまず{keep:01}い。{speed:05}{delay}{speed:7F}{nl}館の中にいる限{keep:01}り、{speed:03}{delay}{speed:7F}俺達の方が不利{keep:01}だ！{waitline}…外へ……{keep:01}…。{speed:05}{delay}{speed:7F}{nl}何とかし{keep:01}て、{speed:03}{delay}{speed:7F}外へ脱出しなければ{keep:01}…。{page}",
-   "en": "......!!!! The roots shot out in every direction, cracking like whips!{page}...This was bad. As long as we were inside the mansion, we were at a disadvantage!{waitline}...Outside... Somehow, we had to get outside...{page}",
+   "en": "...!!!! The roots shot out in every direction, cracking like whips!{page}...This was bad. As long as we were inside the mansion, we were at a disadvantage!{waitline}...Outside... Somehow, we had to get outside...{page}",
    "status": "done",
    "notes": ""
   },
@@ -1242,7 +1242,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}…………わ{keep:01}かっ{keep:01}た、{speed:03}{delay}{speed:7F}{nl}火があればい{keep:01}いんだ{keep:01}な」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"......All right. We just need fire, yeah?\"{page}",
+   "en": "Shogo Ichijo{nl}\"...All right. We just need fire, yeah?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1302,7 +1302,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}………………………{keep:01}…」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"............\"{page}",
+   "en": "Shogo Ichijo{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1632,7 +1632,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……………葵{keep:04}さん！！」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......Aoi-san!!\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Aoi-san!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1662,7 +1662,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺達の背後で柱が倒{keep:01}れ、{speed:03}{delay}{speed:7F}{nl}天井が崩れ落ち{keep:01}た。{page}",
-   "en": "Behind us a pillar toppled, and the ceiling came crashing down.{page}",
+   "en": "A pillar toppled behind us, and the ceiling came crashing down.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1797,7 +1797,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}………俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}全部{keep:01}知っていて火をつけ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}が、{speed:03}{delay}{speed:7F}マイを殺し{keep:01}たんだ…{keep:01}…」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"......I lit that fire knowin' everything. I killed Mai...\"{page}",
+   "en": "Shogo Ichijo{nl}\"...I lit that fire knowin' everything. I killed Mai...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1812,7 +1812,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…………一条…{keep:01}…」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......Ichijo...\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Ichijo...\"{page}",
    "status": "done",
    "notes": ""
   },

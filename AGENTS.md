@@ -6,6 +6,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`  -> `build/shisha_en.bin` + `.cue` (identity by default, add `--marker` for Phase 5, see `docs/re/marker.md`)
 - Width:    `python -X utf8 tools/marker_check.py` (rebuild, extract, cold boots, width probes and boxes)
 - Check:    `python -X utf8 tools/check.py`  (every test module in `tests/`, in parallel; the pre-commit hook runs this)
+- Script:   `python -X utf8 tools/translate_check.py` (phase 6 gate: script lint + story verdicts + graphics); `tools/batches.py lint|fix FILE`, `tools/story_review.py` (Codex, changed chapters only)
+- Graphics: `python -X utf8 tools/gfx.py make GROUP`, then `check [GROUP]` (specs `gfx/<group>.json`, wording `docs/gfx-text.md`)
 - Extract:  `python -X utf8 tools/extract.py --audit work/re/data.jsonl` (fills missing script files only; see `docs/re/text.md`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/shisha_en.cue --out work/qa/smoke --frames 2600 --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/shisha_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --debugger --resume --sav-cases "work/saves/*.mcd" --sav-route "1000 -;6 start;120 -;6 start;900 -;6 down;40 -;6 circle;360 -;6 circle;360 -;6 up;30 -;6 circle;240 -;6 circle;800 -;6 circle;600 -" --sav-flag 0x80075970=00`

@@ -988,7 +988,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…………おまじない{keep:01}よ」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"......It's a charm.\"{page}",
+   "en": "Misa Kanda{nl}\"...It's a charm.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1393,7 +1393,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……………神田{keep:04}さん！！」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......Kanda-san!!\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Kanda-san!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1423,7 +1423,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………{keep:04}…！！！！{nl}根が大きくう{keep:01}ねっ{keep:01}た。{page}",
-   "en": "......!!!! The roots gave a great heave.{page}",
+   "en": "...!!!! The roots gave a great heave.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1648,7 +1648,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………ウグ{keep:02}グッ！{speed:05}{delay}{speed:7F}{nl}{keep:01}なんて力だ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}こ、{speed:03}{delay}{speed:7F}これ{keep:01}が、{speed:03}{delay}{speed:7F}あの…老人の{nl}力なの{keep:01}か？{page}",
-   "en": "......Nngh! What incredible strength... Th-This was... that old man's strength?{page}",
+   "en": "...Nngh! What incredible strength... Th-This was... that old man's strength?{page}",
    "status": "done",
    "notes": ""
   },
@@ -1708,7 +1708,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{xy16:32005000}{font:01}{keep:01}さぁ………{keep:01}…！{page}{font:00}",
-   "en": "{xy16:32005000}{font:01}Come......!{page}{font:00}",
+   "en": "{xy16:32005000}{font:01}Come...!{page}{font:00}",
    "status": "done",
    "notes": ""
   },
@@ -1843,7 +1843,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}…神田{keep:02}さん！{speed:05}{delay}{speed:7F}{nl}…………神田{keep:04}さん！！」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"...Kanda-san! ......Kanda-san!!\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Kanda-san! ...Kanda-san!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2308,7 +2308,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}……………神田{keep:04}さん！！」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"......Kanda-san!!\"{page}",
+   "en": "{given:00} {family:00}{nl}\"...Kanda-san!!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2383,7 +2383,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}うふふふふふ{keep:01}…。{speed:05}{delay}{speed:7F}{nl}私…{keep:01}今、{speed:03}{delay}{speed:7F}幸せ{keep:01}よ。{waitline}{keep:01}だって……私………{nl}…直樹{keep:01}さんに……抱かれ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}い{keep:01}るんですもの……{keep:01}…。{waitline}一緒に生きること{keep:01}は、{speed:03}{delay}{speed:7F}{nl}……できな{keep:01}かったけ{keep:01}ど、{speed:03}{delay}{speed:7F}{nl}これから{keep:01}は、{speed:03}{delay}{speed:7F}ず{keep:01}うっと一緒なの{keep:01}よ。{speed:05}{delay}{speed:7F}{nl}私たち………{keep:01}…」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"Heeheeheehee... I'm... happy now.{waitline}Because... I'm... being held... in Naoki-san's... arms...{waitline}We couldn't... live together, but from now on, we'll be together for always. The two of us......\"{page}",
+   "en": "Misa Kanda{nl}\"Heeheeheehee... I'm... happy now.{waitline}Because... I'm... being held... in Naoki-san's... arms...{waitline}We couldn't... live together, but from now on, we'll be together for always. The two of us...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2443,7 +2443,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}……………………………………………{page}根の中の空間は暗くて…暖か{keep:01}かっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}ちょう{keep:01}ど、{speed:03}{delay}{speed:7F}そう…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}母親の胎内のよう{keep:01}に、{speed:03}{delay}{speed:7F}{nl}不思議と落ち着くことができ{keep:01}た。{page}それに…ここにいれ{keep:01}ば、{speed:03}{delay}{speed:7F}寂しくな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}ここに{keep:01}は、{speed:03}{delay}{speed:7F}{keep:01}みんながいるから{keep:01}…。{speed:05}{delay}{speed:7F}{nl}神田{keep:01}さん{keep:01}や、{speed:03}{delay}{speed:7F}遠藤{keep:01}さん{keep:01}…。{speed:05}{delay}{speed:7F}{nl}一条{keep:01}と、{speed:03}{delay}{speed:7F}植田{keep:01}さん…{nl}緒方{keep:01}さん{keep:01}も、{speed:03}{delay}{speed:7F}可奈{keep:02}ちゃんもいる{keep:01}…。{speed:05}{delay}{speed:7F}{nl}{keep:01}もっと…{keep:01}もっと…たく{keep:01}さんの人達も{keep:01}…。{page}ふと…俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}柔らかいものに触れたのを感じ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}それは俺を包み込{keep:01}み、{speed:03}{delay}{speed:7F}{nl}眠りの底へと引き{keep:01}込んでい{keep:01}く。{speed:05}{delay}{speed:7F}{nl}…何{keep:01}だ？{speed:05}{delay}{speed:7F}　俺を抱いているのは…{keep:01}…。{page}",
-   "en": "............{page}............{page}............{page}It was dark inside the roots... and warm. Yes, it was just like... being in my mother's womb. Strangely, I felt at peace.{page}And... as long as I was here, I wouldn't be lonely. Everyone was here, after all... Kanda-san, and Endo-san... Ichijo, and Ueda-san... Ogata-san was here, and Kana-chan too... And more... so many... many more people...{page}Then... I felt myself touch something soft. It enfolded me and drew me down into the depths of sleep. ...What was it? What was holding me...?{page}",
+   "en": "...{page}...{page}...{page}It was dark inside the roots... and warm. Yes, it was just like... being in my mother's womb. Strangely, I felt at peace.{page}And... as long as I was here, I wouldn't be lonely. Everyone was here, after all... Kanda-san, and Endo-san... Ichijo, and Ueda-san... Ogata-san was here, and Kana-chan too... And more... so many... many more people...{page}Then... I felt myself touch something soft. It enfolded me and drew me down into the depths of sleep. ...What was it? What was holding me...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -2698,7 +2698,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}………………{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"............\"{page}",
+   "en": "Aoi Sakura{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2878,7 +2878,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}……………見ないでくださ{keep:02}い！」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"......Please, do not look at me!\"{page}",
+   "en": "Aoi Sakura{nl}\"...Please, do not look at me!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3208,7 +3208,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}あり…が…と…う……{keep:01}…」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"Thank... you......\"{page}",
+   "en": "Aoi Sakura{nl}\"Thank... you...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -3253,7 +3253,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{xy16:32005000}{spacing:04}{font:01}{speed:03}……おいで………{keep:01}…。{speed:7F}{page}{font:00}",
-   "en": "{xy16:32005000}{spacing:04}{font:01}{speed:03}...Come to me......{speed:7F}{page}{font:00}",
+   "en": "{xy16:32005000}{spacing:04}{font:01}{speed:03}...Come to me...{speed:7F}{page}{font:00}",
    "status": "done",
    "notes": ""
   },

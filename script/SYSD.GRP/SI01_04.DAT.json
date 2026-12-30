@@ -903,7 +903,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "何者かが力を込め{keep:01}る。{speed:05}{delay}{speed:7F}{nl}…こいつは{speed:03}…{speed:7F}何を…{nl}…何を…{keep:01}言っ{speed:03}て…る{keep:01}…{speed:7F}んだ{keep:01}…？{speed:05}{delay}{speed:7F}{nl}…誰が{speed:03}……{nl}……違{keep:01}う{speed:7F}って…{keep:01}…？{speed:05}{delay}{speed:7F}{nl}…{speed:03}俺は……知らない……{speed:7F}{nl}だめ{speed:03}だ…俺はこのまま…{nl}…死ぬの…か{keep:01}…？{page}",
-   "en": "Whoever it was pulled harder.{nl}...What {speed:03}...{speed:7F} is this...{nl}...What are you... {speed:03}talk... ing...{speed:7F} about...?{nl}...Who {speed:03}......{nl}......wasn't{speed:7F} supposed to be...?{nl}...{speed:03}I... don't know......{speed:7F}{nl}It's no {speed:03}use... Is this how I...{nl}...die...?{page}",
+   "en": "Whoever it was pulled harder.{nl}...What {speed:03}...{speed:7F} is this...{nl}...What are you... {speed:03}talk... ing...{speed:7F} about...?{nl}...Who {speed:03}...{nl}...wasn't{speed:7F} supposed to be...?{nl}...{speed:03}I... don't know...{speed:7F}{nl}It's no {speed:03}use... Is this how I...{nl}...die...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -933,7 +933,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}おまち…て…おり…し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……………さ…ま{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"I have been... waiting... for you...{nl}............sama...\"{page}",
+   "en": "???{nl}\"I have been... waiting... for you...{nl}...sama...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -948,7 +948,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………{keep:01}様？{speed:05}{delay}{speed:7F}{nl}俺のことなのか{keep:01}…？{speed:05}{delay}{speed:7F}{nl}…{keep:01}待って{keep:01}たっ{keep:01}て？{speed:05}{delay}{speed:7F}　俺を{keep:01}…？{page}",
-   "en": "......sama?{nl}Did she mean me...?{nl}...She'd been waiting? For me...?{page}",
+   "en": "...sama?{nl}Did she mean me...?{nl}...She'd been waiting? For me...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -963,7 +963,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…あ…申し訳ありま{keep:01}せん{keep:01}…。{speed:05}{delay}{speed:7F}{nl}私…夢を見ていたようです{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}あなたは……{keep:02}…？」{unindent}{page}",
-   "en": "???{nl}\"...Oh... Please forgive me. I... I must have been dreaming.{nl}And you are.........?\"{page}",
+   "en": "???{nl}\"...Oh... Please forgive me. I... I must have been dreaming.{nl}And you are...?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1068,7 +1068,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺は彼女の柔らかそうな唇に{nl}{keep:01}そっと自分の唇を近づけ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}………{waitline}だめ{keep:01}だ、{speed:03}{delay}{speed:7F}{keep:01}そんなことできな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}俺は彼女の可愛らしいおでこ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}優しくキスをし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}たったそれだけのことなの{keep:01}に、{speed:03}{delay}{speed:7F}{nl}心臓が破裂しそう{keep:01}だ。{page}…起きな{keep:01}い。{page}",
-   "en": "I slowly brought my lips toward hers. They looked so soft.{nl}.........{waitline}No. I couldn't do a thing like that.{nl}Instead I placed a gentle kiss on her pretty forehead. That was all I did, and yet my heart felt ready to burst.{page}...She didn't wake up.{page}",
+   "en": "I slowly brought my lips toward hers. They looked so soft.{nl}...{waitline}No. I couldn't do a thing like that.{nl}Instead I placed a gentle kiss on her pretty forehead. That was all I did, and yet my heart felt ready to burst.{page}...She didn't wake up.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1098,7 +1098,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "優し{keep:01}く、{speed:03}{delay}{speed:7F}かわいらしい{keep:01}声。{speed:05}{delay}{speed:7F}{nl}俺を暖かく{nl}{keep:01}包んでくれるぬくもり…{page}………{waitline}彼女は突{keep:01}然、{speed:03}{delay}{speed:7F}{nl}{keep:01}パッチリと目を開けてこう{keep:01}言っ{keep:01}た。{page}",
-   "en": "A sweet, gentle voice. A warmth that would wrap itself around me...{page}.........{waitline}All of a sudden, her eyes snapped open, and she spoke.{page}",
+   "en": "A sweet, gentle voice. A warmth that would wrap itself around me...{page}...{waitline}All of a sudden, her eyes snapped open, and she spoke.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1113,7 +1113,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}お待ちして…おりまし{keep:01}た。{speed:05}{delay}{speed:7F}{nl}……………さ…ま{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"I have been... waiting for you...{nl}............sama...\"{page}",
+   "en": "???{nl}\"I have been... waiting for you...{nl}...sama...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1128,7 +1128,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…俺が想像していたのと{nl}{keep:01}まったく同じ声{keep:01}だっ{keep:01}た。{page}それ{keep:01}に、{speed:03}{delay}{speed:7F}{nl}……………{keep:01}様？{speed:05}{delay}{speed:7F}{nl}俺のことなのか{keep:01}…？{speed:05}{delay}{speed:7F}{nl}…{keep:01}待って{keep:01}たっ{keep:01}て？{speed:05}{delay}{speed:7F}　俺を{keep:01}…？{page}",
-   "en": "...It was exactly the voice I had imagined.{page}And besides...{nl}......sama?{nl}Did she mean me...?{nl}...She'd been waiting? For me...?{page}",
+   "en": "...It was exactly the voice I had imagined.{page}And besides...{nl}...sama?{nl}Did she mean me...?{nl}...She'd been waiting? For me...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -1143,7 +1143,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}…あ…申し訳ありま{keep:01}せん{keep:01}…。{speed:05}{delay}{speed:7F}{nl}私…夢を見ていたようです{keep:01}わ。{speed:05}{delay}{speed:7F}{nl}あなたは……{keep:02}…？」{unindent}{page}",
-   "en": "???{nl}\"...Oh... Please forgive me. I... I must have been dreaming.{nl}And you are.........?\"{page}",
+   "en": "???{nl}\"...Oh... Please forgive me. I... I must have been dreaming.{nl}And you are...?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1233,7 +1233,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "？？？{nl}{pair}「{indent}私は…{keep:01}…」{unindent}{page}",
-   "en": "???{nl}\"I am......\"{page}",
+   "en": "???{nl}\"I am...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1293,7 +1293,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉老人{keep:01}は、{speed:03}{delay}{speed:7F}{nl}ソ{keep:02}ファーに腰を下ろしたままの少女{keep:01}に、{speed:03}{delay}{speed:7F}{nl}骨{keep:01}張った腕を差し出し{keep:01}て、{speed:03}{delay}{speed:7F}{nl}彼女{keep:01}を、{speed:03}{delay}{speed:7F}抱き起こそうとしてい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}どうやら彼女{keep:01}は、{speed:03}{delay}{speed:7F}身体が弱いよう{keep:01}だ。{page}……しか{keep:01}し、{speed:03}{delay}{speed:7F}{nl}彼女を支えることすらままならな{keep:01}い、{speed:03}{delay}{speed:7F}{nl}自分の足元もおぼつかない老人{keep:02}じゃ、{speed:03}{delay}{speed:7F}{nl}か{keep:01}えって危険が増えるばかり{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}だめだ…もう見ていられな{keep:01}い。{page}",
-   "en": "Old Man Sakura held out a bony arm to the girl, who was still sitting on the sofa, and tried to lift her to her feet. It seemed she was in delicate health.{page}......But he could barely support her at all. An old man unsteady on his own feet was only going to make things more dangerous.{nl}It was no good... I couldn't stand by and watch any longer.{page}",
+   "en": "Old Man Sakura held out a bony arm to the girl, who was still sitting on the sofa, and tried to lift her to her feet. It seemed she was in delicate health.{page}...But he could barely support her at all. An old man unsteady on his own feet was only going to make things more dangerous.{nl}It was no good... I couldn't stand by and watch any longer.{page}",
    "status": "done",
    "notes": ""
   },
@@ -1338,7 +1338,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}は…{keep:02}…？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"Huh......?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"Huh...?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1458,7 +1458,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…………{keep:01}…」{unindent}{page}",
-   "en": "Koji Ogata{nl}\"...............\"{page}",
+   "en": "Koji Ogata{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1518,7 +1518,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}火…{speed:03}火……{speed:7F}火{keep:01}だ！{nl}",
-   "en": "Koji Ogata{nl}\"Fire... {speed:03}Fire......{speed:7F} It's fire!{nl}",
+   "en": "Koji Ogata{nl}\"Fire... {speed:03}Fire...{speed:7F} It's fire!{nl}",
    "status": "done",
    "notes": ""
   },
@@ -1608,7 +1608,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "緒方　浩二{nl}{pair}「{indent}…………{keep:01}…」{unindent}{page}",
-   "en": "Koji Ogata{nl}\"...............\"{page}",
+   "en": "Koji Ogata{nl}\"...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2928,7 +2928,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "！！！！　…あの人{keep:01}は{interrobang}{speed:05}{delay}{speed:7F}{nl}俺は自分の目を{keep:01}疑っ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}佐倉老人の隣に{keep:01}座っているの{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}さっき館の外で{keep:01}会った{nl}彼女{keep:01}じゃない{keep:01}か{interrobang}{speed:05}{delay}{speed:7F}{nl}{keep:01}そん{keep:01}な、{speed:03}{delay}{speed:7F}何で{keep:01}こんなところに{keep:01}…？{page}",
-   "en": "!!!! ...Was that...!?{nl}I couldn't believe my eyes. Sitting next to Old Man Sakura was the very woman I'd met outside the mansion earlier, wasn't it!?{nl}But why would she be here, of all places...?{page}",
+   "en": "!!!! ...Was that...!?{nl}I couldn't believe my eyes. That woman sitting next to Old Man Sakura was the one I'd met outside the mansion earlier, wasn't she!?{nl}But why would she be here, of all places...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -3048,7 +3048,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "このまま{keep:01}ベッドに横に{keep:01}なっていて{keep:01}も、{speed:03}{delay}{speed:7F}{nl}眠れそうにな{keep:01}い。{page}とりあえず俺{keep:01}は、{speed:03}{delay}{speed:7F}{nl}{keep:01}ベッドの上に起き上{keep:01}がっ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{keep:01}持ってきておいた本でも読むか{keep:01}…？{speed:05}{delay}{speed:7F}{nl}い{keep:01}や、{speed:03}{delay}{speed:7F}それより何か他の……{wait}お{keep:01}や？{speed:05}{delay}{speed:7F}{nl}{keep:01}ベッドサイドの机に何か置いてあ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}{speed:03}これは…{speed:7F}ト{keep:01}ランプ{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}誰かの忘れ物だろうか{keep:01}…？{page}",
-   "en": "Even if I stayed in bed like this, I wasn't likely to fall asleep.{page}For the time being, I sat up on the bed. Maybe I'd read the book I'd brought with me...? No, something other than that......{wait} Hm? There was something on the bedside table.{nl}{speed:03}This was...{speed:7F} a deck of cards. Had someone left it behind...?{page}",
+   "en": "Even if I stayed in bed like this, I wasn't likely to fall asleep.{page}For the time being, I sat up on the bed. Maybe I'd read the book I'd brought with me...? No, something other than that...{wait} Hm? There was something on the bedside table.{nl}{speed:03}This was...{speed:7F} a deck of cards. Had someone left it behind...?{page}",
    "status": "done",
    "notes": ""
   },
@@ -3093,7 +3093,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………{wait}少しすると{nl}うまい具合{keep:01}に、{speed:03}{delay}{speed:7F}睡魔が{keep:01}襲ってき{keep:01}た。{speed:05}{delay}{speed:7F}{nl}この調子なら…{speed:03}{keep:01}ぐっすり…眠れ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}今日…は……疲れる１日{keep:01}だった…{keep:01}…。{page}",
-   "en": "............{wait}After a little while, I finally began to feel sleepy. At this rate...{speed:03} I'd sleep... like a log......{nl}Today... had been...... an exhausting day......{page}",
+   "en": "...{wait}After a little while, I finally began to feel sleepy. At this rate...{speed:03} I'd sleep... like a log...{nl}Today... had been... an exhausting day...{page}",
    "status": "done",
    "notes": ""
   },
@@ -3123,7 +3123,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}",
-   "en": "...................................................{page}...................................................{page}",
+   "en": "...{page}...{page}",
    "status": "done",
    "notes": ""
   },
@@ -3138,7 +3138,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………………………{keep:01}なん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}どこからか…物音がする…{keep:01}…。{page}",
-   "en": "..............................What was that?{nl}From somewhere... I could hear a noise......{page}",
+   "en": "...What was that?{nl}From somewhere... I could hear a noise...{page}",
    "status": "done",
    "notes": ""
   },
@@ -3153,7 +3153,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}………{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}なんだろ{keep:01}う？{page}",
-   "en": "...................................................{page}.........What on earth could it be?{page}",
+   "en": "...{page}...What on earth could it be?{page}",
    "status": "done",
    "notes": ""
   },
@@ -3273,7 +3273,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………{wait}{keep:01}なんとか{nl}うまい具合{keep:01}に、{speed:03}{delay}{speed:7F}睡魔が{keep:01}襲ってき{keep:01}た。{speed:05}{delay}{speed:7F}{nl}この調子なら…{speed:03}{keep:01}ぐっすり…眠れ…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}今日…は……疲れる１日{keep:01}だった…{keep:01}…。{page}",
-   "en": "............{wait}At last, I could feel myself getting sleepy. At this rate...{speed:03} I'd sleep... like a log......{nl}Today... had been...... an exhausting day......{page}",
+   "en": "...{wait}At last, I could feel myself getting sleepy. At this rate...{speed:03} I'd sleep... like a log...{nl}Today... had been... an exhausting day...{page}",
    "status": "done",
    "notes": ""
   },
@@ -3303,7 +3303,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}",
-   "en": "...................................................{page}...................................................{page}",
+   "en": "...{page}...{page}",
    "status": "done",
    "notes": ""
   },
@@ -3318,7 +3318,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………………………{keep:01}なん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}どこからか…物音がする…{keep:01}…。{page}",
-   "en": "..............................What was that?{nl}From somewhere... I could hear a noise......{page}",
+   "en": "...What was that?{nl}From somewhere... I could hear a noise...{page}",
    "status": "done",
    "notes": ""
   },
@@ -3333,7 +3333,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}………{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}なんだろ{keep:01}う？{page}",
-   "en": "...................................................{page}.........What on earth could it be?{page}",
+   "en": "...{page}...What on earth could it be?{page}",
    "status": "done",
    "notes": ""
   },
@@ -3393,7 +3393,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}……………………………………………{page}",
-   "en": "...................................................{page}...................................................{page}",
+   "en": "...{page}...{page}",
    "status": "done",
    "notes": ""
   },
@@ -3408,7 +3408,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…………………………{keep:01}なん{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}どこからか…物音がする…{keep:01}…。{page}",
-   "en": "..............................What was that?{nl}From somewhere... I could hear a noise......{page}",
+   "en": "...What was that?{nl}From somewhere... I could hear a noise...{page}",
    "status": "done",
    "notes": ""
   },
@@ -3423,7 +3423,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "……………………………………………{page}………{keep:01}いった{keep:01}い、{speed:03}{delay}{speed:7F}{keep:01}なんだろ{keep:01}う？{page}",
-   "en": "...................................................{page}.........What on earth could it be?{page}",
+   "en": "...{page}...What on earth could it be?{page}",
    "status": "done",
    "notes": ""
   },

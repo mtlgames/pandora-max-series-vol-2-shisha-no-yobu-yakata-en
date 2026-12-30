@@ -428,6 +428,8 @@ def merge(new, overwrite):
     for _, _, entries in docs():  # the same Japanese elsewhere follows, unless it was given its own English
         for e in entries:
             if entry_key(e) not in new and same(e) in twins and e.get("en") in ("", None, twins[same(e)][0]):
+                if e.get("en"):  # another scene may need its own English: give that id its own row to stop this
+                    print(f"  same Japanese, also changed: {e['id']}: {e['en'][:60]!r} -> {twins[same(e)][1][:60]!r}")
                 new[entry_key(e)] = twins[same(e)][1]
     for path, doc, entries in docs():
         touched = False

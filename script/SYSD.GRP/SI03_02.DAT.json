@@ -1395,7 +1395,7 @@
    "box": "choice",
    "max": null,
    "jp": "突き飛ばす",
-   "en": "Shove him away",
+   "en": "Shove her away",
    "status": "done",
    "notes": ""
   },
@@ -1545,7 +1545,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "神田　美沙{nl}{pair}「{indent}…直樹{keep:02}さん！{speed:05}{delay}{speed:7F}　直樹{keep:02}さん{interrobang}{speed:05}{delay}{speed:7F}{nl}私はま{keep:01}た、{speed:03}{delay}{speed:7F}直樹{keep:01}さんを…{nl}殺そうとしてし{keep:01}まっ{keep:01}たんだ{keep:01}わ！{waitline}……………{nl}そうよ…直樹{keep:01}さん{keep:01}なんか{nl}{keep:01}死んでしまえばいいの{keep:03}よ！！」{unindent}{page}",
-   "en": "Misa Kanda{nl}\"...Naoki-san! Naoki-san!? I've done it again, I've tried... to kill you, Naoki-san!{waitline}...{nl}That's right... You should just die, Naoki-san!!\"{page}",
+   "en": "Misa Kanda{nl}\"...Naoki-san! Naoki-san!? I've done it again--I've tried... to kill you, Naoki-san!{waitline}...{nl}That's right... You should just die, Naoki-san!!\"{page}",
    "status": "done",
    "notes": ""
   },

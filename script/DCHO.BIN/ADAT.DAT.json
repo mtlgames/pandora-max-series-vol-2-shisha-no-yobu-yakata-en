@@ -374,7 +374,7 @@
    "box": "answer",
    "max": 229,
    "jp": "イベントやモンスターとの戦闘終了後にも入手できます。しかも、お店では入手できない物も多数あります。",
-   "en": "You can also get them from events and after battles with monsters. What's more, many of them can't be found in shops.",
+   "en": "You can also get gear from events and after battles with monsters. What's more, many items can't be found in shops.",
    "status": "done",
    "notes": ""
   },
@@ -517,7 +517,7 @@
    "box": "answer",
    "max": 229,
    "jp": "隠しパラメータである『器用さ』スキルが高い数値であれば解除の確率が高くなります。",
-   "en": "If your 'Dexterity' skill, a hidden stat, is high, you'll have a better chance of disarming it.",
+   "en": "If your 'Dexterity' skill, a hidden stat, is high, you'll have a better chance of disarming them.",
    "status": "done",
    "notes": ""
   },
@@ -634,7 +634,7 @@
    "box": "answer",
    "max": 229,
    "jp": "一部の重要アイテム以外はちゃんと引き継がれます。",
-   "en": "Yes, everything except some key items is carried over.",
+   "en": "Everything except some key items carries over.",
    "status": "done",
    "notes": ""
   },

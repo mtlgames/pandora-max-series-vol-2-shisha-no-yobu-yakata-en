@@ -62,7 +62,7 @@
    "box": "preview",
    "max": 210,
    "jp": "車田「やあ、新入りだね{speed:07}。{speed:01}{nl}大丈夫、つらいのは最初の一週間ぐらいだよ{speed:07}。{speed:01}{nl}すぐなれるから{speed:07}。{speed:01}{nl}子供は家に帰ってこないし{speed:07}、{speed:01}{nl}奥さんは男つくって逃げるし{speed:07}、{speed:01}{nl}気楽なもんだよ、わっはっは{speed:07}」{speed:01}",
-   "en": "Kurumada: \"Hey, new guy{speed:07}.{speed:01} Only the first week is hard{speed:07}.{speed:01} You'll soon get used to it{speed:07}.{speed:01} The kids don't come home{speed:07},{speed:01} the wife runs off with a man{speed:07},{speed:01} it's an easy life, wahaha{speed:07}\"{speed:01}",
+   "en": "Kurumada: \"Hey, new guy{speed:07}.{speed:01} Only the first week is hard{speed:07}.{speed:01} You'll soon get used to it{speed:07}.{speed:01} The kids don't come home{speed:07},{speed:01} and the wife runs off with a man{speed:07}.{speed:01} It's an easy life, wahaha!{speed:07}\"{speed:01}",
    "status": "done",
    "notes": ""
   },
@@ -75,7 +75,7 @@
    "box": "preview",
    "max": 154,
    "jp": "染山「私なんか、もう家ないもんね{speed:07}。{speed:01}{nl}公園にテント張って、楽しく暮らすのさ{speed:07}。{speed:01}{nl}さあ、あんたも仲間だ{speed:07}。{speed:01}{nl}リストラ・ライフを楽しもうよ{speed:07}」{speed:01}",
-   "en": "Someyama: \"I've lost my home{speed:07}.{speed:01} I'm living it up in a tent in the park{speed:07}.{speed:01} You're one of us now{speed:07}.{speed:01} Let's enjoy life on the layoff list{speed:07}\"{speed:01}",
+   "en": "Someyama: \"I've lost my home{speed:07}.{speed:01} I'm living it up in a tent in the park{speed:07}.{speed:01} You're one of us now{speed:07}.{speed:01} Let's enjoy layoff life!{speed:07}\"{speed:01}",
    "status": "done",
    "notes": ""
   },
