@@ -1,0 +1,102 @@
+{
+ "defaults": {"font": "LiberationSans-Bold.ttf", "fill": [255, 255, 255], "stroke": [0, [0, 0, 0]]},
+ "images": {
+  "DCHO.BIN/APSERIES.FUS#1": {"jp": "ごちゃちる チルちゃん、凧あげをするの巻", "font": "LilitaOne-Regular.ttf", "ops": [
+    {"clear": [0, 30, 128, 36]},
+    {"clear": [0, 66, 128, 13], "with": "inpaint", "grow": 1, "ink": [[255, 255, 255, 60], [255, 132, 8, 36], [250, 160, 170, 40]]},
+    {"clear": [0, 80, 128, 16]},
+    {"box": [0, 44, 128, 34], "text": "Gochachiru", "size": 23, "tracking": 1, "xscale": 0.96, "fill": [255, 156, 189], "stroke": [4, [255, 156, 189]]},
+    {"box": [0, 44, 128, 34], "text": "Gochachiru", "size": 23, "tracking": 1, "xscale": 0.96, "stroke": [3, [255, 255, 255]]},
+    {"box": [0, 44, 128, 34], "text": "Gochachiru", "size": 23, "tracking": 1, "xscale": 0.96, "fill": [255, 132, 8], "stroke": [1, [132, 16, 0]]},
+    {"copy": [56, 42, 11, 11], "to": [58, 45]},
+    {"box": [0, 79, 128, 15], "text": "Chiru-chan Flies a Kite", "font": "LiberationSansNarrow-Bold.ttf", "size": 12, "stroke": [1, [24, 41, 132]]}]},
+  "SIGRAPH.GRP/AP24.DIV#0": {"jp": "ごちゃちる チルちゃん、凧あげをするの巻", "like": "DCHO.BIN/APSERIES.FUS#1"},
+  "DCHO.BIN/APSERIES.FUS#2": {"jp": "予告", "font": "PermanentMarker-Regular.ttf", "ops": [
+    {"copy": [34, 78, 16, 30], "to": [32, 4], "scale": 4},
+    {"copy": [10, 72, 22, 45], "to": [10, 9]},
+    {"copy": [10, 72, 22, 18], "to": [10, 54]},
+    {"copy": [96, 9, 22, 45], "to": [96, 72]},
+    {"copy": [96, 9, 22, 18], "to": [96, 54]},
+    {"box": [8, 12, 112, 104], "text": "Pre-\nviews", "size": 33, "rotate": 8, "inner": [104, 92], "stroke": [1, [0, 0, 0]], "shadow": [2, 2, [0, 0, 0]]}]},
+  "DCHO.BIN/APSERIES.FUS#6": {"jp": "百物語", "font": "Shojumaru-Regular.ttf", "ops": [
+    {"clear": [3, 43, 122, 43], "with": "inpaint", "grow": 1, "ink": [[80, 0, 0, 30]]},
+    {"box": [3, 34, 122, 60], "text": "Hyaku-\nmonogatari", "size": 15, "spacing": 2, "fill": [115, 0, 0], "stroke": [3, [8, 0, 0]]}]},
+  "SIGRAPH.GRP/AP25.DIV#0": {"jp": "百物語", "like": "DCHO.BIN/APSERIES.FUS#6"},
+  "DCHO.BIN/APSERIES.FUS#7": {"jp": "達成率", "fill": [0, 0, 0], "ops": [
+    {"clear": [9, 55, 112, 30], "with": "inpaint"},
+    {"clear": [9, 55, 34, 2]}, {"clear": [86, 55, 36, 2]},
+    {"clear": [9, 57, 33, 2]}, {"clear": [88, 57, 34, 2]},
+    {"clear": [9, 59, 31, 2]}, {"clear": [89, 59, 33, 2]},
+    {"clear": [9, 61, 30, 2]}, {"clear": [90, 61, 32, 2]},
+    {"clear": [9, 63, 29, 2]}, {"clear": [91, 63, 31, 2]},
+    {"clear": [9, 65, 28, 2]}, {"clear": [92, 65, 30, 2]},
+    {"clear": [9, 67, 27, 2]}, {"clear": [93, 67, 29, 2]},
+    {"clear": [9, 69, 25, 2]}, {"clear": [95, 69, 27, 2]},
+    {"clear": [9, 71, 24, 2]}, {"clear": [96, 71, 26, 2]},
+    {"clear": [9, 73, 23, 2]}, {"clear": [97, 73, 25, 2]},
+    {"clear": [9, 75, 22, 2]}, {"clear": [98, 75, 24, 2]},
+    {"clear": [9, 77, 20, 2]}, {"clear": [100, 77, 22, 2]},
+    {"clear": [9, 79, 19, 2]}, {"clear": [101, 79, 21, 2]},
+    {"clear": [9, 81, 18, 2]}, {"clear": [102, 81, 20, 2]},
+    {"clear": [9, 83, 17, 2]}, {"clear": [103, 83, 19, 2]},
+    {"box": [4, 55, 120, 30], "text": "Completion", "size": 20, "stroke": [2, [255, 255, 255]]}]},
+  "DCHO.BIN/APSERIES.FUS#8": {"jp": "外伝・1", "fill": [0, 0, 0], "stroke": [2, [255, 255, 255]], "ops": [
+    {"copy": [58, 38, 22, 3], "to": [36, 45]}, {"copy": [58, 38, 22, 3], "to": [58, 45]}, {"copy": [58, 38, 8, 3], "to": [80, 45]},
+    {"copy": [58, 38, 22, 8], "to": [36, 48]}, {"copy": [58, 38, 22, 8], "to": [58, 48]}, {"copy": [58, 38, 12, 8], "to": [80, 48]},
+    {"copy": [58, 38, 22, 8], "to": [36, 56]}, {"copy": [58, 38, 22, 8], "to": [58, 56]}, {"copy": [58, 38, 17, 8], "to": [80, 56]},
+    {"copy": [58, 38, 22, 8], "to": [36, 64]}, {"copy": [58, 38, 22, 8], "to": [58, 64]}, {"copy": [58, 38, 22, 8], "to": [80, 64]},
+    {"copy": [58, 38, 22, 4], "to": [44, 72]}, {"copy": [58, 38, 22, 4], "to": [66, 72]},
+    {"copy": [8, 80, 16, 12], "to": [8, 46]}, {"copy": [8, 80, 16, 12], "to": [8, 58]}, {"copy": [8, 80, 16, 10], "to": [8, 70]},
+    {"copy": [24, 78, 32, 8], "to": [19, 70]}, {"copy": [24, 78, 32, 8], "to": [14, 62]}, {"copy": [24, 78, 32, 8], "to": [9, 54]}, {"copy": [26, 77, 30, 9], "to": [6, 45]},
+    {"copy": [82, 32, 24, 8], "to": [87, 40]}, {"copy": [82, 32, 24, 8], "to": [92, 48]}, {"copy": [82, 32, 20, 8], "to": [97, 56]}, {"copy": [82, 32, 15, 8], "to": [102, 64]},
+    {"copy": [44, 75, 14, 2], "to": [24, 43]}, {"copy": [8, 80, 4, 4], "to": [7, 45]}, {"copy": [28, 80, 10, 4], "to": [11, 45]}, {"copy": [8, 80, 7, 4], "to": [7, 49]}, {"copy": [28, 80, 10, 4], "to": [14, 49]}, {"copy": [8, 80, 9, 4], "to": [7, 53]}, {"copy": [28, 80, 10, 4], "to": [16, 53]}, {"copy": [8, 80, 12, 4], "to": [7, 57]}, {"copy": [28, 80, 10, 4], "to": [19, 57]}, {"copy": [8, 80, 14, 4], "to": [7, 61]}, {"copy": [28, 80, 10, 4], "to": [21, 61]}, {"copy": [8, 80, 17, 4], "to": [7, 65]}, {"copy": [28, 80, 10, 4], "to": [24, 65]}, {"copy": [8, 80, 19, 4], "to": [7, 69]}, {"copy": [28, 80, 10, 4], "to": [26, 69]},
+    {"box": [8, 43, 112, 46], "text": "Side\nStory 1", "size": 21}]},
+  "DCHO.BIN/APSERIES.FUS#9": {"jp": "外伝・2", "fill": [0, 0, 0], "stroke": [2, [255, 255, 255]], "ops": [
+    {"copy": [58, 38, 22, 3], "to": [36, 45]}, {"copy": [58, 38, 22, 3], "to": [58, 45]}, {"copy": [58, 38, 8, 3], "to": [80, 45]},
+    {"copy": [58, 38, 22, 8], "to": [36, 48]}, {"copy": [58, 38, 22, 8], "to": [58, 48]}, {"copy": [58, 38, 12, 8], "to": [80, 48]},
+    {"copy": [58, 38, 22, 8], "to": [36, 56]}, {"copy": [58, 38, 22, 8], "to": [58, 56]}, {"copy": [58, 38, 17, 8], "to": [80, 56]},
+    {"copy": [58, 38, 22, 8], "to": [36, 64]}, {"copy": [58, 38, 22, 8], "to": [58, 64]}, {"copy": [58, 38, 22, 8], "to": [80, 64]},
+    {"copy": [58, 38, 22, 4], "to": [44, 72]}, {"copy": [58, 38, 22, 4], "to": [66, 72]},
+    {"copy": [8, 80, 16, 12], "to": [8, 46]}, {"copy": [8, 80, 16, 12], "to": [8, 58]}, {"copy": [8, 80, 16, 10], "to": [8, 70]},
+    {"copy": [24, 78, 32, 8], "to": [19, 70]}, {"copy": [24, 78, 32, 8], "to": [14, 62]}, {"copy": [24, 78, 32, 8], "to": [9, 54]}, {"copy": [26, 77, 30, 9], "to": [6, 45]},
+    {"copy": [82, 32, 24, 8], "to": [87, 40]}, {"copy": [82, 32, 24, 8], "to": [92, 48]}, {"copy": [82, 32, 20, 8], "to": [97, 56]}, {"copy": [82, 32, 15, 8], "to": [102, 64]},
+    {"copy": [44, 75, 14, 2], "to": [24, 43]}, {"copy": [8, 80, 4, 4], "to": [7, 45]}, {"copy": [28, 80, 10, 4], "to": [11, 45]}, {"copy": [8, 80, 7, 4], "to": [7, 49]}, {"copy": [28, 80, 10, 4], "to": [14, 49]}, {"copy": [8, 80, 9, 4], "to": [7, 53]}, {"copy": [28, 80, 10, 4], "to": [16, 53]}, {"copy": [8, 80, 12, 4], "to": [7, 57]}, {"copy": [28, 80, 10, 4], "to": [19, 57]}, {"copy": [8, 80, 14, 4], "to": [7, 61]}, {"copy": [28, 80, 10, 4], "to": [21, 61]}, {"copy": [8, 80, 17, 4], "to": [7, 65]}, {"copy": [28, 80, 10, 4], "to": [24, 65]}, {"copy": [8, 80, 19, 4], "to": [7, 69]}, {"copy": [28, 80, 10, 4], "to": [26, 69]},
+    {"box": [8, 43, 112, 46], "text": "Side\nStory 2", "size": 21}]},
+  "DCHO.BIN/APSERIES.FUS#10": {"jp": "設定資料集", "fill": [123, 0, 24], "stroke": [2, [255, 255, 255]], "ops": [
+    {"clear": [0, 0, 98, 70]},
+    {"copy": [33, 72, 68, 8], "to": [41, 64]},
+    {"copy": [33, 72, 68, 8], "to": [49, 56]},
+    {"copy": [33, 72, 68, 8], "to": [57, 48]},
+    {"copy": [33, 72, 68, 8], "to": [65, 40]},
+    {"copy": [33, 72, 68, 8], "to": [73, 32]},
+    {"copy": [33, 72, 68, 8], "to": [81, 24]},
+    {"copy": [99, 6, 29, 42], "to": [99, 6]},
+    {"box": [1, 3, 94, 62], "text": "Design\nNotes", "size": 26, "align": "l"}]},
+  "DCHO.BIN/YOKOKUP.FUS#0": {"jp": "", "keep": "title already in English"},
+  "DCHO.BIN/YOKOKUP.FUS#5": {"jp": "", "keep": "title already in English"},
+  "DCHO.BIN/YOKOKUP.FUS#1": {"jp": "闇の蛹", "font": "LiberationSerif-Bold.ttf", "ops": [
+    {"clear": [2, 4, 56, 80], "with": "bg"},
+    {"box": [2, 10, 56, 68], "text": "Chrysalis\nof\nDarkness", "size": 13, "xscale": 0.9, "spacing": 5}]},
+  "DCHO.BIN/YOKOKUP.FUS#6": {"jp": "闇の蛹", "font": "LiberationSerif-Bold.ttf", "ops": [
+    {"clear": [2, 4, 56, 80], "with": "bg"},
+    {"box": [2, 10, 56, 68], "text": "Chrysalis\nof\nDarkness", "size": 13, "xscale": 0.9, "spacing": 5}]},
+  "DCHO.BIN/YOKOKUP.FUS#2": {"jp": "ラビッシュブレイズン", "font": "LiberationSansNarrow-Bold.ttf", "fill": [0, 90, 90], "ops": [
+    {"clear": [3, 13, 54, 9], "with": [255, 206, 0]},
+    {"box": [2, 12, 56, 11], "text": "Rubbish Blazon", "size": 10, "xscale": 0.87}]},
+  "DCHO.BIN/YOKOKUP.FUS#7": {"jp": "ラビッシュブレイズン", "font": "LiberationSansNarrow-Bold.ttf", "fill": [33, 33, 33], "ops": [
+    {"clear": [3, 13, 54, 9], "with": [123, 123, 123]},
+    {"box": [2, 12, 56, 11], "text": "Rubbish Blazon", "size": 10, "xscale": 0.87}]},
+  "DCHO.BIN/YOKOKUP.FUS#3": {"jp": "リストラの朝", "stroke": [1, [66, 66, 66]], "ops": [
+    {"clear": [3, 14, 52, 17], "with": "inpaint", "grow": 1, "ink": [[255, 255, 255, 30], [80, 80, 80, 45]]},
+    {"box": [2, 8, 56, 29], "text": "Morning of\nthe Layoff", "font": "LiberationSansNarrow-Bold.ttf", "size": 10, "spacing": -1, "rotate": 6, "inner": [54, 23]}]},
+  "DCHO.BIN/YOKOKUP.FUS#8": {"jp": "リストラの朝", "stroke": [1, [74, 74, 66]], "ops": [
+    {"clear": [3, 14, 52, 17], "with": "inpaint", "grow": 1, "ink": [[250, 245, 245, 30], [80, 75, 70, 40]]},
+    {"box": [2, 8, 56, 29], "text": "Morning of\nthe Layoff", "font": "LiberationSansNarrow-Bold.ttf", "size": 10, "spacing": -1, "rotate": 6, "inner": [54, 23]}]},
+  "DCHO.BIN/YOKOKUP.FUS#4": {"jp": "〜気持ちセンセーション〜", "font": "LiberationSansNarrow-Bold.ttf", "fill": [24, 140, 206], "ops": [
+    {"clear": [6, 77, 48, 10], "with": "inpaint", "grow": 1, "ink": [[30, 175, 220, 75]]},
+    {"box": [2, 76, 56, 11], "text": "Heart Sensation", "size": 10, "xscale": 0.86}]},
+  "DCHO.BIN/YOKOKUP.FUS#9": {"jp": "〜気持ちセンセーション〜", "font": "LiberationSansNarrow-Bold.ttf", "fill": [99, 99, 90], "ops": [
+    {"clear": [6, 77, 48, 10], "with": "inpaint", "grow": 1, "ink": [[140, 140, 132, 40]]},
+    {"box": [2, 76, 56, 11], "text": "Heart Sensation", "size": 10, "xscale": 0.86}]}
+ }
+}

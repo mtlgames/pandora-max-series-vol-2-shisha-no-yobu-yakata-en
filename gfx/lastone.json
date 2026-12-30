@@ -1,0 +1,50 @@
+{
+ "defaults": {"font": "LilitaOne-Regular.ttf", "fill": [255, 255, 255], "stroke": [0, [0, 0, 0]]},
+ "images": {
+  "LONE.BIN/AGM.TIM#0": {"jp": "手持ち札 ９", "ops": [
+    {"clear": [212, 156, 66, 17], "with": [0, 0, 0]},
+    {"box": [212, 157, 62, 16], "text": "Hand", "font": "LiberationSans-Regular.ttf", "size": 14, "align": "r"}]},
+  "LONE.BIN/BTITLE.TIM#0": {"jp": "番外編 ドラゴンナイツ グロリアス", "ops": [
+    {"clear": [139, 84, 68, 10], "with": [0, 0, 0]},
+    {"copy": [101, 211, 76, 29], "to": [214, 141]},
+    {"copy": [123, 203, 54, 8], "to": [236, 133]},
+    {"clear": [288, 133, 20, 33], "with": [123, 123, 123]},
+    {"copy": [65, 166, 18, 6], "to": [290, 166]},
+    {"clear": [212, 133, 24, 8], "with": "inpaint", "grow": 1, "ink": [[165, 60, 33, 48], [200, 105, 65, 48], [125, 40, 20, 40], [60, 20, 10, 30], [10, 0, 0, 18]]},
+    {"box": [188, 135, 130, 37], "text": "Side Game", "font": "PermanentMarker-Regular.ttf", "max": 30,"gradient": [[239, 156, 99], [156, 49, 24]], "stroke": [1, [41, 8, 0]], "shadow": [2, 2, [8, 0, 0]]}]},
+  "LONE.BIN/EFECT.TIM#0": {"jp": "ミス 残り ゲームクリアー", "stroke": [1, [8, 8, 8]], "gradient": [[255, 255, 255], [41, 24, 255]], "skew": 0.2, "align": "l", "ops": [
+    {"clear": [0, 0, 224, 80]},
+    {"box": [0, 1, 46, 21], "text": "Miss", "size": 20},
+    {"box": [0, 23, 46, 20], "text": "Left", "size": 20},
+    {"box": [0, 44, 218, 33], "text": "Game Clear", "size": 32, "xscale": 1.25}]},
+  "LONE.BIN/GOFONT.FUS#2": {"jp": "再戦", "font": "BarlowCondensed-Bold.ttf", "ops": [
+    {"clear": [0, 0, 64, 128]},
+    {"box": [0, 0, 64, 64], "text": "RE-", "size": 52, "xscale": 0.8},
+    {"box": [0, 64, 64, 64], "text": "MATCH", "size": 48, "xscale": 0.53}]},
+  "LONE.BIN/TURNC.TIM#0": {"jp": "ターンチェンジ", "stroke": [1, [8, 8, 8]], "shadow": [2, 2, [123, 16, 0]], "gradient": [[247, 247, 0], [247, 41, 0]], "skew": 0.2, "ops": [
+    {"clear": [0, 0, 224, 40]},
+    {"box": [0, 0, 220, 34], "text": "Turn Change", "size": 33, "xscale": 1.15}]},
+  "LONE.BIN/LONESET.SFS#2": {"jp": "ターンチェンジ", "like": "LONE.BIN/TURNC.TIM#0"},
+  "LONE.BIN/WINLOSE.TIM#0": {"jp": "勝負あり！", "stroke": [1, [8, 8, 8]], "gradient": [[247, 247, 247], [16, 8, 247]], "ops": [
+    {"clear": [0, 36, 256, 64]},
+    {"box": [10, 42, 236, 52], "text": "Game Set!", "size": 50, "xscale": 1.05}]},
+  "LONE.BIN/LONESET.SFS#3": {"jp": "勝負あり！", "like": "LONE.BIN/WINLOSE.TIM#0"},
+  "LONE.BIN/LONETIT.TIM#0": {"jp": "番外編 〜チコの休日争奪戦〜 ドラゴンナイツ グロリアス", "ops": [
+    {"clear": [139, 71, 66, 8]},
+    {"clear": [48, 122, 234, 20], "with": "inpaint", "grow": 2, "ink": [[99, 82, 57, 90]]},
+    {"box": [12, 122, 296, 19], "text": "Side Game: The Battle for Chico's Day Off", "font": "LiberationSansNarrow-Bold.ttf", "size": 15, "fill": [99, 82, 57]}]},
+  "LONE.BIN/LOPSELP.TIM#0": {"jp": "ゲームスタート ルール説明", "font": "LiberationSerif-Bold.ttf", "fill": [90, 74, 57], "ops": [
+    {"copy": [13, 34, 13, 12], "to": [13, 2]}, {"copy": [13, 34, 13, 12], "to": [26, 2]}, {"copy": [13, 34, 13, 12], "to": [39, 2]},
+    {"copy": [13, 34, 13, 12], "to": [52, 2]}, {"copy": [13, 34, 13, 12], "to": [65, 2]}, {"copy": [72, 34, 12, 12], "to": [72, 2]},
+    {"copy": [13, 34, 13, 12], "to": [13, 18]}, {"copy": [13, 34, 13, 12], "to": [26, 18]}, {"copy": [13, 34, 13, 12], "to": [39, 18]},
+    {"copy": [13, 34, 13, 12], "to": [52, 18]}, {"copy": [13, 34, 13, 12], "to": [65, 18]}, {"copy": [72, 34, 12, 12], "to": [72, 18]},
+    {"box": [13, 1, 70, 14], "text": "GAME START", "size": 11, "xscale": 0.93},
+    {"box": [13, 17, 70, 14], "text": "RULES", "size": 12, "tracking": 2}]},
+  "LONE.BIN/NEWCHA.TIM#0": {"jp": "挑戦者出現！", "gradient": [[255, 0, 0], [255, 239, 0]], "ops": [
+    {"clear": [0, 0, 256, 48], "with": [0, 0, 0]},
+    {"box": [1, 0, 254, 48], "text": "New Challenger!", "size": 44, "xscale": 0.82}]},
+  "LONE.BIN/STB.TIM#0": {"jp": "STARTボタンで説明画面をスキップします", "font": "LiberationSansNarrow-Bold.ttf", "shadow": [1, 1, [24, 24, 24]], "ops": [
+    {"clear": [0, 0, 172, 9]},
+    {"box": [0, 0, 172, 9], "text": "Press START to skip the instructions", "size": 11}]}
+ }
+}
