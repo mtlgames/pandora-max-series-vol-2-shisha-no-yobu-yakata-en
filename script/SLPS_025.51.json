@@ -1127,7 +1127,7 @@
    "box": "convert",
    "max": 328,
    "jp": "過去のパンドラＭＡＸシリーズを遊んだ{nl}パンドラＭＡＸシリーズでは、{nl}ゲームの「コンバート」が可能です。{nl}これは、過去にＭＡＸシリーズで{nl}遊んだデータがメモリーカードに{nl}ある場合、それを読み込んで、{nl}パラメータやアイテム、おまけを{nl}より充実させるシステムです。{nl}（元のデータには、影響を与えません）{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "The Pandora Max Series lets you 'convert' save data from earlier games in the series. If you have that data on a Memory Card, the game can use it to boost your stats and give you more items and extras. (The original data is not affected.){nl}Press the {color:04}○{color:07} button.",
+   "en": "You can 'convert' save data from earlier Pandora Max Series games on a Memory Card to boost your stats and add items and extras. (Original data is unaffected.){nl}Press the {color:04}○{color:07} button.",
    "status": "done",
    "notes": ""
   },

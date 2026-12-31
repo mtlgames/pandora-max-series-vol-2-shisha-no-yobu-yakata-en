@@ -55,6 +55,7 @@ EXE_HOOK_SPANS = [
     (0x800285B8, 0x800285BC),
     (0x8003C840, 0x8003C848),
     (0x80039C94, 0x80039CD0),
+    (0x8003A104, 0x8003A108),
     (0x80029AEC, 0x80029AF0),
     (0x80029B00, 0x80029B04),
     (0x80017BF4, 0x80017BF8),
@@ -460,6 +461,32 @@ class InsertChecks(unittest.TestCase):
                                     str(p), "--sjis", "--min", "2"], cwd=ROOT, capture_output=True, text=True,
                                    encoding="utf-8", errors="replace")
                 self.assertEqual(r.returncode, 0, f"LONE.BIN/{name}:\n{r.stdout}")
+
+    def test_flow_pagination_no_unread_scroll(self):
+        # Every dialogue (8), speech (4), caption (3), and event (4) unpaused segment fits its box height.
+        import json
+        grps = textform.groups()
+        over = []
+        for p in sorted((ROOT / "script").rglob("*.json")):
+            for row in json.loads(p.read_text(encoding="utf-8"))["entries"]:
+                uid, en = row["id"], row["en"]
+                box = grps.get(uid)
+                if box not in insert.FLOW_BREAK:
+                    continue
+                if "{xy:" in en or "{xy16:" in en or en.startswith("{speed:00}"):
+                    continue
+                width, _ = textform.limit(box)
+                paged = insert.paginate_flow(en, box, width)
+                max_rows = textform.FLOW[box]
+                fresh = True
+                for i, part in enumerate(insert.FLOW_SEG_SPLIT.split(paged)):
+                    if i % 2 == 1:
+                        fresh = part in ("{page}", "{clear}")
+                    else:
+                        n = len(insert.flow_lines(part, width, fresh))
+                        if n > max_rows:
+                            over.append((uid, box, n, max_rows))
+        self.assertEqual(over, [], f"Unpaused segments exceeding box height: {over[:10]}")
 
     def test_special_entries_and_spaces_preserved(self):
         # Kept loader key

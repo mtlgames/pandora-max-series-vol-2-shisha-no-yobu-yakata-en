@@ -329,7 +329,7 @@ CASES = {
     "movie_risutora": dict(
         kind="movie", trailer=2, en_only=True,
         shot_frames=[0, 20, 400, 600, 1100, 1800, 2500, 2886],
-        frames=18000, max_tiles=8,
+        frames=24000, max_tiles=8,
     ),
 }
 

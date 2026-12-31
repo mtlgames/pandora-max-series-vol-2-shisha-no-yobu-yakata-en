@@ -67,6 +67,10 @@ sb a0, -0x5a26(at)          ; SLPS_025_2A5A7 ("...Slot 1." +51)
 lui at, 0x8004
 sb a0, -0x59d2(at)          ; SLPS_025_2A5F8 ("...Slot 1." +54)
 
+; Data Convert guide ($s1 != 0 branch): point to start of SLPS_025_2A6EF (0x8003A6EF), not +38
+.org 0x8003A104
+addiu a3, a3, -0x5911
+
 ; ---- 4. Save list Western name order (Given first at 0xa4, Family at 0xa8) ----
 .org 0x80029AEC
 sw v1, 0xa4(s1)

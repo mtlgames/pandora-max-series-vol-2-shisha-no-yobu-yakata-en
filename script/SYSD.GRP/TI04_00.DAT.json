@@ -867,7 +867,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}大丈夫{keep:01}よ。{speed:05}{delay}{speed:7F}直しなさい{keep:01}よ。{waitline}最初からやる気がない{keep:01}なんて{nl}人間失格{keep:01}よ。{speed:05}{delay}{speed:7F}{keep:01}そんなことで{nl}２１世紀は生きていけないわ{keep:01}よ。{page}",
-   "en": "Chiru:{nl}You'll be fine. Now fix it.{waitline}If you won't even try, you're a failure as a human being. You'll never survive the 21st century with that attitude.{page}",
+   "en": "Chiru:{nl}You'll be fine. Now fix it.{waitline}If you won't even try, you're a failure as a person. You'll never survive the 21st century like that.{page}",
    "status": "done",
    "notes": ""
   },

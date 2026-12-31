@@ -26,7 +26,7 @@ PADDED = {"opponent", "challenge", "result", "save_title", "inventory"}  # trail
 # Rows per page. Flow boxes page automatically when the English runs over; the others must fit.
 FLOW = {"dialogue": 8, "speech": 4, "caption": 3, "event": 4, "rules": 12, "promo": 8}
 # Never fewer rows than the shipped Japanese fills (preview 8, card 4, staff 15).
-ROWS = {"system": 2, "convert_choice": 2, "convert": 4, "convert_help": 10, "disc": 2, "slot": 2, "card": 4,
+ROWS = {"system": 2, "convert_choice": 2, "convert": 4, "convert_help": 8, "disc": 2, "slot": 2, "card": 4,
         "yesno": 2, "save_detail": 4, "continue": 2, "answer": 6, "challenge": 3, "result": 3, "info": 10,
         "info_small": 12, "preview": 8, "retire": 3, "name_help": 2, "name_confirm": 2, "staff": 15,
         "staff_wide": 15, "copyright": 3, "story_help": 6}

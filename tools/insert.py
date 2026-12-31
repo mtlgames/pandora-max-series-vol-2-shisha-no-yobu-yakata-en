@@ -6,6 +6,7 @@
 
 Never edits rom/ or work/disc/tree/. Stages into work/en/ and verifies every write and invariant."""
 import json
+import math
 import re
 import shutil
 from pathlib import Path
@@ -44,6 +45,10 @@ ICON_BYTES = {
 ABBREV = re.compile(r"\b(?:Mr|Mrs|Ms|Dr|St|No|Vol|vs|etc|Inc|Jr|Sr)\.$")
 PAUSE_SPLIT = re.compile(r"(\{[^{}]*\})")
 HARD_SPLIT = re.compile(r"(\{page\}|\{clear\}|\{nl\}|\{waitline\}|\{xy:[^}]*\}|\{xy16:[^}]*\})")
+FLOW_SEG_SPLIT = re.compile(r"(\{page\}|\{clear\}|\{waitline\})")
+FLOW_SENT_END = re.compile(r"(?:(?:\.\.\.|[.!?])[\"'’”)]*(?:\{color:7F\})?)(?:\s+|\{nl\})(?=\S)")
+FLOW_CLAUSE_END = re.compile(r"(?:[,;—\-\)](?:\{color:7F\})?)(?:\s+|\{nl\})(?=\S)")
+FLOW_BREAK = {"dialogue": "{page}", "speech": "{page}", "caption": "{page}", "event": "{page}"}
 
 
 def load_symbols():
@@ -92,6 +97,98 @@ def render_narrow_glyphs(text):
         rows = [[3 if (gx, gy) in ink else (1 if (gx, gy) in rim else 0) for gx in range(width)] for gy in range(15)]
         glyphs[code] = latin.glyph(rows)
     return glyphs, code_map
+
+
+def flow_lines(seg, width, fresh_page):
+    """Wrapped visual rows for one unpaused segment; leading {nl} on a fresh page is a engine no-op."""
+    s = re.sub(r"^(\{nl\})+", "", seg) if fresh_page else seg
+    if not s:
+        return []
+    out = []
+    for hard in s.split("{nl}"):
+        out.extend(textform.wrap(hard, width))
+    return out
+
+
+def _is_stub_line(lines):
+    if not lines:
+        return False
+    plain = textform.TOKEN.sub("", lines[-1]).strip()
+    return len(plain) < 10 and " " not in plain
+
+
+def paginate_flow(en, box, width):
+    """Split unpaused segments exceeding FLOW[box] rows so top lines never scroll off unread."""
+    brk = FLOW_BREAK.get(box)
+    if not brk or not width or "{xy:" in en or "{xy16:" in en or en.startswith("{speed:00}"):
+        return en
+    max_rows = textform.FLOW[box]
+
+    def split_seg(seg, fresh_page):
+        if len(flow_lines(seg, width, fresh_page)) <= max_rows:
+            return seg
+        lead = ""
+        body = seg
+        if fresh_page:
+            m = re.match(r"^(\{nl\})+", body)
+            if m:
+                lead = m.group(0)
+                body = body[len(lead):]
+
+        def rec(text):
+            ls = flow_lines(text, width, False)
+            if len(ls) <= max_rows:
+                return text
+            k = math.ceil(len(ls) / max_rows)
+            ideal = len(ls) / k
+            for pat in (FLOW_SENT_END, FLOW_CLAUSE_END):
+                best = None
+                for m in pat.finditer(text):
+                    sep = re.search(r"(?:\s+|\{nl\})$", m.group(0))
+                    cut = m.end() - len(sep.group(0))
+                    left = text[:cut].rstrip()
+                    if pat is FLOW_SENT_END and ABBREV.search(left):
+                        continue
+                    right = text[m.end() :].lstrip()
+                    if not left or not right or left.count("{") != left.count("}"):
+                        continue
+                    l_lines = flow_lines(left, width, False)
+                    ll = len(l_lines)
+                    if ll < 1 or ll > max_rows:
+                        continue
+                    r_lines = flow_lines(right, width, False)
+                    rl = len(r_lines)
+                    if rl >= len(ls):
+                        continue
+                    chunks = 1 + math.ceil(rl / max_rows)
+                    if chunks > k:
+                        continue
+                    in_quote = 1 if left.count('"') % 2 == 1 else 0
+                    stub_pen = 1 if (_is_stub_line(l_lines) or (rl <= max_rows and _is_stub_line(r_lines))) else 0
+                    para_bonus = 0 if sep.group(0) == "{nl}" else 1
+                    score = (chunks, in_quote, stub_pen, para_bonus, abs(ll - ideal), 0 if rl >= 2 else 1)
+                    if best is None or score < best[0]:
+                        best = (score, left, right)
+                if best is not None:
+                    # Mid-sentence clause splits in scrolling boxes (speech/caption) use {waitline} so the sentence stays visible.
+                    joiner = "{waitline}" if (pat is FLOW_CLAUSE_END and box in ("speech", "caption")) else brk
+                    return best[1] + joiner + rec(best[2])
+            take = min(max_rows, math.ceil(len(ls) / k))
+            joiner = "{waitline}" if box in ("speech", "caption") else brk
+            return "{nl}".join(ls[:take]) + joiner + rec("{nl}".join(ls[take:]))
+
+        return lead + rec(body)
+
+    parts = FLOW_SEG_SPLIT.split(en)
+    fresh = True
+    out = []
+    for i, part in enumerate(parts):
+        if i % 2 == 1:
+            out.append(part)
+            fresh = part in ("{page}", "{clear}")
+        else:
+            out.append(split_seg(part, fresh))
+    return "".join(out)
 
 
 def wrap_preserve(en, width):
@@ -187,9 +284,10 @@ def encode_string(entry, en, jp_disc, box, symbols, narrow_map):
         # Proportional ':' is 4 px wide; original JP fullwidth kerning (-2/-4 px) crushes 'START:OK'.
         en = en.replace("{spacing:FE}", "{spacing:FF}").replace("{spacing:FC}", "{spacing:FF}")
 
-    # Wrap non-choice / multi-line strings to their measured box width
+    # Paginate & wrap non-choice / multi-line strings to their measured box width and row height
     width, _ = textform.limit(box)
-    text = wrap_preserve(en, width) if width and box not in ("save_title", "title", "item", "inventory", "name", "disc_title") else en
+    en_paged = paginate_flow(en, box, width) if width else en
+    text = wrap_preserve(en_paged, width) if width and box not in ("save_title", "title", "item", "inventory", "name", "disc_title") else en_paged
     text = expand_beats(text)
 
     # Restore Japanese-style pauses in SYSD.GRP dialogue/speech/caption/promo pools
@@ -467,6 +565,7 @@ def patch_exe(bank, edits, en_by_id, stage_dir=STAGE):
         0x185B8, 0x2C840, 0x2C844, 0x19AEC, 0x19B00,
         0x7BF4, 0x7DFC, 0x7E84, 0x7FCC, 0x8114, 0x8118,
         *range(0x29C94, 0x29CD0, 4),
+        0x2A104,
     }
     for off, (a, b) in enumerate(zip(pre_asm, patched)):
         if a != b:

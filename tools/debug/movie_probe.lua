@@ -23,16 +23,16 @@ end
 
 local trailer_s0 = TRAILER or 0
 local targets = {}
-local remaining = 0
 for _, f in ipairs(SHOT_FRAMES or {0, 15}) do
-  targets[f] = true
-  remaining = remaining + 1
+  targets[#targets + 1] = f
 end
+table.sort(targets)
+local next_idx = 1
+local remaining = #targets
 
 local warped = false
 local sub_done = false
 local pending_shot = nil
-local shot_done = {}
 local logged_open = false
 local last_fv = -1
 
@@ -66,8 +66,8 @@ L.on_exec(0x80017E04, function()
     logged_open = true
     L.log(string.format("MOV_START ovl=0x%08x strip=0x%08x first_frame=%d emu=%d", ovl, strip, fv, L.frame))
   end
-  if targets[fv] and not shot_done[fv] then
-    shot_done[fv] = true
+  if next_idx <= #targets and fv >= targets[next_idx] then
+    next_idx = next_idx + 1
     pending_shot = fv
     L.log(string.format("MOV_HIT video_frame=%d ovl=0x%08x emu=%d", fv, ovl, L.frame))
   end
