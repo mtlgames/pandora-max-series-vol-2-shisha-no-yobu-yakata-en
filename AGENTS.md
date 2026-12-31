@@ -13,7 +13,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/shisha_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --debugger --resume --sav-cases "work/saves/*.mcd" --sav-route "1000 -;6 start;120 -;6 start;900 -;6 down;40 -;6 circle;360 -;6 circle;360 -;6 up;30 -;6 circle;240 -;6 circle;800 -;6 circle;600 -" --sav-flag 0x80075970=00`
 - Viewer:   `python -X utf8 tools/skill.py emu.py build/shisha_en.cue --out work/qa/msgview --debugger --script tools/debug/msgview.lua --var "STRINGS_TSV='...'" --frames 20000` (or `--var "OFFSETS={0x7ab0,...}"`)
 - Save ed:  `python -X utf8 tools/debug/save.py edit work/saves/base.mcd <out.mcd> --chapter <prologue|day1|day2|day3> --unlock-all` (map: `tools/debug/save_layout.md`)
-- Release:  `python -X utf8 tools/release.py --version X.Y`  (planned: phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y`  (gate + xdelta patch + re-apply + audit + zip; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable files; `--yes` deletes)
 - Hook setup in a fresh clone: `git config core.hooksPath tools/hooks`
 
