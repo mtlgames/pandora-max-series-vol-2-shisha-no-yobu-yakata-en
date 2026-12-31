@@ -27,6 +27,8 @@ def tool(name):
 
 
 def run(*cmd):
+    if not Path(cmd[0]).is_absolute() and (ROOT / cmd[0]).exists():
+        cmd = (str(ROOT / cmd[0]), *cmd[1:])
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, errors="replace")
     if r.returncode:
         sys.exit(f"{Path(cmd[0]).name} failed ({r.returncode}):\n{(r.stdout + r.stderr)[-2000:]}")

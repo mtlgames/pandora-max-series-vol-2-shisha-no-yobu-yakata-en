@@ -29,7 +29,7 @@ TREE = ROOT / build.TREE
 EXE_SIZE = 0x80000
 RELOC_START = 0x8008E000
 RELOC_END = 0x80090000
-NAME_OVL_SIZE = 0x2A20
+NAME_OVL_SIZE = 0x2C00
 
 # Remapped low-lead icons -> 0x86 xx (kept in every patched font by latin.py)
 ICON_BYTES = {

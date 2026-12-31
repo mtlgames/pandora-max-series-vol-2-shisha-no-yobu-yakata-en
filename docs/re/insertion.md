@@ -1,7 +1,7 @@
 # What the insertion build (phase 7) owes the text
 
-`tools/batches.py check` measures the English against `tools/textform.py`. Where that file allows more than the marker
-build of phase 5 did, phase 7 has to provide it. Nothing here is built yet.
+`tools/batches.py check` measures the English against `tools/textform.py`. Phase 7 (`tools/insert.py`,
+`tools/asm/english.asm`, `tools/asm/name.asm`, `tools/asm/overlays.asm`) implements every item below.
 
 | Item | textform assumes | Phase 7 work |
 |---|---|---|
@@ -13,7 +13,7 @@ build of phase 5 did, phase 7 has to provide it. Nothing here is built yet.
 | Staff roll frame (`credits`/`staff`) | 220 px, 15 rows | Widen the narrow frame to the wide one's 220 px |
 | Preview (`DKGD_0`) | 300 px x 8 rows | As the Japanese; check on screen |
 | Scene title in the save list | 226 px | Must end before the `No.` column at x=232 |
-| Default and story names | up to 100 px | Name-entry fields and confirmation hold 4 Japanese cells: widen (Masatsune, Akiyama, Keisuke, Satoshi) |
+| Default and story names | up to 100 px (`{given}`/`{family}` = 72 px) | Name-entry fields widened to 180 px (`MAX_LEN = 10`, capped at `MAX_PX = 72` px per field in `name.asm` to match `textform.py`); verify `SLPS_025_5A33F` save-list line with two 72 px names in Phase 8 |
 | Symbols `＠` (heart) `○×△□☆★♪◎●※` | original 0x81xx glyphs | Encode as in `tbl/symbols.tbl`; every English font copy keeps them |
 | `{nl}`-hidden kinsoku and pause codes | regenerated from English punctuation | `textform.compact()` hides them; the encoder adds pauses after `. , ! ? ...` like the Japanese |
 | Leading and trailing spaces | kept exactly | Several ids join on one line (`HY04TAKA_02904`, `SI02_00_124F1`, `SI04_09_0942D`, `SI01_03_1A73D`): never strip |

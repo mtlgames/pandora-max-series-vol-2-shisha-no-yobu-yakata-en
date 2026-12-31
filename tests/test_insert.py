@@ -3,14 +3,15 @@
 Builds a fresh staged tree into a temporary directory (never trusting stale build/ files) and checks:
 - batches.py lint (all 7,503 entries, control codes, glossary, widths, keep_jp.txt)
 - docs/polish.md fully ticked (0 open items)
-- romdiff.py on unpacked SLPS_025.51 against allowed ASM + write-log ranges
+- romdiff.py on unpacked SLPS_025.51 and all 7 modified overlays against explicit allowed ranges
 - ASM hook branch-target safety (no branch/call lands strictly inside any multi-instruction hook span)
+- Name-entry pixel-width cap (tools/asm/name.asm MAX_PX) matches tools/textform.py {given}/{family}
 - No stale EXE/overlay references to vacated Japanese EXE string addresses
-- Archive leaf-set diff (same leaves + MOV_DKG.OVL/MOV_RIS.OVL in SYSG.GRP, ROTENTRY.BIN hdr_size mirrored)
+- Full disc & archive member diff: untouched files/members byte-identical; only text, font, redraw, and movie overlays differ
 - Both physical copies of JIKKEN.DAT and SISHALG.DIV updated identically
 - Movie overlay RLE roundtrip + frame coverage (0..3655, 0..2886, touching transition 2974/2975)
 - Narrow glyph rendering for QDAT_00384 in DCHO.BIN/YKTFONT0.BIN and remapped L1/L2/R1/R2 icons
-- Zero leftover Japanese in rebuilt EXE (except kept key SLPS_025_00028), overlays, QDAT/ADAT/EV/TX, TITLE.TXT
+- Zero leftover Japanese in rebuilt EXE (except kept key + known binary tables), overlays, SYSD display strings, QDAT/ADAT/EV/TX, TITLE.TXT
 """
 import contextlib
 import io
@@ -37,7 +38,11 @@ import insert
 import latin
 import marker
 import movies
+import skill
 import textform
+
+sys.path.append(skill.SCRIPTS)
+import jp_left
 
 TREE = ROOT / build.TREE
 EXE_HOOK_SPANS = [
@@ -56,6 +61,43 @@ EXE_HOOK_SPANS = [
     (0x80017FCC, 0x80017FD0),
     (0x80018114, 0x8001811C),
 ]
+
+# Explicit non-text ASM patch spans (file offsets, inclusive) for patched overlays.
+OVERLAY_ASM_RANGES = {
+    "ADVMAIN.BIN": [
+        (0xB20, 0xB23), (0xB28, 0xB2B), (0xBB4, 0xBB7), (0xBBC, 0xBBF),
+    ],
+    "DKGD_0.BIN": [
+        (off, off + 3) for off in (
+            0x2904, 0x2914, 0x306C, 0x307C, 0x3858, 0x3868, 0x4C00, 0x4C10,
+            0x5694, 0x56A4, 0x5738, 0x5748, 0x6088, 0x6098, 0x6598, 0x65A8,
+            0x7310, 0x7318, 0x733C, 0x78B8, 0x78BC, 0x78C8,
+            0x8538, 0x9058, 0x9734, 0x9DB0, 0xA494, 0xAAF4,
+        )
+    ],
+    "NAME.BIN": [
+        (0x1614, 0x161B),  # NAME_ARGS
+        (0x1084, 0x1087), (0x10B4, 0x10B7), (0x11AC, 0x11AF), (0x11BC, 0x11BF), (0x11EC, 0x11EF), (0x11F4, 0x11F7),
+        (0x170, 0x173), (0x1DC, 0x1DF), (0x890, 0x893), (0xCD0, 0xCD3), (0x10A8, 0x10AB),
+        (0x94, 0x97), (0x9C, 0x9F), (0xAC, 0xAF), (0xB4, 0xB7),
+        (0xFC, 0xFF), (0x10C, 0x10F), (0x11C, 0x11F), (0x124, 0x127), (0x130, 0x137),
+        (0xF44, 0xF47), (0xF6C, 0xF6F), (0xF9C, 0xF9F), (0xFC4, 0xFC7),
+        (0x220, 0x223), (0x23C, 0x23F),
+        (0x14BC, 0x14C3), (0x1464, 0x146B), (0xEA4, 0xEAB), (0x418, 0x41F), (0x79C, 0x7A3), (0x13B0, 0x13B7),
+        (0x1FE4, insert.NAME_OVL_SIZE - 1),
+    ],
+}
+
+# Confirmed non-screen-text SJIS runs in original SLPS_025.51 (kept loader key + binary/kana lookup tables).
+EXE_JP_KNOWN = """\
+28 # kept loader key SLPS_025_00028
+55452 # binary data noise
+579A3 # binary data noise
+645FB # kana lookup table
+6460F # kana lookup table
+6471B # kana lookup table
+6472F # kana lookup table
+"""
 
 
 def check_branch_targets(buf, base, spans):
@@ -119,6 +161,7 @@ class InsertChecks(unittest.TestCase):
         cls.stree = cls.stage / "tree"
         cls.orig_exe = disc.executable((TREE / extract.EXE).read_bytes())
         cls.new_exe = (cls.stree / extract.EXE).read_bytes()[2048:]
+        cls.banks = extract.catalog(TREE)
 
     @classmethod
     def tearDownClass(cls):
@@ -139,31 +182,66 @@ class InsertChecks(unittest.TestCase):
         new_path = self.stage / "new_exe.bin"
         orig_path.write_bytes(self.orig_exe)
         new_path.write_bytes(self.new_exe)
-        # Compute exact ASM allowed ranges by assembling english.asm onto all-00 and all-FF images
-        asm_changed = set()
-        for fill in (0x00, 0xFF):
-            probe = self.stage / f"probe_{fill:02x}.bin"
-            probe.write_bytes(bytes([fill]) * insert.EXE_SIZE)
-            build.run("tools/armips/armips.exe", "tools/asm/english.asm", "-erroronwarning",
-                      "-strequ", "EXE_IMG", str(probe).replace("\\", "/"))
-            after = probe.read_bytes()
-            asm_changed |= {i for i, b in enumerate(after) if b != fill}
-        # Merge contiguous offsets into inclusive ranges + zero-extended BSS/reloc padding past original end
-        allowed = []
-        pts = sorted(asm_changed | set(range(len(self.orig_exe), insert.EXE_SIZE)))
-        s = e = pts[0]
-        for x in pts[1:]:
-            if x == e + 1:
-                e = x
-            else:
-                allowed.append(f"{s:X}-{e:X}" if s != e else f"{s:X}")
-                s = e = x
-        allowed.append(f"{s:X}-{e:X}" if s != e else f"{s:X}")
+        # Explicit allowed ranges: EXE_HOOK_SPANS + extended tail (BSS/hooks/reloc past original image end)
+        allowed = [f"{s - extract.BASE:X}-{e - 1 - extract.BASE:X}" for s, e in EXE_HOOK_SPANS]
+        allowed.append(f"{len(self.orig_exe):X}-{insert.EXE_SIZE - 1:X}")
 
         cmd = [sys.executable, "-X", "utf8", "tools/skill.py", "romdiff.py",
                str(orig_path), str(new_path), "--writes", str(self.stage / "exe_writes.txt"), *allowed]
         r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
+    def test_overlay_romdiffs(self):
+        orig_ovls = disc.archive((TREE / "OVERLAY.GRP").read_bytes())
+        new_ovls = disc.archive((self.stree / "OVERLAY.GRP").read_bytes())
+        for name in sorted(orig_ovls):
+            if orig_ovls[name] == new_ovls[name]:
+                continue
+            key = f"OVERLAY.GRP/{name}"
+            self.assertIn(key, self.banks, f"unexpected modified overlay {name}")
+            ranges = list(OVERLAY_ASM_RANGES.get(name, []))
+            for row in self.banks[key].rows:
+                i, n = row["offset"], row["max"]
+                if name == "ADVMAIN.BIN" and textform.groups().get(row["id"]) == "item":
+                    ranges.append((i, i + 63))
+                else:
+                    cap = textform.capacity({**row, "box": textform.groups().get(row["id"], row["box"])})
+                    ranges.append((i, i + cap))
+            orig_p = self.stage / f"orig_{name}"
+            new_p = self.stage / f"new_{name}"
+            orig_p.write_bytes(orig_ovls[name])
+            new_p.write_bytes(new_ovls[name])
+            args = [f"{s:X}-{e:X}" for s, e in ranges]
+            r = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "romdiff.py",
+                                str(orig_p), str(new_p), *args], cwd=ROOT, capture_output=True, text=True,
+                               encoding="utf-8", errors="replace")
+            self.assertEqual(r.returncode, 0, f"OVERLAY.GRP/{name}:\n{r.stdout}{r.stderr}")
+
+    def test_name_entry_width_cap_matches_textform(self):
+        asm_text = (ROOT / "tools/asm/name.asm").read_text(encoding="utf-8")
+        max_len = int(re.search(r"MAX_LEN\s+equ\s+(\d+)", asm_text)[1])
+        max_px = int(re.search(r"MAX_PX\s+equ\s+(\d+)", asm_text)[1])
+        family_x = int(re.search(r"FAMILY_X\s+equ\s+(\d+)", asm_text)[1])
+        self.assertEqual(max_len, 10)
+        self.assertEqual(max_px, textform.pixels("{given}"))
+        self.assertEqual(max_px, textform.pixels("{family}"))
+        self.assertLess(max_px + 8, family_x)
+        self.assertLess(2 * max_px + textform.pixels(" "), 0xB0)  # fits before TIME at x=0xB0 in SLPS_025_5A33F
+
+        # Default protagonist names fit within both MAX_LEN and MAX_PX
+        en_by_id = {e["id"]: e["en"] for _, _, es in batches.docs() for e in es}
+        for uid in ("SLPS_025_65938", "SLPS_025_65940"):
+            name = en_by_id[uid]
+            self.assertLessEqual(len(name), max_len, uid)
+            self.assertLessEqual(textform.pixels(name), max_px, uid)
+
+        # Verify assembled NAME.BIN enforces MAX_PX + 1 in both name_add_char and insert-space paths
+        new_name = disc.archive((self.stree / "OVERLAY.GRP").read_bytes())["NAME.BIN"]
+        md = Cs(CS_ARCH_MIPS, CS_MODE_MIPS32 | CS_MODE_LITTLE_ENDIAN)
+        code_off = 0x801CFC60 - extract.OVERLAY
+        caps = [ins for ins in md.disasm(new_name[code_off:], 0x801CFC60)
+                if ins.mnemonic == "sltiu" and ins.op_str.endswith(f", {hex(max_px + 1)}")]
+        self.assertEqual(len(caps), 2, f"expected 2 MAX_PX+1 checks in NAME.BIN, found {caps}")
 
     def test_asm_hook_branch_targets(self):
         self.assertEqual(check_branch_targets(self.orig_exe, extract.BASE, EXE_HOOK_SPANS), [])
@@ -176,8 +254,7 @@ class InsertChecks(unittest.TestCase):
 
     def test_no_stale_exe_string_refs(self):
         # Every relocated EXE string's old VA must no longer appear as a pointer word or lui+addiu in new EXE/overlays
-        banks = extract.catalog(TREE)
-        exe_bank = banks[extract.EXE]
+        exe_bank = self.banks[extract.EXE]
         vacated = {extract.BASE + r["offset"] for r in exe_bank.rows
                    if textform.groups().get(r["id"], "key") in textform.FREE_BYTES and r["id"] != "SLPS_025_000FC"}
         # Check all pointer words in new EXE
@@ -195,21 +272,42 @@ class InsertChecks(unittest.TestCase):
         self.assertEqual(self.new_exe[target - extract.BASE : end], b"Shisha no Yobu Yakata")
 
     def test_archive_leaves_and_duplicates(self):
+        allowed_members = {("DATA.GRP", "TABLE.PCK"), ("SYSG.GRP", "MOV_DKG.OVL"), ("SYSG.GRP", "MOV_RIS.OVL")}
+        for key, bank in self.banks.items():
+            if bank.rows and "/" in key:
+                parts = key.split("/")
+                allowed_members.add((parts[0], parts[1].upper()))
+        for member in gfx.redraws():
+            arc, mname = member.split("/")
+            allowed_members.add((arc, mname.upper()))
+        for arc in marker.FONT_ARCHIVES:
+            for mname, _, _ in disc.members((TREE / arc).read_bytes()):
+                if mname.endswith(("FONT.BIN", "FNT.BIN", "FONT0.BIN", "FONT1.BIN", "FONT2.BIN")):
+                    allowed_members.add((arc, mname.upper()))
+
         for orig_path in sorted(TREE.iterdir()):
             new_path = self.stree / orig_path.name
             self.assertTrue(new_path.exists(), f"missing {orig_path.name}")
-            if orig_path.suffix.upper() not in (".GRP", ".BIN") or orig_path.name == "ROTENTRY.BIN":
+            if orig_path.name in (extract.EXE, "ROTENTRY.BIN"):
                 continue
             raw0 = orig_path.read_bytes()
-            if not any(raw0[:64]):
-                self.assertEqual(raw0, new_path.read_bytes(), f"padding file {orig_path.name} changed")
+            raw1 = new_path.read_bytes()
+            if orig_path.suffix.upper() not in (".GRP", ".BIN") or not any(raw0[:64]):
+                self.assertEqual(raw0, raw1, f"untouched file {orig_path.name} changed")
                 continue
-            m0 = [n for n, _, _ in disc.members(raw0)]
-            m1 = [n for n, _, _ in disc.members(new_path.read_bytes())]
+            e0 = list(disc.members(raw0))
+            e1 = list(disc.members(raw1))
+            m0 = [n for n, _, _ in e0]
+            m1 = [n for n, _, _ in e1]
             if orig_path.name == "SYSG.GRP":
                 self.assertEqual(m1, m0 + ["MOV_DKG.OVL", "MOV_RIS.OVL"])
             else:
                 self.assertEqual(m1, m0, f"leaf list changed in {orig_path.name}")
+            for (n0, p0, sz0), (n1, p1, sz1) in zip(e0, e1):
+                self.assertEqual(n0, n1)
+                if (orig_path.name, n0.upper()) not in allowed_members:
+                    self.assertEqual(raw0[p0 : p0 + sz0], raw1[p1 : p1 + sz1],
+                                     f"untouched member {orig_path.name}/{n0} changed")
 
         # Verify both physical copies of JIKKEN.DAT agree (and all redrawn duplicate members agree)
         raw_sysd = (self.stree / "SYSD.GRP").read_bytes()
@@ -283,8 +381,55 @@ class InsertChecks(unittest.TestCase):
                 self.assertEqual(b[0], 2975)
                 self.assertLess(b[3], a[3], "2975 caption should sit higher than 2974")
 
-    def test_jp_left_clean_on_fixed_and_titles(self):
-        # Zero SJIS runs >= 2 chars in rebuilt QDAT, ADAT, EV*, TX*, TITLE.TXT
+    def test_jp_left_clean(self):
+        # 1. Rebuilt EXE (with --orig and known kept key + binary/kana tables)
+        orig_exe_p = self.stage / "jpl_orig_exe.bin"
+        new_exe_p = self.stage / "jpl_new_exe.bin"
+        known_p = self.stage / "jpl_exe_known.txt"
+        orig_exe_p.write_bytes(self.orig_exe)
+        new_exe_p.write_bytes(self.new_exe)
+        known_p.write_text(EXE_JP_KNOWN, encoding="utf-8")
+        r = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "jp_left.py",
+                            str(new_exe_p), "--orig", str(orig_exe_p), "--sjis", "--min", "3",
+                            "--known", str(known_p)], cwd=ROOT, capture_output=True, text=True,
+                           encoding="utf-8", errors="replace")
+        self.assertEqual(r.returncode, 0, f"SLPS_025.51:\n{r.stdout}")
+
+        # 2. All modified overlays (--orig --sjis --min 3, zero known runs needed)
+        orig_ovls = disc.archive((TREE / "OVERLAY.GRP").read_bytes())
+        new_ovls = disc.archive((self.stree / "OVERLAY.GRP").read_bytes())
+        for name in sorted(orig_ovls):
+            if orig_ovls[name] == new_ovls[name]:
+                continue
+            p0 = self.stage / f"jpl_o_{name}"
+            p1 = self.stage / f"jpl_n_{name}"
+            p0.write_bytes(orig_ovls[name])
+            p1.write_bytes(new_ovls[name])
+            r = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "jp_left.py",
+                                str(p1), "--orig", str(p0), "--sjis", "--min", "3"],
+                               cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+            self.assertEqual(r.returncode, 0, f"OVERLAY.GRP/{name}:\n{r.stdout}")
+
+        # 3. Every display string in all 156 rebuilt SYSD.GRP/*.DAT scripts (DBCS walk)
+        nsys = disc.archive((self.stree / "SYSD.GRP").read_bytes())
+        sysd_bad = []
+        for name, raw in sorted(nsys.items()):
+            if not name.endswith(".DAT"):
+                continue
+            for row in self.banks[f"SYSD.GRP/{name}"].rows:
+                (p,) = row["ptr"]
+                off = extract.u32(raw, p)
+                end_mark = b"\x00\x00\x00\x00" if row["codec"] == "engine" else b"\x00"
+                seg = raw[off : raw.index(end_mark, off)]
+                i = 0
+                while i < len(seg):
+                    if seg[i] >= 0x80 and jp_left.sjis_char(seg, i) == 2:
+                        sysd_bad.append((name, row["id"], seg[i : i + 2].decode("cp932", "replace")))
+                        break
+                    i += 2 if seg[i] >= 0x80 else 1
+        self.assertEqual(sysd_bad, [], f"SYSD display strings with leftover JP: {sysd_bad[:10]}")
+
+        # 4. Zero SJIS runs >= 2 chars in rebuilt QDAT, ADAT, EV*, TX*, TITLE.TXT
         for arc, names in (
             ("DCHO.BIN", ["QDAT.DAT", "ADAT.DAT"]),
             ("SYSD.GRP", ["TITLE.TXT"]),

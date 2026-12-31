@@ -1,9 +1,9 @@
 ; English 1-byte ASCII Name Entry upgrade for OVERLAY.GRP/NAME.BIN.
-; Supports up to 10 ASCII characters each for Given (left) and Family (right),
+; Supports up to 10 ASCII characters (capped at 72 px) each for Given (left) and Family (right),
 ; Western order, direct letter typing on Circle, pixel-accurate cursor highlight,
-; and widened 192 px Name window (moving Tabs to x=212, w=92).
+; and widened 180 px Name window (moving Tabs to x=200, w=104).
 ; Original NAME.BIN ends at 0x1FE4 (0x801CF8C4), BSS ends at 0x801CF8DC.
-; New buffers & code live at 0x801CFC00..0x801D0300 (file size 0x2A20, << 48 KB limit).
+; New buffers & code live at 0x801CFC00..0x801D04E0 (file size 0x2C00, << 48 KB limit).
 .psx
 .open NAME_IMG, 0x801CD8E0
 
@@ -13,6 +13,7 @@ FMT_NAME    equ 0x801CFC20    ; widened format string, lo = -0x3E0
 WIN_NAME    equ 0x801CF51C
 NAME_ARGS   equ 0x801CEEF4    ; [0] = Given ptr, [1] = Family ptr
 MAX_LEN     equ 10
+MAX_PX      equ 72            ; matches tools/textform.py {"given": 72, "family": 72}
 FAMILY_X    equ 90            ; 0x5A
 
 ; ---- 1. Arg list for Name window: Given first (left), Family second (right) ----
@@ -135,7 +136,7 @@ nop
 .endarea
 
 .org 0x801CFC60
-.area 0x6A0, 0
+.area 0x880, 0
 
 ; Check t1 (BUF_FAMILY[0]) non-zero unless default_family (-0xb60) is NULL
 name_check_family:
@@ -252,6 +253,55 @@ addiu sp, sp, 0x10
 jr ra
 nop
 
+; Helper: pixel advance (glyph_width + 1) of ASCII byte a1 in font slot 0 -> v0
+; Clobbers only a0, a1, a2, v0, v1, t0..t3, at. Preserves t4..t9, a3, and all s*.
+char_px:
+addiu sp, sp, -0x10
+sw ra, 0x0(sp)
+lui a0, 0x8006
+lw a0, 0x00F0(a0)          ; font slot 0 (NAMEFONT.BIN)
+ori a1, a1, 0x8000
+ori a2, zero, 1
+jal 0x80015A50
+nop
+beqz v0, @@def
+nop
+lbu v0, 2(v0)              ; glyph width
+nop
+j @@done
+addiu v0, v0, 1
+@@def:
+addiu v0, zero, 6
+@@done:
+lw ra, 0x0(sp)
+addiu sp, sp, 0x10
+jr ra
+nop
+
+; Helper: total pixel width of NUL-terminated 1-byte string a0 -> v0
+; Clobbers a0, a1, a2, v0, v1, t0..t5, at. Preserves t6..t9, a3, and all s*.
+buf_px:
+addiu sp, sp, -0x10
+sw ra, 0x0(sp)
+move t4, a0                ; ptr
+move t5, zero              ; total px
+@@loop:
+lbu a1, 0(t4)
+nop
+beqz a1, @@done
+nop
+jal char_px
+nop
+addu t5, t5, v0
+j @@loop
+addiu t4, t4, 1
+@@done:
+move v0, t5
+lw ra, 0x0(sp)
+addiu sp, sp, 0x10
+jr ra
+nop
+
 ; Direct letter typing on Circle (from 0x801CDCF8): v0 = (ascii << 8) | 0x85
 name_add_char:
 srl t7, v0, 8              ; t7 = ASCII char
@@ -267,8 +317,33 @@ nop
 move v1, t8
 @@idx_ok:
 sltiu at, v1, MAX_LEN
-beqz at, @@add_done        ; field full
+beqz at, @@add_done        ; field full (10 chars)
 nop
+; Reject if resulting pixel width exceeds MAX_PX (72 px)
+move t6, v0                ; t6 = buf
+move t9, v1                ; t9 = idx
+move a3, a0                ; a3 = slot
+jal buf_px
+move a0, t6
+move s1, v0                ; s1 = current buf_px (dead at 0x801CDCF8, restored at 0x801CDE28)
+jal char_px
+move a1, t7
+addu s1, s1, v0            ; s1 = current + new_char_px
+beq t9, t8, @@chk_px       ; appending: no replaced char
+nop
+addu t0, t6, t9
+lbu a1, 0(t0)
+nop
+jal char_px
+nop
+subu s1, s1, v0            ; s1 -= old_char_px
+@@chk_px:
+sltiu at, s1, MAX_PX + 1
+beqz at, @@add_done        ; over MAX_PX (72 px)
+nop
+move v0, t6
+move v1, t9
+move a0, a3
 addu t1, v0, v1
 sb t7, 0(t1)               ; store char
 bne v1, t8, @@advance      ; overwriting existing char
@@ -386,6 +461,20 @@ beqz at, @@ins_shift
 nop
 move v1, t8
 @@ins_shift:
+; Reject if inserting a space (0x20) exceeds MAX_PX (72 px)
+move t6, v0                ; t6 = buf
+move t9, v1                ; t9 = idx
+jal buf_px
+move a0, t6
+move t7, v0                ; t7 = current buf_px (preserved by char_px)
+jal char_px
+ori a1, zero, 0x20
+addu t7, t7, v0
+sltiu at, t7, MAX_PX + 1
+beqz at, @@ret_zero        ; over MAX_PX (72 px)
+nop
+move v0, t6
+move v1, t9
 addu t1, v0, t8            ; start at NUL
 @@sr_loop:
 lbu t2, 0(t1)
@@ -534,7 +623,7 @@ move s3, v1                ; s3 = idx (preserved across 0x80015A50!)
 sltiu at, a0, MAX_LEN
 bnez at, @@start_x
 move s2, zero              ; Given field_x = 0
-addiu s2, zero, FAMILY_X   ; Family field_x = 98
+addiu s2, zero, FAMILY_X   ; Family field_x = 90
 @@start_x:
 ; Clamp s3 <= len (t8)
 sltu at, t8, s3
