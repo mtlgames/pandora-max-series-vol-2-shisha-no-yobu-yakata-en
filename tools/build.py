@@ -1,8 +1,8 @@
 """Build the disc: check the dump, unpack it once, repack it -> build/shisha_en.bin + .cue.
 
-    python -X utf8 tools/build.py [--out build/shisha_en.bin]
+    python -X utf8 tools/build.py [--out build/shisha_en.bin] [--identity | --marker]
 
-Default: identity. --marker stages a separate, fully marked test disc."""
+Default: full English build. --identity repacks the original untouched; --marker builds the phase 5 marker disc."""
 import argparse
 import subprocess
 import sys
@@ -49,15 +49,19 @@ def pack(layout, out):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", default="build/shisha_en.bin")
+    ap.add_argument("--identity", action="store_true")
     ap.add_argument("--marker", action="store_true")
     a = ap.parse_args()
     run(sys.executable, "-X", "utf8", "tools/check_rom.py")
     unpack()
-    if a.marker:
+    if a.identity:
+        pack(LAYOUT, a.out)
+    elif a.marker:
         import marker
         pack(marker.stage(), a.out)
     else:
-        pack(LAYOUT, a.out)
+        import insert
+        pack(insert.stage(), a.out)
     print(f"built {a.out}")
 
 

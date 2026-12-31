@@ -99,16 +99,20 @@ def keyboard_cell(g):
     )
 
 
-def font(raw, alpha, keyboard=False):
+def font(raw, alpha, keyboard=False, extra=None):
     # Keep system symbols and digits. Kanji banks are unnecessary on the
-    # marker disc. Never increase a font allocation or move a following member.
+    # English disc. Never increase a font allocation or move a following member.
     source = read_font(raw)
     result = {k: v for k, v in source.items() if k[0] == 0x81 or k[0] == 0x82 and k[1] < 0x80}
     result.update({bytes((0x80, ord(c))): g for c, g in alpha.items()})
     if keyboard or len(raw) >= 40000:
         result.update({bytes((0x85, ord(c))): keyboard_cell(g) for c, g in alpha.items()})
-    if b"__" in source:
-        result[b"\x86_"] = source[b"__"]
+    # Remap low-lead button/underline icons above 0x80 so 1-byte ASCII never eats them.
+    for old, new in ((b"__", b"\x86_"), (b"LL", b"\x86L"), (b"Ll", b"\x86l"), (b"RR", b"\x86R"), (b"Rr", b"\x86r")):
+        if old in source:
+            result[new] = source[old]
+    if extra:
+        result.update(extra)
     packed = write_font(result)
     assert len(packed) <= len(raw) and read_font(packed) == result
     return packed.ljust(len(raw), b"\0")

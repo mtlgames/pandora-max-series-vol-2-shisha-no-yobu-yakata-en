@@ -111,7 +111,9 @@ local SCENES = {
   minigame_menu    = { kind = "mode5", s4 = 4, unlock = true },
   -- Mode 4 Trailers
   trailer_menu     = { kind = "mode4", unlock = true },
+  trailer_dkg      = { kind = "mode4", trailer_s0 = 0, unlock = true },
   trailer_rubbish  = { kind = "mode4", trailer_s0 = 1, unlock = true },
+  trailer_risutora = { kind = "mode4", trailer_s0 = 2, unlock = true },
   trailer_catch    = { kind = "mode4", trailer_s0 = 3, unlock = true },
   trailer_yami     = { kind = "mode4", trailer_s0 = 4, unlock = true },
   -- Mode 2 Name entry
