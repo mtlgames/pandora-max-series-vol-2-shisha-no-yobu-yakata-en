@@ -180,7 +180,9 @@ def encode_string(entry, en, jp_disc, box, symbols, narrow_map):
         cells = textform.narrow_cells(en[len(textform.NARROW):])
         return b"".join(narrow_map[c] for c in cells)
     if uid == "SLPS_025_5A33F":
-        en = en.replace("{string}{nl}{string}{string}", "{string}{nl}{string} {string}")
+        en = en.replace("{string}{nl}{string}{string}", "{string}{nl}{string} {string}").replace("{xy:B010}", "{xy:A010}")
+    if uid in ("ENDING_0365A", "JIKKEN_04EC6"):
+        en = en.replace("{spacing:07}", "{spacing:01}")
     if uid == "NAME_019F8":
         # Proportional ':' is 4 px wide; original JP fullwidth kerning (-2/-4 px) crushes 'START:OK'.
         en = en.replace("{spacing:FE}", "{spacing:FF}").replace("{spacing:FC}", "{spacing:FF}")
@@ -364,7 +366,7 @@ def patch_dat_bytecode(bank, en_by_id):
         new_w = min(288, need)
         if len(expr) == 2:
             assert new_w <= 255, (bank.source, hex(s), new_w)
-            rep = bytes((0, new_w))  # 128..255 sign-extends negative; e1_hook masks & 0xFF
+            rep = bytes((0, new_w))  # 128..255 sign-extends negative; e1_hook masks & 0xFF only for 08 00 <u8> 09
         elif len(expr) == 3:
             rep = b"\x01" + pack("<H", new_w)
         elif len(expr) == 6:
@@ -405,11 +407,13 @@ def patch_exe(bank, edits, en_by_id, stage_dir=STAGE):
         img[off : off + len(data)] = data
 
     reloc_cursor = RELOC_START
+    va_by_id = {}
     for row in bank.rows:
         uid = row["id"]
         box = textform.groups().get(uid, "key")
         i, n = row["offset"], row["max"]
         if box == "key":
+            va_by_id[uid] = extract.BASE + i
             continue
         val = edits[i]
         if box in textform.FREE_BYTES and (len(val) > n or uid == "SLPS_025_5058A" or box in ("title", "name", "item")):
@@ -417,6 +421,7 @@ def patch_exe(bank, edits, en_by_id, stage_dir=STAGE):
             reloc_cursor = (reloc_cursor + 3) & ~3
             new_va = reloc_cursor
             assert new_va + len(val) + 1 <= RELOC_END, f"EXE reloc overflow at {uid}"
+            va_by_id[uid] = new_va
             put(new_va - extract.BASE, val + b"\x00", f"reloc:{uid}")
             reloc_cursor = new_va + len(val) + 1
             put(i, bytes(row["size"]), f"wipe:{uid}")
@@ -434,6 +439,7 @@ def patch_exe(bank, edits, en_by_id, stage_dir=STAGE):
                     assert extract.u32(orig, p) == old_va, f"{uid}: ptr {p:#x} != {old_va:#x}"
                     put(p, pack("<I", new_va), f"ptr:{uid}")
         else:
+            va_by_id[uid] = extract.BASE + i
             cap = textform.capacity({**row, "box": box})
             if len(val) > cap:
                 raise ValueError(f"{uid}: {len(val)}B > cap {cap}B")
@@ -458,8 +464,9 @@ def patch_exe(bank, edits, en_by_id, stage_dir=STAGE):
         0x3410, 0x3414,
         0xD350, 0xD354, 0xD358, 0xD35C, 0xD360,
         0x6810, 0x6988, 0x69E0,
-        0x185B8, 0x19AEC, 0x19B00,
+        0x185B8, 0x2C840, 0x2C844, 0x19AEC, 0x19B00,
         0x7BF4, 0x7DFC, 0x7E84, 0x7FCC, 0x8114, 0x8118,
+        *range(0x29C94, 0x29CD0, 4),
     }
     for off, (a, b) in enumerate(zip(pre_asm, patched)):
         if a != b:
@@ -478,7 +485,7 @@ def patch_exe(bank, edits, en_by_id, stage_dir=STAGE):
 
     header = bytearray((TREE / extract.EXE).read_bytes()[:2048])
     pack_into("<IIII", header, 16, 0x800133D4, 0, extract.BASE, EXE_SIZE)
-    return bytes(header) + patched
+    return bytes(header) + patched, va_by_id
 
 
 def patch_fixed_bank(bank, edits):
@@ -525,6 +532,16 @@ def patch_overlay(bank, edits, stage_dir=STAGE):
         else:
             b[i : i + n] = val.ljust(n, b"\x00")
 
+    if name == "DCHO_0.BIN":
+        # Shift Hint Corner Qnn: label Y down by 2 px (-18 -> -16) so shifted Latin glyphs clear the y=64 top mask.
+        for off in (0x7754, 0x77A4, 0x86F8, 0x8748):
+            assert unpack_from("<I", b, off)[0] == 0x2442FFEE, (hex(off), hex(unpack_from("<I", b, off)[0]))
+            pack_into("<I", b, off, 0x2442FFF0)
+    if name == "LONE_0.BIN":
+        # Shift the 3 opponent "Left" label X positions left by 6 px so "Left" has clean space before the count.
+        for off, old_x, new_x in ((0x55CC, 0x4D, 0x47), (0x5600, 0x9D, 0x97), (0x5634, 0xED, 0xE7)):
+            assert unpack_from("<I", b, off)[0] == (0x24020000 | old_x), (hex(off), hex(unpack_from("<I", b, off)[0]))
+            pack_into("<I", b, off, 0x24020000 | new_x)
     if name == "NAME.BIN":
         assert len(b) <= NAME_OVL_SIZE
         b.extend(bytes(NAME_OVL_SIZE - len(b)))
@@ -559,8 +576,17 @@ def stage(out_stage=None):
 
     # 3. Encode all 7,503 entries across all banks
     banks = extract.catalog(TREE)
+    sysd_arc = disc.archive((TREE / "SYSD.GRP").read_bytes())
+    filelist = [x.strip().split("\\")[-1].upper()
+                for x in sysd_arc["FILELIST.TXT"].decode("cp932").splitlines()
+                if x.strip() and not x.strip().startswith("//")]
+    filelist_idx = {nm: idx for idx, nm in enumerate(filelist)}
     files = {}
     encoded_count = 0
+    string_rows = ["# id\thex_id"]
+    text_rows = ["id\tgroup\tjp\ten"]
+    viewer_rows = ["# hex_id\thex_bytes\tgroup\tid"]
+    other_bank_idx = 0
     for key, bank in banks.items():
         if not bank.rows:
             continue
@@ -581,24 +607,75 @@ def stage(out_stage=None):
             encoded_count += 1
 
         if key == extract.EXE:
-            files[key] = patch_exe(bank, edits, en_by_id, st)
+            files[key], exe_va = patch_exe(bank, edits, en_by_id, st)
+            for r in bank.rows:
+                uid = r["id"]
+                box = marker.group(r)
+                hid = exe_va[uid]
+                string_rows.append(f"{uid}\t{hid:08X}")
+                if box != "key":
+                    text_rows.append("\t".join((uid, box, r["jp"], en_by_id[uid])))
+                    viewer_rows.append(f"{hid:08X}\t{edits[r['offset']].hex()}\t{box}\t{uid}")
         elif key.startswith("SYSD.GRP/") and key.endswith(".DAT"):
             bank.raw = patch_dat_bytecode(bank, en_by_id)
-            files[key] = marker.repool(bank, edits)
+            rebuilt_dat = marker.repool(bank, edits)
+            files[key] = rebuilt_dat
+            fidx = filelist_idx.get(Path(key).name.upper(), 159)
+            for r in bank.rows:
+                uid = r["id"]
+                box = marker.group(r)
+                new_off = extract.u32(rebuilt_dat, r["ptr"][0])
+                hid = (0x10 << 24) | (fidx << 18) | new_off
+                string_rows.append(f"{uid}\t{hid:08X}")
+                text_rows.append("\t".join((uid, box, r["jp"], en_by_id[uid])))
+                viewer_rows.append(f"{hid:08X}\t{edits[r['offset']].hex()}\t{box}\t{uid}")
         elif key.startswith("OVERLAY.GRP/"):
             files[key] = patch_overlay(bank, edits, st)
+            ovl_id = bank.raw[0]
+            for r in bank.rows:
+                uid = r["id"]
+                box = marker.group(r)
+                hid = (0x20 << 24) | (ovl_id << 16) | r["offset"]
+                string_rows.append(f"{uid}\t{hid:08X}")
+                text_rows.append("\t".join((uid, box, r["jp"], en_by_id[uid])))
+                viewer_rows.append(f"{hid:08X}\t{edits[r['offset']].hex()}\t{box}\t{uid}")
         elif key.startswith(("DCHO.BIN/", "LONE.BIN/")):
             files[key] = patch_fixed_bank(bank, edits)
+            other_bank_idx += 1
+            for r in bank.rows:
+                uid = r["id"]
+                box = marker.group(r)
+                hid = (0x30 << 24) | (other_bank_idx << 16) | r["offset"]
+                string_rows.append(f"{uid}\t{hid:08X}")
+                text_rows.append("\t".join((uid, box, r["jp"], en_by_id[uid])))
+                viewer_rows.append(f"{hid:08X}\t{edits[r['offset']].hex()}\t{box}\t{uid}")
         elif key.endswith("TITLE.TXT"):
             b = bytearray(bank.raw)
             for row in reversed(bank.rows):
                 i = row["offset"]
                 b[i : i + row["size"]] = edits[i]
             files[key] = bytes(b)
+            other_bank_idx += 1
+            for r in bank.rows:
+                uid = r["id"]
+                box = marker.group(r)
+                hid = (0x30 << 24) | (other_bank_idx << 16) | r["offset"]
+                string_rows.append(f"{uid}\t{hid:08X}")
+                text_rows.append("\t".join((uid, box, r["jp"], en_by_id[uid])))
+                viewer_rows.append(f"{hid:08X}\t{edits[r['offset']].hex()}\t{box}\t{uid}")
         else:
             raise ValueError(f"unhandled bank {key}")
 
-    assert encoded_count == 7503, f"expected 7503 entries, got {encoded_count}"
+    assert encoded_count == 7504, f"expected 7504 entries, got {encoded_count}"
+    assert len(string_rows) - 1 == 7504
+    assert len({row.split("\t")[1] for row in string_rows[1:]}) == 7504, "duplicate hex_id in strings.tsv"
+    (st / "strings.tsv").write_text("\n".join(string_rows) + "\n", encoding="utf-8", newline="\n")
+    (st / "text.tsv").write_text("\n".join(text_rows) + "\n", encoding="utf-8", newline="\n")
+    (st / "viewer.tsv").write_text("\n".join(viewer_rows) + "\n", encoding="utf-8", newline="\n")
+    if out_stage is None:
+        (ROOT / "build").mkdir(exist_ok=True, parents=True)
+        shutil.copyfile(st / "strings.tsv", ROOT / "build/strings.tsv")
+        shutil.copyfile(st / "text.tsv", ROOT / "build/text.tsv")
 
     # Assemble ADVMAIN.BIN and DKGD_0.BIN overlay code patches
     adv_path = st / "ADVMAIN.BIN"

@@ -312,7 +312,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{clear}{family:00}　{given:00}{nl}{pair}「{indent}…奇妙な音が聞こえてく{keep:01}るんで{keep:01}す」{unindent}{page}",
-   "en": "{clear}{given:00} {family:00}{nl}\"...I keep hearing a strange noise.\"{page}",
+   "en": "{clear}{given:00} {family:00}{nl}\"...I hear a strange noise.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -327,7 +327,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}アンタも聞こえた{keep:01}か。{speed:05}{delay}{speed:7F}{nl}実は俺{keep:01}も、{speed:03}{delay}{speed:7F}あの音が気に{keep:01}なって{keep:01}よ」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"So ya heard it too. Truth is, that noise has been buggin' me.\"{page}",
+   "en": "Shogo Ichijo{nl}\"So ya heard it too. Truth is, that sound's been buggin' me.\"{page}",
    "status": "done",
    "notes": ""
   },

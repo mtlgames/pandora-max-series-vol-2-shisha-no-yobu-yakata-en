@@ -12,7 +12,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "それ{keep:01}は、現実と悪夢が交錯する所{keep:01}だった…",
-   "en": "It was where nightmare met reality...",
+   "en": "Where nightmare met reality...",
    "status": "done",
    "notes": ""
   },
@@ -27,7 +27,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "それ{keep:01}は、覆いかぶさる闇そのもの{keep:01}だった…",
-   "en": "It was the very darkness closing in...",
+   "en": "Where darkness closed in...",
    "status": "done",
    "notes": ""
   },
@@ -42,7 +42,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "深い森の中をさまよう男女７{keep:01}人。",
-   "en": "Seven men and women roam deep woods.",
+   "en": "Seven people roam deep woods.",
    "status": "done",
    "notes": ""
   },
@@ -72,7 +72,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一度入ると出られないと噂される",
-   "en": "ever leaves, or so they say.",
+   "en": "ever leaves, or so they say...",
    "status": "done",
    "notes": ""
   },
@@ -87,7 +87,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　　　と呼ばれる場所{keep:01}だっ{keep:01}た。",
-   "en": "               is what people call it.",
+   "en": "             - so people call it.",
    "status": "done",
    "notes": ""
   },
@@ -117,7 +117,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "の中{keep:01}で、一軒の屋敷を発見す{keep:01}る。",
-   "en": ", the group discovers a lone mansion.",
+   "en": "they find a lone mansion.",
    "status": "done",
    "notes": ""
   },
@@ -132,7 +132,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "その住人らしき老人に促されるま{keep:01}ま、",
-   "en": "An old man, its resident, it seems,",
+   "en": "An old man, likely its host,",
    "status": "done",
    "notes": ""
   },
@@ -147,7 +147,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "屋敷に立ち{keep:01}入った彼らが見たものは…",
-   "en": "urges them in, and what they see is...",
+   "en": "leads them in, and they see...",
    "status": "done",
    "notes": ""
   },
@@ -162,7 +162,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一行を襲う恐怖の{keep:01}影！",
-   "en": "A shadow of terror stalks the group!",
+   "en": "A dark shadow stalks them!",
    "status": "done",
    "notes": ""
   },
@@ -177,7 +177,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "同行者を次々と手にかけるこの影と{keep:01}は？",
-   "en": "What shadow kills them one by one?",
+   "en": "What kills them one by one?",
    "status": "done",
    "notes": ""
   },
@@ -207,7 +207,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　　　　　森に潜む魔性の存在{keep:01}か{interrobang}",
-   "en": "       Or a demon lurking in the forest!?",
+   "en": "   A demon in the woods!?",
    "status": "done",
    "notes": ""
   },
@@ -222,7 +222,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "館からの脱出は可能{keep:01}か？",
-   "en": "Can they escape from the mansion?",
+   "en": "Can they escape the mansion?",
    "status": "done",
    "notes": ""
   },
@@ -237,7 +237,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　死を待つしかないの{keep:01}か。",
-   "en": "   Or can they only wait for death?",
+   "en": "   must they face death?",
    "status": "done",
    "notes": ""
   },
@@ -252,7 +252,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "　太古の怨念渦巻く森{keep:01}に、恐怖と幻想の",
-   "en": " In woods where ancient grudges swirl,",
+   "en": " In woods of ancient grudges,",
    "status": "done",
    "notes": ""
   },
@@ -267,7 +267,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "　　　　舞台{keep:01}が、{keep:01}今、幕を開ける…{keep:01}…。",
-   "en": "  the curtain rises on terror and fantasy...",
+   "en": " terror and fantasy unfold...",
    "status": "done",
    "notes": ""
   },
@@ -282,7 +282,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "妖しい洋館を舞台{keep:01}に、惨劇の宴が始{keep:01}まっ{keep:01}た。果",
-   "en": "An eerie mansion hosts a grim feast.",
+   "en": "A grim feast at a dark mansion.",
    "status": "done",
    "notes": ""
   },
@@ -297,7 +297,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "たして迫りくる魔の手を振り払い生き残るの",
-   "en": "Who will shake off evil's hand and",
+   "en": "Who escapes evil's grip? The",
    "status": "done",
    "notes": ""
   },
@@ -312,7 +312,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "は誰{keep:01}だ。{pair}『{indent}学校で{keep:01}あった怖い{keep:01}話』{unindent}のス{keep:01}タッフ{keep:01}が、",
-   "en": "live? Gakkou de Atta Kowai Hanashi's",
+   "en": "Gakkou de Atta Kowai Hanashi",
    "status": "done",
    "notes": ""
   },
@@ -327,7 +327,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "正統派ホ{keep:01}ラーの面白さを余すことなく追求し",
-   "en": "staff take classic horror to its limits",
+   "en": "team pushes classic horror to",
    "status": "done",
    "notes": ""
   },
@@ -342,7 +342,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}た、プレイス{keep:01}テー{keep:02}ション用ソフト…",
-   "en": "in this game for PlayStation...",
+   "en": "its limit on PlayStation...",
    "status": "done",
    "notes": ""
   },

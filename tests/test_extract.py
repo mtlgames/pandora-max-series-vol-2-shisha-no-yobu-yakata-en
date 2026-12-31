@@ -54,8 +54,8 @@ class Extract(unittest.TestCase):
                 self.assertEqual(ex.TABLES[saved["codec"]].encode(saved["jp"]),
                                  bank.raw[p:p + saved["size"]], key)
         self.assertEqual(files, set(ex.SCRIPT.rglob("*.json")))
-        self.assertEqual((len(files), len(ids)), (204, 7503))
-        self.assertEqual(sum(r["size"] for b in self.banks.values() for r in b.rows), 956784)
+        self.assertEqual((len(files), len(ids)), (204, 7504))
+        self.assertEqual(sum(r["size"] for b in self.banks.values() for r in b.rows), 956792)
 
     def test_both_pools_all_references_and_symbols(self):
         self.assertEqual(len(self.dat), 157)
@@ -154,7 +154,7 @@ class Extract(unittest.TestCase):
                     continue
                 self.assertTrue(all(covered[p:m.end()]), (source, hex(p), jp))
         self.assertEqual(counts, dict(SLPS_025=133, ADVMAIN=12, NAME=26, YCRD=12, LONE_0=12,
-                                      KNGM_0=7, DCHO_0=123, DKGD_0=16, SNDTEST=0,
+                                      KNGM_0=8, DCHO_0=123, DKGD_0=16, SNDTEST=0,
                                       DCHT_0=0, DCHD_0=0, WLDMAIN=0, MOVE2D=0))
         sound = self.banks["OVERLAY.GRP/SNDTEST.BIN"].raw
         for offset in (0x136C, 0x9668, 0x97E8, 0xA4CC):

@@ -41,6 +41,7 @@ class TestSaveEditor(unittest.TestCase):
                 "--completion", "512",
                 "--affection", "77",
                 "--playtime-sec", "7325",
+                "--name", "AAAAAA", "WWWWWW",
             ])
             self.assertEqual(rc, 0)
 
@@ -59,6 +60,8 @@ class TestSaveEditor(unittest.TestCase):
             self.assertEqual(struct.unpack_from("<HH", mcd, doff + 6), (14, 8))
             self.assertEqual(struct.unpack_from("<I", mcd, doff + 10)[0], 16)
             self.assertEqual(struct.unpack_from("<12b", mcd, doff + 0x10A), (77,) * 12)
+            self.assertEqual(mcd[doff + 0x4A1 : doff + 0x4A1 + 15], b"\x01AAAAAA\x00WWWWWW\x00")
+            self.assertEqual(struct.unpack_from("<H", mcd, doff + 0x49D)[0] & 0x7FF, 0x7FF)
             # SC header playtime 002:02:05
             self.assertIn("００２：０２：０５".encode("cp932"), mcd[blk + 4 : blk + 68])
             # Omake + Continue bits set in EA

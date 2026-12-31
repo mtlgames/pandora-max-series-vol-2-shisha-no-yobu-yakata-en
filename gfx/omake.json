@@ -17,10 +17,10 @@
     {"copy": [10, 72, 22, 18], "to": [10, 54]},
     {"copy": [96, 9, 22, 45], "to": [96, 72]},
     {"copy": [96, 9, 22, 18], "to": [96, 54]},
-    {"box": [8, 12, 112, 104], "text": "Pre-\nviews", "size": 33, "rotate": 8, "inner": [104, 92], "stroke": [1, [0, 0, 0]], "shadow": [2, 2, [0, 0, 0]]}]},
+    {"box": [8, 12, 112, 104], "text": "Previews", "size": 21, "rotate": 8, "inner": [104, 92], "stroke": [1, [0, 0, 0]], "shadow": [2, 2, [0, 0, 0]]}]},
   "DCHO.BIN/APSERIES.FUS#6": {"jp": "百物語", "font": "Shojumaru-Regular.ttf", "ops": [
     {"clear": [3, 43, 122, 43], "with": "inpaint", "grow": 1, "ink": [[80, 0, 0, 30]]},
-    {"box": [3, 34, 122, 60], "text": "Hyaku-\nmonogatari", "size": 15, "spacing": 2, "fill": [115, 0, 0], "stroke": [3, [8, 0, 0]]}]},
+    {"box": [2, 36, 124, 56], "text": "Hyakumonogatari", "size": 22, "xscale": 0.44, "fill": [255, 240, 240], "stroke": [2, [120, 0, 0]]}]},
   "SIGRAPH.GRP/AP25.DIV#0": {"jp": "百物語", "like": "DCHO.BIN/APSERIES.FUS#6"},
   "DCHO.BIN/APSERIES.FUS#7": {"jp": "達成率", "fill": [0, 0, 0], "ops": [
     {"clear": [9, 55, 112, 30], "with": "inpaint"},
@@ -97,6 +97,10 @@
     {"box": [2, 76, 56, 11], "text": "Heart Sensation", "size": 10, "xscale": 0.86}]},
   "DCHO.BIN/YOKOKUP.FUS#9": {"jp": "〜気持ちセンセーション〜", "font": "LiberationSansNarrow-Bold.ttf", "fill": [99, 99, 90], "ops": [
     {"clear": [6, 77, 48, 10], "with": "inpaint", "grow": 1, "ink": [[140, 140, 132, 40]]},
-    {"box": [2, 76, 56, 11], "text": "Heart Sensation", "size": 10, "xscale": 0.86}]}
+    {"box": [2, 76, 56, 11], "text": "Heart Sensation", "size": 10, "xscale": 0.86}]},
+  "DCHO.BIN/B165.TIM#0": {"jp": "選択 / 上映", "font": "LiberationSansNarrow-Bold.ttf", "fill": [255, 255, 255], "shadow": [1, 1, [0, 0, 0]], "aa": false, "ops": [
+    {"clear": [158, 122, 25, 20], "with": [96, 90, 82]},
+    {"box": [158, 122, 25, 10], "text": "SELECT", "size": 8, "align": "l"},
+    {"box": [158, 132, 25, 10], "text": "PLAY", "size": 8, "align": "l"}]}
  }
 }

@@ -196,7 +196,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{font:00}……いい天気だ………{keep:01}…。{speed:05}{delay}{speed:7F}{nl}抜けるような青空{keep:01}に、{speed:03}{delay}{speed:7F}{nl}{keep:01}ぽっかりと浮{keep:01}かんだ白い{keep:01}雲。{speed:05}{delay}{speed:7F}{nl}……本当{keep:01}に、{speed:03}{delay}{speed:7F}いい天気{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}{keep:01}こんな天気の日{keep:01}は、{speed:03}{delay}{speed:7F}仕事{keep:01}なんか忘れて{nl}どこかへ遊びに行きた{keep:01}い。{page}…だ{keep:01}が、{speed:03}{delay}{speed:7F}今の俺に{keep:01}そんな余裕はな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}夢の…また夢の話{keep:01}だ。{page}",
-   "en": "{font:00}...It was a beautiful day... White clouds drifted lazily across a perfectly clear blue sky. It really was a beautiful day. On a day like this, I wanted to forget all about work and go have fun somewhere.{page}...But I was in no position to do that now. I could dream... and that was about it.{page}",
+   "en": "{font:00}...It was a beautiful day... White clouds drifted lazily across a perfectly clear blue sky. It really was a beautiful day. On a day like this, I wanted to forget work and go have fun somewhere.{page}...But I was in no position to do that now. I could dream... and that was about it.{page}",
    "status": "done",
    "notes": ""
   },
@@ -226,7 +226,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺{keep:01}は、{speed:03}{delay}{speed:7F}小さくため息をつい{keep:01}た。{speed:05}{delay}{speed:7F}{nl}晴れた平日の昼下がり{keep:01}に、{speed:03}{delay}{speed:7F}{nl}公園の{keep:01}ベンチに{keep:01}座っ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}{keep:01}ぼんやりと空を見上げている{keep:01}なんて…{waitline}まる{keep:01}で、{speed:03}{delay}{speed:7F}仕事に疲れた中年{keep:01}だ。{waitline}少なくと{keep:01}も、{speed:03}{delay}{speed:7F}大学を出たばかり{keep:01}の、{speed:03}{delay}{speed:7F}{nl}新入社員のすること{keep:01}じゃな{keep:01}い。{page}……原因はわ{keep:01}かってい{keep:01}る。{speed:05}{delay}{speed:7F}{nl}今から向かわなければならない仕事{keep:01}に、{speed:03}{delay}{speed:7F}{nl}気が乗らないから{keep:01}だ。{page}",
-   "en": "I let out a small sigh. A sunny weekday afternoon, and here I was on a park bench, staring blankly at the sky...{waitline}Like some burned-out middle-aged office worker.{waitline}It was hardly what a new hire fresh out of college should be doing.{page}...I knew the reason. I just couldn't get excited about the job I had to head off to.{page}",
+   "en": "I let out a small sigh. A sunny weekday afternoon, and here I was on a park bench, staring blankly at the sky...{waitline}Like some burned-out middle-aged office worker.{waitline}Hardly what a brand-new college grad should be doing.{page}...I knew the reason. I just couldn't get excited about the job I had to head off to.{page}",
    "status": "done",
    "notes": ""
   },
@@ -421,7 +421,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "別に難しい仕事というわけではな{keep:01}い。{speed:05}{delay}{speed:7F}{nl}別荘の見学を希望されているお客様を{nl}物件まで案内するだけ{keep:01}だ。{speed:05}{delay}{speed:7F}その物件が{nl}遠い山奥にあるのが難点だ{keep:01}が、{speed:03}{delay}{speed:7F}{nl}２泊３日の旅行だと思え{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}むしろ楽な仕事といえるだろ{keep:01}う。{page}さら{keep:01}に、{speed:03}{delay}{speed:7F}{nl}今回の取り引きが成功すれ{keep:01}ば、{speed:03}{delay}{speed:7F}{nl}出世{keep:01}コースまちがいな{keep:01}し！{speed:05}{delay}{speed:7F}{nl}……{keep:01}の、{speed:03}{delay}{speed:7F}仕事のはず{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}それなのに…{wait}何{keep:01}故、{speed:03}{delay}{speed:7F}俺は{keep:01}こんなに気が{nl}乗らないのだろ{keep:01}う？{page}………{keep:01}なんだか憂うつに{keep:01}なってき{keep:01}た。{page}",
-   "en": "It wasn't a particularly difficult job. All I had to do was take some prospective buyers out to see the villa. The one drawback was that the place was way off in the mountains, but if I thought of it as a three-day, two-night trip, it was actually pretty easy work.{page}On top of that, if this deal went through, I'd be on the fast track to promotion for sure! ...Or I should have been, anyway. So then...{wait}why couldn't I get excited about it?{page}...I was starting to get depressed.{page}",
+   "en": "It wasn't a particularly difficult job. All I had to do was take some prospective buyers out to see the villa. The one drawback was that the place was way off in the mountains, but if I thought of it as a three-day, two-night trip, it was actually pretty easy work.{page}On top of that, if this deal went through, I'd be on the fast track to promotion for sure! ...Or it was supposed to be that kind of job, anyway. And yet...{wait}why couldn't I get excited about it?{page}...I was starting to get depressed.{page}",
    "status": "done",
    "notes": ""
   },
@@ -3481,7 +3481,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}さ{keep:01}て、{speed:03}{delay}{speed:7F}これで全員集{keep:01}まったわけ{keep:01}だ。{speed:05}{delay}{speed:7F}{nl}{keep:01}あ、{speed:03}{delay}{speed:7F}{keep:01}そっちの人達に{keep:01}は、{speed:03}{delay}{speed:7F}{nl}まだ名{keep:01}乗ってな{keep:01}かった{keep:01}な。{waitline}改めて自己紹介させてもらう{keep:01}ぜ。{speed:05}{delay}{speed:7F}{nl}俺{keep:01}は、{speed:03}{delay}{speed:7F}{color:06}一条　省{keep:01}吾{color:7F}」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"All right, that's everybody. Oh yeah, I ain't told you folks my name yet.{waitline}Lemme introduce myself again. I'm {color:06}Shogo Ichijo{color:7F}.\"{page}",
+   "en": "Shogo Ichijo{nl}\"All right, that's everybody. Oh yeah, I ain't told you folks my name yet.{waitline}Lemme introduce myself proper. I'm {color:06}Shogo Ichijo{color:7F}.\"{page}",
    "status": "done",
    "notes": ""
   },

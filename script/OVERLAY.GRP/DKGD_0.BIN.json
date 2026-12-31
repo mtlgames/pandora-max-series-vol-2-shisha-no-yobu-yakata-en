@@ -49,7 +49,7 @@
    "box": "preview",
    "max": 94,
    "jp": "あゆり「しずくちゃんと一緒に住んでるんだよね{speed:07}。{speed:01}{nl}なんだか…{speed:07}…{speed:01}イトコには見えないな」",
-   "en": "Ayuri: \"You live with Shizuku-chan{speed:07}?{speed:01} Somehow{speed:07}...{speed:01} you don't look like cousins.\"",
+   "en": "Ayuri: \"You live with Shizuku-chan, right{speed:07}?{speed:01} You two{speed:07}...{speed:01} don't look like cousins.\"",
    "status": "done",
    "notes": ""
   },
@@ -62,7 +62,7 @@
    "box": "preview",
    "max": 210,
    "jp": "車田「やあ、新入りだね{speed:07}。{speed:01}{nl}大丈夫、つらいのは最初の一週間ぐらいだよ{speed:07}。{speed:01}{nl}すぐなれるから{speed:07}。{speed:01}{nl}子供は家に帰ってこないし{speed:07}、{speed:01}{nl}奥さんは男つくって逃げるし{speed:07}、{speed:01}{nl}気楽なもんだよ、わっはっは{speed:07}」{speed:01}",
-   "en": "Kurumada: \"Hey, new guy{speed:07}.{speed:01} Only the first week is hard{speed:07}.{speed:01} You'll soon get used to it{speed:07}.{speed:01} The kids don't come home{speed:07},{speed:01} and the wife runs off with a man{speed:07}.{speed:01} It's an easy life, wahaha!{speed:07}\"{speed:01}",
+   "en": "Kurumada: \"Hey, new guy{speed:07}.{speed:01} Only week one is hard{speed:07}.{speed:01} You'll get used to it{speed:07}.{speed:01} The kids don't come home{speed:07},{speed:01} and the wife runs off with another man{speed:07}.{speed:01} It's an easy life, wahaha!{speed:07}\"{speed:01}",
    "status": "done",
    "notes": ""
   },
@@ -192,7 +192,7 @@
    "box": "preview",
    "max": 236,
    "jp": "王子より先に、バムルは続けた。{nl}「お前たちの偏った考えが、{nl}お前たち自身の災いとなったのだ」{nl}恐ろしい容姿、破壊的能力を持つ{nl}ドラゴンへの恐れや偏見が、{nl}戦いを呼んだのだ、と。{nl}ホルス王子は愕然とし、悟った。{nl}彼らは敵ではなかったのだ。",
-   "en": "Bamul went on before he could reply. \"Your own biased thinking became your calamity.\" Fear and prejudice toward dragons' dreadful forms and power had called forth war. Stunned, Prince Horus understood. They were not the enemy.",
+   "en": "Bamul spoke before he could reply. \"Your own bias brought this calamity.\" Fear and bias toward dragons' dread forms and power had sparked war. Stunned, Prince Horus understood. They were not the enemy.",
    "status": "done",
    "notes": ""
   },

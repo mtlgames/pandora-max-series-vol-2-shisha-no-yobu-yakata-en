@@ -35,7 +35,7 @@
     {"box": [8, 76, 304, 80], "text": "Boys who dream of the Dragon Knights\ngather in Harkirias, the capital.", "size": 17, "spacing": 6, "font": "LiberationSerif-BoldItalic.ttf"}]},
    {"frames": [911, 929], "clean": "black, then art and an empty window"},
    {"frames": [930, 1032], "jp": "チコ「おう、ドラゴンナイツってなぁ誰でも受けられるんと違うんかい！金さえ払えば、試験は受けられんだろうがよっ！」", "new": "only in the movie", "ops": [
-    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"clear": [12, 153, 296, 80], "with": [12, 8, 8]},
     {"box": [16, 155, 288, 72], "text": "Chico: \"Hey, can't anybody try out for the\nDragon Knights!? Long as I pay the fee,\nI can take the exam, can't I!?\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
    {"frames": [1033, 1070], "clean": "window closing, art, black"},
    {"frames": [1071, 1141], "jp": "監獄行きを逃れる理由に、ドラゴンナイツに潜り込もうとするスラムの暴れん坊／チコ・ナバント", "like": "DKGD.BIN/S099.TIM#0", "ops": [
@@ -44,7 +44,7 @@
     {"box": [10, 190, 184, 34], "text": "Chico Navant", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "l", "fill": [231, 90, 33]}]},
    {"frames": [1142, 1163], "clean": "black, then art and an empty window"},
    {"frames": [1164, 1293], "jp": "パット「カグランテスの住人でないとドラゴンナイツになれない…そんな規則はないはずだ。ドラゴンナイツの知識は誰にも負けない。何なら、試してみるかい？」", "new": "only in the movie", "ops": [
-    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"clear": [12, 153, 296, 80], "with": [12, 8, 8]},
     {"box": [16, 155, 288, 72], "text": "Pat: \"Only people from Kagrantes can be\nDragon Knights...? There's no such rule.\nNo one knows more about the Dragon\nKnights than I do. Care to test me?\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
    {"frames": [1294, 1328], "clean": "art fading to black"},
    {"frames": [1329, 1400], "jp": "すべてが謎に包まれた美少年／パット・デュケン", "like": "DKGD.BIN/S100.TIM#0", "ops": [
@@ -53,7 +53,7 @@
     {"box": [116, 191, 198, 34], "text": "Pat Duken", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "r", "fill": [198, 57, 66]}]},
    {"frames": [1401, 1421], "clean": "black, then art and an empty window"},
    {"frames": [1422, 1524], "jp": "ボーボ「どうせ、私はオジンだ。しかし、オジンのパワーだって若者に負けないということを見せてやりたいのに…」", "new": "only in the movie", "ops": [
-    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"clear": [12, 153, 296, 80], "with": [12, 8, 8]},
     {"box": [16, 155, 288, 72], "text": "Bobo: \"Fine, so I'm an old geezer. But I want\nto show them an old geezer has as much\npower as any youngster...\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
    {"frames": [1525, 1562], "clean": "window closing, art, black"},
    {"frames": [1563, 1634], "jp": "長年の夢を捨て切れず漁師を止めてドラゴンナイツの難関に挑む海の男・36歳／ボーボ・ゲンタツ", "like": "DKGD.BIN/S101.TIM#0", "ops": [
@@ -62,7 +62,7 @@
     {"box": [10, 193, 204, 34], "text": "Bobo Gentatsu", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "l", "fill": [41, 132, 66]}]},
    {"frames": [1635, 1654], "clean": "black, then art and an empty window"},
    {"frames": [1655, 1827], "jp": "リリス「どうしてよ！どうして、女の子はドラゴンナイツを受けることができないのよ。そんなの差別よ。リリスちゃんは世界最強なんだから。私、入るからね。じゃ、そゆことで」", "new": "only in the movie", "ops": [
-    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"clear": [12, 153, 296, 80], "with": [12, 8, 8]},
     {"box": [16, 155, 288, 72], "text": "Lilith: \"But why!? Why can't girls try out for the\nDragon Knights? That's discrimination!\nLilith-chan is the strongest in the world,\nyou know. I'm joining, so that's that. Bye!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "xscale": 0.95, "align": "l", "valign": "t", "spacing": 4}]},
    {"frames": [1828, 1867], "clean": "art fading to black"},
    {"frames": [1868, 1932], "jp": "武闘大会最年少優勝の肩書きを引っさげドラゴンナイツの規律に挑戦する世界最強少女／リリス・ランバルディ", "like": "DKGD.BIN/S102.TIM#0", "ops": [
@@ -71,7 +71,7 @@
     {"box": [120, 190, 196, 36], "text": "Lilith Lambardi", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "r", "fill": [231, 66, 41]}]},
    {"frames": [1933, 1953], "clean": "black, then art and an empty window"},
    {"frames": [1954, 2070], "jp": "ビリー「はっはっは、僕はあの名門シュワンツ家のビリーだよ。父さんも兄さんもみんなドラゴンナイツだ。僕が落ちるわけないじゃないか。あーっはっはっはっはっは」", "new": "only in the movie", "ops": [
-    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"clear": [12, 153, 296, 80], "with": [12, 8, 8]},
     {"box": [16, 155, 288, 72], "text": "Billy: \"Ha ha ha! I'm Billy, of the noble\nSchwantz family. My father, my brother, all\nDragon Knights. As if I could ever fail!\nAaah ha ha ha ha ha!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
    {"frames": [2071, 2108], "clean": "window closing, art, black"},
    {"frames": [2109, 2180], "jp": "空竜隊のエースマイケルを兄に持つ名門シュワンツ家出身のサラブレッド／ビリー・シュワンツ", "like": "DKGD.BIN/S103.TIM#0", "ops": [
@@ -80,7 +80,7 @@
     {"box": [10, 184, 190, 38], "text": "Billy Schwantz", "size": 27, "font": "LiberationSerif-BoldItalic.ttf", "align": "l", "fill": [173, 173, 173]}]},
    {"frames": [2181, 2201], "clean": "black, then art and an empty window"},
    {"frames": [2202, 2319], "jp": "ダイク「僕は…僕は何の取り柄もないし、家柄があるわけでもない。でも、ドラゴンナイツになりたいという気持ちは誰にも負けない！」", "new": "only in the movie", "ops": [
-    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"clear": [12, 153, 296, 80], "with": [12, 8, 8]},
     {"box": [16, 155, 288, 72], "text": "Daiku: \"I... I'm not good at anything, and I'm\nnot from some great family. But nobody\nwants to be a Dragon Knight more than I do!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
    {"frames": [2320, 2357], "clean": "window closing, art, black"},
    {"frames": [2358, 2429], "jp": "辺境の村ボーヘイムから、夢を抱いて旅立つ少年／ダイク・トンプソン", "like": "DKGD.BIN/S104.TIM#0", "ops": [
@@ -100,7 +100,7 @@
     {"box": [20, 130, 280, 24], "text": "I know we'll meet.", "size": 19, "fill": [24, 24, 24]}]},
    {"frames": [2775, 2827], "clean": "white fading to black, then art and an empty window"},
    {"frames": [2828, 2901], "jp": "ダイク「僕が…僕がドラゴンと話ができる？そんな、まさか…ははは、冗談だろ？」", "new": "only in the movie", "ops": [
-    {"clear": [12, 153, 296, 76], "with": [12, 8, 8]},
+    {"clear": [12, 153, 296, 80], "with": [12, 8, 8]},
     {"box": [16, 155, 288, 72], "text": "Daiku: \"Me...? I can talk to dragons?\nNo, that can't be... Ha ha ha,\nyou're joking, right?\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
    {"frames": [2902, 2935], "clean": "window closing, art, black"},
    {"frames": [2936, 2974], "jp": "夢を抱いた少年たちが、未来を変えていく。", "like": "DKGD.BIN/S108.TIM#0", "ops": [
@@ -213,7 +213,7 @@
    {"frames": [536, 545], "clean": "art, no text"},
    {"frames": [546, 829], "jp": "車田「やあ、新入りだね。大丈夫、つらいのは最初の一週間ぐらいだよ。すぐなれるから。子供は家に帰ってこないし、奥さんは男つくって逃げるし、気楽なもんだよ、わっはっは」", "like": "DKGD_0_00604", "ops": [
     {"clear": [0, 152, 320, 88], "with": [0, 0, 0]},
-    {"box": [16, 156, 288, 80], "text": "Kurumada: \"Hey, new guy. Only the first week\nis hard. You'll soon get used to it. The kids\ndon't come home, and the wife runs off with\na man. It's an easy life, wahaha!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
+    {"box": [16, 156, 288, 80], "text": "Kurumada: \"Hey, new guy. Only week one is\nhard. You'll get used to it. The kids don't\ncome home, and the wife runs off with another\nman. It's an easy life, wahaha!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},
    {"frames": [830, 1053], "jp": "染山「私なんか、もう家ないもんね。公園にテント張って、楽しく暮らすのさ。さあ、あんたも仲間だ。リストラ・ライフを楽しもうよ」", "like": "DKGD_0_006D8", "ops": [
     {"clear": [0, 152, 320, 88], "with": [0, 0, 0]},
     {"box": [16, 156, 288, 80], "text": "Someyama: \"I've lost my home. I'm living\nit up in a tent in the park. You're one of us\nnow. Let's enjoy layoff life!\"", "font": "LiberationSans-Bold.ttf", "size": 13, "align": "l", "valign": "t", "spacing": 4}]},

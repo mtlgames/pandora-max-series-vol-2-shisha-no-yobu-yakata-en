@@ -93,4 +93,12 @@ addiu a1, zero, 0x12C
 .org 0x801D83D4
 addiu a1, zero, 0x12C
 
+; Y0008.TIM "Terror" stamp sprite: widen 50 -> 112 px (x=4..107), pivot cx=56, screen x=253
+.org 0x801D4D88
+addiu v0, zero, 0xFD
+.org 0x801D4D98
+addiu v0, zero, 0x38
+.org 0x801D4DA8
+addiu v0, zero, 0x70
+
 .close

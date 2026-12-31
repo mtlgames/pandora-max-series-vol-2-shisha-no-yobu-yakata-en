@@ -192,7 +192,7 @@
    "box": "info",
    "max": 222,
    "jp": "はがきか封書での応募：{nl}あなたの住所、氏名、年齢、電話番号{nl}（必要ならペンネーム８文字以内）を{nl}忘れずに！{nl}　{nl}お便り１通につき、ネタは１個で！{nl}内容がはっきりわかるように記入して{nl}くださいね！{nl}　{nl}ご応募まってま～す！{nl}",
-   "en": "To enter by postcard or letter:{nl}Include your address, name, age and phone number (and a pen name of up to 8 characters if needed)!{nl}{nl}One idea per letter, and make it clear!{nl}{nl}We await your entries!{nl}",
+   "en": "By postcard or letter:{nl}Include your address, name, age, phone, and pen name (up to 8 characters, if needed)!{nl}One idea per letter, and write it clearly!{nl}{nl}We await your entries!",
    "status": "done",
    "notes": ""
   },
@@ -1557,7 +1557,7 @@
    "box": "qa_menu",
    "max": 56,
    "jp": "{color:04}○{color:07}：最初の質問　{color:05}□{color:07}：前の質問　{color:01}×{color:07}：戻る",
-   "en": "{color:04}○{color:07}: First  {color:05}□{color:07}: Prior  {color:01}×{color:07}: Back",
+   "en": "{color:04}○{color:07}: First  {color:05}□{color:07}: Prev  {color:01}×{color:07}: Back",
    "status": "done",
    "notes": ""
   },
@@ -1570,7 +1570,7 @@
    "box": "qa_menu",
    "max": 54,
    "jp": "{color:04}○{color:07}：次の質問　{color:05}□{color:07}：前の質問　{color:01}×{color:07}：戻る",
-   "en": "{color:04}○{color:07}: Next  {color:05}□{color:07}: Prior  {color:01}×{color:07}: Back",
+   "en": "{color:04}○{color:07}: Next  {color:05}□{color:07}: Prev  {color:01}×{color:07}: Back",
    "status": "done",
    "notes": ""
   },

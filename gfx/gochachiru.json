@@ -65,36 +65,35 @@
       {"clear": [80, 0, 80, 66]},
       {"box": [3, 6, 155, 48], "text": "Splash..."}]},
 
-    "TGRAPH.GRP/M001_0.DIV#0": {"jp": "チル", "size": 14, "xscale": 0.9, "align": "r", "fill": [255, 255, 255], "ops": [
+    "TGRAPH.GRP/M001_0.DIV#0": {"jp": "チル", "size": 16, "xscale": 0.92, "align": "r", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 42, 24]},
-      {"box": [0, 1, 42, 22], "text": "Chiru", "stroke": [3, [24, 49, 173]]}]},
-    "TGRAPH.GRP/M002_0.DIV#0": {"jp": "ちゃん、", "size": 14, "xscale": 0.9, "align": "l", "fill": [255, 255, 255], "ops": [
+      {"box": [0, 1, 44, 22], "text": "Chiru", "stroke": [2, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M002_0.DIV#0": {"jp": "ちゃん、", "size": 16, "xscale": 0.92, "align": "l", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 70, 24]},
-      {"box": [0, 1, 70, 22], "text": "-chan", "stroke": [3, [24, 49, 173]]}]},
-    "TGRAPH.GRP/M003_0.DIV#0": {"jp": "釣りに", "size": 14, "xscale": 0.9, "fill": [255, 255, 255], "ops": [
+      {"box": [-2, 1, 70, 22], "text": "-chan", "stroke": [2, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M003_0.DIV#0": {"jp": "釣りに", "size": 16, "xscale": 0.92, "align": "r", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 62, 23]},
-      {"box": [0, 1, 62, 22], "text": "Goes", "stroke": [3, [24, 49, 173]]}]},
-    "TGRAPH.GRP/M004_0.DIV#0": {"jp": "行く", "size": 14, "xscale": 0.9, "align": "r", "fill": [255, 255, 255], "ops": [
+      {"box": [0, 1, 58, 22], "text": "Goes", "stroke": [2, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M004_0.DIV#0": {"jp": "行く", "size": 16, "xscale": 0.92, "align": "r", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 42, 24]},
-      {"box": [0, 1, 42, 22], "text": "Fish", "stroke": [3, [24, 49, 173]]}]},
-    "TGRAPH.GRP/M005_0.DIV#0": {"jp": "の巻", "size": 14, "xscale": 0.9, "align": "l", "fill": [255, 255, 255], "ops": [
+      {"box": [0, 1, 44, 22], "text": "Fish", "stroke": [2, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M005_0.DIV#0": {"jp": "の巻", "size": 16, "xscale": 0.92, "align": "l", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 44, 24]},
-      {"box": [0, 1, 44, 22], "text": "ing", "stroke": [3, [24, 49, 173]]}]},
-    "TGRAPH.GRP/M016_0.DIV#0": {"jp": "チル", "size": 14, "xscale": 0.9, "align": "r", "fill": [255, 255, 255], "ops": [
-      {"clear": [0, 0, 42, 22]},
-      {"box": [0, 0, 42, 22], "text": "Chiru", "stroke": [3, [33, 57, 181]]}]},
-    "TGRAPH.GRP/M017_0.DIV#0": {"jp": "ちゃん、", "size": 14, "xscale": 0.9, "align": "l", "fill": [255, 255, 255], "ops": [
+      {"box": [-2, 1, 44, 22], "text": "ing", "stroke": [2, [24, 49, 173]]}]},
+    "TGRAPH.GRP/M016_0.DIV#0": {"jp": "チル", "size": 14, "xscale": 0.88, "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 42, 22]}]},
+    "TGRAPH.GRP/M017_0.DIV#0": {"jp": "ちゃん、", "size": 14, "xscale": 0.88, "align": "r", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 66, 22]},
-      {"box": [0, 0, 66, 22], "text": "-chan", "stroke": [3, [33, 57, 181]]}]},
-    "TGRAPH.GRP/M018_0.DIV#0": {"jp": "凧あげを", "size": 14, "xscale": 0.9, "fill": [255, 255, 255], "ops": [
+      {"box": [0, 1, 67, 20], "text": "Chiru", "stroke": [2, [33, 57, 181]]}]},
+    "TGRAPH.GRP/M018_0.DIV#0": {"jp": "凧あげを", "size": 14, "xscale": 0.88, "align": "l", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 80, 23]},
-      {"box": [0, 0, 80, 22], "text": "Flies", "stroke": [3, [33, 57, 181]]}]},
-    "TGRAPH.GRP/M019_0.DIV#0": {"jp": "する", "size": 14, "xscale": 0.9, "fill": [255, 255, 255], "ops": [
+      {"box": [-2, 1, 44, 20], "text": "-chan", "stroke": [2, [33, 57, 181]]},
+      {"box": [43, 1, 37, 20], "text": "Flies", "stroke": [2, [33, 57, 181]]}]},
+    "TGRAPH.GRP/M019_0.DIV#0": {"jp": "する", "size": 14, "xscale": 0.88, "align": "l", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 40, 22]},
-      {"box": [0, 0, 40, 22], "text": "a", "stroke": [3, [33, 57, 181]]}]},
-    "TGRAPH.GRP/M020_0.DIV#0": {"jp": "の巻", "size": 14, "xscale": 0.9, "fill": [255, 255, 255], "ops": [
-      {"clear": [0, 0, 42, 22]},
-      {"box": [0, 0, 42, 22], "text": "Kite", "stroke": [3, [33, 57, 181]]}]},
+      {"box": [0, 0, 40, 20], "text": "a Kite", "stroke": [2, [33, 57, 181]]}]},
+    "TGRAPH.GRP/M020_0.DIV#0": {"jp": "の巻", "size": 14, "xscale": 0.88, "fill": [255, 255, 255], "ops": [
+      {"clear": [0, 0, 42, 22]}]},
 
     "TGRAPH.GRP/N004_0.ANI#0": {"jp": "が…ぶ", "font": "Bangers-Regular.ttf", "size": 52, "fill": [255, 255, 255], "stroke": [4, [8, 8, 90]], "ops": [
       {"copy": [24, 26, 90, 76], "to": [24, 26], "from": "TGRAPH.GRP/N004_0.ANI#1"},

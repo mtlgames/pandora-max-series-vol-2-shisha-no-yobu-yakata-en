@@ -27,7 +27,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}{font:7F}{keep:01}…！{speed:05}{delay}{delay}{speed:7F}{nl}また同じ所に出てし{keep:01}まっ{keep:01}た」{unindent}{page}",
-   "en": "\"{font:7F}...!{beat:052}{nl}I've come out at the same spot again.\"{page}",
+   "en": "\"{font:7F}...!{beat:052}{nl}Back at the same spot again.\"{page}",
    "status": "done",
    "notes": ""
   },

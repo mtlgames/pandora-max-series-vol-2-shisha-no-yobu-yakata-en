@@ -98,12 +98,12 @@
     {"box": [26, 6, 198, 30], "text": "Character Design", "size": 21},
     {"box": [20, 39, 216, 36], "text": "Yasuyuki Shuri", "size": 29, "fill": [49, 41, 0], "stroke": [3, [49, 41, 0]]},
     {"box": [20, 39, 216, 36], "text": "Yasuyuki Shuri", "size": 29}]},
-  "RUGRAPHY.GRP/LC_23.DIV#0": {"jp": "村長ー！", "font": "PermanentMarker-Regular.ttf", "aa": false, "ops": [
+  "RUGRAPHY.GRP/LC_23.DIV#0": {"jp": "村長ー！", "font": "Bangers-Regular.ttf", "aa": false, "ops": [
     {"clear": [0, 0, 256, 128]},
-    {"box": [4, 14, 248, 108], "text": "Chief!", "max": 100, "rotate": 5, "inner": [236, 90]}]},
-  "RUGRAPHY.GRP/LC_24.DIV#0": {"jp": "アルー！", "font": "PermanentMarker-Regular.ttf", "aa": false, "ops": [
+    {"box": [4, 14, 248, 108], "text": "CHIEF!", "max": 100, "rotate": 5, "inner": [236, 90]}]},
+  "RUGRAPHY.GRP/LC_24.DIV#0": {"jp": "アルー！", "font": "Bangers-Regular.ttf", "aa": false, "ops": [
     {"clear": [0, 0, 256, 128]},
-    {"box": [4, 8, 248, 112], "text": "Al!", "max": 104, "rotate": 5, "inner": [236, 98]}]},
+    {"box": [4, 8, 248, 112], "text": "AL!", "max": 104, "rotate": 5, "inner": [236, 98]}]},
   "RUGRAPHY.GRP/IC_20_0.TIM#0": {"jp": "堂", "like": "RUGRAPHY.GRP/IC_20_0.DIV#0"},
   "RUGRAPHY.GRP/IC_20_1.TIM#0": {"jp": "々", "like": "RUGRAPHY.GRP/IC_20_1.DIV#0"},
   "RUGRAPHY.GRP/IC_20_2.TIM#0": {"jp": "登", "like": "RUGRAPHY.GRP/IC_20_2.DIV#0"},

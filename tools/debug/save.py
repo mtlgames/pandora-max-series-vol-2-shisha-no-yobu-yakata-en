@@ -93,6 +93,12 @@ def cmd_inspect(path: Path) -> int:
     comp_bits = sum(bin(b).count("1") for b in dat[0x41D : 0x49D])
     flag_bits = sum(bin(b).count("1") for b in dat[0x08A : 0x10A])
     aff = list(struct.unpack_from("<12b", dat, 0x10A))
+    name_raw = dat[0x4A1 : 0x4C5]
+    if name_raw[0] == 1:
+        parts = name_raw[1:].split(b"\x00", 2)
+        custom_name = f"{parts[0].decode('ascii', errors='replace')} {parts[1].decode('ascii', errors='replace')}"
+    else:
+        custom_name = "(default)"
     sc_title = mcd[blk + 4 : blk + 68].split(b"\x00")[0].decode("cp932", errors="replace")
     print(f"File: {path} (slot {slot}, data {dsz} B @ 0x{doff:x})")
     print(f"  SC title:   {sc_title!r}")
@@ -100,6 +106,7 @@ def cmd_inspect(path: Path) -> int:
     print(f"  Checkpoint: title_idx={title_idx}, file_idx={file_idx}, label_idx={label_idx}")
     print(f"  Flags:      group04={flag_bits} bits set, completion={comp_bits}/1024 bits")
     print(f"  Sys bits:   E9=0x{e9:04x}, EA=0x{ea:04x} (omake={(ea>>1)&1}, continue={(ea>>2)&1})")
+    print(f"  Name:       {custom_name}")
     print(f"  Affection:  {aff}")
     return 0
 
@@ -135,6 +142,15 @@ def cmd_edit(args: argparse.Namespace) -> int:
     if args.all_items:
         for idx in range(300, 309):
             set_bit(mcd, doff + 0x08A, idx, 1)
+        for idx in range(11):
+            set_bit(mcd, doff + 0x49D, idx, 1)
+
+    if args.name:
+        given, family = args.name
+        blob = b"\x01" + given.encode("ascii") + b"\x00" + family.encode("ascii") + b"\x00"
+        if len(blob) > 36:
+            raise ValueError(f"custom name blob {len(blob)} B > 36 B")
+        mcd[doff + 0x4A1 : doff + 0x4A1 + 36] = blob.ljust(36, b"\x00")
 
     if args.flag:
         for f in args.flag:
@@ -179,6 +195,7 @@ def main(argv=None) -> int:
     p_ed.add_argument("--all-items", action="store_true")
     p_ed.add_argument("--completion", type=int, help="set first N/1024 completion bits")
     p_ed.add_argument("--affection", type=int, help="set all 12 character affection scores (-99..99)")
+    p_ed.add_argument("--name", nargs=2, metavar=("GIVEN", "FAMILY"), help="set custom ASCII protagonist name")
     p_ed.add_argument("--flag", action="append", help="set specific group 0x04 bit index (dec or 0x hex)")
 
     a = ap.parse_args(argv)

@@ -793,7 +793,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}ええ…樹齢数１０００年という桜の古{keep:01}木。{speed:05}{delay}{speed:7F}{nl}この空間を{keep:01}覆っている根{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すべ{keep:01}て、{speed:03}{delay}{speed:7F}その古木のものなので{keep:01}す」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"Yes... An ancient cherry tree, several thousand years old. The roots that cover this space all belong to that old tree.\"{page}",
+   "en": "Aoi Sakura{nl}\"Yes... An ancient cherry tree, millennia old. The roots all around us belong to it.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -1528,7 +1528,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}アンタだけ逃げよう{keep:01}たっ{keep:01}て、{speed:03}{delay}{speed:7F}{nl}そうはいか{keep:01}ねぇ{keep:01}ぜ！{waitline}この館の供物とし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}俺達と一緒{keep:01}に、{speed:03}{delay}{speed:7F}ここに残{keep:01}るん{keep:01}だ。{waitline}生命を吸われ{keep:01}…、{speed:03}{delay}{speed:7F}{nl}干乾びてミイラになるま{keep:01}で、{speed:03}{delay}{speed:7F}{nl}……{keep:01}ずっと{keep:01}な」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"If you think you're gettin' away on your own, think again!{waitline}You're stayin' here with us, as an offering to this mansion.{waitline}Till it sucks the life outta you... till you're a dried-up mummy... ...For good.\"{page}",
+   "en": "Shogo Ichijo{nl}\"If you think you're gettin' away on your own, think again!{waitline}You're stayin' here with us, as an offering to this mansion.{waitline}Till it sucks the life outta you... till you're a dried-up mummy... For good.\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2788,7 +2788,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "火の粉を払い…{wait}柱を避け{keep:01}…、{waitline}とにかく俺は{keep:01}走った…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}愛する人{keep:01}を、{speed:03}{delay}{speed:7F}その腕に抱いて…{keep:01}…。{page}",
-   "en": "Brushing off sparks...{wait} dodging pillars...{waitline} I just kept on running... holding the one I loved in my arms...{page}",
+   "en": "Brushing off sparks...{wait} dodging pillars...{waitline}I just kept on running... holding the one I loved in my arms...{page}",
    "status": "done",
    "notes": ""
   },

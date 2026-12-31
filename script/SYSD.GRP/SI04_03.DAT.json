@@ -342,7 +342,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "佐倉　葵{nl}{pair}「{indent}ええ…樹齢数１０００年という桜の古{keep:01}木。{speed:05}{delay}{speed:7F}{nl}この空間を{keep:01}覆っている根{keep:01}は、{speed:03}{delay}{speed:7F}{nl}すべ{keep:01}て、{speed:03}{delay}{speed:7F}その古木のものなので{keep:01}す」{unindent}{page}",
-   "en": "Aoi Sakura{nl}\"Yes... An ancient cherry tree, several thousand years old. The roots that cover this space all belong to that old tree.\"{page}",
+   "en": "Aoi Sakura{nl}\"Yes... An ancient cherry tree, millennia old. The roots all around us belong to it.\"{page}",
    "status": "done",
    "notes": ""
   },

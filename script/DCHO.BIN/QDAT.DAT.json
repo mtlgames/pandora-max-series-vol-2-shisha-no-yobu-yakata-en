@@ -387,7 +387,7 @@
    "box": "question",
    "max": 49,
    "jp": "ヴィゴの岩壁のアカルシアの宝石はどこ？",
-   "en": "Where is Vigo's Akarsia jewel?",
+   "en": "Akarsia jewel at Vigo Rock Wall?",
    "status": "done",
    "notes": ""
   },
@@ -478,7 +478,7 @@
    "box": "question",
    "max": 49,
    "jp": "女の子とのデートで相性度を上げるには？",
-   "en": "How do dates raise affinity?",
+   "en": "Raising affinity on dates?",
    "status": "done",
    "notes": ""
   },
@@ -582,7 +582,7 @@
    "box": "question",
    "max": 49,
    "jp": "ラストボスは登場しないの？",
-   "en": "Does the last boss not appear?",
+   "en": "Is there no last boss?",
    "status": "done",
    "notes": ""
   },

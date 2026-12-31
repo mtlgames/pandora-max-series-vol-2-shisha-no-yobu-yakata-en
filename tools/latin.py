@@ -73,7 +73,13 @@ def glyph(lines):
 
 def mark(ch):
     mask = MARKS[ch].split("/")
-    y = 2 if ch in "\"'^" + chr(96) else 11 if ch in ".," else 13 if ch == "_" else 7 - len(mask) // 2
+    y = (
+        1 if ch in "\"'^" + chr(96) else
+        10 if ch in ".," else
+        12 if ch == "_" else
+        5 if ch in ":;" else
+        6 - len(mask) // 2
+    )
     ink = {(i + 1, j + y) for j, line in enumerate(mask) for i, v in enumerate(line) if v == "1"}
     rim = {(i + x, j + y) for i, j in ink for x in (-1, 0, 1) for y in (-1, 0, 1)}
     return glyph(
@@ -81,8 +87,28 @@ def mark(ch):
     )
 
 
+def shift_up(g, dy):
+    if not dy:
+        return g
+    w, data = g
+    bits = int.from_bytes(data, "little")
+    rows = [
+        [((bits >> (2 * ((y + dy) * w + x))) & 3) if y + dy < 15 else 0 for x in range(w)]
+        for y in range(15)
+    ]
+    return glyph(rows)
+
+
 def alphabet(original):
-    return {c: mark(c) if c in MARKS else original[chr(ord(c) + 0xFEE0).encode("cp932")] for c in PRINTABLE}
+    out = {}
+    for c in PRINTABLE:
+        if c in MARKS:
+            out[c] = mark(c)
+        else:
+            g = original[chr(ord(c) + 0xFEE0).encode("cp932")]
+            dy = 0 if c in "gjpqy!%()/?" else 1 if c == "Q" else 2
+            out[c] = shift_up(g, dy)
+    return out
 
 
 def keyboard_cell(g):

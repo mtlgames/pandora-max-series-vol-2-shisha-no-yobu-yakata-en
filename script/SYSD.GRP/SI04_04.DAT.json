@@ -12,7 +12,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}ようや{keep:01}く、{speed:03}{delay}{speed:7F}時が満ちた{keep:01}な。{speed:05}{delay}{speed:7F}{nl}夢占の巫女よ…{keep:02}…！」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"At last, the time has come. Dream-reading shrine maiden...!\"{page}",
+   "en": "Shogo Ichijo{nl}\"At last, the time has come... Dream-reading shrine maiden!\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -27,7 +27,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "夢占の巫女…{keep:01}…？{waitline}……それ{keep:01}は、{speed:03}{delay}{speed:7F}{nl}俺の夢に出てくる美しい女性…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}夢の中で会{keep:01}う、{speed:03}{delay}{speed:7F}俺の恋人…{keep:01}…。{speed:05}{delay}{speed:7F}{nl}そして…葵のかつての……{wait}呼び名{keep:01}だ。{waitline}………なぜ{keep:01}だ？{speed:05}{delay}{speed:7F}{nl}な{keep:01}ぜ、{speed:03}{delay}{speed:7F}一条{keep:01}が、{speed:03}{delay}{speed:7F}{nl}その名を{keep:01}知ってい{keep:01}るんだ…{keep:01}…{interrobang}{page}",
-   "en": "Dream-reading shrine maiden...?{waitline}...That was the beautiful woman who appeared in my dreams... The lover I met in those dreams... And... it was what Aoi {wait}had once been called.{waitline}...Why? Why did Ichijo know that name...!?{page}",
+   "en": "Dream-reading{nl}shrine maiden...?{waitline}...That was the beautiful woman who appeared in my dreams... The lover I met in those dreams... And... it was what Aoi {wait}had once been called.{waitline}...Why? Why did Ichijo know that name...!?{page}",
    "status": "done",
    "notes": ""
   },

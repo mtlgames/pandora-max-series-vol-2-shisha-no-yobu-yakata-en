@@ -33,7 +33,7 @@ ROWS = {"system": 2, "convert_choice": 2, "convert": 4, "convert_help": 10, "dis
 # docs/boxes.tsv measured these groups in the generic viewer window, narrower than what the game gives them: items
 # draw up to 225 px of Japanese, a scene title runs to the "No." column at x=232, names are drawn inside other text
 # (or the name-entry window), and the build widens the narrow staff frame to staff_wide (docs/re/insertion.md).
-WIDE = {"item": 232, "inventory": 232, "name": 100, "title": 226, "staff": 220, "preview": 300, "question": 296}
+WIDE = {"item": 232, "inventory": 232, "name": 100, "title": 226, "staff": 220, "preview": 264, "question": 296}
 FREE_BYTES = {"name", "title", "item", "disc_title"}  # reached through pointers: the build relocates them
 RECORD = {"inventory": 31}  # ADVMAIN: 11 records of 64 bytes, still two bytes per character there
 CHOICE_PX = 256  # the build widens every choice frame up to the engine's 288 px window (docs/re/insertion.md)

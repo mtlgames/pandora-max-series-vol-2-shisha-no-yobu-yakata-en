@@ -67,12 +67,19 @@ local function unlock_all()
   for _, idx in ipairs({0x2bc, 0x2bd, 0x2be, 0x2bf, 0x2ca, 0x2cb, 0x384}) do
     set_bit(0x08A, idx)
   end
-  -- Item flags (300..308 = 0x12C..0x134) so in-game item menu is populated
+  -- Item flags (group 0x04 300..308 + group 0xE9 0..10 = all 11 ADVMAIN inventory items)
   for idx = 300, 308 do set_bit(0x08A, idx) end
-  -- Completion bits so Completion Rate screen shows nonzero progress
-  for i = 0, 120 do set_bit(0x41D, i) end
-  -- System flags: Omake + Continue + Info unlocked
-  set_bit(0x49D, 9)
+  for idx = 0, 10 do set_bit(0x49D, idx) end
+  -- Completion bits so Completion Rate screen shows nonzero progress (override with COMP_BITS=N)
+  local cbits = COMP_BITS ~= nil and COMP_BITS or 121
+  for i = 0, 1023 do
+    if i < cbits then
+      set_bit(0x41D, i)
+    else
+      clr_bit_addr(b + 0x41D + math.floor(i / 8), 2 ^ (i % 8))
+    end
+  end
+  -- System flags: Omake + Continue unlocked
   set_bit(0x49F, 1)
   set_bit(0x49F, 2)
 end
@@ -104,7 +111,7 @@ local SCENES = {
   omake_info_corners = { kind = "mode5", s4 = 2, omake_s1 = 2, unlock = true,
                          press = { {240, "-"}, {6, "circle"}, {60, "-"} } },
   omake_info_qa    = { kind = "mode5", s4 = 2, omake_s1 = 2, unlock = true,
-                       press = { {240, "-"}, {6, "down"}, {30, "-"}, {6, "circle"}, {90, "-"}, {6, "circle"}, {60, "-"} } },
+                       press = { {420, "-"}, {6, "down"}, {45, "-"}, {6, "circle"}, {120, "-"}, {6, "circle"}, {60, "-"} } },
   sound_test       = { kind = "mode5", s4 = 2, omake_s1 = 3, unlock = true },
   completion       = { kind = "mode5", s4 = 2, omake_s1 = 6, unlock = true },
   options          = { kind = "mode5", s4 = 3, unlock = true },
@@ -116,6 +123,8 @@ local SCENES = {
   trailer_risutora = { kind = "mode4", trailer_s0 = 2, unlock = true },
   trailer_catch    = { kind = "mode4", trailer_s0 = 3, unlock = true },
   trailer_yami     = { kind = "mode4", trailer_s0 = 4, unlock = true },
+  trailer_risutora_slides = { kind = "mode4", trailer_s0 = 3, dkgd_fn = 0x801D29C0, unlock = true },
+  trailer_dkg_slides      = { kind = "mode4", trailer_s0 = 3, dkgd_fn = 0x801D63D4, unlock = true },
   -- Mode 2 Name entry
   name_entry       = { kind = "mode2" },
   -- Minigames (via MAIN.DAT dispatch so opponent/return vars initialize cleanly)
@@ -131,6 +140,7 @@ local SCENES = {
   save_menu        = { kind = "dat", path = "\\SYSD.GRP\\ENDING.DAT", label = "SAVEMENU" },
   -- Main story chapters
   prologue         = { kind = "dat", path = "\\SYSD.GRP\\SI01_00.DAT", label = "LA0002", unlock = true },
+  stress_inventory = { kind = "dat", path = "\\SYSD.GRP\\SI01_00.DAT", label = "LA0002", unlock = true, inv = true },
   ingame_save      = { kind = "dat", path = "\\SYSD.GRP\\SI01_00.DAT", label = "LA0002", unlock = true,
                        press = { {240, "-"}, {6, "triangle"}, {45, "-"} } },
   ch1_station      = { kind = "dat", path = "\\SYSD.GRP\\SI01_01.DAT", label = "LA1001" },
@@ -152,6 +162,12 @@ local SCENES = {
   gaiden1          = { kind = "dat", path = "\\SYSD.GRP\\MAIN.DAT", label = SJIS.MAIN_GAID1, unlock = true },
   gaiden2          = { kind = "dat", path = "\\SYSD.GRP\\MAIN.DAT", label = SJIS.MAIN_GAID2, unlock = true },
   gochachiru       = { kind = "dat", path = "\\SYSD.GRP\\MAIN.DAT", label = SJIS.MAIN_CHILL, unlock = true },
+  gochachiru_p2    = { kind = "dat", path = "\\SYSD.GRP\\TI04_00.DAT", label = "LABEL0002", unlock = true },
+  gochachiru_p3    = { kind = "dat", path = "\\SYSD.GRP\\TI04_00.DAT", label = "LABEL0003", unlock = true },
+  gochachiru_p4    = { kind = "dat", path = "\\SYSD.GRP\\TI04_00.DAT", label = "LABEL0004", unlock = true },
+  sign_station     = { kind = "dat", path = "\\SYSD.GRP\\SI01_00.DAT", label = "0010_B", unlock = true },
+  sign_glorious_sepia = { kind = "dat", path = "\\SYSD.GRP\\SI01_00.DAT", label = "LA0002A", unlock = true },
+  sign_glorious_color = { kind = "dat", path = "\\SYSD.GRP\\SI04_07.DAT", label = "LA8016", unlock = true },
   hyakumonogatari  = { kind = "dat", path = "\\SYSD.GRP\\MAIN.DAT", label = SJIS.MAIN_HYAKU, unlock = true },
   hyaku_story1     = { kind = "dat", path = "\\SYSD.GRP\\HY01AITA.DAT", label = SJIS.HY_STORY, unlock = true },
   -- Endings, The End card, Credits, Shisha Trailer
@@ -204,6 +220,10 @@ if not warped then
       if cfg.trailer_s0 ~= nil then
         -- Patch jal 0x801D3FA0 at 0x80012BB0 -> addiu $v0, $zero, trailer_s0
         poke32(0x80012BB0, 0x24020000 + cfg.trailer_s0)
+        if cfg.dkgd_fn ~= nil then
+          -- Patch jal 0x801CFA14 at 0x80012D88 -> jal dkgd_fn
+          poke32(0x80012D88, 0x0C000000 + math.floor((cfg.dkgd_fn % 0x10000000) / 4))
+        end
         PCSX.invalidateCache()
       end
     elseif cfg.kind == "mode2" then
@@ -244,11 +264,23 @@ if not warped then
       L.log("WARP_SUB trailer_s0=" .. cfg.trailer_s0 .. " frame " .. L.frame)
     end)
   end
+
+  if cfg.dkgd_fn ~= nil then
+    L.on_exec(0x80012D90, function()
+      if not warped then return end
+      poke32(0x80012D88, 0x0C073E85)
+      PCSX.invalidateCache()
+    end)
+  end
 end
 
 local last
 L.on_frame(function(n)
   cheats()
+  if warped and cfg and cfg.inv then
+    local v = peek(0x8007596C)
+    if math.floor(v / 64) % 2 == 0 then poke(0x8007596C, v + 64) end
+  end
   if warped and cfg and cfg.press and not press_queued then
     press_queued = true
     for _, step in ipairs(cfg.press) do

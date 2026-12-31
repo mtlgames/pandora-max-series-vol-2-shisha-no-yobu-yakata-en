@@ -40,9 +40,32 @@ j glyph_lookup
 nop
 .endarea
 
-; ---- 3. E1[1] unsigned 8-bit width hook (2-byte choice frames 128..255) ----
+; ---- 3. E1[1] unsigned 8-bit width hook (2-byte choice frames 128..255 only) ----
 .org 0x800285B8
 j e1_hook
+
+; ---- 3b. Backlog / 12 0B string walker: step 1 byte for ASCII (<0x80), 2 for SJIS (>=0x80) ----
+.org 0x8003C840
+j backlog_step
+addiu t5, zero, 1
+
+; ---- 3c. Data Converter Slot 1/2 digit writer: write ASCII '1'/'2' (0x31) at EN '1' offsets ----
+.org 0x80039C94
+addiu a0, a0, 0x31
+lui at, 0x8004
+sb a0, -0x5c90(at)          ; SLPS_025_2A36B ("Slot 1" +5)
+lui at, 0x8004
+sb a0, -0x5b56(at)          ; SLPS_025_2A487 ("...Slot 1" +35)
+lui at, 0x8004
+sb a0, -0x5b3b(at)          ; SLPS_025_2A4AE ("No Memory Card in Slot 1." +23)
+lui at, 0x8004
+sb a0, -0x5af3(at)          ; SLPS_025_2A4F5 ("...Slot 1" +24)
+lui at, 0x8004
+sb a0, -0x5a80(at)          ; SLPS_025_2A54E ("...Slot 1." +50)
+lui at, 0x8004
+sb a0, -0x5a26(at)          ; SLPS_025_2A5A7 ("...Slot 1." +51)
+lui at, 0x8004
+sb a0, -0x59d2(at)          ; SLPS_025_2A5F8 ("...Slot 1." +54)
 
 ; ---- 4. Save list Western name order (Given first at 0xa4, Family at 0xa8) ----
 .org 0x80029AEC
@@ -108,10 +131,38 @@ bnez at, @@done
 nop
 bgez a3, @@done
 nop
+lui t0, 0x8007
+lw t0, 0x598c(t0)
+nop
+beqz t0, @@done
+nop
+lw t1, 0x148(t0)
+nop
+sll t1, t1, 2
+addu t0, t0, t1
+lw t0, 0x24(t0)
+nop
+lbu t1, -4(t0)
+lbu t2, -3(t0)
+addiu at, t1, -8
+bnez at, @@done
+nop
+bnez t2, @@done
+nop
 andi a3, a3, 0xff
 @@done:
 j 0x800285CC
 nop
+
+backlog_step:
+sltiu at, v1, 0x80
+bnez at, @@ascii
+addiu a0, a0, 1
+addiu a0, a0, 1
+addiu t0, t0, 1
+@@ascii:
+j 0x8003C84C
+addiu t0, t0, 1
 
 ; Hook A: load movie overlay pack before streaming starts
 mov_open:

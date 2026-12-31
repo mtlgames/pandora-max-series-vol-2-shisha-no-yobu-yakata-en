@@ -28,7 +28,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺達{keep:01}は、{speed:03}{delay}{speed:7F}森の中に足を踏み入れ{keep:01}た。{speed:05}{delay}{speed:7F}{nl}その途{keep:01}端、{speed:03}{delay}{speed:7F}激しい目眩と悪感が{nl}俺を{keep:01}襲っ{keep:01}た。{speed:05}{delay}{speed:7F}何{keep:01}なん{keep:01}だ、{speed:03}{delay}{speed:7F}この感覚{keep:01}は。{speed:05}{delay}{speed:7F}{nl}尋常{keep:01}じゃな{keep:01}い。{speed:05}{delay}{speed:7F}この森{keep:01}は、{speed:03}{delay}{speed:7F}何か違{keep:01}う。{page}",
-   "en": "We set foot in the forest. The moment we did, I was hit by violent dizziness and a chill. What was this feeling? It wasn't normal. Something about this forest was different.{page}",
+   "en": "We set foot in the forest. The moment we did, I was hit by violent dizziness and a chill. What was this feeling? It wasn't normal. Something here was very different.{page}",
    "status": "done",
    "notes": ""
   },

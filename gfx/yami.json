@@ -31,7 +31,8 @@
   ]},
   "DKGD.BIN/Y0008.TIM#0": {"jp": "五感を直撃する圧倒的恐怖 / 恐怖", "valign": "t", "stroke": [1, [16, 16, 16]], "ops": [
    {"clear": [0, 0, 320, 240]},
-   {"box": [6, 88, 308, 70], "text": "Overwhelming terror\nfor all five senses", "size": 41, "xscale": 0.8, "spacing": -7},
+   {"box": [6, 88, 174, 70], "text": "Overwhelming\nterror", "size": 31, "xscale": 0.85, "spacing": -2},
+   {"box": [188, 88, 128, 70], "text": "for all five\nsenses", "size": 31, "xscale": 0.82, "spacing": -2},
    {"box": [4, 171, 104, 72], "text": "Terror", "size": 77, "xscale": 0.43, "align": "l"}
   ]},
   "DKGD.BIN/Y0009.TIM#0": {"jp": "ダク", "valign": "t", "stroke": [1, [16, 16, 16]], "ops": [

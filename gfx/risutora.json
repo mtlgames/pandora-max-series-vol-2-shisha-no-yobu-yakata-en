@@ -84,7 +84,7 @@
   "DKGD.BIN/DR00_0.TIM#0": {"jp": "ぽん", "font": "LilitaOne-Regular.ttf", "ops": [
    {"clear": [56, 0, 70, 120], "with": "inpaint", "ink": [[220, 200, 33, 55], [5, 75, 45, 26], [100, 130, 40, 45], [165, 170, 33, 40]], "grow": 2},
    {"box": [92, 64, 36, 40], "text": "—", "font": "LiberationSans-Bold.ttf", "size": 26, "rotate": 30, "inner": [28, 26], "valign": "m", "fill": [0, 0, 0]},
-   {"box": [60, 3, 56, 120], "text": "T\nA\nP", "size": 44, "spacing": -10, "fill": [222, 198, 33], "stroke": [3, [0, 74, 49]]}
+   {"box": [60, 12, 56, 108], "text": "T\nA\nP", "size": 38, "spacing": -8, "fill": [222, 198, 33], "stroke": [3, [0, 74, 49]]}
   ]},
   "DKGD.BIN/DR04_0.TIM#0": {"jp": "バーン", "font": "Bangers-Regular.ttf", "ops": [
    {"clear": [8, 0, 290, 72], "with": "inpaint", "ink": [[20, 45, 128, 42], [75, 175, 60, 70], [70, 130, 100, 45], [240, 205, 105, 30], [90, 90, 132, 28]], "grow": 3},

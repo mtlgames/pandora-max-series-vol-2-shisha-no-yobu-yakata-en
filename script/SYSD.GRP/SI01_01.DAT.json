@@ -60,7 +60,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}電車に揺られること数時{keep:01}間。{speed:05}{delay}{speed:7F}{nl}途{keep:01}中、{speed:03}{delay}{speed:7F}乗り換え３{keep:01}回。{page}{keep:01}なんとか俺達{keep:01}は、{speed:03}{delay}{speed:7F}{nl}目的の別荘の最寄り駅に到着し{keep:01}た。{page}",
-   "en": "...And so we rattled along by train for several hours, changing three times on the way.{page}Somehow or other, we arrived at the station nearest the villa.{page}",
+   "en": "...And so we rattled along by train for hours, changing three times on the way.{page}Somehow or other, we reached the station near the villa.{page}",
    "status": "done",
    "notes": ""
   },
@@ -75,7 +75,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "一条　省吾{nl}{pair}「{indent}{keep:01}なん{keep:02}でぇ、{speed:03}{delay}{speed:7F}こ{keep:02}りゃ。{speed:05}{delay}{speed:7F}{nl}想像してた以上のド田舎だ{keep:01}な。{speed:05}{delay}{speed:7F}{nl}…{keep:01}なん{keep:01}か、{speed:03}{delay}{speed:7F}辛気臭いとこだ{keep:01}ぜ」{unindent}{page}",
-   "en": "Shogo Ichijo{nl}\"What the hell is this? It's even more of a backwater than I figured. ...Kinda gloomy place, ain't it?\"{page}",
+   "en": "Shogo Ichijo{nl}\"What the hell? Even more of a backwater than I figured. Kinda gloomy, ain't it?\"{page}",
    "status": "done",
    "notes": ""
   },

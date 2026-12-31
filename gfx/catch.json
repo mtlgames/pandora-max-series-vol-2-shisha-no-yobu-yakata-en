@@ -17,8 +17,8 @@
     {"box": [10, 28, 300, 42], "text": "What is WITH this school?", "align": "l"},
     {"box": [10, 80, 300, 42], "text": "What about my rosy"},
     {"box": [10, 128, 300, 42], "text": "school life with"},
-    {"box": [116, 176, 150, 42], "text": "Ayuri-chan", "align": "l", "fill": [255, 0, 0], "xscale": 1.0},
-    {"box": [265, 176, 45, 42], "text": "~!?", "align": "l", "xscale": 1.0}]},
+    {"box": [116, 176, 150, 42], "text": "Ayuri-chan", "align": "r", "fill": [255, 0, 0], "xscale": 1.0},
+    {"box": [266, 176, 44, 42], "text": "~!?", "align": "l", "xscale": 1.0}]},
   "DKGD.BIN/CYOKOKUD.TIM#0": {"jp": "女の子に追っかけられるのはいいけどなんで勝負しなくちゃいけないわけ!?", "size": 33, "xscale": 0.68, "ops": [
     {"clear": [0, 0, 320, 120]},
     {"box": [8, 9, 304, 44], "text": "Girls chasing me is fine,"},

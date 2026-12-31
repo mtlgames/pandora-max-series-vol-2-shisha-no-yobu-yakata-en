@@ -7,10 +7,10 @@
     {"box": [126, 14, 68, 20], "text": "KOBAYAKAWA", "size": 11, "xscale": 0.88, "rotate": -5.5, "inner": [66, 12]},
     {"box": [126, 23, 68, 20], "text": "STATION", "size": 11, "rotate": -5.5, "inner": [66, 12]}]},
   "SIGRAPH.GRP/B029.DIV#0": {"jp": "グロリアス", "font": "LiberationSans-Bold.ttf", "ops": [
-    {"clear": [110, 79, 47, 14], "with": "inpaint", "grow": 1, "ink": [[30, 24, 16, 130]]},
-    {"box": [109, 77, 50, 17], "text": "Glorious", "size": 12, "fill": [24, 20, 16], "rotate": 2, "inner": [50, 15]}]},
+    {"poly": [[112, 79], [186, 76], [186, 89], [112, 92]], "fill": [247, 247, 239]},
+    {"box": [115, 76, 68, 17], "text": "Glorious", "size": 13, "fill": [24, 20, 16], "rotate": 2, "inner": [66, 15]}]},
   "SIGRAPH.GRP/B066.DIV#0": {"jp": "グロリアス", "font": "LiberationSans-Bold.ttf", "ops": [
-    {"clear": [110, 79, 47, 14], "with": "inpaint", "grow": 1, "ink": [[24, 24, 40, 130]]},
-    {"box": [109, 77, 50, 17], "text": "Glorious", "size": 12, "fill": [16, 16, 32], "rotate": 2, "inner": [50, 15]}]}
+    {"poly": [[112, 79], [186, 76], [186, 89], [112, 92]], "fill": [239, 239, 255]},
+    {"box": [115, 76, 68, 17], "text": "Glorious", "size": 13, "fill": [16, 16, 32], "rotate": 2, "inner": [66, 15]}]}
  }
 }

@@ -1036,7 +1036,7 @@
    "box": "convert",
    "max": 70,
    "jp": "スロット１にメモリーカードがありません{nl}{color:04}○{color:07}ボタンを押してください",
-   "en": "There is no Memory Card in Slot 1.{nl}Press the {color:04}○{color:07} button.",
+   "en": "No Memory Card in Slot 1.{nl}Press the {color:04}○{color:07} button.",
    "status": "done",
    "notes": ""
   },
@@ -1508,7 +1508,7 @@
    "box": "card",
    "max": 44,
    "jp": "{string}{nl}{string}{string}{xy:B010}ＴＩＭＥ{decimal:03}：{decimal:02}：{decimal:02}{xy:E800}{decimal:03}回目",
-   "en": "{string}{nl}{string}{string}{xy:B010}TIME{decimal:03}:{decimal:02}:{decimal:02}{xy:E800}No.{decimal:03}",
+   "en": "{string}{nl}{string}{string}{xy:B010}TIME {decimal:03}:{decimal:02}:{decimal:02}{xy:E800}No.{decimal:03}",
    "status": "done",
    "notes": ""
   },

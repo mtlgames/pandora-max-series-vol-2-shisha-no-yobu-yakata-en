@@ -3,10 +3,10 @@
   "images": {
     "SIGRAPH.GRP/YMOJI00.DIV#0": {"jp": "『迷いの森』", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 88, 23]},
-      {"box": [0, 0, 86, 23], "text": "\"Forest of\nthe Lost\"", "spacing": -2, "aa": false}]},
+      {"box": [0, 0, 88, 23], "text": "Forest of\nthe Lost", "size": 13, "spacing": -3, "aa": false}]},
     "SIGRAPH.GRP/YMOJI01.DIV#0": {"jp": "それとも…", "fill": [255, 255, 255], "ops": [
       {"clear": [0, 0, 76, 19]},
-      {"box": [0, 0, 74, 19], "text": "Or is it...", "xscale": 0.95}]},
+      {"box": [0, 0, 52, 19], "text": "Or...", "align": "l"}]},
     "SIGRAPH.GRP/YMOJI02.DIV#0": {"jp": "霊の存在", "fill": [222, 231, 255], "shadow": [2, 1, [57, 57, 66]], "ops": [
       {"clear": [0, 0, 104, 194]},
       {"box": [0, 8, 80, 46], "text": "The", "size": 38, "align": "l"},

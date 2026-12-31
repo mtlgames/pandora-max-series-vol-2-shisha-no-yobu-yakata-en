@@ -53,6 +53,8 @@ EXE_HOOK_SPANS = [
     (0x800169E0, 0x800169E4),
     (0x80016C00, 0x80016C58),
     (0x800285B8, 0x800285BC),
+    (0x8003C840, 0x8003C848),
+    (0x80039C94, 0x80039CD0),
     (0x80029AEC, 0x80029AF0),
     (0x80029B00, 0x80029B04),
     (0x80017BF4, 0x80017BF8),
@@ -67,13 +69,20 @@ OVERLAY_ASM_RANGES = {
     "ADVMAIN.BIN": [
         (0xB20, 0xB23), (0xB28, 0xB2B), (0xBB4, 0xBB7), (0xBBC, 0xBBF),
     ],
+    "DCHO_0.BIN": [
+        (off, off + 3) for off in (0x7754, 0x77A4, 0x86F8, 0x8748)
+    ],
     "DKGD_0.BIN": [
         (off, off + 3) for off in (
             0x2904, 0x2914, 0x306C, 0x307C, 0x3858, 0x3868, 0x4C00, 0x4C10,
             0x5694, 0x56A4, 0x5738, 0x5748, 0x6088, 0x6098, 0x6598, 0x65A8,
-            0x7310, 0x7318, 0x733C, 0x78B8, 0x78BC, 0x78C8,
+            0x7310, 0x7318, 0x733C, 0x74A8, 0x74B8, 0x74C8,
+            0x78B8, 0x78BC, 0x78C8,
             0x8538, 0x9058, 0x9734, 0x9DB0, 0xA494, 0xAAF4,
         )
+    ],
+    "LONE_0.BIN": [
+        (0x55CC, 0x55CF), (0x5600, 0x5603), (0x5634, 0x5637),
     ],
     "NAME.BIN": [
         (0x1614, 0x161B),  # NAME_ARGS
@@ -226,7 +235,7 @@ class InsertChecks(unittest.TestCase):
         self.assertEqual(max_px, textform.pixels("{given}"))
         self.assertEqual(max_px, textform.pixels("{family}"))
         self.assertLess(max_px + 8, family_x)
-        self.assertLess(2 * max_px + textform.pixels(" "), 0xB0)  # fits before TIME at x=0xB0 in SLPS_025_5A33F
+        self.assertLess(2 * max_px + textform.pixels(" "), 0xA0)  # fits before TIME at x=0xA0 in SLPS_025_5A33F
 
         # Default protagonist names fit within both MAX_LEN and MAX_PX
         en_by_id = {e["id"]: e["en"] for _, _, es in batches.docs() for e in es}

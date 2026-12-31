@@ -55,7 +55,7 @@ pictures of it hold Japanese text; without brackets every picture must be in `gf
 | G12 | `DCHO.BIN` | `CLFONT.TIM` | TIM | `LAST TIME 前回の値 / PRESENT 今回の値 / DIFFERENCE 増加値 / ACHIEVEMENT 達成率` | **Redraw** — Completion rate screen |
 | G13 | `DCHO.BIN` | `IN000.TIM`..`IN009.TIM` + `INFOICON.SFS` [00..09] | TIM (20) | Information / fan-corner headers & tiles (normal + highlight pairs): `死者の呼ぶ館 インフォメーション`, `募集告知`, `ドラゴンナイツ ヒントコーナー`, `応募の決まり`, `イラストギャラリー`, `あなたのまわりの変わりモノ`, `パンドラ編集部への伝言板`, `なんでも自慢！`, `こんなコーナー希望！`, `マイちゃんを探せ！` | **Redraw** — Both `IN000..009` and `INFOICON.SFS` copies! |
 | G14 | `DCHO.BIN` | `MINIG0.TIM`, `MINIG1.TIM` | TIM (2) | `神経衰弱 / 15パズル / ラストワン / 王様の結婚`, `通常 / 特別編 / ?????` | **Redraw** — Minigame select menu |
-| G15 | `DCHO.BIN` | `YOKOKUP.FUS` [00..09] | TIM (10) | Trailer select thumbnails (`Dragon Knights Glorious`, `闇の蛹`, `ラビッシュブレイズン`, `リストラの朝`, `Catch! 気持ちセンセーション` — color + mono pairs) | **Redraw** (or translate titles cleanly) |
+| G15 | `DCHO.BIN` | `YOKOKUP.FUS` [00..09], `B165.TIM` | TIM (11) | Trailer select thumbnails (`Dragon Knights Glorious`, `闇の蛹`, `ラビッシュブレイズン`, `リストラの朝`, `Catch! 気持ちセンセーション` — color + mono pairs) and wall legend (`選択 / 上映`) | **Redraw** (thumbnails + wall legend `Select / Play`) |
 
 ### In-game & Omake Minigames (`DIKE.BIN`, `KINGM.BIN`, `LONE.BIN`)
 

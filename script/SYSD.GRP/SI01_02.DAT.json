@@ -104,7 +104,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{family:00}　{given:00}{nl}{pair}「{indent}実は…私達{keep:01}は、{speed:03}{delay}{speed:7F}この近くにある{nl}別荘へ行くはず{keep:01}だっ{keep:01}たんです{keep:01}が、{speed:03}{delay}{speed:7F}{nl}道に{keep:01}迷ってしまいまして……{waitline}この辺にそれらしい建物は{nl}ないで{keep:01}しょう{keep:02}か？」{unindent}{page}",
-   "en": "{given:00} {family:00}{nl}\"The truth is, we were on our way to a villa near here, but I'm afraid we've lost our way...{waitline}Would you happen to know of a building like that in the area?\"{page}",
+   "en": "{given:00} {family:00}{nl}\"The truth is, we're heading for a nearby villa, but we've lost our way...{waitline}Would you happen to know of a building like that in the area?\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2399,7 +2399,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう言え{keep:01}ば、{speed:03}{delay}{speed:7F}{keep:01}さっき一条{keep:01}さんが{nl}たばこを吸おうとしたと{keep:01}き、{speed:03}{delay}{speed:7F}{nl}妻の身体に障ると{keep:01}いって止めていた{keep:01}な。{page}",
-   "en": "Come to think of it, when Ichijo-san had tried to smoke earlier, he'd stopped him, saying it was harmful to his wife's health.{page}",
+   "en": "Come to think of it, when Ichijo-san had tried to smoke earlier, the old man had stopped him, saying it was harmful to his wife's health.{page}",
    "status": "done",
    "notes": ""
   },

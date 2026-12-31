@@ -67,6 +67,19 @@
    "notes": ""
   },
   {
+   "id": "KNGM_0_00428",
+   "offset": 1064,
+   "size": 8,
+   "ptr": [],
+   "codec": "engine",
+   "box": "king",
+   "max": 8,
+   "jp": "分{xy:0016}秒",
+   "en": "m{xy:0016}s",
+   "status": "done",
+   "notes": "15-Puzzle timer min/sec units"
+  },
+  {
    "id": "KNGM_0_0047C",
    "offset": 1148,
    "size": 1256,
@@ -88,7 +101,7 @@
    "box": "rules",
    "max": 196,
    "jp": "バラバラになっている１５枚のパネルを、{nl}うまく組み合わせてイラストを{nl}完成させましょう。{page}{color:04}操作方法{color:07}：{nl}方向キー…カーソルを上下左右に移動{nl}○ボタン…パネルの移動{nl}ＳＴＡＲＴボタン…リタイア{page}",
-   "en": "Fit the 15 scattered panels together to complete the picture.{page}{color:04}Controls{color:07}:{nl}Directional buttons: move the cursor{nl}○: move a panel{nl}START: quit{page}",
+   "en": "Fit the 15 scattered panels into place to finish the picture.{page}{color:04}Controls{color:07}:{nl}Directional buttons: move the cursor{nl}○: move a panel{nl}START: quit{page}",
    "status": "done",
    "notes": ""
   }

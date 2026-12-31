@@ -1020,7 +1020,7 @@
    "box": "choice",
    "max": null,
    "jp": "中古屋に売られること",
-   "en": "Sold to a secondhand store",
+   "en": "Being sold secondhand",
    "status": "done",
    "notes": ""
   },
@@ -1080,7 +1080,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "そう言う{keep:01}と、{speed:03}{delay}{speed:7F}彼らは{nl}一枚の紙切れを差し出し{keep:01}た。{speed:05}{delay}{speed:7F}{nl}{pair}「{indent}{keep:01}バー・{keep:01}どん底・スペ{keep:01}シャル・{nl}{keep:01}サービス{keep:01}券」{unindent}と書いてあ{keep:01}る。{waitline}何だろ{keep:01}う、{speed:03}{delay}{speed:7F}これ{keep:01}は。{speed:05}{delay}{speed:7F}{nl}俺には用の無い物に思えるが{keep:01}…。{speed:05}{delay}{speed:7F}{page}ま{keep:01}あ、{speed:03}{delay}{speed:7F}いい{keep:01}か。{speed:05}{delay}{speed:7F}捨てるのも{keep:01}なんだ{keep:01}な。{waitline}俺{keep:01}は、{speed:03}{delay}{speed:7F}不良からも{keep:01}らった{keep:01}サービス券を{nl}ポ{keep:01}ケットに捻じ{keep:01}込ん{keep:01}だ。{wait}そろそ{keep:01}ろ、{speed:03}{delay}{speed:7F}{nl}待ち合わせ場所に行くとする{keep:01}か。{speed:05}{delay}{speed:7F}{nl}",
-   "en": "With that, they held out a slip of paper. It said \"Bar Rock Bottom Special Service Ticket.\"{waitline}What was this supposed to be? It didn't look like anything I'd have a use for...{page}Oh, well. It didn't feel right to throw it away.{waitline}I stuffed the service ticket the delinquents had given me into my pocket.{wait} It was about time I headed for the meeting place.{nl}",
+   "en": "With that, they held out a slip of paper. It said \"Bar Rock Bottom Special Service Coupon.\"{waitline}What was this supposed to be? It didn't look like anything I'd have a use for...{page}Oh, well. It didn't feel right to throw it away.{waitline}I stuffed the coupon the delinquents had given me into my pocket.{wait} It was about time I headed for the meeting place.{nl}",
    "status": "done",
    "notes": ""
   },
@@ -2145,7 +2145,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{pair}「{indent}…まだのようです{keep:01}ね。{speed:05}{delay}{speed:7F}約束の{nl}時間には少し時間がありますか{keep:01}ら、{speed:03}{delay}{speed:7F}{nl}ここで待つことにしま{keep:01}しょ{keep:01}う。{speed:05}{delay}{speed:7F}{nl}申し遅れました{keep:01}が、{speed:03}{delay}{speed:7F}私の名前は{keep:01}…」{unindent}{page}",
-   "en": "\"...don't seem to be here yet. There's still a little time until we're due to meet, so let's wait here. I'm sorry for not introducing myself sooner. My name is...\"{page}",
+   "en": "\"...It seems they're not here yet. There's still a little time until we're due to meet, so let's wait here. I'm sorry for not introducing myself sooner. My name is...\"{page}",
    "status": "done",
    "notes": ""
   },
@@ -2490,7 +2490,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "…そし{keep:01}て、{speed:03}{delay}{speed:7F}{nl}電車に揺られること数時{keep:01}間。{speed:05}{delay}{speed:7F}{nl}途{keep:01}中、{speed:03}{delay}{speed:7F}乗り換え３{keep:01}回。{page}{keep:01}なんとか俺達{keep:01}は、{speed:03}{delay}{speed:7F}{nl}目的の別荘の最寄り駅に到着し{keep:01}た。{page}",
-   "en": "...And so we rattled along by train for several hours, changing three times on the way.{page}Somehow or other, we arrived at the station nearest the villa.{page}",
+   "en": "...And so we rattled along by train for hours, changing three times on the way.{page}Somehow or other, we reached the station near the villa.{page}",
    "status": "done",
    "notes": ""
   },

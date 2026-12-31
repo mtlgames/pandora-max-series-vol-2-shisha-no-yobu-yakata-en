@@ -24,7 +24,7 @@ def tool(*args, **kw):
                           capture_output=True, **kw)
 
 
-def review(name):
+def review(name, agent="codex"):
     report = REPORTS / f"{name}.md"
     prompt = (f"Read docs/story-reviewer-brief.md and follow it for the chapter file work/qa/story/chapters/{name}.txt. "
               "Return only the report as your final message.")
@@ -33,7 +33,7 @@ def review(name):
         prompt += (" This chapter was reviewed before and those findings were applied. Read every line again with the "
                    "same standard for Critical and Important. List a Minor only for something wrong (a grammar error, "
                    "a typo, a contradiction), not for a wording you would merely prefer.")
-    run = tool("tools/skill.py", "review_agent.py", "codex", "--out", report, "--timeout", 3000, input=prompt)
+    run = tool("tools/skill.py", "review_agent.py", agent, "--out", report, "--timeout", 3000, input=prompt)
     if run.returncode or not report.exists():
         return f"{name}: FAILED {run.stderr[-300:]}"
     text = report.read_text(encoding="utf-8")
@@ -81,6 +81,7 @@ def main():
     ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("chapters", nargs="*")
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--agent", default="codex", help="review agent spec for review_agent.py")
     ap.add_argument("--fixes", action="store_true", help="no review: collect the reports' suggested lines")
     ap.add_argument("--tick", nargs="+", metavar="FIXFILE", help="no review: tick the polish notes these applied files fix")
     args = ap.parse_args()
@@ -101,7 +102,7 @@ def main():
         todo = [p.stem for p in sorted(CHAPTERS.glob("*.txt")) if p.stem in listed]
     print(f"{len(todo)} chapters to review", flush=True)
     with ThreadPoolExecutor(args.jobs) as pool:
-        for line in pool.map(review, todo):
+        for line in pool.map(lambda n: review(n, args.agent), todo):
             print(line, flush=True)
 
 

@@ -42,7 +42,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "俺達{keep:01}は、{speed:03}{delay}{speed:7F}その場に屈み込む{keep:01}と、{speed:03}{delay}{speed:7F}{nl}{pair}『{indent}{keep:01}手』{unindent}のまわりの土を掘り始め{keep:01}た。{speed:05}{delay}{speed:7F}{waitline}幸{keep:01}い、{speed:03}{delay}{speed:7F}土は柔らかく{keep:01}湿ってい{keep:01}て、{speed:03}{delay}{speed:7F}{nl}素手でも簡単に掘ることができ{keep:01}る。{speed:05}{delay}{speed:7F}{nl}俺達は必死に{keep:01}なっ{keep:01}て、{speed:03}{delay}{speed:7F}土を掘り続け{keep:01}た。{page}これ{keep:01}は、{speed:03}{delay}{speed:7F}木の{keep:01}根っこ{keep:01}…？{speed:05}{delay}{speed:7F}{nl}{keep:01}根っこに絡{keep:01}まってるのは…{keep:01}…{interrobang}{page}",
-   "en": "We crouched down on the spot and started digging away the soil around the 'hand.'{waitline}Luckily, the soil was soft and damp, easy to dig even with our bare hands. We dug on and on, desperately.{page}Were these... tree roots...? And tangled up in the roots was...!?{page}",
+   "en": "We crouched down on the spot and started digging away the soil around the 'hand.'{waitline}Luckily, the soil was soft and damp, easy to dig even with our bare hands. We dug on and on, desperately.{page}Were these... tree roots...? And tangled up in them was...!?{page}",
    "status": "done",
    "notes": ""
   },

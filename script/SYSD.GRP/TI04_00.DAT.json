@@ -852,7 +852,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "{keep:01}ブッチ：{nl}{keep:01}え？　{speed:05}{delay}{speed:7F}ボ{keep:01}キ、{speed:04}{delay}{speed:7F}{nl}凧に{keep:01}なんて{keep:01}触ったことない{keep:01}よ。{page}",
-   "en": "Butch:{nl}Huh? But me never even touched a kite before.{page}",
+   "en": "Butch:{nl}Huh? Me never touched a kite.{page}",
    "status": "done",
    "notes": ""
   },
@@ -897,7 +897,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "チル：{nl}そう{keep:01}ね、{speed:03}{delay}{speed:7F}偉い子{keep:01}ね、{speed:04}{delay}{speed:7F}{keep:01}ブッチ{keep:01}は。{page}",
-   "en": "Chiru:{nl}That's right. What a good boy you are, Butch.{page}",
+   "en": "Chiru:{nl}Yes. Good boy, Butch.{page}",
    "status": "done",
    "notes": ""
   },
@@ -2877,7 +2877,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "２０{keep:01}ゴールド{nl}儲{keep:01}かっ{keep:02}ちゃった{keep:01}よん{keep:01}よんよ～{keep:02}～ん。{page}",
-   "en": "I made a 20 gold profit, yo yo yooo~!{page}",
+   "en": "I made a 20-gold profit, yo yo yooo~!{page}",
    "status": "done",
    "notes": ""
   },

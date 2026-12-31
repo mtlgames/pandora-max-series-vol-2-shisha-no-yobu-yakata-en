@@ -27,7 +27,7 @@
    "box": "dialogue",
    "max": null,
    "jp": "この物語{keep:01}は、{nl}点在する{keep:01}そんな小さな村の一つ{nl}{color:06}イフ{keep:01}レー村{color:7F}から始まりま{keep:01}す。",
-   "en": "This story begins in one of the small villages scattered across that world: {color:06}Ifrey Village{color:7F}.",
+   "en": "This story begins in a small village in that world, called {color:06}Ifrey Village{color:7F}.",
    "status": "done",
    "notes": ""
   },
