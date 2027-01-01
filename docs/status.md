@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release complete (v1.0 built and verified; awaiting owner publish). Last build on 2027-01-01 at 00:54 AEDT is the release-verified English disc (`build/shisha_en.bin`, 359,858,352 B, CRC32 `04CA68F2`, SHA-1 `efe073d0f68d685e8dccbfe5085ddaf744ccad2e`); 2,600-frame cold-boot smoke (`work/qa/release-smoke`) passed. Plain `python -X utf8 tools/build.py` builds the English disc (`--identity` for identity, `--marker` for phase 5).
+- **Phase:** 9. Release complete (v1.0 published at the user's request, D10). Last build on 2027-01-01 at 00:54 AEDT is the release-verified English disc (`build/shisha_en.bin`, 359,858,352 B, CRC32 `04CA68F2`, SHA-1 `efe073d0f68d685e8dccbfe5085ddaf744ccad2e`); 2,600-frame cold-boot smoke (`work/qa/release-smoke`) passed. Plain `python -X utf8 tools/build.py` builds the English disc (`--identity` for identity, `--marker` for phase 5).
 - **Done:**
   - **Phase 0:** Tools fetched, hooks wired, `build.py` + `check.py` + identity test, doctor passes, `emu.py --selfcheck` passes, owner's standing answers in `docs/decisions.md`.
   - **Phase 1 (Research and recon):** Complete and documented in `docs/re/` (`disc.md`, `compression.md`, `text.md`, `scripts.md`, `graphics.md`). Verified:
@@ -49,7 +49,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
       - Fixed `tools/debug/movie_probe.lua` to match `fv >= target` so MDEC frame skips never drop `movie_risutora` shots; re-toured all 65 scenes (`tools/tour.py --force`), re-verified all changed sheets with 2-pass `vqa.py claude:claude-sonnet-5-6` (`194/194` sheets ok, `0` stale, `0` in `qa_gate.py scope`), and re-ran live string coverage (`tools/cover_sweep.py`: `30/30` blocks, `7487/7504` shown, `17` waived, `0` failing) and `tools/inkbox_check.py`.
     - Committed 4 full-frame native screenshots of the final build in `docs/screenshots/` (`01-title.png`, `02-dialogue.png`, `03-choice.png`, `04-name-entry.png`), filled in `README.md` and `docs/release/README.md` (with Redump base hashes, patched hashes, cold-boot note, and waivers), and configured `tools/release.py` + `tools/release_checks.py`.
     - Packaged and verified `release/Shisha_no_Yobu_Yakata_EN_v1.0.zip` (3,171,292 B, SHA-1 `e8a88df6f099345d41716d64dba5ffa03beb220b`) containing `Shisha_no_Yobu_Yakata_EN_v1.0.xdelta` (3,167,801 B, SHA-1 `695acb42e1aaf3fff5f10d681ca53e0ea4cf2480`, re-applied byte-identically to clean original, `patchaudit.py` passed: 4.7 MB carried, 0 original data) + `README.md`.
-- **Next:** Ready for the owner to playtest `build/shisha_en.bin` / `release/Shisha_no_Yobu_Yakata_EN_v1.0.zip` and publish the GitHub release when ready (`gh release create` intentionally not run).
+- **Next:** Player bug reports (GitHub issues). Rebuildable files are removed with `clean.py` after publishing: refetch tools and rebuild before working on a fix.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; `--selfcheck` proves pad input only).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. When convenient, open `tools/pcsx/pcsx-redux.exe` and check it takes keyboard input.

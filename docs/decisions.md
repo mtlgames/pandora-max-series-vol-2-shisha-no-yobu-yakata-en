@@ -16,4 +16,5 @@ D1-D9 come from the owner's standing answers in the harness prompt (one-shot una
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved, every checkpoint too: decide with sensible defaults and keep going |
 | D7 | 2026-12-31 | Existing saves | yes, none | None provided; build the debug tool as usual |
 | D8 | 2026-12-31 | Independent review agent | claude, codex, opencode, antigravity | codex, through `review_agent.py` (no subagent reviewer is started for this run) |
-| D9 | 2026-12-31 | Publishing | publish, stop before | Commit and push to main; never `gh release create`, never change visibility. The run ends at a built, verified release zip |
+| D9 | 2026-12-31 | Publishing | publish, stop before | Commit and push to main; never `gh release create`, never change visibility. The run ends at a built, verified release zip (v1.0 exception: D10) |
+| D10 | 2027-01-01 | Publishing v1.0 | n/a | The user asked to publish this game, then clean up: repo public, GitHub release v1.0, `clean.py`. Later releases still need the user's say-so |
